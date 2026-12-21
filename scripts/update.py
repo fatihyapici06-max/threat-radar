@@ -261,10 +261,20 @@ def big(n, ed):
     return f"{n:,}".replace(",", "'")
 
 
+CHANNELS = [("email", ("mail",)), ("sms", ("sms", "text")), ("phone", ("phone", "telefon", "anruf", "call", "téléphone", "telefono", "appel", "chiamat")),
+            ("whatsapp", ("whatsapp", "messenger", "telegram", "signal")), ("social", ("social", "facebook", "instagram", "tiktok", "linkedin", "x.com")),
+            ("web", ("web", "site", "anzeige", "inserat", "ads", "annonce", "annunci", "search", "google")), ("post", ("letter", "brief", "courrier", "lettera", "post "))]
+
+
+def channels_of(txt):
+    t = (txt or "").lower() + " "
+    return [k for k, keys in CHANNELS if any(w in t for w in keys)]
+
+
 def scam_card(ed, s, p):
     L = ed.L
     rel = f' <a href="{p}{ed.root}incident/{e(s["related"])}.html">{e(L["about_breach"])}</a>' if s.get("related") and s.get("_has_related") else ""
-    return f"""<article class="scam" id="{e(s.get('id', ''))}"><div class="inc-top"><span class="badge alert">{e(L['alert'])}</span><span>{e(ed.date(s['date']))}</span><span>· {e(s['channel'])}</span></div>
+    return f"""<article class="scam" id="{e(s.get('id', ''))}" data-ch="{' '.join(channels_of(s.get('channel')))}" data-cc="{' '.join(s.get('countries') or [])}"><div class="inc-top"><span class="badge alert">{e(L['alert'])}</span><span>{e(ed.date(s['date']))}</span><span>· {e(s['channel'])}</span></div>
 <h3>{e(s['title'])}</h3><p><b>{e(L['looks'])}</b> {e(s['looks_like'])}</p>
 <ul>{''.join(f'<li>{e(d)}</li>' for d in s.get('do', []))}</ul><p class="hint">{e(s['basis'])}{rel}</p></article>"""
 
@@ -376,8 +386,9 @@ def build_incidents_page(ed, items, alts, landing):
 <select id="my-country" aria-label="{e(L['your_country'])}"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select>
 <select id="f-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
 <select id="f-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
+<select id="f-sector" aria-label="{e(L['f_all_sectors'])}"><option value="">{e(L['f_all_sectors'])}</option>{''.join(f'<option value="{e(k)}">{e(ed.sector(k))}</option>' for k in sorted({x["sector"] for x in items}, key=lambda k: ed.sector(k).lower()))}</select>
 <select id="f-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select>
-<button id="f-data" class="chip" type="button" aria-pressed="false">{e(L['data_chip'])}</button></div>
+<button id="f-data" class="chip" type="button" aria-pressed="false">{e(L['data_chip'])}</button><button id="f-reset" class="linkbtn" type="button" hidden>{e(L['f_reset'])}</button></div>
 <details class="legend"><summary>{e(L['labels_q'])}</summary><ul>{''.join(f'<li><span class="badge {k}">{e(L["status"][k])}</span> {e(t)}</li>' for k, t in zip(["confirmed", "reported", "claimed", "unverified", "denied"], L['legend']))}</ul><p>{e(L['legend_p'])} <a href="{p}{ed.root}contact.html">{e(L['mistake'])}</a></p></details>
 <div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in ([y for y in items if y['country'] == 'CH'] + [y for y in items if y['country'] != 'CH'])[:10])}</div>
 <button id="more" class="more" type="button"{'' if len(items) > 10 else ' hidden'}>{e(L['show_more'])}</button></section>
@@ -407,6 +418,7 @@ def build_map(ed, items, alts):
 <input id="m-q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
 <select id="m-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
 <select id="m-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
+<select id="m-sector" aria-label="{e(L['f_all_sectors'])}"><option value="">{e(L['f_all_sectors'])}</option>{''.join(f'<option value="{e(k)}">{e(ed.sector(k))}</option>' for k in sorted({x["sector"] for x in items}, key=lambda k: ed.sector(k).lower()))}</select>
 <select id="m-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select></div>
 <div id="map" class="map-big" role="region" aria-label="{e(L['map_title'])}"></div>
 <p class="map-legend hint">{e(L['map_legend'])} {legend}</p>
@@ -418,12 +430,34 @@ def build_map(ed, items, alts):
     page(ed, "map.html", f"{L['map_title']} | {BRAND}", L["map_intro"], alts, body, extra_head=headx, scripts=scripts)
 
 
+def warn_filters(ed, scams):
+    if len(scams) < 4:
+        return ""
+    L = ed.L
+    chs = [k for k, _ in CHANNELS if any(k in channels_of(x.get("channel")) for x in scams)]
+    ccs = [c for c in ("CH", "DE", "AT", "LI") if any(c in (x.get("countries") or []) for x in scams)]
+    cc_sel = (f'<select id="w-cc" aria-label="{e(L["all_countries"])}"><option value="">{e(L["all_countries"])}</option>'
+              + "".join(f'<option value="{c}">{e(ed.country(c))}</option>' for c in ccs) + "</select>") if len(ccs) > 1 else ""
+    return f"""<div class="toolbar warn-tools"><input id="w-q" type="search" placeholder="{e(L['f_search_warn'])}" aria-label="{e(L['f_search_warn'])}">
+<select id="w-ch" aria-label="{e(L['f_all_channels'])}"><option value="">{e(L['f_all_channels'])}</option>{''.join(f'<option value="{k}">{e(L["ch_" + k])}</option>' for k in chs)}</select>{cc_sel}
+<button id="w-reset" class="linkbtn" type="button" hidden>{e(L['f_reset'])}</button></div>
+<p class="hint" id="w-count" aria-live="polite"></p><p class="hint" id="w-none" hidden>{e(L['f_none'])}</p>
+<script>(function(){{var q=document.getElementById("w-q"),ch=document.getElementById("w-ch"),cc=document.getElementById("w-cc"),r=document.getElementById("w-reset"),n=document.getElementById("w-none"),cnt=document.getElementById("w-count");
+var cards=[].slice.call(document.querySelectorAll("#warn-list .scam"));var tot=cards.length;
+function run(){{var t=(q.value||"").toLowerCase().trim(),c=ch.value,k=cc?cc.value:"",v=0;
+cards.forEach(function(a){{var ok=(!t||a.textContent.toLowerCase().indexOf(t)>-1)&&(!c||(" "+a.dataset.ch+" ").indexOf(" "+c+" ")>-1)&&(!k||!a.dataset.cc||(" "+a.dataset.cc+" ").indexOf(" "+k+" ")>-1);a.hidden=!ok;if(ok)v++;}});
+var act=!!(t||c||k);r.hidden=!act;n.hidden=v>0;cnt.textContent=act?v+" / "+tot:"";}}
+q.addEventListener("input",run);ch.addEventListener("change",run);if(cc)cc.addEventListener("change",run);
+r.addEventListener("click",function(){{q.value="";ch.value="";if(cc)cc.value="";run();}});}})();</script>"""
+
+
 def build_warnings(ed, scams, alts):
     L, f = ed.L, ed.file("warnings.html")
     p = depth_prefix(f)
     body = f"""<main class="wrap article wide">
 <h1>{e(L['warn_title'])}</h1><p class="lead">{e(L['warn_intro'])}</p>
-<div class="scams full">{''.join(scam_card(ed, s, p) for s in scams) or '<p class="hint">' + e(L['warn_none']) + '</p>'}</div>
+{warn_filters(ed, scams)}
+<div class="scams full" id="warn-list">{''.join(scam_card(ed, s, p) for s in scams) or '<p class="hint">' + e(L['warn_none']) + '</p>'}</div>
 <div class="todo"><p>{e(L['warn_report'])}</p><a class="btn" href="https://www.report.ncsc.admin.ch/" target="_blank" rel="noopener">{e(L['warn_report_link'])}</a></div>
 <div class="ad ad-wide" data-slot="mid"></div>
 <p><a class="btn sec" href="{p}{ed.root}tools/scam-check.html">{e(L['n_msg'])} →</a></p></main>"""

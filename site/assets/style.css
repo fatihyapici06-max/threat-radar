@@ -331,3 +331,7 @@ nav a[aria-current=page]{color:var(--text);font-weight:600;box-shadow:inset 0 -2
   .map-page h1{margin-bottom:6px}
   .map-page .lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }
+
+.linkbtn{background:none;border:0;color:var(--accent,#c62828);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:6px 4px}
+.warn-tools{margin:8px 0 4px}
+.scam[hidden]{display:none}

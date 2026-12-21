@@ -19,7 +19,7 @@
   const COL = { confirmed: "#c62828", reported: "#ef6c00", claimed: "#7b1fa2", unverified: "#757575", denied: "#455a64", resolved: "#2e7d32" };
 
   let ALL = [], markers = [], cluster, map;
-  const F = { q: "", status: "", type: "", month: "" };
+  const F = { q: "", status: "", type: "", month: "", sector: "" };
 
   const hash = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
   function pos(x) {
@@ -41,7 +41,7 @@
 
   const pass = (x) => {
     const q = F.q.toLowerCase();
-    return (!F.status || x.status === F.status) && (!F.type || x.type === F.type) && (!F.month || x.date.startsWith(F.month)) &&
+    return (!F.status || x.status === F.status) && (!F.type || x.type === F.type) && (!F.month || x.date.startsWith(F.month)) && (!F.sector || x.sector === F.sector) &&
       (!q || [x.org, x.title, x.summary, x.place?.name, cname(x.country)].join(" ").toLowerCase().includes(q));
   };
 
@@ -92,6 +92,7 @@
     on("#m-status", "change", () => (F.status = $("#m-status").value));
     on("#m-type", "change", () => (F.type = $("#m-type").value));
     on("#m-month", "change", () => (F.month = $("#m-month").value));
+    if ($("#m-sector")) on("#m-sector", "change", () => (F.sector = $("#m-sector").value));
     draw();
   }
   main();

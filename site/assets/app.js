@@ -27,7 +27,7 @@
   }
 
   let ALL = [], shown = 10, MY = "";
-  const F = { q: "", status: "", type: "", country: "", data: false, month: "" };
+  const F = { q: "", status: "", type: "", country: "", data: false, month: "", sector: "" };
 
   function card(x) {
     const href = `${x.tr === false ? P + "en/" : root}incident/${encodeURIComponent(x.id)}.html`;
@@ -44,13 +44,14 @@
 
   const filtered = () => {
     const q = F.q.toLowerCase();
-    return ALL.filter((x) => (!F.status || x.status === F.status) && (!F.type || x.type === F.type) && (!F.country || x.country === F.country) &&
+    return ALL.filter((x) => (!F.status || x.status === F.status) && (!F.type || x.type === F.type) && (!F.country || x.country === F.country) && (!F.sector || x.sector === F.sector) &&
       (!F.data || (x.data_types || []).length) && (!F.month || x.date.startsWith(F.month)) && (!q || [x.org, x.title, x.summary, x.actor, x.sector, sector(x.sector), cname(x.country)].join(" ").toLowerCase().includes(q)));
   };
 
   function renderList() {
     let list = filtered();
-    const plain = !F.q && !F.status && !F.type && !F.country && !F.data && !F.month;
+    const plain = !F.q && !F.status && !F.type && !F.country && !F.data && !F.month && !F.sector;
+    if ($("#f-reset")) $("#f-reset").hidden = plain;
     let html = "";
     if (plain && MY && list.some((x) => x.country === MY)) {
       const mine = list.filter((x) => x.country === MY), rest = list.filter((x) => x.country !== MY);
@@ -105,6 +106,12 @@
     on("#f-status", "change", () => (F.status = $("#f-status").value));
     on("#f-type", "change", () => (F.type = $("#f-type").value));
     on("#f-month", "change", () => (F.month = $("#f-month").value));
+    if ($("#f-sector")) on("#f-sector", "change", () => (F.sector = $("#f-sector").value));
+    if ($("#f-reset")) on("#f-reset", "click", () => {
+      Object.assign(F, { q: "", status: "", type: "", month: "", sector: "", data: false });
+      ["#q", "#f-status", "#f-type", "#f-month", "#f-sector"].forEach((id) => $(id) && ($(id).value = ""));
+      $("#f-data").setAttribute("aria-pressed", "false");
+    });
     on("#f-data", "click", () => { F.data = !F.data; $("#f-data").setAttribute("aria-pressed", String(F.data)); });
     $("#more").onclick = () => { shown += 20; renderList(); };
   }
