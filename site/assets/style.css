@@ -311,3 +311,17 @@ nav a[aria-current=page]{color:var(--text);font-weight:600;box-shadow:inset 0 -2
   .langs{order:2}
 }
 @media (max-width:420px){.menu-btn span:last-child{display:none}.menu-btn{padding:0 12px}.brand{font-size:17px}.langs a{padding:4px 5px}}
+
+/* phones: compact filters (two per row), smaller intro text, map higher up */
+@media (max-width:640px){
+  .lead,.hero-simple .lead{font-size:16px}
+  .toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .toolbar input[type=search],.toolbar .view-btns{grid-column:1/-1}
+  .toolbar select{width:100%;min-width:0;font-size:15px;padding:8px}
+  .toolbar .chip{justify-self:start}
+  .view-btns{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .view-btns .chip{padding:8px 4px;font-size:14px;text-align:center}
+  .map-big{height:62vh;min-height:320px}
+  .map-page h1{margin-bottom:6px}
+  .map-page .lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+}

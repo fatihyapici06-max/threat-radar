@@ -79,7 +79,8 @@
     }).addTo(map);
     cluster = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true });
     map.addLayer(cluster);
-    map.fitBounds(VIEWS[lang === "en" ? "dach" : "ch"]);
+    if (window.innerWidth < 640 && lang !== "en") map.setView([46.8, 8.25], 7);
+    else map.fitBounds(VIEWS[lang === "en" ? "dach" : "ch"]);
     map.on("moveend", list);
     document.querySelectorAll("[data-view]").forEach((b) => (b.onclick = () => map.fitBounds(VIEWS[b.dataset.view])));
     try {
