@@ -19,7 +19,8 @@ h1,h2,h3{line-height:1.2}
 .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(216,52,43,.5);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(216,52,43,0)}100%{box-shadow:0 0 0 0 rgba(216,52,43,0)}}
 nav{display:flex;gap:18px;flex:1;overflow-x:auto}
-nav a{color:var(--muted);white-space:nowrap;font-size:15px} nav a:hover{color:var(--text)}
+nav{scrollbar-width:none} nav::-webkit-scrollbar{display:none}
+nav a{color:var(--muted);white-space:nowrap;font-size:15px;flex-shrink:0} nav a:hover{color:var(--text)}
 .langs{display:flex;gap:4px}
 .langs a{font-size:13px;font-weight:600;color:var(--muted);padding:4px 7px;border-radius:6px}
 .langs a[aria-current]{background:var(--text);color:#fff}
