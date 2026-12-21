@@ -2,6 +2,7 @@
 # German (Swiss spelling, "ss", formal "Sie") is the main edition.
 PG = {
     "de": {
+        "menu": "Menü",
         "faq": ["Was ist bei {org} passiert?", "Welche Daten sind betroffen?", "Was sollte ich jetzt tun?"],
         "n_map": "Karte", "map_title": "Karte der Vorfälle", "map_intro": "Zoomen Sie in die Karte und klicken Sie auf einen Punkt, um den Fall zu sehen. Fälle aus der Schweiz, Deutschland und Österreich stehen am Firmensitz oder Ort des Vorfalls; andere Länder in der Landesmitte. Zahlen in Kreisen bündeln mehrere Fälle – hineinzoomen oder anklicken.",
         "map_v_ch": "Schweiz", "map_v_dach": "DACH", "map_v_eu": "Europa", "map_v_world": "Welt", "map_in_view": "{n} von {t} Fällen im Kartenausschnitt", "map_none": "Keine Fälle in diesem Ausschnitt – herauszoomen oder Filter ändern.",
@@ -40,6 +41,7 @@ PG = {
         "more_cases": "Mehr Fälle",
     },
     "en": {
+        "menu": "Menu",
         "faq": ["What happened at {org}?", "Which data is affected?", "What should I do now?"],
         "n_map": "Map", "map_title": "Incident map", "map_intro": "Zoom into the map and click a point to see the case. Cases in Switzerland, Germany and Austria sit at the company's head office or where it happened; other countries at the country's centre. Numbers in circles group several cases – zoom in or click them.",
         "map_v_ch": "Switzerland", "map_v_dach": "DACH", "map_v_eu": "Europe", "map_v_world": "World", "map_in_view": "{n} of {t} cases in the visible area", "map_none": "No cases in this area – zoom out or change the filters.",
@@ -78,6 +80,7 @@ PG = {
         "more_cases": "More cases",
     },
     "fr": {
+        "menu": "Menu",
         "faq": ["Que s'est-il passé chez {org} ?", "Quelles données sont touchées ?", "Que dois-je faire maintenant ?"],
         "n_map": "Carte", "map_title": "Carte des incidents", "map_intro": "Zoomez et cliquez sur un point pour voir le cas. Les cas en Suisse, en Allemagne et en Autriche sont placés au siège de l'entreprise ou au lieu de l'incident; les autres pays au centre du pays. Les chiffres regroupent plusieurs cas – zoomez ou cliquez.",
         "map_v_ch": "Suisse", "map_v_dach": "DACH", "map_v_eu": "Europe", "map_v_world": "Monde", "map_in_view": "{n} sur {t} cas dans la zone visible", "map_none": "Aucun cas dans cette zone – dézoomez ou changez les filtres.",
@@ -116,6 +119,7 @@ PG = {
         "more_cases": "Plus de cas",
     },
     "it": {
+        "menu": "Menu",
         "faq": ["Cosa è successo a {org}?", "Quali dati sono coinvolti?", "Cosa devo fare adesso?"],
         "n_map": "Mappa", "map_title": "Mappa degli incidenti", "map_intro": "Ingrandite la mappa e cliccate su un punto per vedere il caso. I casi in Svizzera, Germania e Austria sono alla sede dell'azienda o nel luogo dell'incidente; gli altri paesi al centro del paese. I numeri raggruppano più casi – ingrandite o cliccate.",
         "map_v_ch": "Svizzera", "map_v_dach": "DACH", "map_v_eu": "Europa", "map_v_world": "Mondo", "map_in_view": "{n} di {t} casi nell'area visibile", "map_none": "Nessun caso in quest'area – riducete lo zoom o cambiate i filtri.",

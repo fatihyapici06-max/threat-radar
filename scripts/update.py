@@ -53,6 +53,10 @@ import hashlib as _hl, os
 def _v(name):
     try: return _hl.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","site","assets",name),"rb").read()).hexdigest()[:8]
     except OSError: return "0"
+# Editions kept out of search engines until their content is translated (they stay reachable via the language switch)
+HIDDEN_LANGS = {"fr", "it"}
+
+
 def pretty(u):
     """Cloudflare Pages serves /x.html at /x and /dir/index.html at /dir/ – use those addresses everywhere."""
     u = re.sub(r"(^|/)index\.html$", r"\1", u)
@@ -163,7 +167,9 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
     p = depth_prefix(file_rel)
     desc = fit_desc(desc, ed)
     canon = pretty(f"{BASE}/{file_rel}")
-    alternates = {l: pretty(u) for l, u in alternates.items()}
+    alternates = {l: pretty(u) for l, u in alternates.items() if l not in HIDDEN_LANGS}
+    if ed.lang in HIDDEN_LANGS and 'name="robots"' not in extra:
+        extra = '<meta name="robots" content="noindex,follow">' + extra
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{e(u)}">' for l, u in alternates.items())
     if MAIN_LANG in alternates:
         alt += f'<link rel="alternate" hreflang="x-default" href="{e(alternates[MAIN_LANG])}">'
@@ -195,7 +201,8 @@ def header(ed, file_rel, alternates):
     nav = "".join(f'<a href="{e(home + rel)}"{cur(rel)}>{e(L[k])}</a>' for rel, k in NAV)
     return f"""<header class="top"><div class="wrap top-in">
 <a class="brand" href="{e(home or './')}"><span class="dot"></span><span data-brand>{e(BRAND)}</span></a>
-<nav>{nav}</nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="burger" aria-hidden="true"></span><span>{e(L['menu'])}</span></button>
+<nav id="site-nav" aria-label="{e(L['menu'])}">{nav}</nav>
 <div class="langs" aria-label="Sprache / Language">{sw}</div></div></header>
 <div id="lang-hint" class="lang-hint" hidden></div>"""
 
@@ -833,6 +840,9 @@ def main():
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u, d, a in urls:
+        if any(u.startswith(f"{BASE}/{l}/") for l in HIDDEN_LANGS):
+            continue
+        a = {l: v for l, v in a.items() if l not in HIDDEN_LANGS}
         sm.append(f"<url><loc>{e(pretty(u))}</loc><lastmod>{d}</lastmod>" + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{e(pretty(v))}"/>' for l, v in a.items()) + "</url>")
     sm.append("</urlset>\n")
     out("sitemap.xml", "\n".join(sm))

@@ -6,6 +6,16 @@
   const lang = document.body.dataset.lang || "de";
   if (S.brand) document.querySelectorAll("[data-brand]").forEach((e) => (e.textContent = S.brand));
 
+  // ---- menu button (tablets and phones) ----
+  const top = $(".top"), mb = $(".menu-btn");
+  if (top && mb) {
+    const set = (open) => { top.classList.toggle("open", open); mb.setAttribute("aria-expanded", String(open)); };
+    mb.addEventListener("click", () => set(!top.classList.contains("open")));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && top.classList.contains("open")) { set(false); mb.focus(); } });
+    document.addEventListener("click", (e) => { if (top.classList.contains("open") && !top.contains(e.target)) set(false); });
+    top.querySelectorAll("nav a").forEach((a) => a.addEventListener("click", () => set(false)));
+  }
+
   // ---- own ad (house ad, e.g. bot-service.ch) – always labelled as advertising ----
   const H = S.houseAd || {};
   const onPage = (H.pages || []).some((p) => location.pathname.includes("/" + p + "/"));
