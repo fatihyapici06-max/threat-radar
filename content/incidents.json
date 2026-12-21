@@ -1684,6 +1684,38 @@
    "checked": "2026-12-21"
   },
   {
+   "id": "vestiaire-collective-2026-12",
+   "date": "2026-12-11",
+   "org": "Vestiaire Collective",
+   "title": "Vestiaire Collective: customer contact data copied from test environment",
+   "country": "FR",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "emails",
+    "usernames"
+   ],
+   "summary": "Second-hand fashion platform Vestiaire Collective emailed customers on 11 December that someone accessed an isolated test environment holding a copy of part of its customer contact list; the access was detected on 18 November 2026. First and last names, email addresses and Vestiaire usernames are affected; according to the company, passwords, payment and bank data, addresses, phone numbers and order history are not. It closed the gap, informed the data protection authority and filed a complaint with the French police.",
+   "status_note": "Confirmed by Vestiaire Collective in a customer email; number of affected users not published.",
+   "advice": [
+    "Expect phishing emails that use your name and Vestiaire username – sign in only through the official app or website.",
+    "Vestiaire never asks for your password or payment details by email or chat."
+   ],
+   "sources": [
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/vestiaire-collective-cyberangriff-kundendaten/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
    "id": "abacus-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-20",
@@ -2061,6 +2093,87 @@
      "source": "https://retailgazette.co.uk/blog/2026/12/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach"
     }
    ]
+  },
+  {
+   "id": "hagemeyer-2026-12",
+   "date": "2026-12-10",
+   "org": "Hagemeyer",
+   "title": "Hagemeyer: data of about 56,000 online shop customers stolen, shop spread malicious code",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 56000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "emails",
+    "customer numbers",
+    "order information",
+    "dates of birth (where stored)",
+    "PayPal identifier (some customers)"
+   ],
+   "summary": "Fashion retailer Hagemeyer from Minden says attackers used a vulnerability in its shop software to copy customer data on 24 November 2026, affecting about 56,000 customers including guest orders. On 7 and 8 December the shop pages also showed visitors a fake security prompt asking Windows users to run a command; the shop was taken offline on 8 December and will not return in its old form. Names, email addresses, customer numbers and order information were taken, for some customers also date of birth and a PayPal identifier. Hagemeyer informed customers on 10 December and reported the incident to the NRW data protection commissioner.",
+   "status_note": "Confirmed by Hagemeyer. Whether stored password check values were accessed is still being investigated.",
+   "advice": [
+    "If you visited hagemeyershop.com on 7 or 8 December and ran a command because the page asked you to, have your Windows computer checked and change your passwords from another device.",
+    "Expect phishing that uses your real name and order details – don't click links in emails about your order; open the shop's website or app yourself.",
+    "Change your Hagemeyer password and any password you reused elsewhere."
+   ],
+   "sources": [
+    {
+     "name": "FashionUnited",
+     "url": "https://fashionunited.de/nachrichten/business/cyberangriff-auf-hagemeyer-onlineshop-trifft-rund-56-000-kund-innen/2026121469796",
+     "kind": "news"
+    },
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/hagemeyer-cyberangriff-onlineshop-offline/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "nius-2026-12",
+   "date": "2026-12-10",
+   "org": "Nius",
+   "title": "Nius: subscriber data including bank details and logins published, according to CORRECTIV",
+   "country": "DE",
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "records": 8700,
+   "records_basis": "estimated by CORRECTIV",
+   "data_types": [
+    "names",
+    "emails",
+    "postal addresses",
+    "IBANs (some)",
+    "PayPal addresses (some)",
+    "customer portal logins (some)"
+   ],
+   "summary": "According to CORRECTIV, unknown people published a dataset from the customer and payment system of the news portal Nius on 6 December 2026, the latest of several leaks this year. It reportedly contains about 8,700 customer records with names, email and postal addresses, around 800 full IBANs, about 2,000 PayPal addresses and about 4,800 customer portal logins. Nius did not answer questions; Berlin's data protection authority says it received a breach report from the company.",
+   "status_note": "Reported by CORRECTIV, which examined the data; Nius has not commented publicly. Numbers are CORRECTIV's.",
+   "advice": [
+    "If you have a Nius account, change your password there and anywhere you reused it.",
+    "Check your bank account for unfamiliar direct debits and have them reversed by your bank.",
+    "Expect phishing or fake invoices using your name and address."
+   ],
+   "sources": [
+    {
+     "name": "CORRECTIV",
+     "url": "https://correctiv.org/aktuelles/datenschutz/2026/12/10/sechster-datenleck-bei-nius-bankverbindungen-und-login-daten-von-abonnenten-im-netz/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "hashicorp-2026-12",
@@ -2726,6 +2839,13 @@
    ],
    "advice": [
     "Expect phishing emails that use your first name and mention Manor – log in only via manor.ch typed yourself."
+   ],
+   "history": [
+    {
+     "date": "2026-11-29",
+     "change": "German retailers dm, Rossmann and Hornbach confirmed they were hit by the same Bazaarvoice breach",
+     "source": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/"
+    }
    ]
   },
   {
@@ -3206,6 +3326,213 @@
    ]
   },
   {
+   "id": "hornbach-bazaarvoice-2026-12",
+   "date": "2026-12-01",
+   "org": "Hornbach",
+   "title": "Hornbach: customer order data stolen at review service Bazaarvoice",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "emails",
+    "IP addresses",
+    "order numbers",
+    "order dates",
+    "approximate location"
+   ],
+   "summary": "DIY chain Hornbach emailed customers that their data was taken in the breach at review service provider Bazaarvoice. Email addresses, IP addresses, order numbers, order dates and general location information from orders placed between 10 September and 22 October 2026 are affected. Hornbach says customer accounts can still be used safely, the gap was closed and data protection authorities were informed.",
+   "status_note": "Confirmed by Hornbach in a customer email; number of affected customers not published.",
+   "advice": [
+    "If you get a message about an order you did not place, log in to your Hornbach account yourself and check whether the order exists.",
+    "The company never asks for passwords or payment details by email – never enter them via a link."
+   ],
+   "sources": [
+    {
+     "name": "ChannelPartner",
+     "url": "https://www.channelpartner.de/article/4255022/hornbach-und-dm-gehackt.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "rossmann-bazaarvoice-2026-11",
+   "date": "2026-11-30",
+   "org": "Rossmann",
+   "title": "Rossmann: customer data affected by breach at review service Bazaarvoice",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "emails",
+    "order details"
+   ],
+   "summary": "Rossmann said that, as far as it currently knows, the October 2026 breach at review service provider Bazaarvoice also affects data of Rossmann customers. The drugstore chain says its own systems were not the target and it has no evidence that the data has been misused. Rossmann is contacting affected customers; it has not published which data fields or how many people are involved. dm and Hornbach were hit by the same breach.",
+   "status_note": "Confirmed by Rossmann in a statement to Lebensmittel Zeitung; exact data fields and numbers not published.",
+   "advice": [
+    "Expect phishing that uses your real name and order details – don't click links in emails about your order; open the shop's website or app yourself.",
+    "The company never asks for passwords or payment details by email – never enter them via a link."
+   ],
+   "sources": [
+    {
+     "name": "Lebensmittel Zeitung",
+     "url": "https://lebensmittelzeitung.net/tech-logistik/nachrichten/cybersecurity-dm-und-rossmann-melden-datenlecks-194623",
+     "kind": "news"
+    },
+    {
+     "name": "Pharmazeutische Zeitung",
+     "url": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dm-bazaarvoice-2026-11",
+   "date": "2026-11-29",
+   "org": "dm",
+   "title": "dm: online shop customer data stolen at review service provider Bazaarvoice",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "first names",
+    "emails",
+    "order numbers",
+    "order values"
+   ],
+   "summary": "Drugstore chain dm told customers on 29 November that attackers had accessed data stored at Bazaarvoice, the service that collects its product reviews, between 15 and 22 October 2026. First names, email addresses, order numbers and order values were taken; according to dm, passwords and payment data were not, and its own systems were not attacked. dm says customers of several national subsidiaries, including dm Austria, are being emailed, and it has informed the data protection authority. Rossmann and Hornbach reported being hit by the same breach.",
+   "status_note": "Confirmed by dm; the number of affected customers has not been published.",
+   "advice": [
+    "Expect phishing that uses your real name and order details – don't click links in emails about your order; open the shop's website or app yourself.",
+    "The company never asks for passwords or payment details by email – never enter them via a link.",
+    "You do not need to change your dm password for this incident."
+   ],
+   "sources": [
+    {
+     "name": "Pharmazeutische Zeitung",
+     "url": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/",
+     "kind": "news"
+    },
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/261595-dm-warnt-cyberangriff-dienstleister-kundinnen-kunden-wissen.html",
+     "kind": "news"
+    },
+    {
+     "name": "ChannelPartner",
+     "url": "https://www.channelpartner.de/article/4255022/hornbach-und-dm-gehackt.html",
+     "kind": "news"
+    },
+    {
+     "name": "Mimikama",
+     "url": "https://www.mimikama.org/cyberangriffe-datenlecks-haeufung-november-2026/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "lucky-bike-2026-11",
+   "date": "2026-11-26",
+   "org": "Lucky Bike",
+   "title": "Lucky Bike: intrusion into online shop systems, all customer passwords reset",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "addresses",
+    "contact details",
+    "order details"
+   ],
+   "summary": "Bicycle retailer Lucky Bike noticed an intrusion into its data systems on 20 November 2026, took its online shop offline and emailed customers. It did not yet know exactly which data was taken, but names, addresses, contact data and order details may be affected; payment data is not stored in the shop system. All customer passwords were deactivated and the state data protection authority was informed.",
+   "status_note": "Confirmed by Lucky Bike in a customer email; which data was taken is still unclear.",
+   "advice": [
+    "Set a new Lucky Bike password via 'forgot password' on the official website, and change it anywhere you reused it.",
+    "Expect phishing that uses your real name and order details – don't click links in emails about your order; open the shop's website or app yourself."
+   ],
+   "sources": [
+    {
+     "name": "GIGA",
+     "url": "https://www.giga.de/tech/wer-kunde-von-lucky-bike-ist-sollte-jetzt-seine-e-mails-pruefen--01M8BPRZ195G7ZVZCEPN4GJYD4",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "init-deutschlandticket-2026-11",
+   "date": "2026-11-26",
+   "org": "INIT Cloud Solutions",
+   "title": "INIT Cloud Solutions: security incident knocks out Deutschlandticket and HandyTicket apps for weeks",
+   "country": "DE",
+   "sector": "IT services",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "INIT Cloud Solutions in Hamburg, which runs the ticketing platform behind the Deutschlandticket app, HandyTicket Deutschland and several regional transit apps (including VBB, Dresden, Bielefeld and Mainz), noticed irregularities on 25 November 2026 and isolated its systems. From the next day many passengers could not show or buy mobile tickets or manage subscriptions. INIT confirmed an IT security incident on 1 December and says there is no sign so far that personal data left its systems. The Deutschlandticket app returned on 16 December with display of December tickets only; full service was promised for later in December.",
+   "status_note": "INIT confirmed a security incident but has not said whether it was an attack or ransomware. No attacker named.",
+   "advice": [
+    "Keep your ticket purchase confirmation (email, screenshot or printout) with you while the app is limited.",
+    "Be wary of emails or texts offering refunds for the outage – check announcements on your transit operator's own website."
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+     "kind": "news"
+    },
+    {
+     "name": "inside digital",
+     "url": "https://www.inside-digital.de/news/cyber-chaos-bei-deutschlandticket-das-steckt-hinter-dem-ausfall",
+     "kind": "news"
+    },
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/261586-deutschlandticket-app-offline-hinweise-cyberattacke-ticket-inhaber-wissen.html",
+     "kind": "news"
+    },
+    {
+     "name": "blogspan",
+     "url": "https://www.blogspan.net/deutschlandticket-app-wieder-online-init/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-01",
+     "change": "INIT confirms an IT security incident; parent company estimates damage in the low six figures",
+     "source": "https://www.inside-digital.de/news/cyber-chaos-bei-deutschlandticket-das-steckt-hinter-dem-ausfall"
+    },
+    {
+     "date": "2026-12-16",
+     "change": "Deutschlandticket app back online with limited functions (display of December tickets only); HandyTicket and other apps still offline",
+     "source": "https://www.blogspan.net/deutschlandticket-app-wieder-online-init/"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
    "id": "be-municipalities-2026-11",
    "date": "2026-11-25",
    "first_seen": "2026-12-20",
@@ -3303,6 +3630,11 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-12-01/dosenbach-mutter-deichmann-meldet-datenabfluss",
      "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-01/dosenbach-mutter-deichmann-meldet-datenabfluss",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-21",
@@ -3311,6 +3643,16 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://swissinfo.ch/eng/various/hackers-gain-access-to-customer-data-at-ochsner-sport/92437763"
+    },
+    {
+     "date": "2026-11-25",
+     "change": "Deichmann also sent a customer notice in Austria about the same incident",
+     "source": "https://www.mimikama.org/cyberangriffe-datenlecks-haeufung-november-2026/"
+    },
+    {
+     "date": "2026-12-04",
+     "change": "Sneaker shop Solebox (Deichmann group) emailed its customers about access to online order data with the same data categories",
+     "source": "https://retail-news.de/solebox-cyberangriff-kundendaten-onlineshop/"
     }
    ]
   },
@@ -3653,6 +3995,46 @@
      "source": "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an"
     }
    ]
+  },
+  {
+   "id": "hugendubel-2026-11",
+   "date": "2026-11-19",
+   "org": "Hugendubel",
+   "title": "Hugendubel: cyberattack takes online shop and Tolino e-book cloud offline for eight days",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Munich bookseller Hugendubel was hit by a cyberattack in the night to 19 November 2026 and took its systems offline. The online shop, customer service, email and the Tolino e-book cloud were unavailable for about eight days; downloads and the cloud worked again from 27 November. Hugendubel says its emergency plans stopped the attackers from copying or encrypting customer data; it has not said what kind of attack it was.",
+   "status_note": "Attack confirmed by Hugendubel; its statement that no customer data was taken has not been independently verified.",
+   "sources": [
+    {
+     "name": "ms-aktuell (dpa)",
+     "url": "https://ms-aktuell.de/welt/hackerangriff-hugendubel-20-11-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/hugendubel-cyberangriff-onlineshop-tolino/",
+     "kind": "news"
+    },
+    {
+     "name": "blogspan",
+     "url": "https://www.blogspan.net/hugendubel-tolino-cloud-wieder-online/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-27",
+     "change": "Online shop, Tolino cloud and downloads available again; branch pickup orders and phone service still limited",
+     "source": "https://www.blogspan.net/hugendubel-tolino-cloud-wieder-online/"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "metlife-2026-11",
@@ -4169,6 +4551,42 @@
      "source": "https://smtpedia.com/arara-breach-final-report-sql-injection-82-million-emails-369-companies/"
     }
    ]
+  },
+  {
+   "id": "charite-2026-10",
+   "date": "2026-10-30",
+   "org": "Charité",
+   "title": "Charité: contact data of staff, students and external contacts stolen via web server",
+   "country": "DE",
+   "sector": "Healthcare",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "names",
+    "emails",
+    "organisation affiliation"
+   ],
+   "summary": "Berlin's university hospital Charité said on 30 October 2026 that attackers stole contact data through its web server. Names, email addresses and, where given, organisation affiliation of staff, students and external contacts were taken, including people who used the website's contact form, for example to request appointments. Charité says patient care and sensitive data were not affected, the access route was closed and a police complaint filed. Affected people are being notified individually.",
+   "status_note": "Confirmed by the Charité; number of affected people not published. Some headlines said 'patients', but the hospital speaks of staff, students and external contacts.",
+   "advice": [
+    "Be careful with emails or calls that claim to come from the Charité and ask for personal details or payment – check by calling the hospital's official number."
+   ],
+   "sources": [
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/charite-in-berlin-daten-bei-cyberangriff-gestohlen-10547969",
+     "kind": "news"
+    },
+    {
+     "name": "apotheke adhoc (dpa)",
+     "url": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/datenklau-bei-cyberangriff-auf-charite-server/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "sihf-2026-10",
@@ -5370,6 +5788,45 @@
    ]
   },
   {
+   "id": "lidl-online-2026-07",
+   "date": "2026-07-10",
+   "org": "Lidl",
+   "title": "Lidl: online shop customer data taken at IT service provider",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "phone numbers",
+    "emails",
+    "dates of birth",
+    "customer numbers"
+   ],
+   "summary": "Lidl wrote to customers of its German online shop in July 2026 that unknown people had briefly accessed a separate file of customer data at an IT service provider and taken parts of it. Salutation, first and last name, phone number, email address, date of birth and customer number are affected; passwords, addresses, bank and payment data are not, and customer accounts were not compromised. The provider filed a criminal complaint and informed the data protection authority.",
+   "status_note": "Confirmed by Lidl in a letter to customers; number of affected customers not published.",
+   "advice": [
+    "Expect phishing calls, texts and emails that use your name and birth date and pretend to be Lidl – Lidl does not ask for passwords or payment details this way.",
+    "Check offers and orders only in the Lidl app or on lidl.de typed yourself."
+   ],
+   "sources": [
+    {
+     "name": "ComputerBase",
+     "url": "https://www.computerbase.de/news/wirtschaft/lidl-online-discounter-informiert-kunden-ueber-datendiebstahl.98344/",
+     "kind": "news"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/panne-bei-it-dienstleister-unbekannte-klauen-daten-von-kunden-des-lidl-onlineshops-79305367.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
    "id": "msg-2026-06",
    "date": "2026-06-24",
    "first_seen": "2026-12-20",
@@ -5609,6 +6066,47 @@
     "employee data"
    ],
    "hibp": "Carnival"
+  },
+  {
+   "id": "unimed-2026-05",
+   "date": "2026-05-21",
+   "org": "Unimed",
+   "title": "Unimed: patient data of more than 100,000 hospital patients stolen at billing provider",
+   "country": "DE",
+   "sector": "Healthcare",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 100000,
+   "records_basis": "estimated by Deutsches Ärzteblatt",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "addresses",
+    "billing data",
+    "health data (some)"
+   ],
+   "summary": "Attackers stole patient data from Unimed, an external provider that bills private and self-paying patients for many German hospitals, in mid-April 2026; Unimed says they failed to encrypt its systems. The university hospitals of Freiburg, Heidelberg, Tübingen and Ulm reported more than 70,000 affected patients, followed by Cologne, Schleswig-Holstein, Mainz, Düsseldorf, Saarland, the Charité and others, for more than 100,000 records in total. Most records hold names, dates of birth and addresses; some include invoice details that reveal diagnoses or treatments. Patient care was not affected.",
+   "status_note": "Confirmed by Unimed and the hospitals; total is the sum of hospital figures compiled by Deutsches Ärzteblatt.",
+   "advice": [
+    "Hospitals are writing to affected patients – check any letter by calling your hospital on its official number.",
+    "Be suspicious of calls, letters or emails that mention your treatment and ask for money or details."
+   ],
+   "sources": [
+    {
+     "name": "Deutsches Ärzteblatt",
+     "url": "https://www.aerzteblatt.de/news/cyberangriff-daten-zehntausender-uniklinik-patienten-entwendet-70314d03-4a55-40f5-9ecf-1111c29dfd22",
+     "kind": "news"
+    },
+    {
+     "name": "Deutsches Ärzteblatt",
+     "url": "https://www.aerzteblatt.de/news/weitere-unikliniken-melden-tausende-bei-dienstleister-gestohlene-patientendaten-5edb1b86-13b9-4f3d-a3b1-375dd4571483",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "ifage-2026-05",
@@ -6118,6 +6616,40 @@
    "checked": "2026-12-21"
   },
   {
+   "id": "tedox-2026-04",
+   "date": "2026-04-05",
+   "org": "tedox",
+   "title": "tedox: customer names, addresses and order histories stolen in cyberattack",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "phone numbers",
+    "order history"
+   ],
+   "summary": "German renovation and DIY retailer tedox emailed customers in early April 2026 that attackers had got into its network and servers. Full names, postal addresses, email addresses, often phone numbers and complete order histories were taken; payment data is not stored in the affected system. The exploited vulnerability was patched and an external security firm brought in.",
+   "status_note": "Confirmed by tedox in a notice to customers; number of affected customers not published.",
+   "advice": [
+    "Expect phishing or fake invoices that quote your real tedox orders – check orders only in your account on the official website.",
+    "Be wary of calls or letters asking for payment for tedox purchases you don't recognise."
+   ],
+   "sources": [
+    {
+     "name": "inside digital",
+     "url": "https://www.inside-digital.de/news/tedox-daten-leak-hackerangriff-kundendaten",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
    "id": "die-linke-2026-04",
    "date": "2026-04-03",
    "first_seen": "2026-12-20",
@@ -6252,6 +6784,47 @@
     }
    ],
    "actor": "Handala"
+  },
+  {
+   "id": "asgoodasnew-2026-03",
+   "date": "2026-03-09",
+   "org": "asgoodasnew",
+   "title": "asgoodasnew: up to 1.8 million customer accounts possibly affected by shop attack",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 1800000,
+   "records_basis": "estimated by Verbraucherzentrale",
+   "data_types": [
+    "names",
+    "addresses",
+    "emails",
+    "order history",
+    "encrypted passwords"
+   ],
+   "summary": "Refurbished-electronics retailer asgoodasnew discovered an attack on its online shop in early March 2026; first findings point to a previously unknown gap in a third-party payment module. Up to about 1.8 million customer accounts could be affected, with names, addresses, email addresses, order history and encrypted passwords. The company is informing customers and reset all passwords; payment data is not listed as affected.",
+   "status_note": "Confirmed by asgoodasnew; the 1.8 million figure is the maximum number of accounts that could be affected.",
+   "advice": [
+    "Set a new asgoodasnew password and change it anywhere you reused it.",
+    "Expect phishing that uses your real name and order details – don't click links in emails about your order; open the shop's website or app yourself."
+   ],
+   "sources": [
+    {
+     "name": "Verbraucherzentrale",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/datenleck-bei-onlinehaendler-asgoodasnew-was-betroffene-jetzt-wissen-sollten-118162",
+     "kind": "official"
+    },
+    {
+     "name": "inFranken",
+     "url": "https://www.infranken.de/ratgeber/technik/internet-handy/asgoodasnew-warnung-konten-von-hackerangriff-betroffen-das-steckt-dahinter-art-6330224",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "lexisnexis-2026-03",
@@ -6404,6 +6977,29 @@
     "Be wary of calls or emails claiming to be from your doctor or health insurer that ask for payment or bank details.",
     "Ameli and doctors never ask for your bank details by SMS or email."
    ]
+  },
+  {
+   "id": "bdh-klinik-greifswald-2026-02",
+   "date": "2026-02-26",
+   "org": "BDH-Klinik Greifswald",
+   "title": "BDH-Klinik Greifswald: cyberattack forces hospital to work on paper",
+   "country": "DE",
+   "sector": "Healthcare",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The BDH-Klinik in Greifswald (Mecklenburg-Vorpommern) announced on its website in late February 2026 that it had been hit by a cyberattack over a weekend. Patient care continued, with wards switching to paper-based work, and the state criminal police office (LKA) is investigating. The state data protection office said it was still unclear whether and how much data left the clinic.",
+   "status_note": "Attack confirmed by the clinic; data theft neither confirmed nor ruled out.",
+   "sources": [
+    {
+     "name": "Deutsches Ärzteblatt (dpa)",
+     "url": "https://www.aerzteblatt.de/news/erneut-cyberangriff-auf-krankenhaus-in-mecklenburg-vorpommern-6327c4c1-4e1d-41f1-ac6c-0bc399661a81",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "cargurus-2026-02",
@@ -6664,6 +7260,43 @@
    ],
    "checked": "2026-12-21",
    "hibp": "Odido"
+  },
+  {
+   "id": "brillen-de-2026-02",
+   "date": "2026-02-12",
+   "org": "brillen.de",
+   "title": "brillen.de: about 1.5 million customer records offered on darknet forum",
+   "country": "DE",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 1531618,
+   "records_basis": "claimed",
+   "data_types": [
+    "names",
+    "addresses",
+    "emails",
+    "phone numbers",
+    "dates of birth"
+   ],
+   "summary": "Online optician brillen.de (Supervista) says darknet monitoring in February 2026 found its customer data on a forum, where an actor posted about 1.53 million records on 12 February. The company traces the data to a separate targeted attack in September 2025 and says names, addresses, email addresses, phone numbers and dates of birth are affected, but not passwords, payment data or vision values. It closed the entry point, added security measures and reported the incident to the data protection authority.",
+   "status_note": "Breach confirmed by brillen.de; the 1.53 million figure comes from the seller's post. Separate from the 2024 exposure of 3.5 million records.",
+   "actor": "Meow (forum handle)",
+   "advice": [
+    "Expect phishing, fake invoices or calls that use your name, address and date of birth – contact brillen.de only through its official website.",
+    "Never pay for glasses or lenses you did not order."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11188753",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "jal-baggage-2026-02",
@@ -7281,6 +7914,41 @@
    ],
    "checked": "2026-12-21",
    "hibp": "Instagram"
+  },
+  {
+   "id": "forscherfabrik-schorndorf-2026-01",
+   "date": "2026-01-09",
+   "org": "Forscherfabrik Schorndorf",
+   "title": "Forscherfabrik Schorndorf: ticket buyers redirected to Telegram, data of up to 19,238 people at risk",
+   "country": "DE",
+   "sector": "Other",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 19238,
+   "records_basis": "confirmed",
+   "data_types": [
+    "emails",
+    "passwords",
+    "contact details",
+    "addresses"
+   ],
+   "summary": "The city of Schorndorf reported that buyers in the online ticket shop of its science centre Forscherfabrik were redirected to an external Telegram group after attackers exploited a technical vulnerability, discovered on 9 January 2026. The booking system is hosted by Gantner Electronic. Email addresses, passwords, contact and address data of up to 19,238 people may be affected; an actual outflow is neither confirmed nor ruled out. The systems were blocked and rebuilt and the supervisory authority informed.",
+   "status_note": "Confirmed by the city of Schorndorf; data theft not confirmed.",
+   "advice": [
+    "Change the password of your Forscherfabrik ticket account and anywhere you reused it.",
+    "Ignore invitations to Telegram groups that claim to be about tickets or refunds."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11156378",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "cloudflare-dns-outage-2026-01",

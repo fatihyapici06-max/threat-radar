@@ -128,6 +128,31 @@
    ]
   },
   {
+   "id": "easybank-phishing-2026-12",
+   "date": "2026-12-17",
+   "title": "Fake easybank emails ask you to 'confirm your mobile number'",
+   "channel": "Email",
+   "impersonates": "easybank",
+   "related": null,
+   "countries": [
+    "AT",
+    "DE"
+   ],
+   "looks_like": "An email with the subject 'easybank: Bitte bestätigen Sie Ihre Mobilfunknummer' says you must confirm the mobile number linked to your account via a link, or your account and online banking will be temporarily restricted.",
+   "do": [
+    "Don't click the link – move the email to spam.",
+    "Check messages only in the official easybank app or on the website you type yourself.",
+    "If you entered your login details, call easybank on its official number right away."
+   ],
+   "basis": "Official warning from Verbraucherzentrale Phishing-Radar (Germany).",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale Phishing-Radar",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
+  },
+  {
    "id": "wko-robocalls-2026-12",
    "date": "2026-12-17",
    "title": "Robot calls in the name of the Austrian Economic Chamber (WKO) target businesses",
@@ -320,6 +345,35 @@
     {
      "name": "CyberDelegate",
      "url": "https://www.cyberdelegate.com/roche-data-breach-claim-inception-patients/"
+    }
+   ]
+  },
+  {
+   "id": "dm-phishing-2026-12",
+   "date": "2026-11-29",
+   "title": "dm warns of fake emails after review-service data breach",
+   "channel": "Email",
+   "impersonates": "dm-drogerie markt",
+   "related": "dm-bazaarvoice-2026-11",
+   "countries": [
+    "DE",
+    "AT"
+   ],
+   "looks_like": "After the Bazaarvoice breach, criminals know first names, email addresses, order numbers and order values of dm online customers. Fake emails may quote a real order and promise a refund, report a delivery problem or ask for a 'security check' via a link.",
+   "do": [
+    "Check the full sender address and don't click links in emails about your dm order.",
+    "Open the dm app or website yourself to check orders.",
+    "dm never asks for passwords or payment data by email – report suspicious messages to the dm ServiceCenter."
+   ],
+   "basis": "Warning from dm to its customers, reported by netzwelt and Pharmazeutische Zeitung.",
+   "sources": [
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/261595-dm-warnt-cyberangriff-dienstleister-kundinnen-kunden-wissen.html"
+    },
+    {
+     "name": "Pharmazeutische Zeitung",
+     "url": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/"
     }
    ]
   }

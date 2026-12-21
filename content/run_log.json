@@ -645,6 +645,68 @@
     "Summaries still missing for most country/sector/company pages – only month and CH summaries are maintained so far.",
     "Ti&m and the cantons' eFJ fishing/hunting system recorded as two entries (efj-cantons-2026-12 notes the link) – merge if you prefer one."
    ]
+  },
+  {
+   "at": "2026-12-21T20:45",
+   "by": "scheduled run (third run today; focus: Germany/Austria gap – DE had only 10 incidents)",
+   "searches": 30,
+   "coverage": {
+    "checked": 25,
+    "missing_found": 17
+   },
+   "new": [
+    "dm-bazaarvoice-2026-11",
+    "rossmann-bazaarvoice-2026-11",
+    "hornbach-bazaarvoice-2026-12",
+    "hagemeyer-2026-12",
+    "hugendubel-2026-11",
+    "vestiaire-collective-2026-12",
+    "lucky-bike-2026-11",
+    "init-deutschlandticket-2026-11",
+    "charite-2026-10",
+    "nius-2026-12",
+    "unimed-2026-05",
+    "bdh-klinik-greifswald-2026-02",
+    "asgoodasnew-2026-03",
+    "lidl-online-2026-07",
+    "tedox-2026-04",
+    "brillen-de-2026-02",
+    "forscherfabrik-schorndorf-2026-01"
+   ],
+   "updated": [
+    "ochsner-dosenbach-2026-11",
+    "manor-bazaarvoice-2026-12"
+   ],
+   "backfilled": [
+    "unimed-2026-05",
+    "bdh-klinik-greifswald-2026-02",
+    "asgoodasnew-2026-03",
+    "lidl-online-2026-07",
+    "tedox-2026-04",
+    "brillen-de-2026-02",
+    "forscherfabrik-schorndorf-2026-01"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "easybank-phishing-2026-12",
+    "dm-phishing-2026-12"
+   ],
+   "summaries": [
+    "country:de"
+   ],
+   "problems": [
+    "Germany and Austria are badly under-covered compared with Switzerland: this run found 17 missing German incidents from Jan–Dec 2026 in a short search. Austria still has almost nothing – next runs should sweep derstandard.at, futurezone.at, orf.at and Watchlist Internet month by month.",
+    "Leads not added (only one secondary source, Mimikama): Axess ticketing for Messezentrum Salzburg (AT, ~18,000 accounts copied 23 Nov, reported by ORF Salzburg), MCI Innsbruck (AT, attack stopped 27 Nov, no data lost).",
+    "Possible second attack on Hugendubel from the night of 19 Dec (shop, app and Tolino cloud offline) – only a headline teaser seen; retail-news article could not be opened. Check next run and add as a new entry if confirmed.",
+    "dm-med (dm's mail-order pharmacy) customers may also be affected by the Bazaarvoice breach – teaser only, not verified.",
+    "Deichmann/Solebox kept inside ochsner-dosenbach-2026-11 (same incident) rather than a separate German entry – owner may want a Germany-specific Deichmann entry for the DE country page.",
+    "INIT/Deutschlandticket: last source is 16 Dec (partial restore); recheck for full restoration and whether data was taken. nius-2026-12 rests on CORRECTIV only (status reported).",
+    "brands.json not updated for easybank and dm – official domains could not be confirmed on the companies' own websites in this run.",
+    "Step 6 second sources, step 7 follow-ups and step 8 dead links skipped this run (two full runs earlier today covered them; link_report.json has no dead links).",
+    "BleepingComputer page on dm could not be opened; BMF Austria warnings page only available as an October copy."
+   ]
   }
  ]
 }

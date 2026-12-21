@@ -25,6 +25,11 @@
    "key": "month:2026-02",
    "text": "February 2026 brought several large confirmed breaches: French doctors' software maker Cegedim Santé admitted that files of an estimated 11 to 15 million patients were taken, and CarGurus, Odido, Substack and Wynn Resorts confirmed data theft. In Switzerland, household appliance maker Trisa was attacked. State-linked hackers went after Notepad++ updates and Singapore's big telecom operators, and Cloudflare and YouTube had outages.\n\nWhat to do: change reused passwords, update software such as Notepad++ only from the official site, and be careful with messages that refer to these companies.",
    "updated": "2026-12-21"
+  },
+  {
+   "key": "country:de",
+   "text": "Most attacks on German companies this year reached customers through service providers rather than the shops themselves. A breach at review service Bazaarvoice exposed order data of dm, Rossmann and Hornbach customers, a billing provider leaked data of more than 100,000 hospital patients (Unimed), and an IT incident at INIT Cloud Solutions shut down the Deutschlandticket and HandyTicket apps for weeks.\n\nOnline shops were hit directly too: Hagemeyer confirmed data of about 56,000 customers was stolen, and asgoodasnew said up to 1.8 million accounts could be affected. Most stolen data is contact and order details, not card numbers.\n\nWhat to do: treat emails that quote a real order, refund or delivery problem with suspicion, open the shop's app or website yourself, and change any password you reused.",
+   "updated": "2026-12-21"
   }
  ]
 }

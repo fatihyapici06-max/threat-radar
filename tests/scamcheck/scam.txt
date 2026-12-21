@@ -126,3 +126,5 @@ country=DE|Kontakt- und Kontodaten: Bestätigung erforderlich. Aufgrund gesetzli
 country=DE|Postbank: Bitte aktualisieren Sie Ihre BestSign-App innerhalb von 5 Tagen, sonst wird Ihr Zugang gesperrt. Jetzt aktualisieren: postbank-bestsign-update.net
 country=US|This is the FTC Chairman. A fraudulent charge was made in your name. To clear your name and protect your money, withdraw your cash and mail it to our secure office today.
 country=IT|LETTERA UFFICIALE – RISPOSTA RICHIESTA. Polizia Postale ed Europol: lei è indagato. Risponda entro 72 ore o verrà emesso un mandato di arresto con divulgazione pubblica.
+country=AT|easybank: Bitte bestätigen Sie Ihre Mobilfunknummer. Andernfalls wird Ihr Konto und Online-Banking vorübergehend eingeschränkt. Jetzt bestätigen: easybank-verifizierung-at.com
+country=DE|Ihre dm Bestellung 4471293: Wegen eines Sicherheitsvorfalls erhalten Sie eine Rückerstattung von 38,90 €. Bitte bestätigen Sie Ihre Bankdaten innerhalb von 48 Stunden: dm-erstattung-service.net
