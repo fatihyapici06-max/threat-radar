@@ -27,7 +27,15 @@ continue next run – except steps 1–3, which always run.
 3. **Update pass** (last 30 days): for every `claimed`, `reported` or `unverified` entry, search for news. If the
    victim confirmed or denied, or numbers changed, update `status`, `confidence`, `summary`, `updated`, add the
    source and a `history` entry.
-4. **Discovery pass** – incidents from the last 72 hours. Run many searches, at least 25 per run, covering:
+4. **Coverage check (every run, before discovery):** open these running lists and add every named incident from the
+   last 14 days that is not in the tracker yet (same rules as always – claims without confirmation stay anonymous):
+   cyberattacktracker.com/data-breaches, konbriefing.com (worldwide + country pages), privacyguides.org weekly
+   "Data Breach Roundup", dbdigest.com weekly digest, cyberattaque.org and frenchbreaches.com (FR), the watson.ch and
+   20min.ch Swiss tickers, netzwoche.ch, borncity.com daily security news (DE). Record in the run log
+   `"coverage": {"checked": N, "missing_found": M}` – M should fall towards 0 over time.
+   Search in the local language of each country ("Cyberangriff", "cyberattaque", "attacco informatico",
+   "ciberataque", "datalek", "cyberatak"), not only in English.
+4b. **Discovery pass** – incidents from the last 72 hours. Run many searches, at least 25 per run, covering:
    - Every region with equal weight: North America, Latin America, Europe (incl. UK),
      Middle East, Africa, South Asia, East Asia, Southeast Asia, Oceania.
    - Local-language searches for the largest economies (e.g. "Cyberangriff", "cyberattaque",
