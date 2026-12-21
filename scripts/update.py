@@ -53,7 +53,27 @@ import hashlib as _hl, os
 def _v(name):
     try: return _hl.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","site","assets",name),"rb").read()).hexdigest()[:8]
     except OSError: return "0"
+def pretty(u):
+    """Cloudflare Pages serves /x.html at /x and /dir/index.html at /dir/ – use those addresses everywhere."""
+    u = re.sub(r"(^|/)index\.html$", r"\1", u)
+    return re.sub(r"\.html$", "", u)
+
+
+_HREF = re.compile(r'href="(?!https?:|mailto:|#|//|data:)([^"#?]*?)\.html((?:[?#][^"]*)?)"')
+
+
+def _pretty_links(text):
+    def fix(m):
+        path, tail = m.group(1), m.group(2)
+        if path == "index" or path.endswith("/index"):
+            path = path[:-5] or "./"
+        return f'href="{path}{tail}"'
+    return _HREF.sub(fix, text)
+
+
 def out(rel, text):
+    if rel.endswith(".html") and rel != "404.html":
+        text = _pretty_links(text)
     p = SITE / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text)
@@ -122,9 +142,28 @@ def localize(x, lang):
 
 
 # ---------- page parts ----------
+def org_ld(ed):
+    d = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Organization", "@id": f"{BASE}/#org", "name": BRAND, "url": f"{BASE}/", "logo": f"{BASE}/assets/og.png",
+         "areaServed": "CH", "description": ed.L["site_desc"]},
+        {"@type": "WebSite", "@id": f"{BASE}/#site", "name": BRAND, "url": f"{BASE}/", "inLanguage": ed.lang, "publisher": {"@id": f"{BASE}/#org"}}]}
+    return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>'
+
+
+def fit_desc(desc, ed):
+    desc = " ".join(str(desc or "").split())
+    if len(desc) < 70:
+        desc = (desc + (" – " if desc else "") + ed.L["site_desc"]).strip()
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+    return desc
+
+
 def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
     p = depth_prefix(file_rel)
-    canon = f"{BASE}/{file_rel}".replace("/index.html", "/")
+    desc = fit_desc(desc, ed)
+    canon = pretty(f"{BASE}/{file_rel}")
+    alternates = {l: pretty(u) for l, u in alternates.items()}
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{e(u)}">' for l, u in alternates.items())
     if MAIN_LANG in alternates:
         alt += f'<link rel="alternate" hreflang="x-default" href="{e(alternates[MAIN_LANG])}">'
@@ -136,7 +175,7 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}"><meta property="og:image" content="{BASE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{p}assets/style.css?v={_v("style.css")}">
-<script src="{p}assets/site-config.js?v={_v("site-config.js")}"></script>{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
+<script src="{p}assets/site-config.js?v={_v("site-config.js")}"></script>{org_ld(ed)}{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
 
 
 NAV = [("tools/scam-check.html", "n_msg"), ("check.html", "n_company"), ("warnings.html", "n_warn"),
@@ -287,8 +326,7 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 {('<section class="card"><div class="card-head"><h2>' + e(L['h_guides_h']) + '</h2><a href="' + home + 'guides/">' + e(L['more_guides']) + ' →</a></div><div class="guide-grid">' + ''.join(f'<a class="guide-card" href="{home}guides/{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in list(guides)[:3]) + '</div></section>') if guides else ''}
 <section class="card newsletter"><h2>{e(L['nl_h'])}</h2><p>{e(L['nl_p'])}</p><form id="nl-form" method="post" target="_blank"><input type="email" name="email" required placeholder="name@beispiel.ch" aria-label="E-Mail"><button type="submit">{e(L['subscribe'])}</button></form><p class="note" id="nl-note" data-soon="{e(L['nl_soon'])}"></p></section>
 </main>"""
-    ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": ed.url(), "inLanguage": ed.lang}, ensure_ascii=False)
-    out(f, head(ed, f, f"{BRAND} – {L['site_title']}", L["site_desc"], alts, extra=f'<script type="application/ld+json">{ld}</script>')
+    out(f, head(ed, f, f"{BRAND}: {L['site_title']}", L["site_desc"], alts)
         + header(ed, f, alts) + body + footer(ed, f) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script></body></html>')
     # data for the page script
     out(f"data/incidents.{ed.lang}.json", json.dumps({"updated": NOW.isoformat(), "items": [
@@ -392,10 +430,23 @@ def build_incident(ed, x, items, alts):
     rec = (big(x["records"], ed) + (f" ({e(x.get('records_basis'))})" if x.get("records_basis") else "")) if x.get("records") else L["undisclosed"]
     title = L["inc_title_outage" if x["type"] == "outage" else "inc_title"].format(org=x.get("org") or x["title"], month=ed.date(x["date"], "MMMM y"))
     desc = x["summary"][:155].rsplit(" ", 1)[0] + "…"
-    ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": x["title"][:110], "inLanguage": ed.lang,
-                     "datePublished": x.get("first_seen", x["date"]), "dateModified": x.get("updated", x["date"]),
-                     "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/og.png"}},
-                     "image": f"{BASE}/assets/og.png", "mainEntityOfPage": ed.url(f"incident/{x['id']}.html"), "about": x.get("org")}, ensure_ascii=False).replace("</", "<\\/")
+    page_url = pretty(ed.url(f"incident/{x['id']}.html"))
+    org_name = x.get("org") or x["title"]
+    todo = (x.get("advice") or []) + imp
+    graph = [
+        {"@type": "Article", "headline": x["title"][:110], "inLanguage": ed.lang, "description": desc,
+         "datePublished": x.get("first_seen", x["date"]), "dateModified": x.get("updated", x["date"]),
+         "author": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"}, "image": f"{BASE}/assets/og.png",
+         "mainEntityOfPage": page_url, "about": {"@type": "Organization", "name": org_name}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": BRAND, "item": pretty(ed.url(""))},
+            {"@type": "ListItem", "position": 2, "name": L["incs_title"], "item": pretty(ed.url("incidents.html"))},
+            {"@type": "ListItem", "position": 3, "name": x["title"][:110], "item": page_url}]},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": L["faq"][0].format(org=org_name), "acceptedAnswer": {"@type": "Answer", "text": x["summary"]}},
+            {"@type": "Question", "name": L["faq"][1], "acceptedAnswer": {"@type": "Answer", "text": ", ".join(x.get("data_types") or []) or L["undisclosed"]}}]
+            + ([{"@type": "Question", "name": L["faq"][2], "acceptedAnswer": {"@type": "Answer", "text": " ".join(todo)}}] if todo else [])}]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
     land = []
     if x["country"] in LAND[ed.lang]["country"]: land.append(f'<a href="../country/{slug(x["country"])}.html">{e(ed.country(x["country"]))}</a>')
     if slug(x["sector"]) in LAND[ed.lang]["sector"]: land.append(f'<a href="../sector/{slug(x["sector"])}.html">{e(ed.sector(x["sector"]))}</a>')
@@ -645,7 +696,7 @@ def build_weekly(ed, items, scams, alts_for, urls, min_items=3, keep=26):
         p = depth_prefix(ed.file(f))
         y, w = k.split("-W")
         monday = dt.date.fromisocalendar(int(y), int(w), 1)
-        label = L["week_of"].format(d=format_date(monday, "d MMMM y", locale=ed.loc))
+        label = L["week_of"].format(d=ed.date(monday.isoformat(), "d MMMM y"))
         lst = sorted(weeks[k], key=lambda x: (x["date"], x["confidence"]), reverse=True)
         sc = [s for s in scams if week_key(s["date"]) == k]
         a = alts_for(f, LANGS)
@@ -663,7 +714,7 @@ def build_weekly(ed, items, scams, alts_for, urls, min_items=3, keep=26):
     f = "weekly/index.html"
     a = alts_for("weekly/", LANGS)
     body = f"""<main class="wrap article"><h1>{e(L['weekly_label'])}</h1><p>{e(L['weekly_p'])}</p><ul class="status-list">
-{''.join(f'<li><a href="{k}.html">{e(L["week_of"].format(d=format_date(dt.date.fromisocalendar(int(k[:4]), int(k[6:]), 1), "d MMMM y", locale=ed.loc)))}</a> <span class="hint">{len(weeks[k])}</span></li>' for k in keys)}</ul>
+{''.join(f'<li><a href="{k}.html">{e(L["week_of"].format(d=ed.date(dt.date.fromisocalendar(int(k[:4]), int(k[6:]), 1).isoformat(), "d MMMM y")))}</a> <span class="hint">{len(weeks[k])}</span></li>' for k in keys)}</ul>
 <p><a class="btn" href="../alerts.html">{e(L['t_alerts'])}</a></p></main>"""
     page(ed, f, f"{L['weekly_label']} | {BRAND}", L["weekly_p"], a, body)
     urls.append((ed.url("weekly/"), TODAY.isoformat(), a))
@@ -782,10 +833,48 @@ def main():
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u, d, a in urls:
-        sm.append(f"<url><loc>{e(u)}</loc><lastmod>{d}</lastmod>" + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{e(v)}"/>' for l, v in a.items()) + "</url>")
+        sm.append(f"<url><loc>{e(pretty(u))}</loc><lastmod>{d}</lastmod>" + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{e(pretty(v))}"/>' for l, v in a.items()) + "</url>")
     sm.append("</urlset>\n")
     out("sitemap.xml", "\n".join(sm))
-    out("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    out("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /data/\n\nSitemap: {BASE}/sitemap.xml\n")
+    # llms.txt: short guide for AI assistants and answer engines (what the site is, where the main pages are)
+    de = eds["de"]
+    ch = [x for x in items["de"] if x["country"] == "CH"][:15]
+    out("llms.txt", f"""# {BRAND}
+
+> {de.L['h_lead']} Main language German (Switzerland); English edition under /en/. Every case is labelled confirmed, reported, claimed, unverified or denied, with sources. Claims by criminal groups are reported as claims; leaked data is never published.
+
+## Main pages
+- [Start]({BASE}/): what the site is and what you can do
+- [Check a message]({BASE}/tools/scam-check): free scam check for SMS, e-mail and WhatsApp
+- [Check a company]({BASE}/check): was a company hacked, which data, what to do
+- [Current scam warnings]({BASE}/warnings)
+- [All incidents]({BASE}/incidents): Switzerland first, since January 2026
+- [Map]({BASE}/map)
+- [Guides]({BASE}/guides/)
+- [English edition]({BASE}/en/)
+
+## Latest cases in Switzerland
+""" + "\n".join(f"- [{x['title']}]({BASE}/incident/{x['id']}): {x['date']}" for x in ch) + f"""
+
+## More
+- [Sitemap]({BASE}/sitemap.xml)
+- [About and methodology]({BASE}/about)
+""")
+    out("_headers", """/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-Frame-Options: SAMEORIGIN
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/data/*
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+""")
     for _n in ("brands", "report_links"):
         if (CONTENT / f"{_n}.json").exists():
             out(f"data/{_n}.json", json.dumps(json.loads((CONTENT / f"{_n}.json").read_text()), ensure_ascii=False, separators=(",", ":")))

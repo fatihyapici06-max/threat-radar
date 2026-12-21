@@ -559,7 +559,7 @@ SC["es"] = {
 # Home page with the scam checker first, and the free AI check.
 _HOME = {
     "en": {
-        "site_title": "Is this message a scam? Free checker, scam alerts and data breaches",
+        "site_title": "Scams and data breaches in Switzerland",
         "site_desc": "Paste a text, e-mail or chat message and see its scam warning signs in seconds. Plus current scam alerts and data breaches, with what to do – free, in plain language.",
         "home_h1": "Got a suspicious message?",
         "home_p": "Paste it here. We show the warning signs in seconds – free, and the text never leaves your device.",
@@ -575,7 +575,7 @@ _HOME = {
         "ai_consent_free": "I agree that the message (and the screenshot, if I include it) is sent to {b} and to Anthropic, the AI provider, for this analysis. It is deleted right after the analysis.",
     },
     "de": {
-        "site_title": "Betrug und Datenlecks in der Schweiz – einfach erklärt",
+        "site_title": "Betrug & Datenlecks in der Schweiz",
         "site_desc": "Welche Firmen in der Schweiz gehackt wurden, vor welchen Betrugsnachrichten gewarnt wird und was Sie tun sollten. Mit Gratis-Check für verdächtige SMS und E-Mails.",
         "home_h1": "Verdächtige Nachricht erhalten?",
         "home_p": "Hier einfügen. Wir zeigen die Warnzeichen in Sekunden – gratis, und der Text verlässt Ihr Gerät nicht.",
@@ -591,7 +591,7 @@ _HOME = {
         "ai_consent_free": "Ich bin einverstanden, dass die Nachricht (und der Screenshot, falls ich ihn mitsende) für diese Analyse an {b} und an Anthropic, den KI-Anbieter, übermittelt wird. Sie wird direkt nach der Analyse gelöscht.",
     },
     "fr": {
-        "site_title": "Ce message est-il une arnaque ? Vérification gratuite, alertes et fuites de données",
+        "site_title": "Arnaques et fuites de données en Suisse",
         "site_desc": "Collez un SMS, un e-mail ou un message et voyez ses signaux d'alerte en quelques secondes. Plus les arnaques et fuites de données actuelles, avec quoi faire – gratuit et clair.",
         "home_h1": "Vous avez reçu un message suspect ?",
         "home_p": "Collez-le ici. Nous montrons les signaux d'alerte en quelques secondes – gratuit, et le texte ne quitte pas votre appareil.",
@@ -607,7 +607,7 @@ _HOME = {
         "ai_consent_free": "J'accepte que le message (et la capture, si je l'inclus) soit transmis à {b} et à Anthropic, le fournisseur d'IA, pour cette analyse. Il est supprimé juste après l'analyse.",
     },
     "it": {
-        "site_title": "Questo messaggio è una truffa? Controllo gratuito, allerte e fughe di dati",
+        "site_title": "Truffe e fughe di dati in Svizzera",
         "site_desc": "Incollate un SMS, un'e-mail o un messaggio e vedete i segnali d'allarme in pochi secondi. In più truffe e fughe di dati attuali, con cosa fare – gratis e chiaro.",
         "home_h1": "Avete ricevuto un messaggio sospetto?",
         "home_p": "Incollatelo qui. Mostriamo i segnali d'allarme in pochi secondi – gratis, e il testo non lascia il vostro dispositivo.",

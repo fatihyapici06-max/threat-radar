@@ -1,0 +1,34 @@
+# Cyber Warning
+
+> Cyber Warning zeigt Ihnen, welche Firmen gehackt wurden, vor welchen Betrugsnachrichten gerade gewarnt wird und was Sie selbst tun sollten. Kostenlos und ohne Anmeldung. Main language German (Switzerland); English edition under /en/. Every case is labelled confirmed, reported, claimed, unverified or denied, with sources. Claims by criminal groups are reported as claims; leaked data is never published.
+
+## Main pages
+- [Start](https://cyber-warning.ch/): what the site is and what you can do
+- [Check a message](https://cyber-warning.ch/tools/scam-check): free scam check for SMS, e-mail and WhatsApp
+- [Check a company](https://cyber-warning.ch/check): was a company hacked, which data, what to do
+- [Current scam warnings](https://cyber-warning.ch/warnings)
+- [All incidents](https://cyber-warning.ch/incidents): Switzerland first, since January 2026
+- [Map](https://cyber-warning.ch/map)
+- [Guides](https://cyber-warning.ch/guides/)
+- [English edition](https://cyber-warning.ch/en/)
+
+## Latest cases in Switzerland
+- [Rolex bestätigt Diebstahl von Kundennamen und E-Mail-Adressen](https://cyber-warning.ch/incident/rolex-2026-12): 2026-12-19
+- [Zürcher IT-Dienstleister Ti&m dämmt Cyberangriff ein](https://cyber-warning.ch/incident/tim-2026-12): 2026-12-18
+- [Outdoor-Händler Transa: Kundendaten und einige Gutscheincodes möglicherweise offengelegt](https://cyber-warning.ch/incident/transa-2026-12): 2026-12-18
+- [Universität Basel: 54'000 Personendatensätze aus Forschungsportal gestohlen](https://cyber-warning.ch/incident/unibasel-2026-12): 2026-12-17
+- [Digitec Galaxus: Erpressergruppe bietet Kundendaten an](https://cyber-warning.ch/incident/galaxus-2026-12): 2026-12-17
+- [Axpo, grösster Stromproduzent der Schweiz, von Cyberangriff getroffen](https://cyber-warning.ch/incident/axpo-2026-12): 2026-12-16
+- [Terre des hommes: Spenderdaten bei externem Dienstleister gestohlen](https://cyber-warning.ch/incident/terre-des-hommes-2026-12): 2026-12-16
+- [Genfer Werke SIG: Kundendaten über Online-Formular gestohlen](https://cyber-warning.ch/incident/sig-2026-12): 2026-12-16
+- [Lausanner Verkehrsbetriebe tl: Cyberangriff legt Website und App lahm, Kundendaten gestohlen](https://cyber-warning.ch/incident/tl-lausanne-2026-12): 2026-12-16
+- [The Dolder Grand: Gästedaten über externen Software-Anbieter gestohlen](https://cyber-warning.ch/incident/dolder-grand-2026-12): 2026-12-16
+- [Galliker Transport erholt sich von Cyberangriff; kein Datenabfluss festgestellt](https://cyber-warning.ch/incident/galliker-2026-12): 2026-12-16
+- [Titlis Bergbahnen nehmen Online-Ticketshop nach Cyberangriff vom Netz](https://cyber-warning.ch/incident/titlis-2026-12): 2026-12-16
+- [Laudinella-Hotels warnen Gäste nach Datenleck vor WhatsApp-Betrug](https://cyber-warning.ch/incident/laudinella-2026-12): 2026-12-16
+- [OMEGA: Namen, Kontaktangaben und Bestellbeträge von Online-Käuferinnen und -Käufern offengelegt](https://cyber-warning.ch/incident/omega-2026-12): 2026-12-15
+- [Sechs Kantone nehmen System für Fischerei- und Jagdpatente nach Cyberangriff vom Netz](https://cyber-warning.ch/incident/efj-cantons-2026-12): 2026-12-15
+
+## More
+- [Sitemap](https://cyber-warning.ch/sitemap.xml)
+- [About and methodology](https://cyber-warning.ch/about)

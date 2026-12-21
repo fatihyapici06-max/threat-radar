@@ -14,7 +14,7 @@ EN_ROOT = "en/"
 
 T = {
 "en": {
- "inc_title_outage": "{org} outage ({month}): what happened – not a cyberattack",
+ "inc_title_outage": "{org} outage ({month}) – not a cyberattack",
  "stat_year": "incidents tracked in {y}", "month_all": "All of 2026", "months": "Months", "month_h": "Cyber attacks and data breaches in {x}", "month_p": "Every incident we tracked in {x}, newest first, with what to do.",
  "site_title": "Has a company you use been hacked? Live data breach tracker",
  "site_desc": "Search any company to see if it was hacked, what data was stolen and what you should do. Every breach labelled confirmed, reported or claimed, plus alerts for the scams that follow.",
@@ -47,7 +47,7 @@ T = {
  "mistake": "Report a mistake", "looks": "What it looks like:", "about_breach": "About the breach →", "alert": "scam alert",
  "n_found": "Incidents found: {n}", "no_hit": "No incident found for “{q}” in our records. That's good news – but check your email on <a href=\"https://haveibeenpwned.com\" target=\"_blank\" rel=\"noopener\">Have I Been Pwned</a> too.",
  "n_of": "{n} of {t} incidents", "sources_n": "Sources: {n}", "records": "Records", "actor": "Actor", "data_inv": "Data involved",
- "inc_title": "{org} cyber incident ({month}): what happened and what to do",
+ "inc_title": "{org} cyber incident ({month}): what to do",
  "country_h": "Cyber attacks and data breaches in {x}", "country_p": "Every incident affecting organisations in {x} that we track, newest first, with what to do.",
  "sector_h": "{x}: cyber attacks and data breaches", "sector_p": "Incidents affecting the {x} sector, newest first.",
  "company_h": "{x}: all cyber incidents and data breaches", "company_p": "Every incident involving {x} that we track.",
@@ -65,7 +65,7 @@ T = {
  "sectors_map": {},
 },
 "de": {
- "inc_title_outage": "Ausfall bei {org} ({month}): was passiert ist – kein Cyberangriff",
+ "inc_title_outage": "Ausfall bei {org} ({month}) – kein Cyberangriff",
  "stat_year": "erfasste Vorfälle {y}", "month_all": "Ganzes Jahr 2026", "months": "Monaten", "month_h": "Cyberangriffe und Datenlecks im {x}", "month_p": "Alle Vorfälle, die wir im {x} erfasst haben – neueste zuerst, mit Tipps.",
  "site_title": "Betrug und Datenlecks in der Schweiz, einfach erklärt",
  "site_desc": "Suchen Sie eine Firma und sehen Sie, ob sie gehackt wurde, welche Daten gestohlen wurden und was Sie tun sollten. Jeder Vorfall als bestätigt, gemeldet oder behauptet gekennzeichnet, dazu Warnungen vor Betrugsmaschen.",
@@ -98,7 +98,7 @@ T = {
  "mistake": "Fehler melden", "looks": "So sieht es aus:", "about_breach": "Zum Datenleck →", "alert": "Betrugswarnung",
  "n_found": "Gefundene Vorfälle: {n}", "no_hit": "Kein Vorfall zu «{q}» in unseren Daten. Das ist gut – prüfen Sie Ihre E-Mail trotzdem auf <a href=\"https://haveibeenpwned.com\" target=\"_blank\" rel=\"noopener\">Have I Been Pwned</a>.",
  "n_of": "{n} von {t} Vorfällen", "sources_n": "Quellen: {n}", "records": "Datensätze", "actor": "Angreifer", "data_inv": "Betroffene Daten",
- "inc_title": "Cybervorfall bei {org} ({month}): was passiert ist und was Sie tun sollten",
+ "inc_title": "Cybervorfall bei {org} ({month}) – was tun?",
  "country_h": "Cyberangriffe und Datenlecks in {x}", "country_p": "Alle Vorfälle bei Organisationen in {x}, die wir verfolgen – neueste zuerst, mit Tipps.",
  "sector_h": "{x}: Cyberangriffe und Datenlecks", "sector_p": "Vorfälle in der Branche {x}, neueste zuerst.",
  "company_h": "{x}: alle Cybervorfälle und Datenlecks", "company_p": "Alle Vorfälle rund um {x}, die wir verfolgen.",
@@ -116,7 +116,7 @@ T = {
  "sectors_map": {"Retail": "Detailhandel", "Finance": "Finanzen", "Energy": "Energie", "Government": "Behörden", "Software": "Software", "IT services": "IT-Dienstleistungen", "Public sector IT": "Öffentliche IT", "Food & beverage": "Lebensmittel & Getränke", "Pharma": "Pharma", "Insurance": "Versicherungen", "Manufacturing": "Industrie", "Aviation": "Luftfahrt", "Logistics": "Logistik", "Media": "Medien", "Healthcare": "Gesundheit", "Education": "Bildung", "Telecom": "Telekom"},
 },
 "fr": {
- "inc_title_outage": "Panne chez {org} ({month}) : ce qui s'est passé – pas une cyberattaque",
+ "inc_title_outage": "Panne chez {org} ({month}) – pas une cyberattaque",
  "stat_year": "incidents recensés en {y}", "month_all": "Toute l'année 2026", "months": "Mois", "month_h": "Cyberattaques et fuites de données – {x}", "month_p": "Tous les incidents recensés en {x}, du plus récent au plus ancien.",
  "site_title": "Une entreprise que vous utilisez a-t-elle été piratée ? Suivi des fuites de données en direct",
  "site_desc": "Cherchez une entreprise pour savoir si elle a été piratée, quelles données ont été volées et que faire. Chaque incident est marqué confirmé, signalé ou revendiqué, avec des alertes sur les arnaques qui suivent.",
@@ -149,7 +149,7 @@ T = {
  "mistake": "Signaler une erreur", "looks": "À quoi ça ressemble :", "about_breach": "À propos de la fuite →", "alert": "alerte arnaque",
  "n_found": "Incidents trouvés : {n}", "no_hit": "Aucun incident pour « {q} » dans nos données. Bonne nouvelle – vérifiez quand même votre e-mail sur <a href=\"https://haveibeenpwned.com\" target=\"_blank\" rel=\"noopener\">Have I Been Pwned</a>.",
  "n_of": "{n} sur {t} incidents", "sources_n": "Sources : {n}", "records": "Enregistrements", "actor": "Attaquant", "data_inv": "Données concernées",
- "inc_title": "Cyberincident chez {org} ({month}) : ce qui s'est passé et que faire",
+ "inc_title": "Cyberincident chez {org} ({month}) : que faire ?",
  "country_h": "Cyberattaques et fuites de données – {x}", "country_p": "Tous les incidents touchant des organisations – {x} – que nous suivons, du plus récent au plus ancien.",
  "sector_h": "{x} : cyberattaques et fuites de données", "sector_p": "Incidents du secteur {x}, du plus récent au plus ancien.",
  "company_h": "{x} : tous les cyberincidents et fuites de données", "company_p": "Tous les incidents concernant {x} que nous suivons.",
@@ -167,7 +167,7 @@ T = {
  "sectors_map": {"Retail": "Commerce de détail", "Finance": "Finance", "Energy": "Énergie", "Government": "Administrations", "Software": "Logiciels", "IT services": "Services informatiques", "Public sector IT": "Informatique publique", "Food & beverage": "Alimentation et boissons", "Pharma": "Pharma", "Insurance": "Assurances", "Manufacturing": "Industrie", "Aviation": "Aviation", "Logistics": "Logistique", "Media": "Médias", "Healthcare": "Santé", "Education": "Éducation", "Telecom": "Télécoms"},
 },
 "it": {
- "inc_title_outage": "Guasto di {org} ({month}): cosa è successo – non un attacco informatico",
+ "inc_title_outage": "Guasto {org} ({month}) – non un attacco",
  "stat_year": "incidenti registrati nel {y}", "month_all": "Tutto il 2026", "months": "Mesi", "month_h": "Attacchi informatici e fughe di dati – {x}", "month_p": "Tutti gli incidenti registrati in {x}, dal più recente.",
  "site_title": "Un'azienda che usate è stata hackerata? Tracker delle fughe di dati in tempo reale",
  "site_desc": "Cercate un'azienda per sapere se è stata violata, quali dati sono stati rubati e cosa fare. Ogni incidente è marcato confermato, segnalato o rivendicato, con avvisi sulle truffe che seguono.",
@@ -200,7 +200,7 @@ T = {
  "mistake": "Segnala un errore", "looks": "Com'è fatto:", "about_breach": "Sulla fuga di dati →", "alert": "avviso truffa",
  "n_found": "Incidenti trovati: {n}", "no_hit": "Nessun incidente per «{q}» nei nostri dati. Buona notizia – ma controllate comunque la vostra e-mail su <a href=\"https://haveibeenpwned.com\" target=\"_blank\" rel=\"noopener\">Have I Been Pwned</a>.",
  "n_of": "{n} di {t} incidenti", "sources_n": "Fonti: {n}", "records": "Record", "actor": "Aggressore", "data_inv": "Dati coinvolti",
- "inc_title": "Incidente informatico presso {org} ({month}): cosa è successo e cosa fare",
+ "inc_title": "Incidente informatico {org} ({month}): cosa fare",
  "country_h": "Attacchi informatici e fughe di dati – {x}", "country_p": "Tutti gli incidenti che toccano organizzazioni – {x} – che seguiamo, dal più recente.",
  "sector_h": "{x}: attacchi informatici e fughe di dati", "sector_p": "Incidenti nel settore {x}, dal più recente.",
  "company_h": "{x}: tutti gli incidenti informatici e le fughe di dati", "company_p": "Tutti gli incidenti che riguardano {x}.",
