@@ -97,3 +97,11 @@
     $("#affiliates").innerHTML = aff.map((a) => `<div class="aff"><div class="lab">Affiliate</div><b>${esc(a.name)}</b><div>${esc(a.why)}</div><a class="cta" href="${esc(/^https:/.test(a.url) ? a.url : "#")}" target="_blank" rel="sponsored noopener">${esc(a.cta || "→")}</a></div>`).join("");
   }
 })();
+
+// close the language dropdown on outside click / Escape
+document.addEventListener("click", (ev) => {
+  document.querySelectorAll("details.langs[open]").forEach((d) => { if (!d.contains(ev.target)) d.removeAttribute("open"); });
+});
+document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape") document.querySelectorAll("details.langs[open]").forEach((d) => d.removeAttribute("open"));
+});

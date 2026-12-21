@@ -184,6 +184,7 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
 <script src="{p}assets/site-config.js?v={_v("site-config.js")}"></script>{org_ld(ed)}{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
 
 
+LNAME = {"de": "Deutsch", "en": "English", "fr": "Français", "it": "Italiano"}
 NAV = [("tools/scam-check.html", "n_msg"), ("check.html", "n_company"), ("warnings.html", "n_warn"),
        ("incidents.html", "n_inc"), ("map.html", "n_map"), ("guides/", "n_guides"), ("alerts.html", "n_alert")]
 
@@ -194,7 +195,7 @@ def header(ed, file_rel, alternates):
     L = ed.L
     here = file_rel[len(ed.root):] if file_rel.startswith(ed.root) else file_rel
     sw = "".join(
-        f'<a href="{e(p + LANGS[l]["path"] + ("/" if LANGS[l]["path"] else "") + (rel_of(alternates[l], l)))}" hreflang="{l}"{" aria-current=page" if l == ed.lang else ""}>{l.upper()}</a>'
+        f'<a href="{e(p + LANGS[l]["path"] + ("/" if LANGS[l]["path"] else "") + (rel_of(alternates[l], l)))}" hreflang="{l}"{" aria-current=page" if l == ed.lang else ""}>{LNAME[l]}</a>'
         for l in LANGS if l in alternates)
     def cur(rel):
         return ' aria-current="page"' if (here == rel or (rel.endswith("/") and here.startswith(rel))) else ""
@@ -203,7 +204,7 @@ def header(ed, file_rel, alternates):
 <a class="brand" href="{e(home or './')}"><span class="dot"></span><span data-brand>{e(BRAND)}</span></a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="burger" aria-hidden="true"></span><span>{e(L['menu'])}</span></button>
 <nav id="site-nav" aria-label="{e(L['menu'])}">{nav}</nav>
-<div class="langs" aria-label="Sprache / Language">{sw}</div></div></header>
+<details class="langs"><summary aria-label="Sprache / Language">{ed.lang.upper()}</summary><div class="lang-menu">{sw}</div></details></div></header>
 <div id="lang-hint" class="lang-hint" hidden></div>"""
 
 
