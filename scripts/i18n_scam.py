@@ -575,8 +575,8 @@ _HOME = {
         "ai_consent_free": "I agree that the message (and the screenshot, if I include it) is sent to {b} and to Anthropic, the AI provider, for this analysis. It is deleted right after the analysis.",
     },
     "de": {
-        "site_title": "Ist diese Nachricht Betrug? Gratis-Check, Betrugswarnungen und Datenlecks",
-        "site_desc": "SMS, E-Mail oder Chatnachricht einfügen und in Sekunden die Warnzeichen sehen. Dazu aktuelle Betrugsmaschen und Datenlecks mit klaren Tipps – gratis und verständlich.",
+        "site_title": "Betrug und Datenlecks in der Schweiz – einfach erklärt",
+        "site_desc": "Welche Firmen in der Schweiz gehackt wurden, vor welchen Betrugsnachrichten gewarnt wird und was Sie tun sollten. Mit Gratis-Check für verdächtige SMS und E-Mails.",
         "home_h1": "Verdächtige Nachricht erhalten?",
         "home_p": "Hier einfügen. Wir zeigen die Warnzeichen in Sekunden – gratis, und der Text verlässt Ihr Gerät nicht.",
         "home_img": "Oder einen Screenshot hochladen",

@@ -1,4 +1,4 @@
-// Home page: company search, your-country-first list, filters, map.
+// Company check page and incidents page: company search, your-country-first list, filters, map.
 // The page is already fully rendered by the build; this only adds interaction.
 (() => {
   const I = window.I18N || {};
@@ -19,6 +19,7 @@
   const TZ = { "Europe/Zurich": "CH", "Europe/Berlin": "DE", "Europe/Vienna": "AT", "Europe/Paris": "FR", "Europe/Rome": "IT", "Europe/Madrid": "ES", "Europe/London": "GB", "Europe/Dublin": "IE", "Europe/Amsterdam": "NL", "Europe/Brussels": "BE", "Europe/Luxembourg": "LU", "Europe/Stockholm": "SE", "Europe/Oslo": "NO", "Europe/Copenhagen": "DK", "Europe/Helsinki": "FI", "Europe/Warsaw": "PL", "Europe/Prague": "CZ", "Europe/Lisbon": "PT", "America/New_York": "US", "America/Chicago": "US", "America/Denver": "US", "America/Los_Angeles": "US", "America/Phoenix": "US", "America/Toronto": "CA", "America/Vancouver": "CA", "America/Mexico_City": "MX", "America/Lima": "PE", "America/Bogota": "CO", "America/Santiago": "CL", "America/Argentina/Buenos_Aires": "AR", "America/Sao_Paulo": "BR", "Australia/Sydney": "AU", "Australia/Melbourne": "AU", "Australia/Brisbane": "AU", "Australia/Perth": "AU", "Pacific/Auckland": "NZ", "Asia/Tokyo": "JP", "Asia/Seoul": "KR", "Asia/Taipei": "TW", "Asia/Singapore": "SG", "Asia/Hong_Kong": "HK", "Asia/Kolkata": "IN" };
   function guessCountry() {
     try { const s = localStorage.getItem("myCountry"); if (s !== null) return s; } catch {}
+    if (lang !== "en") return "CH"; // German, French and Italian editions: Switzerland first
     for (const l of navigator.languages || []) { const m = /-([A-Z]{2})$/.exec(l); if (m) return m[1]; }
     try { return TZ[Intl.DateTimeFormat().resolvedOptions().timeZone] || ""; } catch { return ""; }
   }
@@ -83,10 +84,16 @@
       local.reverse().forEach((o) => { const c = chips.find((b) => b.dataset.org === o); if (c) wrap.querySelector(".hint").after(c); else { const b = document.createElement("button"); b.className = "chip"; b.dataset.org = o; b.textContent = o; wrap.querySelector(".hint").after(b); } });
     }
     document.querySelectorAll(".recent-chips .chip").forEach((b) => (b.onclick = () => { $("#hq").value = b.dataset.org; show(); }));
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) { $("#hq").value = q; show(); }
+  }
+
+  function countrySelect() {
     const sel = $("#my-country");
+    if (!sel) return;
     if (MY && ![...sel.options].some((o) => o.value === MY)) sel.insertAdjacentHTML("beforeend", `<option value="${esc(MY)}">${esc(cname(MY))}</option>`);
     sel.value = MY;
-    sel.onchange = () => { MY = sel.value; try { localStorage.setItem("myCountry", MY); } catch {} shown = 20; renderList(); };
+    sel.onchange = () => { MY = sel.value; try { localStorage.setItem("myCountry", MY); } catch {} shown = 20; if ($("#incident-list")) renderList(); };
   }
 
   function filters() {
@@ -131,15 +138,19 @@
   }
 
   async function main() {
+    if (!$("#hq") && !$("#incident-list")) return; // home page: nothing to load
     try {
       const r = await fetch(`${P}data/incidents.${lang}.json?v=${Math.floor(Date.now() / 300000)}`);
       ALL = (await r.json()).items;
     } catch {
-      const n = document.createElement("p"); n.className = "hint"; n.textContent = I.load_err; $("#incidents").prepend(n);
+      const n = document.createElement("p"); n.className = "hint"; n.textContent = I.load_err; ($("#incidents") || $("main")).prepend(n);
       return; // the pre-rendered list stays visible
     }
     MY = guessCountry();
-    hero(); filters(); renderList(); map();
+    countrySelect();
+    if ($("#hq")) hero();
+    if ($("#incident-list")) { filters(); renderList(); }
+    if ($("#map-box")) map();
   }
   main();
 })();

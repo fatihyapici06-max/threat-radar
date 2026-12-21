@@ -27,7 +27,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from i18n import LANGS, T, IMPACT_RULES, MAIN_LANG, EN_ROOT  # noqa: E402
 from i18n_extra import X  # noqa: E402
 from i18n_scam import SC  # noqa: E402
+from i18n_pages import PG  # noqa: E402
+from legal import LEGAL  # noqa: E402
 for _l in T:
+    T[_l].update(PG.get(_l, PG["en"]))
     T[_l].update(X[_l])
     _sig = dict(T[_l]["sig"]); _sig.update(SC[_l]["sig2"])
     T[_l].update(SC[_l]); T[_l]["sig"] = _sig
@@ -134,17 +137,25 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
 <script src="{p}assets/site-config.js?v={_v("site-config.js")}"></script>{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
 
 
+NAV = [("tools/scam-check.html", "n_msg"), ("check.html", "n_company"), ("warnings.html", "n_warn"),
+       ("incidents.html", "n_inc"), ("guides/", "n_guides"), ("alerts.html", "n_alert")]
+
+
 def header(ed, file_rel, alternates):
     p = depth_prefix(file_rel)
     home = p + ed.root
     L = ed.L
+    here = file_rel[len(ed.root):] if file_rel.startswith(ed.root) else file_rel
     sw = "".join(
         f'<a href="{e(p + LANGS[l]["path"] + ("/" if LANGS[l]["path"] else "") + (rel_of(alternates[l], l)))}" hreflang="{l}"{" aria-current=page" if l == ed.lang else ""}>{l.upper()}</a>'
         for l in LANGS if l in alternates)
+    def cur(rel):
+        return ' aria-current="page"' if (here == rel or (rel.endswith("/") and here.startswith(rel))) else ""
+    nav = "".join(f'<a href="{e(home + rel)}"{cur(rel)}>{e(L[k])}</a>' for rel, k in NAV)
     return f"""<header class="top"><div class="wrap top-in">
-<a class="brand" href="{e(home)}"><span class="dot"></span><span data-brand>{e(BRAND)}</span></a>
-<nav><a href="{e(home)}tools/scam-check.html">{e(L['nav_scam'])}</a><a href="{e(home)}#check">{e(L['nav_check'])}</a><a href="{e(home)}tools/risk-check.html">{e(L['nav_risk'])}</a><a href="{e(home)}alerts.html">{e(L['nav_alerts'])}</a><a href="{e(home)}#incidents">{e(L['nav_all'])}</a><a href="{e(home)}guides/">{e(L['nav_guides'])}</a></nav>
-<div class="langs" aria-label="Language">{sw}</div></div></header>
+<a class="brand" href="{e(home or './')}"><span class="dot"></span><span data-brand>{e(BRAND)}</span></a>
+<nav>{nav}</nav>
+<div class="langs" aria-label="Sprache / Language">{sw}</div></div></header>
 <div id="lang-hint" class="lang-hint" hidden></div>"""
 
 
@@ -159,9 +170,14 @@ def footer(ed, file_rel):
     L = ed.L
     return f"""<footer class="foot"><div class="wrap foot-in">
 <div><b data-brand>{e(BRAND)}</b> · {e(L['foot1'])}<br>{e(L['foot2'])}</div>
-<div class="links"><a href="{p}{ed.root}guides/">{e(L['nav_guides'])}</a><a href="{p}{ed.root}weekly/">{e(L['weekly_label'])}</a><a href="{p}{ed.root}about.html">{e(L['about'])}</a><a href="{p}{ed.root}contact.html">{e(L['contact'])}</a><a href="{p}privacy.html">{e(L['privacy'])}</a><a href="{p}impressum.html">{e(L['imprint'])}</a><a href="{p}terms.html">{e(L['ai_terms'])}</a></div>
+<div class="links"><a href="{p}{ed.root}guides/">{e(L['nav_guides'])}</a><a href="{p}{ed.root}weekly/">{e(L['weekly_label'])}</a><a href="{p}{ed.root}about.html">{e(L['about'])}</a><a href="{p}{ed.root}contact.html">{e(L['contact'])}</a><a href="{p}{lroot(ed)}privacy.html">{e(L['privacy'])}</a><a href="{p}{lroot(ed)}impressum.html">{e(L['imprint'])}</a><a href="{p}{lroot(ed)}terms.html">{e(L['ai_terms'])}</a></div>
 </div></footer>
 <script src="{p}assets/site.js?v={_v("site.js")}"></script>"""
+
+
+def lroot(ed):
+    """Folder of the legal pages for an edition: German at the root, English for the others."""
+    return ed.root if ed.lang in LEGAL else EN_ROOT
 
 
 def card(ed, x, p, short=True):
@@ -194,7 +210,7 @@ def big(n, ed):
 def scam_card(ed, s, p):
     L = ed.L
     rel = f' <a href="{p}{ed.root}incident/{e(s["related"])}.html">{e(L["about_breach"])}</a>' if s.get("related") and s.get("_has_related") else ""
-    return f"""<article class="scam"><div class="inc-top"><span class="badge alert">{e(L['alert'])}</span><span>{e(ed.date(s['date']))}</span><span>· {e(s['channel'])}</span></div>
+    return f"""<article class="scam" id="{e(s.get('id', ''))}"><div class="inc-top"><span class="badge alert">{e(L['alert'])}</span><span>{e(ed.date(s['date']))}</span><span>· {e(s['channel'])}</span></div>
 <h3>{e(s['title'])}</h3><p><b>{e(L['looks'])}</b> {e(s['looks_like'])}</p>
 <ul>{''.join(f'<li>{e(d)}</li>' for d in s.get('do', []))}</ul><p class="hint">{e(s['basis'])}{rel}</p></article>"""
 
@@ -216,69 +232,54 @@ def days(x):
 
 
 # ---------- pages ----------
+def page_js(ed, p):
+    L = ed.L
+    js = {k: L[k] for k in ("near", "rest", "n_of", "n_found", "no_hit", "no_match", "status", "type", "sources_n", "certainty", "records", "actor", "todo", "full", "impact", "ago_min", "ago_h", "updated_ago", "all_countries", "load_err", "other_lang", "sectors_map", "month_all")}
+    js["langs"] = {l: {"home": p + (LANGS[l]["path"] + "/" if LANGS[l]["path"] else ""), "hint": T[l]["other_lang"]} for l in LANGS}
+    return f"<script>window.I18N={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"
+
+
+def mini(ed, x, p):
+    """Short line for lists on the home page."""
+    href = f"{p}{ed.root if x.get('tr', True) else EN_ROOT}incident/{e(x['id'])}.html"
+    return (f'<li><a href="{href}"><b>{e(x["title"])}</b></a><span class="hint">{e(ed.date(x["date"]))} · '
+            f'<span class="badge {e(x["status"])}">{e(ed.L["status"][x["status"]])}</span></span></li>')
+
+
 def build_home(ed, items, scams, alts, landing, guides=()):
     L, f = ed.L, ed.file("")
     p = depth_prefix(f)
+    home = p + ed.root
     d7 = [x for x in items if days(x) <= 7]
     d30 = [x for x in items if days(x) <= 30]
     rec = sum(x.get("records") or 0 for x in d30 if re.search("confirmed|verified", x.get("records_basis") or "", re.I))
-    recent = [x for x in items if x.get("data_types") and x.get("org")][:6]
-    js = {k: L[k] for k in ("near", "rest", "n_of", "n_found", "no_hit", "no_match", "status", "type", "sources_n", "certainty", "records", "actor", "todo", "full", "impact", "ago_min", "ago_h", "updated_ago", "all_countries", "load_err", "other_lang", "sectors_map", "month_all")}
-    js["langs"] = {l: {"home": p + (LANGS[l]["path"] + "/" if LANGS[l]["path"] else ""), "hint": T[l]["other_lang"]} for l in LANGS}
-    browse = ""
-    if any(landing.values()):
-        parts = []
-        for kind, label in (("month", L["months"]), ("country", L["countries"]), ("sector", L["sectors"]), ("company", L["companies"])):
-            if landing[kind]:
-                parts.append(f"<p><b>{e(label)}:</b> " + " · ".join(f'<a href="{p}{ed.root}{kind}/{e(s)}.html">{e(n)}</a>' for s, n in landing[kind]) + "</p>")
-        browse = f'<section class="card browse"><h2>{e(L["browse"])}</h2>{"".join(parts)}</section>'
+    ch = [x for x in items if x["country"] == "CH"][:6] or items[:6]
+    what = "".join(f'<li><b>{e(h)}</b><span>{e(t)}</span></li>' for h, t in L["h_what"])
+    tiles = "".join(f'<a class="tile" href="{e(home + rel)}"><b>{e(t)}</b><span>{e(d)}</span><i aria-hidden="true">→</i></a>' for rel, t, d in L["tiles"])
+    warn = ("<section class=\"card\"><div class=\"card-head\"><h2>" + e(L["h_warn_h"]) + f'</h2><a href="{home}warnings.html">' + e(L["h_warn_all"]) + ' →</a></div><ul class="mini-list">'
+            + "".join(f'<li><a href="{home}warnings.html#{e(s_["id"])}"><b>{e(s_["title"])}</b></a><span class="hint">{e(ed.date(s_["date"]))} · {e(s_["channel"])}</span></li>' for s_ in scams[:4])
+            + "</ul></section>") if scams else ""
     body = f"""
-<section class="hero"><div class="wrap hero-grid"><div class="hero-main">
-<h1>{e(L['home_h1'])}</h1><p>{e(L['home_p'])}</p>
-<form id="home-ck" action="{p}{ed.root}tools/scam-check.html"><textarea id="home-text" rows="5" placeholder="{e(L['ck_ph'])}" aria-label="{e(L['ck_ph'])}"></textarea>
-<div class="ck-row"><button class="btn" type="submit">{e(L['ck_btn'])}</button><a href="{p}{ed.root}tools/scam-check.html#img">📷 {e(L['home_img'])}</a></div></form></div>
-{('<aside class="hero-alerts"><h2>' + e(L['home_alerts_h']) + '</h2><ul>' + ''.join(f'<li><a href="#scams"><b>{e(s_["title"])}</b></a><span class="hint">{e(ed.date(s_["date"]))} · {e(s_["channel"])}</span></li>' for s_ in scams[:4]) + '</ul><a href="#scams">' + e(L['home_alerts_all']) + ' →</a></aside>') if scams else ''}
+<section class="hero"><div class="wrap hero-simple">
+<h1>{e(L['h_title'])}</h1><p class="lead">{e(L['h_lead'])}</p>
+<form id="home-ck" action="{home}tools/scam-check.html"><label for="home-text"><b>{e(L['home_h1'])}</b> {e(L['home_p'])}</label><textarea id="home-text" rows="4" placeholder="{e(L['ck_ph'])}"></textarea>
+<div class="ck-row"><button class="btn" type="submit">{e(L['ck_btn'])}</button><a href="{home}tools/scam-check.html#img">{e(L['home_img'])}</a></div></form>
 </div></section>
-<main class="wrap layout"><div class="main-col">
+<main class="wrap">
+<section class="tiles-sec"><h2>{e(L['h_tools_h'])}</h2><div class="tiles">{tiles}</div></section>
+<section class="card what"><h2>{e(L['h_what_h'])}</h2><ol class="what-list">{what}</ol></section>
+<div class="two-col">{warn}
+<section class="card"><div class="card-head"><h2>{e(L['h_ch_h'])}</h2><a href="{home}incidents.html">{e(L['h_inc_all'])} →</a></div><ul class="mini-list">{''.join(mini(ed, x, p) for x in ch)}</ul></section></div>
 <section class="stats">
 <div class="stat"><span class="num">{len({x.get('org') or x['id'] for x in d7})}</span><span class="lbl">{e(L['stat_7d'])}</span></div>
 <div class="stat"><span class="num">{big(rec, ed) if rec else '–'}</span><span class="lbl">{e(L['stat_rec'])}</span></div>
 <div class="stat"><span class="num">{len([s for s in scams if days(s) <= 30])}</span><span class="lbl">{e(L['stat_scam'])}</span></div>
 <div class="stat"><span class="num">{len([x for x in items if x['date'][:4] == str(TODAY.year)])}</span><span class="lbl">{e(L['stat_year'].format(y=TODAY.year))}</span></div>
 </section>
-<section class="tools-strip">
-<a class="tool" href="{p}{ed.root}tools/scam-check.html"><b>{e(L['t_scam'])}</b><span>{e(L['t_scam_d'])}</span></a>
-<a class="tool" href="{p}{ed.root}tools/risk-check.html"><b>{e(L['t_risk'])}</b><span>{e(L['t_risk_d'])}</span></a>
-<a class="tool" href="{p}{ed.root}alerts.html"><b>{e(L['t_alerts'])}</b><span>{e(L['t_alerts_d'])}</span></a></section>
-{f'<section id="scams" class="card"><div class="card-head"><h2>{e(L["scams_h"])}</h2><span class="hint">{e(L["scams_hint"])}</span></div><div class="scams">' + ''.join(scam_card(ed, s, p) for s in scams[:6]) + '</div></section>' if scams else ''}
 <div class="ad ad-wide" data-slot="top"></div>
-<section id="check" class="card company-check"><h2>{e(L['hero_h1'])}</h2><p>{e(L['hero_p'])}</p>
-<form class="hero-search" role="search" onsubmit="return false"><input id="hq" type="search" placeholder="{e(L['hero_ph'])}" aria-label="{e(L['nav_check'])}" autocomplete="off"></form>
-<div class="hero-row"><label class="hint">{e(L['your_country'])} <select id="my-country"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select></label></div>
-<div id="hero-result" class="hero-result" aria-live="polite"></div>
-<div class="recent-chips">{('<span class="hint">' + e(L['recent']) + '</span> ' + ''.join(f'<button class="chip" data-org="{e(x["org"])}">{e(x["org"])}</button>' for x in recent)) if recent else ''}</div></section>
-<section id="map" class="card"><div class="card-head"><h2>{e(L['map_h'].format(y=TODAY.year))}</h2><span class="hint">{e(L['map_hint'])}</span></div>
-<div class="map-box" id="map-box"></div>
-<div class="side-lists"><h3>{e(L['by_status'])}</h3><ol class="bars">{bars([(L['status'][k], n) for k, n in tally(items, lambda x: x['status'])], len(items))}</ol>
-<h3>{e(L['by_sector'])}</h3><ol class="bars alt">{bars([(ed.sector(k), n) for k, n in tally(items, lambda x: x['sector'])[:6]])}</ol>
-<h3>{e(L['by_type'])}</h3><ol class="bars alt">{bars([(L['type'].get(k, k), n) for k, n in tally(items, lambda x: x['type'])[:6]])}</ol></div></section>
-<section id="incidents" class="card"><div class="card-head"><h2>{e(L['inc_h'])}</h2><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
-<div class="toolbar"><input id="q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
-<select id="f-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
-<select id="f-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
-<select id="f-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select>
-<button id="f-data" class="chip" aria-pressed="false">{e(L['data_chip'])}</button></div>
-<details class="legend"><summary>{e(L['labels_q'])}</summary><ul>{''.join(f'<li><span class="badge {k}">{e(L["status"][k])}</span> {e(t)}</li>' for k, t in zip(["confirmed", "reported", "claimed", "unverified", "denied"], L['legend']))}</ul><p>{e(L['legend_p'])} <a href="{p}{ed.root}contact.html">{e(L['mistake'])}</a></p></details>
-<div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in items[:10])}</div>
-<button id="more" class="more"{'' if len(items) > 20 else ' hidden'}>{e(L['show_more'])}</button></section>
-<div class="ad ad-wide" data-slot="mid"></div>
-{('<section class="card" id="guides"><div class="card-head"><h2>' + e(L['guides_h']) + '</h2><a href="' + p + ed.root + 'guides/">' + e(L['more_guides']) + ' →</a></div><div class="guide-grid">' + ''.join(f'<a class="guide-card" href="{p}{ed.root}guides/{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in list(guides)[:3]) + '</div></section>') if guides else ''}
-{browse}
-<section id="protect" class="card protect"><div class="card-head"><h2>{e(L['protect_h'])}</h2></div><ol class="steps">{''.join(f'<li>{s}</li>' for s in L['protect'])}</ol><div id="affiliates" class="affiliates"></div></section>
-<section class="card newsletter"><h2>{e(L['nl_h'])}</h2><p>{e(L['nl_p'])}</p><form id="nl-form" method="post" target="_blank"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email"><button type="submit">{e(L['subscribe'])}</button></form><p class="note" id="nl-note" data-soon="{e(L['nl_soon'])}"></p></section>
-<div class="ad ad-wide" data-slot="bottom"></div>
-</div><aside class="side-col"><div class="ad ad-tall sticky" data-slot="side"></div></aside></main>
-<script>window.I18N={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"""
+{('<section class="card"><div class="card-head"><h2>' + e(L['h_guides_h']) + '</h2><a href="' + home + 'guides/">' + e(L['more_guides']) + ' →</a></div><div class="guide-grid">' + ''.join(f'<a class="guide-card" href="{home}guides/{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in list(guides)[:3]) + '</div></section>') if guides else ''}
+<section class="card newsletter"><h2>{e(L['nl_h'])}</h2><p>{e(L['nl_p'])}</p><form id="nl-form" method="post" target="_blank"><input type="email" name="email" required placeholder="name@beispiel.ch" aria-label="E-Mail"><button type="submit">{e(L['subscribe'])}</button></form><p class="note" id="nl-note" data-soon="{e(L['nl_soon'])}"></p></section>
+</main>"""
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": ed.url(), "inLanguage": ed.lang}, ensure_ascii=False)
     out(f, head(ed, f, f"{BRAND} – {L['site_title']}", L["site_desc"], alts, extra=f'<script type="application/ld+json">{ld}</script>')
         + header(ed, f, alts) + body + footer(ed, f) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script></body></html>')
@@ -286,6 +287,69 @@ def build_home(ed, items, scams, alts, landing, guides=()):
     out(f"data/incidents.{ed.lang}.json", json.dumps({"updated": NOW.isoformat(), "items": [
         {k: v for k, v in x.items() if k not in ("history", "sources", "status_note")} | {"impact": impact_idx(x), "n_src": len(x.get("sources") or [])} for x in items]},
         ensure_ascii=False, separators=(",", ":")))
+
+
+def build_check(ed, items, alts):
+    L, f = ed.L, ed.file("check.html")
+    p = depth_prefix(f)
+    recent = [x for x in items if x.get("data_types") and x.get("org") and x["country"] == "CH"][:6] or [x for x in items if x.get("data_types") and x.get("org")][:6]
+    body = f"""<main class="wrap article">
+<h1>{e(L['co_title'])}</h1><p class="lead">{e(L['co_intro'])}</p>
+<section class="company-check card">
+<form class="hero-search" role="search" onsubmit="return false"><input id="hq" type="search" placeholder="{e(L['hero_ph'])}" aria-label="{e(L['n_company'])}" autocomplete="off" autofocus></form>
+<div class="hero-row"><label class="hint">{e(L['your_country'])} <select id="my-country"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select></label></div>
+<div class="recent-chips">{('<span class="hint">' + e(L['recent']) + '</span> ' + ''.join(f'<button class="chip" type="button" data-org="{e(x["org"])}">{e(x["org"])}</button>' for x in recent)) if recent else ''}</div>
+<div id="hero-result" class="hero-result" aria-live="polite"></div></section>
+<p class="hint">{e(L['co_tip'])} <a href="{p}{ed.root}alerts.html">{e(L['n_alert'])} →</a></p>
+<div class="ad ad-wide" data-slot="top"></div></main>"""
+    page(ed, "check.html", f"{L['co_title']} | {BRAND}", L["co_intro"], alts, body,
+         scripts=page_js(ed, p) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script>')
+
+
+def build_incidents_page(ed, items, alts, landing):
+    L, f = ed.L, ed.file("incidents.html")
+    p = depth_prefix(f)
+    browse = ""
+    if any(landing.values()):
+        parts = []
+        for kind, label in (("month", L["months"]), ("country", L["countries"]), ("sector", L["sectors"]), ("company", L["companies"])):
+            if landing[kind]:
+                parts.append(f"<p><b>{e(label)}:</b> " + " · ".join(f'<a href="{p}{ed.root}{kind}/{e(s)}.html">{e(n)}</a>' for s, n in landing[kind]) + "</p>")
+        browse = f'<section class="card browse"><h2>{e(L["browse"])}</h2>{"".join(parts)}</section>'
+    body = f"""<main class="wrap layout"><div class="main-col">
+<h1>{e(L['inc_title'])}</h1><p class="lead">{e(L['inc_intro'])}</p>
+<section id="incidents" class="card"><div class="card-head"><h2>{e(L['inc_h'])}</h2><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
+<div class="toolbar"><input id="q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
+<select id="my-country" aria-label="{e(L['your_country'])}"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select>
+<select id="f-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
+<select id="f-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
+<select id="f-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select>
+<button id="f-data" class="chip" type="button" aria-pressed="false">{e(L['data_chip'])}</button></div>
+<details class="legend"><summary>{e(L['labels_q'])}</summary><ul>{''.join(f'<li><span class="badge {k}">{e(L["status"][k])}</span> {e(t)}</li>' for k, t in zip(["confirmed", "reported", "claimed", "unverified", "denied"], L['legend']))}</ul><p>{e(L['legend_p'])} <a href="{p}{ed.root}contact.html">{e(L['mistake'])}</a></p></details>
+<div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in ([y for y in items if y['country'] == 'CH'] + [y for y in items if y['country'] != 'CH'])[:10])}</div>
+<button id="more" class="more" type="button"{'' if len(items) > 10 else ' hidden'}>{e(L['show_more'])}</button></section>
+<div class="ad ad-wide" data-slot="mid"></div>
+<section id="map" class="card"><div class="card-head"><h2>{e(L['map_h'].format(y=TODAY.year))}</h2><span class="hint">{e(L['map_hint'])}</span></div>
+<div class="map-box" id="map-box"></div>
+<div class="side-lists"><h3>{e(L['by_status'])}</h3><ol class="bars">{bars([(L['status'][k], n) for k, n in tally(items, lambda x: x['status'])], len(items))}</ol>
+<h3>{e(L['by_sector'])}</h3><ol class="bars alt">{bars([(ed.sector(k), n) for k, n in tally(items, lambda x: x['sector'])[:6]])}</ol>
+<h3>{e(L['by_type'])}</h3><ol class="bars alt">{bars([(L['type'].get(k, k), n) for k, n in tally(items, lambda x: x['type'])[:6]])}</ol></div></section>
+{browse}
+</div><aside class="side-col"><div class="ad ad-tall sticky" data-slot="side"></div></aside></main>"""
+    page(ed, "incidents.html", f"{L['inc_title']} | {BRAND}", L["inc_intro"], alts, body,
+         scripts=page_js(ed, p) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script>')
+
+
+def build_warnings(ed, scams, alts):
+    L, f = ed.L, ed.file("warnings.html")
+    p = depth_prefix(f)
+    body = f"""<main class="wrap article wide">
+<h1>{e(L['warn_title'])}</h1><p class="lead">{e(L['warn_intro'])}</p>
+<div class="scams full">{''.join(scam_card(ed, s, p) for s in scams) or '<p class="hint">' + e(L['warn_none']) + '</p>'}</div>
+<div class="todo"><p>{e(L['warn_report'])}</p><a class="btn" href="https://www.report.ncsc.admin.ch/" target="_blank" rel="noopener">{e(L['warn_report_link'])}</a></div>
+<div class="ad ad-wide" data-slot="mid"></div>
+<p><a class="btn sec" href="{p}{ed.root}tools/scam-check.html">{e(L['n_msg'])} →</a></p></main>"""
+    page(ed, "warnings.html", f"{L['warn_title']} | {BRAND}", L["warn_intro"], alts, body)
 
 
 def build_incident(ed, x, items, alts):
@@ -305,7 +369,7 @@ def build_incident(ed, x, items, alts):
     if slug(x["sector"]) in LAND[ed.lang]["sector"]: land.append(f'<a href="../sector/{slug(x["sector"])}.html">{e(ed.sector(x["sector"]))}</a>')
     if slug(x.get("org") or "") in LAND[ed.lang]["company"]: land.append(f'<a href="../company/{slug(x["org"])}.html">{e(x["org"])}</a>')
     body = f"""<main class="wrap article">
-<p class="crumbs"><a href="../#incidents">{e(L['nav_all'])}</a> › {' › '.join(land) if land else e(x.get('org'))}</p>
+<p class="crumbs"><a href="../incidents.html">{e(L['nav_all'])}</a> › {' › '.join(land) if land else e(x.get('org'))}</p>
 <h1>{e(x['title'])}</h1>
 <p class="inc-top"><span class="badge {e(x['status'])}">{e(L['status'][x['status']])}</span> {e(L['status_long'][x['status']])} · {e(L['certainty'])} {int(x['confidence'])}/100 · {e(L['reported_on'])} {e(ed.date(x['date']))}{(' · ' + e(L['last_checked']) + ' ' + e(ed.date(x.get('checked') or x['updated']))) if (x.get('checked') or x.get('updated')) else ''}</p>
 <div class="ad ad-wide" data-slot="top"></div>
@@ -337,7 +401,7 @@ def build_landing(ed, kind, key, name, lst, alts):
     h = L[f"{kind}_h"].format(x=name)
     intro = L[f"{kind}_p"].format(x=name)
     stats = tally(lst, lambda x: x["status"])
-    body = f"""<main class="wrap article wide"><p class="crumbs"><a href="../#incidents">{e(L['nav_all'])}</a></p>
+    body = f"""<main class="wrap article wide"><p class="crumbs"><a href="../incidents.html">{e(L['nav_all'])}</a></p>
 <h1>{e(h)}</h1><p>{e(intro)}</p>
 {summary_block(ed, f"{kind}:{key}")}
 <p class="hint">{len(lst)} · {' · '.join(f'{e(L["status"][k])}: {n}' for k, n in stats)}</p>
@@ -362,7 +426,7 @@ def summary_block(ed, key):
 def build_static(ed, name, h, body_html, alts):
     f = ed.file(f"{name}.html")
     p = depth_prefix(f)
-    body = f'<main class="wrap article"><h1>{e(h)}</h1>{body_html.format(brand=e(BRAND), contact=p + ed.root + "contact.html", imprint=p + "impressum.html")}</main>'
+    body = f'<main class="wrap article"><h1>{e(h)}</h1>{body_html.format(brand=e(BRAND), contact=p + ed.root + "contact.html", imprint=p + lroot(ed) + "impressum.html")}</main>'
     out(f, head(ed, f, f"{h} | {BRAND}", h, alts) + header(ed, f, alts) + body + footer(ed, f) + "</body></html>")
 
 
@@ -453,7 +517,7 @@ def build_tools(ed, alts_for):
 <section id="ai" class="ai-box" hidden><h2>{e(L['ai_h'])}</h2><p id="ai-p">{e(L['ai_p'])}</p>
 <label for="ai-email"><b id="ai-email-l">{e(L['ai_email'])}</b></label><input type="email" id="ai-email" autocomplete="email" placeholder="you@example.com">
 <label class="check" id="ai-img-row" hidden><input type="checkbox" id="ai-img" checked> {e(L['ai_img'])}</label>
-<label class="check"><input type="checkbox" id="ai-consent"> <span><span id="ai-consent-t">{e(L['ai_consent'].replace('{b}', BRAND))}</span> <a href="{P_}privacy.html">{e(L['privacy'])}</a> · <a href="{P_}terms.html">{e(L['ai_terms'])}</a></span></label>
+<label class="check"><input type="checkbox" id="ai-consent"> <span><span id="ai-consent-t">{e(L['ai_consent'].replace('{b}', BRAND))}</span> <a href="{P_}{lroot(ed)}privacy.html">{e(L['privacy'])}</a> · <a href="{P_}{lroot(ed)}terms.html">{e(L['ai_terms'])}</a></span></label>
 <p class="ai-free" hidden><button type="button" class="btn" id="ai-free"></button> <span class="hint" id="ai-left"></span></p>
 <div class="ai-buy"><button type="button" class="btn" data-pack="1" id="ai-buy1"></button><button type="button" class="btn sec" data-pack="5" id="ai-buy5"></button></div>
 <p class="hint" id="ai-pack-note"></p>
@@ -641,6 +705,9 @@ def main():
         }
         home_alts = alts_for("", LANGS)
         build_home(ed, items[l], scams[l], home_alts, lk, guides[l])
+        for rel, fn in (("check.html", lambda a: build_check(ed, items[l], a)), ("incidents.html", lambda a: build_incidents_page(ed, items[l], a, lk)), ("warnings.html", lambda a: build_warnings(ed, scams[l], a))):
+            fn(alts_for(rel, LANGS))
+            urls.append((ed.url(rel), TODAY.isoformat(), alts_for(rel, LANGS)))
         for rel in build_tools(ed, lambda r: alts_for(r, LANGS)):
             urls.append((ed.url(rel), TODAY.isoformat(), alts_for(rel, LANGS)))
         build_guides(ed, guides[l], all_guides, alts_for, urls)
@@ -667,13 +734,19 @@ def main():
             a = alts_for(f"{name}.html", LANGS)
             build_static(ed, name, ed.L[f"{name}_h"].format(brand=BRAND), ed.L[f"{name}_body"], a)
             urls.append((ed.url(f"{name}.html"), TODAY.isoformat(), a))
+        if l in LEGAL:
+            for name, (h, body_html) in LEGAL[l].items():
+                f_ = ed.file(f"{name}.html")
+                pre = depth_prefix(f_)
+                out(f_, head(ed, f_, f"{h} | {BRAND}", h, alts_for(f"{name}.html", list(LEGAL))) + header(ed, f_, alts_for(f"{name}.html", list(LEGAL)))
+                    + f'<main class="wrap article legal"><h1>{e(h)}</h1>{body_html}</main>' + footer(ed, f_) + "</body></html>")
         out(f"data/scams.{l}.json", json.dumps({"items": scams[l]}, ensure_ascii=False, separators=(",", ":")))
 
     # 404 (GitHub Pages serves /404.html for every missing page)
     ed = eds[MAIN_LANG]
-    nf = '<main class="wrap article"><h1>Page not found</h1><p>This page doesn\'t exist or the incident was removed.</p><ul>' + "".join(
+    nf = f'<main class="wrap article"><h1>{e(ed.L["nf_h"])}</h1><p>{e(ed.L["nf_p"])}</p><ul>' + "".join(
         f'<li><a href="/{LANGS[l]["path"] + "/" if LANGS[l]["path"] else ""}">{e(T[l]["nf_home"])}</a> ({LANGS[l]["name"]})</li>' for l in LANGS) + "</ul></main>"
-    out("404.html", head(ed, "404.html", f"404 | {BRAND}", "Page not found", {}).replace('href="assets/', 'href="/assets/').replace('src="assets/', 'src="/assets/') + nf + "</body></html>")
+    out("404.html", head(ed, "404.html", f"404 | {BRAND}", ed.L["nf_h"], {}).replace('href="assets/', 'href="/assets/').replace('src="assets/', 'src="/assets/') + nf + "</body></html>")
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u, d, a in urls:
