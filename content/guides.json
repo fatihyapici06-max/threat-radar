@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "slug": "what-to-do-after-a-data-breach",
+   "title": "What to do after a data breach: a step-by-step checklist",
+   "description": "A company you use was hacked. Here is exactly what to do in the first hour, the first week and the months after.",
+   "sections": [
+    {"h": "First: find out what was taken", "p": ["Read the company's own statement, not just headlines. It usually says which data was involved: email, password, address, birth date, payment details or ID documents. What you need to do depends on that list.", "Check your email address on Have I Been Pwned to see if it appears in known leaks."]},
+    {"h": "In the first hour", "list": ["If a password was involved: change it, and change it everywhere you reused it.", "Turn on two-step login for that account and for your email.", "If card details were involved: call your bank and ask for a new card.", "If an IBAN was involved: watch your account for direct debits you don't recognise."]},
+    {"h": "In the following weeks", "list": ["Expect phishing that uses your real name, address and past orders. Criminals use stolen data to sound convincing.", "Never click links in messages about the breach. Go to the company's website or app yourself.", "Never give one-time codes to anyone who calls you, even if they know a lot about you.", "Be careful with 'compensation' or 'refund' offers – they are a common follow-up scam."]},
+    {"h": "If ID documents or birth dates leaked", "p": ["These can be used for identity fraud, such as opening accounts or taking out loans in your name. Watch your bank and credit reports, and report anything you didn't do to the police and the institution right away."]},
+    {"h": "Should you delete your account?", "p": ["Deleting an account doesn't remove data that has already been stolen. It can still be worth it for services you no longer use, so the next breach can't include you."]}
+   ]
+  },
+  {
+   "slug": "how-to-spot-phishing",
+   "title": "How to spot a phishing message in 10 seconds",
+   "description": "Fake parcel texts, bank warnings and 'account locked' emails: the signs that give them away.",
+   "sections": [
+    {"h": "The five warning signs", "list": ["Urgency: 'today', 'within 24 hours', 'your account will be closed'.", "A link you are asked to click to fix, pay or confirm something.", "A request for a password, card details or a one-time code.", "A sender address or link that doesn't match the real company's website.", "A small payment for a parcel, customs or redelivery."]},
+    {"h": "Why phishing is getting harder to spot", "p": ["After data breaches, criminals know your name, address and what you bought. Messages can look completely real. That's why the safest habit is simple: never act through a link in a message. Open the app or type the website address yourself."]},
+    {"h": "What to do if you clicked", "list": ["If you entered a password: change it right away, plus anywhere you reused it.", "If you entered card details: call your bank and block the card.", "If you installed something: disconnect from the internet and get help.", "Report the message to the company being impersonated."]},
+    {"h": "Check a message", "p": ["Unsure? Paste it into our scam checker. It explains the warning signs it finds, and the text never leaves your device."]}
+   ]
+  },
+  {
+   "slug": "two-step-login",
+   "title": "Two-step login: the 5-minute setup that stops most account takeovers",
+   "description": "What two-step login is, which method to choose and where to turn it on first.",
+   "sections": [
+    {"h": "What it is", "p": ["With two-step login, a stolen password isn't enough. The login also needs something only you have, usually your phone. Even if your password leaks in a breach, the attacker can't get in."]},
+    {"h": "Which method to choose", "list": ["Best: a passkey or a security key.", "Very good: an authenticator app that shows a 6-digit code.", "OK: a code by SMS – far better than nothing."]},
+    {"h": "Turn it on here first", "list": ["Your email account – it can reset every other password.", "Online banking and payment apps.", "Shopping accounts with saved cards.", "Social media and messaging apps."]},
+    {"h": "The one rule", "p": ["Never tell anyone a login code. A real company will never call you and ask for it."]}
+   ]
+  },
+  {
+   "slug": "what-is-ransomware",
+   "title": "What is ransomware, and what does it mean for customers?",
+   "description": "Ransomware explained in plain words – and why it matters to you when a company you use is hit.",
+   "sections": [
+    {"h": "In short", "p": ["Ransomware is malicious software that locks a company's computers and files. The criminals demand money to unlock them. Today they usually also steal data first and threaten to publish it."]},
+    {"h": "What it means for you as a customer", "list": ["Services can be down for days or weeks – shops, hospitals, councils or banks.", "Your data may be published on a leak site if the company doesn't pay.", "Criminals often use the stolen data for targeted scams afterwards."]},
+    {"h": "Claimed or confirmed?", "p": ["Ransomware groups often claim attacks on their websites before the company confirms anything. Some claims are exaggerated or false. That's why we label every incident as claimed, reported or confirmed."]},
+    {"h": "What to do", "p": ["Follow our checklist for what to do after a data breach, and be extra careful with messages that mention the affected company."]}
+   ]
+  },
+  {
+   "slug": "password-manager-basics",
+   "title": "Why a password manager is the single best protection after a breach",
+   "description": "How password managers work, why they're safe and how to start in 15 minutes.",
+   "sections": [
+    {"h": "The problem", "p": ["Most people reuse passwords. When one company is breached, criminals try the same email and password on hundreds of other sites. This is how many accounts are taken over."]},
+    {"h": "What a password manager does", "list": ["Creates a different, strong password for every site.", "Remembers them all – you only remember one master password.", "Fills them in automatically, and only on the real website, which also protects you from fake login pages."]},
+    {"h": "Is it safe to keep all passwords in one place?", "p": ["Reputable password managers encrypt your vault so that even the provider can't read it. Together with two-step login on the manager itself, it is far safer than reused passwords."]},
+    {"h": "How to start", "list": ["Install one on your phone and computer.", "Start with your email, bank and shopping accounts.", "Change each password to a new generated one as you go."]}
+   ]
+  },
+  {
+   "slug": "identity-theft-signs",
+   "title": "Signs your identity is being misused – and what to do",
+   "description": "After a breach of ID or birth-date data: the warning signs of identity fraud and the steps to stop it.",
+   "sections": [
+    {"h": "Warning signs", "list": ["Letters or invoices for things you didn't order.", "Debt collection or credit reminders you don't recognise.", "Accounts, phone contracts or loans you didn't open.", "Password reset emails you didn't request.", "Friends receiving strange messages 'from you'."]},
+    {"h": "What to do right away", "list": ["Contact the company or bank involved and say clearly that it wasn't you.", "Report it to the police and keep the report number.", "Change passwords and turn on two-step login on your email.", "Check your credit report where your country offers one."]},
+    {"h": "Prevent it", "p": ["Share ID copies only when truly needed, and black out what isn't required. Be very cautious with anyone who contacts you and already knows personal details – that is exactly what leaked data makes possible."]}
+   ]
+  }
+ ]
+}

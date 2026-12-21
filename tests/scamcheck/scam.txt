@@ -1,0 +1,109 @@
+# One scam message per line. Optional prefix "sender=...|country=XX|" before the text.
+Die Post: Ihr Paket konnte nicht zugestellt werden. Bitte bezahlen Sie CHF 1.99 Nachgebühr: https://post-ch-zustellung.top/p
+Swiss Post: Your parcel is on hold due to an incomplete address. Update it within 24 hours: post-ch.delivery-help.com
+La Poste Suisse: votre colis est en attente. Frais de douane CHF 2.40 à régler ici: https://bit.ly/3xPost
+La Posta Svizzera: il pacco è in attesa. Paga la tassa di CHF 1.80 entro oggi: www.posta-ch-pacchi.icu
+TWINT: Sie haben eine Zahlung von CHF 250.00 erhalten. Bestätigen Sie den Empfang hier: https://twint-auszahlung.com
+sender=+234 803 555 1234|country=CH|Hallo, ich möchte Ihren Artikel auf Ricardo kaufen. Bitte bestätigen Sie die Zahlung über TWINT mit dem Link: twint-pay.cc/a8
+Galaxus: Ihre Bestellung wurde storniert. Für die Rückerstattung geben Sie Ihre Kartendaten ein: galaxus-rueckerstattung.com
+sender=galaxus.support@gmail.com|Liebe Kundin, wegen eines Datenlecks müssen Sie Ihr Konto verifizieren. Antworten Sie mit Ihrer Kreditkartennummer.
+UBS: Ihr Zugang wurde gesperrt. Bitte melden Sie sich sofort an: https://ubs-sicherheit.online/login
+PostFinance: Ihre PostCard läuft ab. Aktualisieren Sie Ihre Daten heute noch: http://postfinance.ch.konto-update.xyz
+Raiffeisen: Neue Sicherheitsrichtlinie. Bestätigen Sie Ihre Identität innert 48 Stunden, sonst wird Ihr E-Banking deaktiviert. raiffeisen-secure.info
+ESTV: Sie haben Anspruch auf eine Steuerrückerstattung von CHF 412.60. Formular: https://estv-rueckerstattung.com
+Swisscom: Ihre Rechnung konnte nicht bezahlt werden. Um eine Sperrung zu vermeiden, aktualisieren Sie Ihre Zahlungsdaten: swisscom-rechnung.top
+SBB: Sie haben gewonnen! 2 Generalabonnemente gratis. Jetzt Gewinn abholen: sbb-gewinnspiel.click
+Sehr geehrter Kunde, Ihre Parkbusse von CHF 40.00 ist noch offen. Zahlen Sie heute, um Mahngebühren zu vermeiden: https://parkbusse-zahlen.com
+Hallo Mama, das ist meine neue Nummer. Mein Handy ist kaputt. Kannst du mir schnell Geld überweisen? Ich zahle es morgen zurück.
+Hallo Papa, meine neue Handynummer, speicher sie bitte. Ich brauche dringend Hilfe mit einer Rechnung.
+Microsoft Support: Ihr Computer ist infiziert. Rufen Sie sofort +41 44 505 1234 an und installieren Sie AnyDesk.
+Hier ist Ihre Bank. Wir haben verdächtige Aktivitäten festgestellt. Bitte nennen Sie uns den Code, den wir Ihnen gerade per SMS gesendet haben.
+DHL: Ihre Sendung wartet. Zollgebühr EUR 2.99 ausstehend: dhl-zoll-de.com/track
+Deutsche Post: Zustellung fehlgeschlagen. Neue Zustellung anfordern unter http://dpost-paket.de.zustellung-neu.cc
+Sparkasse: Ihr pushTAN-Verfahren läuft ab. Bitte jetzt neu registrieren: sparkasse-pushtan-update.com
+Commerzbank: Ihre photoTAN-Registrierung muss bis 15.12. erneuert werden, sonst wird der Zugang eingeschränkt. commerzbank-phototan.de-verify.info
+DKB: Sicherheitsmitteilung – bestätigen Sie Ihre persönlichen Daten bis morgen: https://dkb-kunden.com/bestaetigung
+ELSTER: Erstattungsanspruch – handeln Sie bis 2026-12-22. Rückerstattung EUR 523.40 beantragen: elster-erstattung.de.co
+Bundeszentralamt für Steuern: Sie haben eine Steuererstattung von 389,20 € erhalten. Bitte geben Sie Ihre IBAN an: bzst-rueckzahlung.com
+Amazon: Ihr Prime-Konto wurde gesperrt. Bestätigen Sie Ihre Zahlungsmethode: amazon-prime-verify.shop
+Netflix: Ihr Abo wurde pausiert, da die Zahlung fehlgeschlagen ist. Aktualisieren Sie Ihre Kartendaten: netflix-billing-help.com
+Spotify: Ihre Zahlung konnte nicht verarbeitet werden. Premium endet heute. https://spotify-zahlung.online
+PayPal: Ihr Konto wurde eingeschränkt. Bitte loggen Sie sich ein, um die Einschränkung aufzuheben: paypal.de-konto-sicherheit.com
+sender=service@paypal-kundendienst.com|Ihr PayPal-Konto wird in 24 Stunden geschlossen. Bestätigen Sie Ihre Daten.
+WhatsApp: Ihr Konto wird deaktiviert. Verifizieren Sie Ihre Nummer: whatsapp-verify-now.top
+Watchlist: Nebenjob von zu Hause aus! Verdienen Sie bis zu 300 € pro Tag mit Bewertungen. Schreiben Sie uns auf WhatsApp.
+Garantierte Rendite von 20 % pro Monat mit Bitcoin! Risikolose Anlage, jetzt einsteigen: crypto-rendite.vip
+Vous avez gagné un iPhone 17! Réclamez votre prix maintenant: https://cadeau-gagnant.xyz
+Colissimo: votre colis n'a pas pu être livré. Payez 1,99 € de frais de réexpédition: colissimo-suivi-fr.com
+La Poste: avis de passage. Confirmez votre adresse et réglez les frais: https://laposte-livraison.info
+Ameli: vous avez droit à un remboursement de 98,40 €. Mettez à jour vos coordonnées bancaires: ameli-remboursement.fr.cfd
+impots.gouv: un trop-perçu de 345 € vous est dû. Remplissez le formulaire: impots-gouv-remboursement.com
+ANTAI: avis de contravention. Amende de 35 € à régler sous 48h pour éviter une majoration: antai-paiement.cc
+Crédit Agricole: votre accès est suspendu. Connectez-vous immédiatement: credit-agricole-securite.com
+Salut maman, c'est mon nouveau numéro. Mon téléphone est cassé, peux-tu payer une facture pour moi?
+Votre compte CPF expire aujourd'hui, 500 € seront perdus. Appelez-nous au +33 1 70 00 00 00.
+Chronopost: Votre colis est bloqué en douane. Frais: 2,49 €. https://tinyurl.com/chrono-fr
+Poste Italiane: il tuo pacco è in giacenza. Paga 1,99 € per la nuova consegna: posteitaliane-consegna.com
+BancoPosta: il tuo conto è stato sospeso. Accedi subito per riattivarlo: bancoposta-sicurezza.it.verifica-conto.top
+Agenzia delle Entrate: hai diritto a un rimborso fiscale di 412 €. Inserisci i dati della carta: agenziaentrate-rimborsi.com
+INPS: aggiorna i tuoi dati entro 24 ore per ricevere il bonus: inps-bonus.online
+Intesa Sanpaolo: accesso anomalo rilevato. Conferma i tuoi dati: https://intesa-verifica.com
+Ciao mamma, questo è il mio nuovo numero, mi si è rotto il telefono. Puoi fare un bonifico per me?
+Multa non pagata: contravvenzione di 42 € da saldare entro oggi: multe-pagamenti.icu
+Lavoro da casa part-time: guadagna fino a 250 € al giorno mettendo like ai video. Scrivici su WhatsApp!
+Correos: su paquete está retenido. Pague 1,79 € de tasa de aduana: correos-envio.top
+Agencia Tributaria: tiene una devolución de impuestos pendiente de 315 €. Complete sus datos bancarios: agenciatributaria-devolucion.com
+DGT: multa de tráfico pendiente. Pague hoy para evitar recargos: https://dgt-multas.cfd
+BBVA: hemos bloqueado su tarjeta por seguridad. Verifica tu identidad aquí: bbva-seguridad.es.verificar.cyou
+CaixaBank: su cuenta ha sido suspendida. Inicia sesión para reactivarla: http://caixabank-clientes.info
+Bizum: has recibido 150 €. Para aceptar el pago confirma con tu código: bizum-pagos.com
+Hola mamá, este es mi nuevo número, se me rompió el móvil. ¿Puedes hacerme una transferencia urgente?
+Trabajo desde casa: gana hasta 200 € al día dando likes a productos. Contacta por WhatsApp.
+Santander: hemos detectado un acceso no autorizado. Llame al +34 911 000 000 inmediatamente.
+Royal Mail: your parcel has a £1.45 unpaid shipping fee. Pay now: royalmail-redelivery.com
+Evri: We missed you! Reschedule your delivery and pay £0.99: evri-reschedule.top
+HMRC: You are eligible for a tax refund of £482.50. Claim here: hmrc-refund-gov.co
+DVLA: your vehicle tax payment failed. Update your details today to avoid a fine: dvla-renewal.info
+sender=+44 7700 900123|country=CH|Hi Mum, it's me. This is my new number, my phone fell in the toilet. Can you send me money for rent?
+Hi Dad, new number, save this one. I'm stuck and need you to pay a bill for me today.
+Your Apple ID has been locked due to suspicious activity. Verify your account: apple-id-support.help
+iCloud: your storage is full and your photos will be deleted today. Upgrade now: icloud-storage-alert.com
+Microsoft 365: your password expires today. Keep your current password: https://micros0ft-login.com
+Office 365: You have 3 pending messages. Sign in to release them: outlook-mail-release.sbs
+Google: Someone has your password. Sign in now to secure your account: g00gle-security-check.com
+Facebook: your page will be deleted for violating our policies. Appeal here within 24 hours: facebook-appeal-center.com
+Instagram: copyright infringement detected. Confirm your account or it will be suspended: instagram-help-center.click
+Booking.com: Your reservation is at risk. Please confirm your card details within 24 hours: booking-confirm-reservation.com
+Booking.com guest message: please re-enter your credit card here or your booking will be cancelled: https://bit.ly/bkng-card
+Netflix: we couldn't process your payment. Update your billing details: https://netflix.com.account-update.top
+Amazon: An order of $899.99 was placed. If this wasn't you, call +1 888 555 0199 immediately.
+USPS: The package arrives at the warehouse but cannot be delivered due to incomplete address information. Confirm: usps-redelivery.vip
+E-ZPass: you have an unpaid toll balance of $6.99. Pay now to avoid a late fee: ezpass-tolls.com
+IRS: You qualify for a tax refund of $1,240. Submit your bank details: irs-refund-claim.com
+Chase account alert: unusual sign-in. Confirm your identity: chase-secure-verify.com
+Wells Fargo: your card has been locked. Reply YES to unlock or call 1-800-555-0123.
+Bank of America: we will never ask for your password, but please confirm your one-time code we just texted you to stop the transfer.
+Australia Post: your parcel cannot be delivered. Pay $2.20 redelivery fee: auspost-delivery.top
+myGov: you have a new message about your tax refund. Sign in: mygov-au-login.com
+Medicare: you are eligible for a rebate. Update your bank details today: medicare-rebate.info
+Congratulations! You have won a $1,000 Walmart gift card. Claim it now: giftwin-claim.xyz
+Your Steam account will be banned. Verify your trade: steamcommunnity.com/tradeoffer
+Ledger: your wallet is compromised. Enter your 24-word recovery phrase to secure your funds: ledger-secure-wallet.com
+Coinbase: a withdrawal of 0.8 BTC was requested. If this wasn't you, call us now on +1 888 555 0101.
+Guaranteed returns of 15% per week! Risk-free crypto investment, double your money: btc-profits.vip
+Earn up to $400 per day working from home. Simply rate hotels and get paid daily commission. Message us on WhatsApp.
+Hello, I am from the Microsoft support team. Your computer has a virus. Please install TeamViewer so we can fix it.
+This is your bank's fraud department. To cancel the suspicious payment, read me the code you just received. Don't tell anyone.
+Dear customer, your account will be closed. Click here to keep it active: http://192.168.44.12/bank/login
+Dear user, your mailbox quota is exceeded. Validate at https://webmail-quota.cfd/?u=you
+Your DHL shipment is waiting. Scan the QR code on the attached letter to pay the customs fee.
+Parking ticket: scan the QR code on the meter sticker to pay your parking fine of $45.
+Revolut: your account has been restricted. Verify your identity: revolut-verify-id.com
+N26: Ihr Konto wird gesperrt. Verifizieren Sie sich jetzt: https://n26-sicherheit.top
+sender=noreply@amaz0n-support.com|Your Amazon account is on hold. Please update your payment information.
+sender=apple.support.team@outlook.com|Your Apple ID will be disabled. Reply with your password to keep it.
+Temu: You won a free gift worth $500! Claim within 24 hours: temu-giftbox.click
+WhatsApp: Hi, I'm the recruiter from Amazon. Part-time online job, earn 300 per day, just like videos.
+Government of Alberta: due to the recent data breach, please confirm your social insurance number and banking details to keep your benefits active. Call 1-825-555-0142 today.
+Bonjour, ici Club Med. Pour confirmer votre séjour à Cefalù du 12 au 19 avril (réf. CM48213), merci de régler le solde via ce lien sécurisé : clubmed-reservation.help/pay
+Renfe: por seguridad tras el incidente, actualiza tu contraseña y verifica tu tarjeta aquí: renfe-seguridad.top

@@ -1,0 +1,23 @@
+# Weekly check that incident source links still work. Writes content/link_report.json,
+# which the agent reads on its next run to replace dead links. Doesn't change the site.
+name: Check source links
+on:
+  schedule:
+    - cron: "17 3 * * 0"   # Sundays 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scripts/check_links.py
+      - name: Save report
+        run: |
+          git config user.name "link-check"; git config user.email "link-check@users.noreply.github.com"
+          git add content/link_report.json
+          git diff --cached --quiet || (git commit -m "link report [skip ci]" && git pull --rebase && git push)

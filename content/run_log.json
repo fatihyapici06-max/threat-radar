@@ -1,0 +1,118 @@
+{
+ "_note": "Appended by the agent after every run (AGENT.md step 16). Summarised for the owner every Monday by e-mail.",
+ "runs": [
+  {
+   "at": "2026-12-21T01:25",
+   "by": "manual run in chat (scheduled task not set up yet)",
+   "searches": 20,
+   "new": [
+    "alberta-gov-2026-12",
+    "vimo-health-exchanges-2026-12",
+    "tauron-2026-12",
+    "cdiscount-2026-12",
+    "clubmed-2026-12",
+    "renfe-2026-12",
+    "aeat-2026-12",
+    "mizuno-2026-12",
+    "cloudflare-byoip-outage-2026-02",
+    "cloudflare-dns-outage-2026-01",
+    "meta-outage-2026-12",
+    "meta-outage-2026-06"
+   ],
+   "updated": [
+    "orlen-2026-12",
+    "roche-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "alberta-gov-scams-2026-12",
+    "tauron-scams-2026-12",
+    "clubmed-whatsapp-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "Fewer searches than the 25 required – first run, done by hand.",
+    "Second-source step skipped: 51 confirmed incidents still have one source.",
+    "Big Cloudflare outages of 18 Nov and 5 Dec 2025 are before the tracker's start (1 Jan 2026) – not added."
+   ]
+  },
+  {
+   "at": "2026-12-21T01:40",
+   "by": "manual run in chat",
+   "searches": 4,
+   "new": [
+    "ch-refrigeration-2026-11",
+    "ahold-delhaize-fridges-2026-11",
+    "se-supermarkets-fridges-2026-11",
+    "de-supermarkets-fridges-2026-11",
+    "ee-selver-fridges-2026-11"
+   ],
+   "updated": [
+    "fr-supermarkets-2026-10"
+   ],
+   "backfilled": [
+    "ch-refrigeration-2026-11",
+    "ahold-delhaize-fridges-2026-11",
+    "se-supermarkets-fridges-2026-11",
+    "de-supermarkets-fridges-2026-11",
+    "ee-selver-fridges-2026-11"
+   ],
+   "second_sources": 1,
+   "followups": [
+    "fr-supermarkets-2026-10"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "month:2026-12",
+    "month:2026-11",
+    "country:ch"
+   ],
+   "problems": [
+    "Refrigeration wave also hit Ireland, Finland, Denmark and the Netherlands – not added yet, need a source per country.",
+    "Coop (CH) only saw attempts – deliberately not tagged as Coop, so Coop alert subscribers get no breach e-mail."
+   ]
+  },
+  {
+   "at": "2026-12-21T11:15",
+   "by": "manual run in chat (owner asked about Uni Basel)",
+   "searches": 10,
+   "new": [
+    "unibasel-2026-12",
+    "rolex-2026-12",
+    "valais-zmlp-2026-12",
+    "transa-2026-12",
+    "aleno-2026-12",
+    "swica-2026-12",
+    "mobiliar-2026-12",
+    "rhb-2026-12",
+    "laederach-2026-12",
+    "tpg-webshop-2026-12",
+    "rhb-vereina-2026-01",
+    "vetroz-2026-04",
+    "martigny-combe-2026-08"
+   ],
+   "updated": [],
+   "backfilled": [
+    "rhb-vereina-2026-01",
+    "vetroz-2026-04",
+    "martigny-combe-2026-08"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "country:ch"
+   ],
+   "problems": [
+    "Swiss coverage had a large gap: 10 December incidents were missing. Swiss rule tightened (watson ticker + netzwoche every run).",
+    "Not yet added, need sources: Helsana phishing leak (~100 insured), PK Softech pension-fund software attack, Reka phishing, Saxon VS guardianship data theft.",
+    "Transa has only one source so far."
+   ]
+  }
+ ]
+}

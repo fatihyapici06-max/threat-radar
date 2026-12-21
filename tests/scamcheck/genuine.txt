@@ -1,0 +1,116 @@
+# One genuine message per line. Optional prefix "sender=...|country=XX|" before the text.
+Die Post: Ihr Paket 99.60.123456.12345678 wird heute zwischen 10:00 und 13:00 zugestellt. Details: https://www.post.ch/sendungen
+Swiss Post: Your parcel will be delivered tomorrow. Track it in the Post app or at post.ch.
+Ihre Bestellung bei Galaxus ist unterwegs. Sendungsverfolgung: https://www.galaxus.ch/de/order/123456
+Digitec: Ihr Artikel liegt ab heute zur Abholung bereit. Bitte bringen Sie einen Ausweis mit.
+Ihr TWINT-Code für die Registrierung lautet 482913. Geben Sie diesen Code niemals weiter.
+UBS: Ihr Einmalcode lautet 773201. UBS wird Sie nie nach diesem Code fragen.
+PostFinance: Die Zahlung von CHF 89.50 an Swisscom wurde ausgeführt.
+Raiffeisen: Ihre neue Debitkarte wurde verschickt und trifft in den nächsten Tagen ein.
+Swisscom: Ihre Rechnung für November ist bereit. Sie finden sie im Kundencenter unter swisscom.ch/login.
+SBB: Ihr Zug IC 8 nach Bern hat ca. 5 Minuten Verspätung. Wir entschuldigen uns.
+Migros: Danke für Ihren Einkauf! Ihre Cumulus-Punkte wurden gutgeschrieben.
+Coop: Ihre Bestellung bei coop.ch wird am Freitag zwischen 18 und 20 Uhr geliefert.
+Hallo Mama, ich komme heute etwas später nach Hause, der Zug hat Verspätung. Bis später!
+Hoi zäme, wer kommt am Samstag zum Grillieren? Ich bringe Würste mit.
+Erinnerung: Ihr Zahnarzttermin ist morgen um 14:30. Bitte melden Sie sich bei Verhinderung.
+Ihr Termin beim Strassenverkehrsamt ist bestätigt: 12. Januar, 09:15 Uhr.
+Die Steuererklärung 2026 kann ab Februar online eingereicht werden. Infos auf der Website Ihres Kantons.
+DHL: Ihre Sendung JJD0001234567 wird heute zugestellt. Verfolgen: https://www.dhl.de/de/privatkunden/pakete-empfangen/verfolgen.html
+Deutsche Post: Ihr Brief mit Einschreiben wurde zugestellt.
+Sparkasse: Ihre pushTAN für die Überweisung über 120,00 EUR an Stadtwerke lautet 834512. Nie weitergeben.
+Commerzbank: Ihr Kontoauszug für November steht im Online-Banking bereit.
+DKB: Eine Kartenzahlung über 23,40 EUR bei REWE wurde autorisiert.
+Amazon: Ihre Bestellung #302-1234567 wurde versandt. Lieferung voraussichtlich Donnerstag. amazon.de/orders
+Netflix: Neues Gerät hat sich angemeldet. Wenn Sie das waren, müssen Sie nichts tun.
+Spotify: Danke für dein Abo! Deine nächste Zahlung erfolgt am 3. Januar.
+PayPal: Sie haben 25,00 EUR an Anna Müller gesendet.
+Zalando: Deine Retoure ist bei uns eingegangen. Die Rückerstattung erfolgt in 2–3 Werktagen.
+Hallo zusammen, das Teammeeting am Montag wird auf 10 Uhr verschoben.
+Lieber Herr Meier, anbei die Offerte für die Badrenovation. Freundliche Grüsse, Sanitär Huber AG
+Colissimo: votre colis 6A12345678901 sera livré demain. Suivi: https://www.laposte.fr/outils/suivre-vos-envois
+La Poste: votre lettre recommandée a été distribuée.
+Votre code de vérification est 553201. Ne le communiquez jamais à personne.
+Crédit Agricole: votre virement de 150,00 € a bien été effectué.
+Ameli: un nouveau document est disponible dans votre compte ameli.
+Salut maman, je rentre vers 19h, tu veux que j'achète du pain?
+Rappel: votre rendez-vous chez le médecin est demain à 9h00.
+SNCF: votre TGV 6201 part de la voie 7. Bon voyage!
+Amazon.fr: votre commande a été expédiée et arrivera jeudi.
+Bonjour Madame Dubois, voici le devis demandé pour les travaux. Cordialement.
+Poste Italiane: la tua spedizione è in consegna oggi. Traccia su https://www.poste.it/cerca/index.html
+Il tuo codice di accesso è 228109. Non condividere questo codice con nessuno.
+Intesa Sanpaolo: pagamento con carta di 32,50 € presso Esselunga autorizzato.
+Ciao mamma, arrivo alle otto, mi tieni la cena?
+Promemoria: appuntamento dal dentista domani alle 15:00.
+Trenitalia: il tuo treno Frecciarossa 9521 parte dal binario 12.
+Gentile cliente, la sua bolletta di dicembre è disponibile nell'area clienti.
+Correos: su envío PQ123456789ES será entregado mañana. Seguimiento en correos.es.
+Tu código de verificación es 661204. No lo compartas con nadie.
+BBVA: se ha realizado un pago con tarjeta de 18,90 € en Mercadona.
+Bizum: has enviado 20 € a Laura.
+Hola mamá, llego a las ocho, ¿cenamos juntos?
+Recordatorio: su cita médica es mañana a las 10:30.
+Renfe: su tren AVE 03071 sale de la vía 4. Buen viaje.
+Estimado cliente, su factura de diciembre ya está disponible en su área privada.
+Royal Mail: your parcel will be delivered today. Track it at royalmail.com/track-your-item.
+Evri: your parcel has been delivered to your safe place.
+HMRC: your Self Assessment tax return is due by 31 January. Sign in at gov.uk to file.
+Your verification code is 482193. Never share this code with anyone.
+Your Google verification code is G-482911. Don't share it.
+Apple: your receipt for iCloud+ 50 GB, CHF 1.00. View in your account at apple.com.
+Microsoft: a new sign-in to your account from Windows in Switzerland. If this was you, you can ignore this message.
+Netflix: your payment was successful. Thanks for watching!
+Amazon: your order has shipped and will arrive Thursday. Track at amazon.com/your-orders.
+USPS: your package was delivered to your front door at 2:14 pm.
+Chase: a purchase of $45.67 at Whole Foods was made with your card ending 1234.
+Bank of America: your statement is ready. Sign in to the mobile app to view it.
+Australia Post: your parcel is ready to collect from your local Post Office.
+myGov: you have a new message in your inbox. Sign in to myGov to read it.
+Hi mum, I'll be home late tonight, football practice ran over.
+Hey, are we still on for dinner on Friday? I booked a table for 7.
+Reminder: your dentist appointment is tomorrow at 3pm. Reply C to confirm.
+Your Uber is arriving in 3 minutes. Look for a white Toyota.
+Booking.com: Your booking at Hotel Alpenblick is confirmed for 12–14 March.
+Airbnb: Your host sent you a message about check-in instructions.
+Spotify: Your Premium plan renews on January 3.
+LinkedIn: You appeared in 12 searches this week.
+GitHub: A new SSH key was added to your account.
+Your library books are due back on Monday.
+The school will be closed on Friday for teacher training.
+Hi Sarah, attached is the invoice for December. Payment terms are 30 days. Kind regards, Tom
+Thanks for your order! Your receipt from the bakery: 2 croissants, CHF 4.20.
+Your electricity bill for December is available in your online account.
+Weather alert: heavy snowfall expected tomorrow morning. Allow extra time for travel.
+Meeting moved to Tuesday 10am, same room.
+The package was left with your neighbour at number 12.
+Your prescription is ready for pickup at the pharmacy.
+Congratulations on your new job! Let's celebrate this weekend.
+Ricardo: Ihr Artikel wurde verkauft. Bitte versenden Sie ihn innert 5 Tagen.
+Tutti.ch: Sie haben eine neue Nachricht zu Ihrem Inserat.
+ZKB: Ihre Zahlung von CHF 1'250.00 wurde ausgeführt.
+Viseca: Ihre Kartenabrechnung ist im one-Portal verfügbar.
+Sunrise: Ihr Roaming-Paket für Europa ist aktiv.
+Salt: Willkommen in Italien! Ihr Roaming ist aktiviert.
+Steuerverwaltung: Ihre definitive Veranlagung 2025 liegt im Portal bereit.
+Die Spitex kommt morgen um 8 Uhr.
+sender=info@galaxus.ch|Ihre Bestellung wurde versandt.
+sender=noreply@post.ch|Ihre Sendung wird morgen zugestellt.
+sender=+41 79 123 45 67|country=CH|Hallo, hier ist Peter vom Tennisclub. Training morgen fällt aus.
+sender=service@paypal.de|Sie haben eine Zahlung erhalten.
+UBS: Ihre Debitkarte läuft Ende Monat ab. Die neue Karte ist bereits unterwegs. Bei Fragen rufen Sie uns an unter 0848 848 054.
+PostFinance: Wichtig – bitte aktualisieren Sie die PostFinance App bis 31.12. im App Store oder Google Play.
+Amazon: Ein neues Gerät hat sich in Ihrem Konto angemeldet. Wenn Sie das nicht waren, ändern Sie Ihr Passwort in der Amazon-App.
+Swisscom: Ihre Rechnung von CHF 64.90 ist seit 10 Tagen fällig. Zahlen Sie bequem über swisscom.ch/rechnung.
+Galaxus Black Friday: bis zu 50 % Rabatt nur heute! Jetzt shoppen: https://www.galaxus.ch/de/black-friday
+SBB: Letzte Chance – Sparbillette für Weihnachten gibt es nur noch heute auf sbb.ch.
+Your bank: we noticed a payment of CHF 1,200 at a new merchant. If this wasn't you, call the number on the back of your card.
+Microsoft: Your Microsoft 365 subscription renews on 3 January for CHF 99.00. Manage it at account.microsoft.com.
+Zoom meeting invitation: Weekly sync, Monday 9:00. Join: https://us02web.zoom.us/j/123456789
+Hi team, the slides are on the shared drive, link here: https://drive.google.com/drive/folders/abc123
+Your Etsy order has shipped! Track it here: https://www.etsy.com/your/purchases
+Coop: Gewinnen Sie mit Supercard einen von 100 Gutscheinen! Teilnahme in der App.
+Netflix: Neu auf Netflix diese Woche – schauen Sie jetzt rein.
+Your parking session in zone 3 ends in 10 minutes. Extend it in the app.
+Steueramt Zürich: Die Frist für die Steuererklärung 2025 wurde auf 30. September verlängert.
+Bitte bezahlen Sie die beigefügte Rechnung über CHF 45.00 innert 30 Tagen. Freundliche Grüsse, Gemeinde Wil

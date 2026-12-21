@@ -1,0 +1,13 @@
+{
+  "site_url": "https://YOUR-DOMAIN.com",
+  "brand": "Threat Radar",
+  "landing_min": {
+    "country": 5,
+    "sector": 5,
+    "company": 2,
+    "month": 5
+  },
+  "google_site_verification": "",
+  "translate_max_chars_per_run": 120000,
+  "email_mode": "draft"
+}
