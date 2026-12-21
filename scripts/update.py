@@ -74,6 +74,8 @@ class Ed:
         return self.L["sectors_map"].get(s, s)
 
     def date(self, iso, fmt="d MMM y"):
+        if self.lang == "de" and fmt.startswith("d "):
+            fmt = "d. " + fmt[2:]  # Swiss German: 21. Dez. 2026
         return format_date(dt.date.fromisoformat(iso), fmt, locale=self.loc)
 
     def url(self, rel=""):
@@ -201,9 +203,14 @@ def card(ed, x, p, short=True):
 <div class="srcs"><a href="{href}">{e(L['full'])}</a></div></article>"""
 
 
+BIGW = {"de": (" Mrd.", " Mio."), "fr": (" Mrd", " mio"), "it": (" mrd", " mln")}
+
+
 def big(n, ed):
-    if n >= 1e9: return f"{n/1e9:.1f} bn"
-    if n >= 1e6: return f"{n/1e6:.1f} M"
+    w = BIGW.get(ed.lang, (" bn", " M"))
+    d = (lambda x: f"{x:.1f}") if ed.lang == "en" else (lambda x: f"{x:.1f}".replace(".", ","))
+    if n >= 1e9: return d(n / 1e9) + w[0]
+    if n >= 1e6: return d(n / 1e6) + w[1]
     return f"{n:,}".replace(",", "'")
 
 
@@ -318,7 +325,7 @@ def build_incidents_page(ed, items, alts, landing):
         browse = f'<section class="card browse"><h2>{e(L["browse"])}</h2>{"".join(parts)}</section>'
     body = f"""<main class="wrap layout"><div class="main-col">
 <h1>{e(L['inc_title'])}</h1><p class="lead">{e(L['inc_intro'])}</p>
-<section id="incidents" class="card"><div class="card-head"><h2>{e(L['inc_h'])}</h2><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
+<section id="incidents" class="card"><div class="card-head"><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
 <div class="toolbar"><input id="q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
 <select id="my-country" aria-label="{e(L['your_country'])}"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select>
 <select id="f-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>

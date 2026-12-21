@@ -7,7 +7,9 @@
   const P = document.body.dataset.prefix || "";
   const root = P + (lang === "de" ? "" : lang + "/");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const fmtN = (n) => (n >= 1e9 ? (n / 1e9).toFixed(1) + " bn" : n >= 1e6 ? (n / 1e6).toFixed(1) + " M" : Number(n).toLocaleString("de-CH"));
+  const BIG = { de: [" Mrd.", " Mio."], fr: [" Mrd", " mio"], it: [" mrd", " mln"], en: [" bn", " M"] }[lang] || [" bn", " M"];
+  const dec = (x) => (lang === "en" ? x.toFixed(1) : x.toFixed(1).replace(".", ","));
+  const fmtN = (n) => (n >= 1e9 ? dec(n / 1e9) + BIG[0] : n >= 1e6 ? dec(n / 1e6) + BIG[1] : Number(n).toLocaleString("de-CH"));
   const locale = { en: "en-GB", de: "de-CH", fr: "fr-CH", it: "it-CH", es: "es-ES" }[lang];
   let names; try { names = new Intl.DisplayNames([locale], { type: "region" }); } catch { names = { of: (c) => c }; }
   const cname = (c) => { try { return names.of(c); } catch { return c; } };
@@ -54,7 +56,8 @@
       const mine = list.filter((x) => x.country === MY), rest = list.filter((x) => x.country !== MY);
       // Your country first, but never more than the page size: about half yours, half the rest of the world.
       const nMine = Math.min(mine.length, rest.length ? Math.max(5, shown - 5) : shown), nRest = Math.max(0, shown - nMine);
-      html = `<h3 class="sect">${esc(I.near.replace("{country}", cname(MY)))}</h3>` + mine.slice(0, nMine).map(card).join("") +
+      const nearLbl = MY === "CH" && { de: "In der Schweiz", fr: "En Suisse", it: "In Svizzera" }[lang] || I.near.replace("{country}", cname(MY));
+      html = `<h3 class="sect">${esc(nearLbl)}</h3>` + mine.slice(0, nMine).map(card).join("") +
         (rest.length && nRest ? `<h3 class="sect">${esc(I.rest)}</h3>` + rest.slice(0, nRest).map(card).join("") : "");
       $("#more").hidden = nMine >= mine.length && nRest >= rest.length;
     } else {
