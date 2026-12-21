@@ -30,8 +30,10 @@ continue next run – except steps 1–3, which always run.
 4. **Coverage check (every run, before discovery):** open these running lists and add every named incident from the
    last 14 days that is not in the tracker yet (same rules as always – claims without confirmation stay anonymous):
    cyberattacktracker.com/data-breaches, konbriefing.com (worldwide + country pages), privacyguides.org weekly
-   "Data Breach Roundup", dbdigest.com weekly digest, cyberattaque.org and frenchbreaches.com (FR), the watson.ch and
-   20min.ch Swiss tickers, netzwoche.ch, borncity.com daily security news (DE). Record in the run log
+   "Data Breach Roundup", dbdigest.com weekly digest, cyberattaque.org and frenchbreaches.com (FR), the Swiss tickers on watson.ch
+   (https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl)
+   and 20min.ch (https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215), netzwoche.ch, borncity.com daily security news (DE). If a list page cannot be opened, don't wait or retry: search for its content instead (e.g.
+   "watson Cyberangriffe Schweiz Ticker") and use other outlets. Record in the run log
    `"coverage": {"checked": N, "missing_found": M}` – M should fall towards 0 over time.
    Search in the local language of each country ("Cyberangriff", "cyberattaque", "attacco informatico",
    "ciberataque", "datalek", "cyberatak"), not only in English.
