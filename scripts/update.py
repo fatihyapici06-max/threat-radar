@@ -443,8 +443,7 @@ def warn_filters(ed, scams):
 <button id="w-reset" class="linkbtn" type="button" hidden>{e(L['f_reset'])}</button></div>
 <p class="hint" id="w-count" aria-live="polite"></p><p class="hint" id="w-none" hidden>{e(L['f_none'])}</p>
 <script>(function(){{var q=document.getElementById("w-q"),ch=document.getElementById("w-ch"),cc=document.getElementById("w-cc"),r=document.getElementById("w-reset"),n=document.getElementById("w-none"),cnt=document.getElementById("w-count");
-var cards=[].slice.call(document.querySelectorAll("#warn-list .scam"));var tot=cards.length;
-function run(){{var t=(q.value||"").toLowerCase().trim(),c=ch.value,k=cc?cc.value:"",v=0;
+function run(){{var cards=[].slice.call(document.querySelectorAll("#warn-list .scam")),tot=cards.length;var t=(q.value||"").toLowerCase().trim(),c=ch.value,k=cc?cc.value:"",v=0;
 cards.forEach(function(a){{var ok=(!t||a.textContent.toLowerCase().indexOf(t)>-1)&&(!c||(" "+a.dataset.ch+" ").indexOf(" "+c+" ")>-1)&&(!k||!a.dataset.cc||(" "+a.dataset.cc+" ").indexOf(" "+k+" ")>-1);a.hidden=!ok;if(ok)v++;}});
 var act=!!(t||c||k);r.hidden=!act;n.hidden=v>0;cnt.textContent=act?v+" / "+tot:"";}}
 q.addEventListener("input",run);ch.addEventListener("change",run);if(cc)cc.addEventListener("change",run);
