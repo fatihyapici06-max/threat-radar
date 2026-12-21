@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "id": "klimabonus-sms-2026-12",
+   "date": "2026-12-21",
+   "title": "Fake 'Klimabonus' texts in Austria lead to bank login theft and scam calls",
+   "channel": "SMS, then phone calls",
+   "impersonates": "Austrian Finance Ministry (Klimabonus)",
+   "related": null,
+   "countries": [
+    "AT"
+   ],
+   "looks_like": "An SMS from an Austrian number says the Klimabonus is now available to you and that you must confirm your details via a link by 22 December. The fake site uses the ministry's logo and asks for your name, address, phone number, IBAN and bank, then shows a copy of your bank's login page asking for your access number and PIN. Afterwards fake bank staff call to get you to approve payments.",
+   "do": [
+    "There has been no new Klimabonus since 2025 – delete the message without clicking.",
+    "Never log in to your bank through a link in a text message.",
+    "If you entered details, call your bank on its official number right away, change your login and reject any approval requests in your banking app.",
+    "Report it to the police."
+   ],
+   "basis": "Official warning from Watchlist Internet (Austria).",
+   "sources": [
+    {
+     "name": "Watchlist Internet",
+     "url": "https://www.watchlist-internet.at/news/400-euro-klimabonus/"
+    }
+   ]
+  },
+  {
    "id": "hypo-phishing-2026-12",
    "date": "2026-12-18",
    "title": "Fake HYPO bank emails about new online-banking terms steal logins",
@@ -126,6 +151,56 @@
    ]
   },
   {
+   "id": "wko-robocalls-2026-12",
+   "date": "2026-12-17",
+   "title": "Robot calls in the name of the Austrian Economic Chamber (WKO) target businesses",
+   "channel": "Phone (automated calls)",
+   "impersonates": "Wirtschaftskammer Österreich (WKO)",
+   "related": null,
+   "countries": [
+    "AT"
+   ],
+   "looks_like": "An automated voice calls from a German number. It says a fee is due to link your company data to the chamber, or that a payment has been reserved or your company account linked to a new business and you should press 1 if you didn't authorise it. Pressing 1 supposedly connects you to the Austrian National Bank.",
+   "do": [
+    "Hang up and don't press any key.",
+    "Don't give company, bank or login details on the phone.",
+    "Check with the WKO through the contact details on its official website.",
+    "If money was lost, contact your bank and the police immediately."
+   ],
+   "basis": "Official warning from Watchlist Internet (Austria).",
+   "sources": [
+    {
+     "name": "Watchlist Internet",
+     "url": "https://www.watchlist-internet.at/news/betrugsanrufe-im-namen-der-wko/"
+    }
+   ]
+  },
+  {
+   "id": "ftc-chairman-impersonation-2026-12",
+   "date": "2026-12-17",
+   "title": "Scammers pose as the FTC Chairman and tell people to mail their cash",
+   "channel": "Phone, text and computer pop-ups",
+   "impersonates": "US Federal Trade Commission (FTC)",
+   "related": null,
+   "countries": [
+    "US"
+   ],
+   "looks_like": "An unexpected call or text about a 'fraudulent charge', or a computer pop-up with a number to call. The caller claims to be the FTC Chairman, says you are in trouble and that to clear your name and protect your money you must withdraw your cash, put it in a box and mail or hand it over.",
+   "do": [
+    "Hang up – the FTC never asks you to withdraw, mail or courier money.",
+    "The FTC never threatens arrest or asks for your Social Security number out of the blue.",
+    "Look up contact details yourself on the official .gov website.",
+    "Report it at ReportFraud.ftc.gov."
+   ],
+   "basis": "Official warning from the US Federal Trade Commission.",
+   "sources": [
+    {
+     "name": "FTC Consumer Alerts",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson"
+    }
+   ]
+  },
+  {
    "id": "tauron-scams-2026-12",
    "date": "2026-12-17",
    "title": "Fraud attempts using stolen Tauron customer data",
@@ -145,6 +220,34 @@
     {
      "name": "Super Biznes",
      "url": "https://superbiz.se.pl/wiadomosci/alarm-w-tauronie-moglo-dojsc-do-wycieku-danych-klientow-firma-ostrzega-przed-oszustami-aa-evqk-TsAg-cprB.html"
+    }
+   ]
+  },
+  {
+   "id": "polizia-postale-summons-2026-12",
+   "date": "2026-12-16",
+   "title": "Fake Polizia Postale and Europol 'summons' emails threaten arrest",
+   "channel": "Email with PDF",
+   "impersonates": "Polizia Postale and Europol",
+   "related": null,
+   "countries": [
+    "IT"
+   ],
+   "looks_like": "An email titled 'LETTERA UFFICIALE – RISPOSTA RICHIESTA' with a PDF quoting officials' names and legal references accuses you of a serious crime involving minors and demands a reply within 72 hours, or there will be an arrest warrant and public disclosure. Replies go to a recently registered address, and the scammers then ask for a 'fine'.",
+   "do": [
+    "Don't reply, send documents or pay – police and Europol never ask citizens for payment by email.",
+    "Keep the email and report it to the Polizia Postale through its official website.",
+    "If you already paid, contact your bank immediately."
+   ],
+   "basis": "Warning from Italy's CERT-AGID (via Matrice Digitale).",
+   "sources": [
+    {
+     "name": "CERT-AGID",
+     "url": "https://cert-agid.gov.it/news/false-convocazioni-giudiziarie-a-nome-della-polizia-postale-e-di-europol/"
+    },
+    {
+     "name": "Matrice Digitale",
+     "url": "https://www.matricedigitale.it/2026/12/17/false-convocazioni-giudiziarie-polizia-postale-europol-truffa/"
     }
    ]
   },
@@ -169,6 +272,35 @@
     {
      "name": "Verbraucherzentrale – Phishing-Radar",
      "url": "https://verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
+  },
+  {
+   "id": "volksbank-phishing-2026-12",
+   "date": "2026-12-15",
+   "title": "Fake Volksbank Raiffeisenbank emails demand 'confirmation' of account data",
+   "channel": "Email",
+   "impersonates": "Volksbanken Raiffeisenbanken",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email titled 'Kontakt- und Kontodaten: Bestätigung erforderlich' claims a legally required data check and asks you to click 'Weiter zur Verifizierung' by 18 December – while also saying you have 7 days – or account functions will be restricted. A related version asks you to confirm your mobile number because of an 'EU decision'.",
+   "do": [
+    "Delete the email – your bank never sends online-banking links by email.",
+    "Type your bank's web address yourself or use its official app.",
+    "Never enter your PIN or TANs on a page you reached from an email.",
+    "If you entered details, call your bank's blocking line right away."
+   ],
+   "basis": "Official warning from Verbraucherzentrale Phishing-Radar and the bank's own warning page.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale Phishing-Radar",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    },
+    {
+     "name": "Volksbanken Raiffeisenbanken",
+     "url": "https://www.vr.de/privatkunden/themenwelten/finanzen/sicherheit/phishing-warnung-bestaetigung-mobilfunknummer.html"
     }
    ]
   },
@@ -223,6 +355,30 @@
     {
      "name": "Watchlist Internet",
      "url": "https://www.watchlist-internet.at/news/phishing-bestaetigungen-gutscheine-tischreservierungen/"
+    }
+   ]
+  },
+  {
+   "id": "postbank-bestsign-2026-12",
+   "date": "2026-12-14",
+   "title": "Fake Postbank emails ask you to 'update' the BestSign app",
+   "channel": "Email",
+   "impersonates": "Postbank",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email with the Postbank logo says you must update or re-register the BestSign app within 5 days via a 'Jetzt aktualisieren' button, or you will lose access to your account. Similar emails in the same week imitate easybank ('please confirm your mobile number').",
+   "do": [
+    "Don't click – move the email to spam.",
+    "Update BestSign only through the official app store, and log in only via the Postbank app or the address you type yourself.",
+    "If you entered details, call Postbank's blocking line immediately."
+   ],
+   "basis": "Official warning from Verbraucherzentrale Phishing-Radar.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale Phishing-Radar",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
     }
    ]
   },

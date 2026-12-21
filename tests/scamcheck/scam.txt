@@ -119,3 +119,10 @@ Ihre Tischreservierung am 24.12. wird storniert, wenn nicht innerhalb von 24 Stu
 Guest service: please confirm your hotel booking card details today, otherwise your reservation will be removed from the system: booking-confirm-guestdesk.com
 Hi Mum, my phone got wet and stopped reading my sim, save this as my new number x can you help me pay a bill really quick, I'll pay you back tomorrow
 Hey Dad it's me, dropped my phone in the toilet. This is my new number. I need to pay an urgent invoice of $4,850 today, can you transfer it for me?
+country=AT|Ihr Klimabonus von 400 EUR ist nun für Sie erhältlich. Bestätigen Sie Ihre Daten bis 22.12.: klimabonus-auszahlung-web.com
+country=AT|BMF: Der Klimabonus wurde Ihnen gutgeschrieben. Jetzt Bankverbindung bestätigen, sonst verfällt der Anspruch: klimabonus-bestaetigen.info
+country=AT|Wirtschaftskammer: Für die Verknüpfung Ihrer Firmendaten ist eine Gebühr fällig. Wenn Sie diese Zahlung nicht autorisiert haben, drücken Sie die 1.
+country=DE|Kontakt- und Kontodaten: Bestätigung erforderlich. Aufgrund gesetzlicher Vorgaben müssen Sie Ihre Daten bis 18.12. bestätigen, sonst werden Kontofunktionen eingeschränkt: vr-verifizierung-konto.com
+country=DE|Postbank: Bitte aktualisieren Sie Ihre BestSign-App innerhalb von 5 Tagen, sonst wird Ihr Zugang gesperrt. Jetzt aktualisieren: postbank-bestsign-update.net
+country=US|This is the FTC Chairman. A fraudulent charge was made in your name. To clear your name and protect your money, withdraw your cash and mail it to our secure office today.
+country=IT|LETTERA UFFICIALE – RISPOSTA RICHIESTA. Polizia Postale ed Europol: lei è indagato. Risponda entro 72 ore o verrà emesso un mandato di arresto con divulgazione pubblica.
