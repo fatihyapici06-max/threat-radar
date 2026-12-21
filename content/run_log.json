@@ -707,6 +707,64 @@
     "Step 6 second sources, step 7 follow-ups and step 8 dead links skipped this run (two full runs earlier today covered them; link_report.json has no dead links).",
     "BleepingComputer page on dm could not be opened; BMF Austria warnings page only available as an October copy."
    ]
+  },
+  {
+   "at": "2026-12-22T00:50",
+   "by": "scheduled run (focus: Germany/Austria gap, Kopexa/watson coverage)",
+   "searches": 38,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 14
+   },
+   "new": [
+    "hugendubel-2026-12",
+    "dsn-austria-2026-12",
+    "doppelmayr-2026-12",
+    "lmu-2026-09",
+    "abz-dental-billing-2026-12",
+    "ikea-de-yotpo-2026-12",
+    "reservision-2026-11",
+    "klinikum-chemnitz-2026-12",
+    "apolux-2026-11",
+    "douglas-2026-12",
+    "obi-2026-12",
+    "roller-2026-12",
+    "fotocommunity-2026-12",
+    "ionos-2026-12"
+   ],
+   "updated": [
+    "hugendubel-2026-11",
+    "yotpo-2026-12",
+    "aleno-2026-12"
+   ],
+   "backfilled": [
+    "lmu-2026-09",
+    "reservision-2026-11",
+    "apolux-2026-11"
+   ],
+   "second_sources": 2,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "bacs-teams-ceo-fraud-2026-12",
+    "ikea-phishing-2026-12",
+    "obi-fake-invoice-2026-12"
+   ],
+   "summaries": [
+    "country:de"
+   ],
+   "problems": [
+    "Many web pages could not be opened in this run: after the first few fetches every non-preapproved site was refused (permission request timed out), plus heise.de, tagesanzeiger.ch and 20min.ch refuse automated access and konbriefing.com could not be reached. Coverage relied on the watson ticker, kopexa.com/de/cyberangriff-radar and search results.",
+    "Leads from Kopexa's incident radar (8–19 Dec) NOT added because their sources could not be opened – please check next run: Uni Würzburg (IT incident 16 Dec, student portal offline), Mayer Hoch- und Tiefbau (Ruhpolding), Neukirchener Erziehungsverein (attack 14/15 Dec), Peakwork (Sabre Vacations outage), Stadtbau Amberg (data on dark web, ransom refused), Feratel (AT, Innsbruck – fake WhatsApp messages to guests), ZeBuS e.V., Matrix42, Meet5 (password hashes taken), HAIX (Mainburg), whic (Bremen), System AG, Mimikama (AT), Katholisches Krankenhaus Hagen (St.-Josefs-Hospital), Fritz Berger (shop breach 27 Oct, passwords reset).",
+    "Shelly Cloud (Allterco, widely used smart-home devices in DACH): blogspan/heise headlines say attackers copied backups of the cloud account database and credentials were reset – could not read the articles; check next run.",
+    "Austria still has only 3 incidents (IBU, DSN, Doppelmayr) – below the 5 needed for a country page. Leads: Feratel, Axess/Messezentrum Salzburg, MCI Innsbruck, Mimikama.",
+    "Update pass for Roche, Club Med, NIUS, FBI, DEUTZ, Belgian municipalities, Valais ZMLP and INIT: no new facts found in searches; marked checked only. INIT: still no confirmation of full restoration.",
+    "apolux-2026-11 rests on one blog (customer notice published by Borns IT blog) plus Kopexa; readers say other German online pharmacies run by APO Pharmacy B.V. (apodiscounter.de, juvalis.de) may be affected – unverified.",
+    "Place coordinates chosen from company registers: Reservision (Reinheim), fotocommunity (Köln), IKEA Deutschland (Hofheim am Taunus), Roller (Gelsenkirchen) – please confirm if exact head office matters.",
+    "brands.json not updated for IKEA and OBI – official domains not confirmed on the companies' own websites in this run.",
+    "Steps 6 (second sources for the 64 single-source entries), 7 (follow-ups), 8 (dead links – link_report empty), 10 (HIBP) and German backfill for older entries were not done this run.",
+    "Weekly intro: today is Tuesday; 2026-W51 intro already exists, nothing written."
+   ]
   }
  ]
 }

@@ -1,6 +1,759 @@
 {
  "items": [
   {
+   "id": "ionos-2026-12",
+   "date": "2026-12-02",
+   "org": "IONOS",
+   "title": "IONOS confirms cyberattack; cloud, VPS and VPN services restricted for days",
+   "country": "DE",
+   "place": {
+    "name": "Montabaur",
+    "lat": 50.4375,
+    "lon": 7.8257
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "data_types": [
+    "access and configuration data (platform)"
+   ],
+   "summary": "Web host and cloud provider IONOS confirmed that criminals gained unauthorised access to access and configuration data in parts of its platform; it detected the access in the second half of November 2026. From 29 November VPN and NAT gateways, Kubernetes control, load balancers, cloud servers, some VPS products and the cloud panel were restricted, and customer support tools were limited. IONOS says it has found no sign of encrypted, deleted or sabotaged customer data, but is still checking whether data was read; it reset passwords, is renewing keys and rebuilding central components. Individual customers whose own systems were accessed were informed directly.",
+   "status_note": "Confirmed by IONOS on 3 December; media reports that admin credentials and VPN keys were taken are not confirmed by the company.",
+   "advice": [
+    "IONOS cloud customers: renew VPN pre-shared keys, API tokens and console access once services are back.",
+    "Watch for phishing that pretends to come from IONOS and check your contact mailboxes for messages from the company."
+   ],
+   "sources": [
+    {
+     "name": "IONOS press release",
+     "url": "https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/",
+     "kind": "official"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/ionos-angriff-public-cloud",
+     "kind": "news"
+    },
+    {
+     "name": "Blogspan",
+     "url": "https://www.blogspan.net/ionos-cloud-angriff-vpn-gateways/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/"
+    }
+   ]
+  },
+  {
+   "id": "fotocommunity-2026-12",
+   "date": "2026-12-17",
+   "org": "fotocommunity",
+   "title": "fotocommunity: attack on member system; passwords reset, some IBANs may be exposed",
+   "country": "DE",
+   "place": {
+    "name": "Köln",
+    "lat": 50.9375,
+    "lon": 6.9603
+   },
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "usernames",
+    "emails",
+    "postal addresses",
+    "membership details",
+    "password hashes",
+    "IBAN (some direct-debit members)"
+   ],
+   "summary": "Photo platform fotocommunity says unknown persons got into the system that manages customer data and memberships in the night from 15 to 16 December 2026; the platform was shut down as a precaution. Names, usernames, email and postal addresses, membership details and protected passwords may be affected, and for a few members paying by direct debit also their IBAN. Photos, private messages, card and PayPal data were not reachable. All member passwords were reset, and the data protection authority and LKA NRW were informed.",
+   "status_note": "Confirmed by fotocommunity in emails to members and on its information page; whether data was actually copied is not yet clear.",
+   "advice": [
+    "Set a new fotocommunity password via the platform.",
+    "If you used the same password elsewhere, change it there too.",
+    "Direct-debit members: check your bank statements and contact your bank about anything unusual."
+   ],
+   "sources": [
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/fotocommunity-cyberangriff-kundendaten-bankdaten/",
+     "kind": "news"
+    },
+    {
+     "name": "fotocommunity information page",
+     "url": "https://news.fotocommunity.de/informationen-zum-sicherheitsvorfall/",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://retail-news.de/fotocommunity-cyberangriff-kundendaten-bankdaten/"
+    }
+   ]
+  },
+  {
+   "id": "roller-2026-12",
+   "date": "2026-12-16",
+   "org": "Roller",
+   "title": "Roller: furniture retailer warns online shop customers after data access",
+   "country": "DE",
+   "place": {
+    "name": "Gelsenkirchen",
+    "lat": 51.5177,
+    "lon": 7.0857
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "billing and delivery addresses",
+    "order history",
+    "customer numbers",
+    "emails",
+    "phone numbers",
+    "payment method used"
+   ],
+   "summary": "Furniture retailer Roller is emailing online shop customers about an IT security incident in which unauthorised persons gained access to customer data. According to the email, names, billing and delivery addresses, order history, customer numbers, email addresses, phone numbers and the payment method used (such as Klarna or PayPal) are affected; passwords and payment data did not leak. Roller says there is no sign of misuse so far. When it happened and how many customers are affected was not disclosed.",
+   "status_note": "Confirmed by Roller in emails to customers.",
+   "advice": [
+    "Change your Roller shop password and anywhere you reused it.",
+    "If someone calls claiming to be from Roller, hang up and call back on the number from roller.de.",
+    "Only pay invoices shown in your customer account; check bank details on payment requests carefully."
+   ],
+   "sources": [
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/262210-datenschutzvorfall-roller-moebelhaus-warnt-kunden-solltet-tun.html",
+     "kind": "news"
+    },
+    {
+     "name": "cleankids",
+     "url": "https://www.cleankids.de/2026/12/16/verbraucher/datenleck-bei-roller-unbefugte-greifen-auf-kundendaten-aus-dem-onlineshop-zu/97865/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.netzwelt.de/news/262210-datenschutzvorfall-roller-moebelhaus-warnt-kunden-solltet-tun.html"
+    }
+   ]
+  },
+  {
+   "id": "obi-2026-12",
+   "date": "2026-12-11",
+   "org": "OBI",
+   "title": "OBI: online shop order data of customers accessed through security gap",
+   "country": "DE",
+   "place": {
+    "name": "Wermelskirchen",
+    "lat": 51.1394,
+    "lon": 7.215
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "phone numbers",
+    "billing and delivery addresses",
+    "order details",
+    "payment method used"
+   ],
+   "summary": "DIY chain OBI informed online shop customers that unauthorised persons reached order data through a security gap between the evening of 8 and the morning of 9 December 2026. Affected are name, email, phone number, billing and delivery address, payment method, ordered items and shipping provider, and for account orders the heyOBI ID and customer number. OBI says passwords and payment data such as card or account numbers were not affected; it closed the gap and informed the authorities. The number of affected customers was not given.",
+   "status_note": "Confirmed by OBI in emails to customers; unclear whether data was actually copied.",
+   "advice": [
+    "Watch for fake invoices, reminders or delivery-problem messages using your real OBI order.",
+    "Only pay invoices shown in your customer account; check bank details on payment requests carefully.",
+    "OBI never asks for passwords or payment data by email, phone or SMS."
+   ],
+   "sources": [
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/",
+     "kind": "news"
+    },
+    {
+     "name": "Blogspan",
+     "url": "https://www.blogspan.net/obi-datenleck-bestelldaten-phishing/",
+     "kind": "news"
+    },
+    {
+     "name": "TechBook",
+     "url": "https://www.techbook.de/shop-pay/shops-marktplaetze/hackerangriff-auf-obi-achtung-vor-gefaelschten-rechnungen-6b1fff0e3ac23b09761a4bc1",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/"
+    }
+   ]
+  },
+  {
+   "id": "douglas-2026-12",
+   "date": "2026-12-12",
+   "org": "Douglas",
+   "title": "Douglas confirms customer data stolen from IT system in several countries",
+   "country": "DE",
+   "place": {
+    "name": "Düsseldorf",
+    "lat": 51.2277,
+    "lon": 6.7735
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "contact details",
+    "phone numbers",
+    "emails",
+    "home addresses",
+    "password hashes"
+   ],
+   "summary": "Perfume and cosmetics retailer Douglas, based in Düsseldorf, detected on 9 December 2026 that criminals had got into one of its IT systems and accessed customer data. According to Douglas, names, contact details, phone numbers, email and home addresses and protected (hashed) passwords are affected in several countries, including Germany and Poland; payment data was not affected. Douglas made a password change mandatory for some accounts, informed the authorities and is contacting affected customers. The number of people affected was not disclosed.",
+   "status_note": "Confirmed by Douglas in a statement and in letters to customers; scope still under investigation.",
+   "advice": [
+    "Change your Douglas password if asked – and anywhere else you used the same one.",
+    "Expect fake emails, texts or calls that use your real name and order details – open the company's website or app yourself instead of clicking links."
+   ],
+   "sources": [
+    {
+     "name": "XYZ.pl (PAP)",
+     "url": "https://xyz.pl/dzieje-sie/duzy-wyciek-danych-klientow-perfumerii-douglas-ucierpieli-takze-polacy-1568",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://xyz.pl/dzieje-sie/duzy-wyciek-danych-klientow-perfumerii-douglas-ucierpieli-takze-polacy-1568"
+    }
+   ]
+  },
+  {
+   "id": "apolux-2026-11",
+   "date": "2026-12-12",
+   "org": "apolux.de (APO Pharmacy B.V.)",
+   "title": "Online pharmacy apolux.de: scanned prescriptions with health data copied by attackers",
+   "country": "NL",
+   "sector": "Healthcare",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "addresses",
+    "dates of birth",
+    "health insurance details",
+    "prescribed medicines",
+    "prescribing practice"
+   ],
+   "summary": "APO Pharmacy B.V. in Duiven (Netherlands), which runs the German online pharmacy apolux.de, told customers that attackers got into parts of its IT on or before 7 November 2026 and copied stored data to outside systems. Affected are scanned paper prescriptions with name, address, date of birth, health insurance details, prescribing practice and the prescribed medicines. According to the company, login data, stored payment data and e-prescriptions were not affected. Complaints were filed with Dutch and Saxon police; the number of affected customers was not given.",
+   "status_note": "Confirmed in a customer notice published by Borns IT blog; readers say other German shops served by the same operator may be affected – not verified.",
+   "advice": [
+    "Be wary of calls or letters that mention your medicines or health insurance and ask for data or money.",
+    "Report unexpected bills or prescriptions you didn't order to your health insurer."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/",
+     "kind": "news"
+    },
+    {
+     "name": "Kopexa incident radar",
+     "url": "https://kopexa.com/de/cyberangriff-radar",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/"
+    }
+   ]
+  },
+  {
+   "id": "klinikum-chemnitz-2026-12",
+   "date": "2026-12-11",
+   "org": "Klinikum Chemnitz",
+   "title": "Klinikum Chemnitz: attacker breaks into laboratory web server; patient care not affected",
+   "country": "DE",
+   "place": {
+    "name": "Chemnitz",
+    "lat": 50.8278,
+    "lon": 12.9214
+   },
+   "sector": "Healthcare",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "Klinikum Chemnitz, one of Germany's largest municipal hospitals, confirmed that an attacker got in through a web server in its laboratory area during the week before 12 December 2026 and tried to reach other systems. The hospital's IT noticed within minutes, isolated the server and cut it off from the internet. Patient care was not affected at any time, but lab results could temporarily not be sent to outside partners. Whether patient data left the hospital had not been confirmed.",
+   "status_note": "Confirmed by a hospital spokesperson to Freie Presse; data impact under investigation.",
+   "sources": [
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/hacker-klinikum-chemnitz",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/",
+     "kind": "news"
+    },
+    {
+     "name": "Freie Presse",
+     "url": "https://www.freiepresse.de/chemnitz/hacker-angriff-auf-it-systeme-am-klinikum-chemnitz-bislang-hoechste-eskalationsstufe-artikel14517907",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.it-daily.net/shortnews/hacker-klinikum-chemnitz"
+    }
+   ]
+  },
+  {
+   "id": "reservision-2026-11",
+   "date": "2026-11-12",
+   "org": "Reservision",
+   "title": "Reservision: restaurant booking system breached, guests of Berlin restaurants get fake payment emails",
+   "country": "DE",
+   "place": {
+    "name": "Reinheim",
+    "lat": 49.8292,
+    "lon": 8.835
+   },
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "phone numbers",
+    "reservation details"
+   ],
+   "summary": "Reservation software provider Reservision confirmed on 12 November 2026 that an attacker got into its application through a customer account on 8 November and pulled guest data until 9 November. Names, email addresses, phone numbers, company details and reservation date, time and party size may be affected; one restaurant also mentions allergy notes. Restaurants including Tim Raue and Borchardt in Berlin, Café Madrid in Leipzig and Café Schmitt in Dieburg warned guests about fake emails asking them to confirm bookings by paying or entering card details. Reservision filed a criminal complaint.",
+   "status_note": "Confirmed by Reservision and affected restaurants; number of guests not known.",
+   "advice": [
+    "Restaurants don't ask you to confirm a table by card payment through an email link – call the restaurant directly.",
+    "If you entered card details, block the card with your bank immediately."
+   ],
+   "sources": [
+    {
+     "name": "Tageskarte",
+     "url": "https://www.tageskarte.io/gastronomie/detail/cyber-angriff-auf-reservision-betrifft-auch-bekannte-restaurants.html",
+     "kind": "news"
+    },
+    {
+     "name": "Berliner Kurier",
+     "url": "https://www.berliner-kurier.de/article/kriminelle-hacken-reservierungsdaten-borchardt-10587000",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.tageskarte.io/gastronomie/detail/cyber-angriff-auf-reservision-betrifft-auch-bekannte-restaurants.html"
+    }
+   ]
+  },
+  {
+   "id": "ikea-de-yotpo-2026-12",
+   "date": "2026-12-21",
+   "org": "IKEA",
+   "title": "IKEA warns German IKEA Family members after review data leaked at provider Yotpo",
+   "country": "DE",
+   "place": {
+    "name": "Hofheim am Taunus",
+    "lat": 50.0853,
+    "lon": 8.4472
+   },
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "data_types": [
+    "first names or nicknames",
+    "emails",
+    "reviewed product"
+   ],
+   "summary": "IKEA Deutschland is emailing IKEA Family members who wrote a product review for an item bought on or before 31 August 2024: their first name or nickname, email address and the reviewed product were taken in a break-in at review provider Yotpo. IKEA learned of it on 17 December; passwords, bank and card data were not affected. IKEA warns that fraudsters can use the real product to make fake refund, delivery or warranty emails look genuine. The number of affected German customers was not given.",
+   "status_note": "Confirmed by IKEA (Ingka Group) and Yotpo; part of the wider Yotpo breach (see yotpo-2026-12).",
+   "advice": [
+    "Ignore emails about refunds, deliveries or warranty for a product you reviewed – log in on ikea.de yourself instead.",
+    "Never give passwords or payment details by email.",
+    "Forward suspicious IKEA emails to IKEA customer service through the official website."
+   ],
+   "sources": [
+    {
+     "name": "ms-aktuell (dpa)",
+     "url": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "Mannheim24",
+     "url": "https://www.mannheim24.de/politik-wirtschaft/ikea-datenleck-sicherheitsvorfall-betrifft-family-mitglieder-zr-94649997.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/"
+    }
+   ]
+  },
+  {
+   "id": "abz-dental-billing-2026-12",
+   "date": "2026-12-16",
+   "org": "ABZ Zahnärztliches Rechenzentrum (with DZR and Dr. Güldener)",
+   "title": "ABZ dental billing centre: patient data from about 730,000 dental invoices exposed via shared practice portal",
+   "country": "DE",
+   "place": {
+    "name": "Gröbenzell",
+    "lat": 48.195,
+    "lon": 11.377
+   },
+   "sector": "Healthcare",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 730000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "addresses",
+    "invoice data",
+    "diagnoses",
+    "health insurance details"
+   ],
+   "summary": "The ABZ dental billing centre for Bavaria in Gröbenzell says unknown persons got into a practice portal it shares with DZR Deutsches Zahnärztliches Rechenzentrum and the billing centre Dr. Güldener; the access was discovered on 10 December 2026. Patient and billing data linked to about 730,000 invoices from around 6,600 dental practices may be affected, including names, dates of birth, addresses, diagnoses and insurance details. Bank data was not taken according to current knowledge, and no misuse or publication has been found so far. Affected patients are being informed by letter and a hotline was set up.",
+   "status_note": "Confirmed by the companies; the 730,000 figure refers to invoices, not necessarily individual people.",
+   "advice": [
+    "Check dental invoices and payment requests carefully – genuine earlier invoices stay valid, but watch for new bank details.",
+    "If unsure, call your dentist or the billing centre on the number from their official website.",
+    "Be wary of letters or emails that quote your treatment and ask for money or data."
+   ],
+   "sources": [
+    {
+     "name": "it-daily (dpa)",
+     "url": "https://www.it-daily.net/shortnews/hackerangriff-zahnarzt-rechnungen",
+     "kind": "news"
+    },
+    {
+     "name": "Dr. Güldener notice",
+     "url": "https://www.apotheken-aerzte.de/wichtige-information",
+     "kind": "official"
+    },
+    {
+     "name": "radioeins",
+     "url": "https://www.radioeins.com/zahnarzt-rechenzentrum-meldet-cyberangriff-2189852/",
+     "kind": "news"
+    },
+    {
+     "name": "Kopexa incident radar",
+     "url": "https://kopexa.com/de/cyberangriff-radar",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.it-daily.net/shortnews/hackerangriff-zahnarzt-rechnungen"
+    }
+   ]
+  },
+  {
+   "id": "lmu-2026-09",
+   "date": "2026-09-19",
+   "org": "LMU Munich (Ludwig-Maximilians-Universität)",
+   "title": "LMU Munich: attack on enrolment system exposes about 600,000 records of current and former students",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1508,
+    "lon": 11.5803
+   },
+   "sector": "Education",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 600000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "dates and places of birth",
+    "postal and email addresses",
+    "phone numbers",
+    "study history",
+    "bank details (some records)"
+   ],
+   "summary": "Ludwig-Maximilians-Universität in Munich discovered on 16 September 2026 that attackers had got into its central admission and enrolment system. The university later said the whole dataset was affected – about 600,000 records of current and former students going back roughly 50 years, including names, birth details, addresses, phone numbers, study history and, for records since 2005, partly bank details. Passwords, grades and exam data were not affected. No ransom demand was received and no publication of the data has been found; police and the data protection authority were informed.",
+   "status_note": "Confirmed by LMU; how the attackers got in has not been disclosed.",
+   "advice": [
+    "Be careful with emails, calls or letters that mention LMU or your studies – never give out bank details or passwords.",
+    "Check your bank account for direct debits you don't recognise.",
+    "Don't open attachments or links in unexpected study-related messages."
+   ],
+   "sources": [
+    {
+     "name": "LMU update",
+     "url": "https://www.lmu.de/de/newsroom/newsuebersicht/news/update-zum-datenschutzvorfall-71c6c19a.html",
+     "kind": "official"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-hits-university-of-munich-potentially-exposing-data",
+     "kind": "news"
+    },
+    {
+     "name": "Forschung & Lehre",
+     "url": "https://www.forschung-und-lehre.de/management/lmu-geht-von-600000-betroffenen-datensaetzen-aus-7927",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-09-28",
+     "change": "LMU says about 600,000 enrolment records were affected",
+     "source": "https://www.lmu.de/de/newsroom/newsuebersicht/news/update-zum-datenschutzvorfall-71c6c19a.html"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://therecord.media/cyberattack-hits-university-of-munich-potentially-exposing-data"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "doppelmayr-2026-12",
+   "date": "2026-12-16",
+   "org": "Doppelmayr",
+   "title": "Doppelmayr: cable-car maker cuts systems off the internet after cyberattack",
+   "country": "AT",
+   "place": {
+    "name": "Wolfurt",
+    "lat": 47.4667,
+    "lon": 9.75
+   },
+   "sector": "Manufacturing",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "Doppelmayr, the cable-car and ropeway maker based in Wolfurt (Vorarlberg), was hit by a cyberattack in the night from 15 to 16 December 2026. As a precaution the company separated internal systems from the internet and took its website offline. According to Doppelmayr, production, customer service and the emergency hotline kept working and lifts and cable cars it built for customers were not affected. Whether data was taken was still open.",
+   "status_note": "Confirmed by a Doppelmayr spokesperson to VOL.AT; type of attack and data impact not disclosed.",
+   "sources": [
+    {
+     "name": "VOL.AT",
+     "url": "https://www.vol.at/unternehmen-berichten-von-mehr-cyberangriffen-nun-traf-es-doppelmayr/11675717",
+     "kind": "news"
+    },
+    {
+     "name": "VOL.AT (first report)",
+     "url": "https://www.vol.at/cyberangriff-doppelmayr-website-vorsorglich-offline/11675627",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.vol.at/unternehmen-berichten-von-mehr-cyberangriffen-nun-traf-es-doppelmayr/11675717"
+    }
+   ]
+  },
+  {
+   "id": "dsn-austria-2026-12",
+   "date": "2026-12-16",
+   "org": "Austrian State Protection and Intelligence Directorate (DSN)",
+   "title": "Austrian State Protection and Intelligence Directorate (DSN) network hit via Microsoft flaw",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "vulnerability_exploitation",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Austria's Interior Ministry said part of the unclassified network of the DSN, the country's domestic intelligence and state protection service, was hit in early December by a worldwide wave of automated, AI-generated attacks that exploited security flaws in Microsoft web technology. Several other institutions were also affected. According to the ministry, classified networks, police-sensitive data and international information exchange were not affected; which data on unclassified drives was touched is still being checked. Investigations into the attackers are ongoing.",
+   "status_note": "Confirmed by the Interior Ministry; no attacker named and no data theft confirmed so far.",
+   "sources": [
+    {
+     "name": "Interior Ministry press release (OTS)",
+     "url": "https://www.ots.at/presseaussendung/OTS_20261216_OTS0158/aktuelle-information-zu-internationalen-und-nationalen-ki-generierten-bot-angriffen-auf-microsoft-technologie",
+     "kind": "official"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24 (APA)",
+     "url": "https://www.salzburg24.at/news/oesterreich/microsoft-sicherheitsluecke-hacker-greifen-dsn-netzwerk-vom-staatsschutz-an-art-348319",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburger Nachrichten",
+     "url": "https://www.sn.at/panorama/oesterreich/cyberangriff-auf-den-staatsschutz-hacker-hatten-es-wohl-auf-spionagedaten-abgesehen-art-689828",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.ots.at/presseaussendung/OTS_20261216_OTS0158/aktuelle-information-zu-internationalen-und-nationalen-ki-generierten-bot-angriffen-auf-microsoft-technologie"
+    }
+   ]
+  },
+  {
+   "id": "hugendubel-2026-12",
+   "date": "2026-12-19",
+   "org": "Hugendubel",
+   "title": "Hugendubel hit by second cyberattack in a month; online shop, app and Tolino cloud offline again",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   },
+   "sector": "Retail",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Munich bookseller Hugendubel says unauthorised persons got into selected online systems in the night to 19 December 2026, a month after the first attack. The online shop, the app, ebook.de and the Tolino cloud were shut down for security reasons; e-books already on a device can still be read, and the shops stay open. Hugendubel says it has found no concrete sign so far that customer data was misused. No date for the restart has been given.",
+   "status_note": "Attack confirmed by Hugendubel on its help pages and social media; whether customer data was taken is not yet known.",
+   "data_types": [
+    "not disclosed"
+   ],
+   "advice": [
+    "Hugendubel warns of phishing by email, SMS, WhatsApp and phone – don't give out passwords or payment details.",
+    "Books already downloaded stay readable; new downloads will work again once the Tolino cloud is back."
+   ],
+   "sources": [
+    {
+     "name": "Hugendubel help page",
+     "url": "https://hilfe.hugendubel.de/support/solutions/articles/103000427483-sind-meine-daten-betroffen-",
+     "kind": "official"
+    },
+    {
+     "name": "Blogspan",
+     "url": "https://www.blogspan.net/hugendubel-zweiter-cyberangriff-dezember/",
+     "kind": "news"
+    },
+    {
+     "name": "Crimesite (summary of heise reporting)",
+     "url": "https://crimesite.com/en/de/cyberangriff-auf-hugendubel-und-ebook-de-onlineshop-erneut-offline-63806401",
+     "kind": "news"
+    },
+    {
+     "name": "Particle",
+     "url": "https://particle.news/story/hugendubel-shuts-online-systems-after-second-cyberattack",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://hilfe.hugendubel.de/support/solutions/articles/103000427483-sind-meine-daten-betroffen-"
+    }
+   ]
+  },
+  {
    "id": "rolex-2026-12",
    "date": "2026-12-19",
    "first_seen": "2026-12-21",
@@ -97,7 +850,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "status_note": "Based on Club Med's customer notification as published by others; no public press release from Club Med yet.",
    "history": [
     {
@@ -1653,7 +2406,7 @@
    "id": "aleno-2026-12",
    "date": "2026-12-11",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "aleno",
    "title": "Restaurant booking system aleno hacked; fake reservation emails sent to guests",
    "country": "CH",
@@ -1689,14 +2442,26 @@
      "name": "Berliner Kurier",
      "url": "https://www.berliner-kurier.de/article/grill-royal-hackerangriff-gaestedaten-10714449",
      "kind": "news"
+    },
+    {
+     "name": "GastroJournal",
+     "url": "https://gastrojournal.ch/home/hotellerie/grossangelegter-cyberangriff-auf-schweizer-hotels-und-restaurants",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Zürich",
     "lat": 47.3769,
     "lon": 8.5417
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "GastroJournal: fake messages ask genuine guests for a CHF 50 prepayment; aleno says it never asks for a second confirmation by link",
+     "source": "https://gastrojournal.ch/home/hotellerie/grossangelegter-cyberangriff-auf-schweizer-hotels-und-restaurants"
+    }
+   ]
   },
   {
    "id": "suntory-2026-12",
@@ -1978,7 +2743,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "id": "rhb-2026-12",
@@ -2071,7 +2836,7 @@
    "id": "yotpo-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Yotpo",
    "title": "Yotpo breach exposes shoppers of IKEA, Barnes & Noble, Ledger and other retailers",
    "country": "US",
@@ -2112,14 +2877,24 @@
      "name": "RTN / ATS",
      "url": "https://www.rtn.ch/rtn/Actualite/economie/20261221-Une-cyberattaque-expose-les-donnees-personnelles-de-clients-d-Ikea.html",
      "kind": "news"
+    },
+    {
+     "name": "ms-aktuell (dpa)",
+     "url": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
      "change": "IKEA (Ingka Group) confirmed customers who wrote reviews in 2024 or earlier are affected via Yotpo",
      "source": "https://www.rtn.ch/rtn/Actualite/economie/20261221-Une-cyberattaque-expose-les-donnees-personnelles-de-clients-d-Ikea.html"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "IKEA Deutschland is notifying affected German IKEA Family members by email (see ikea-de-yotpo-2026-12)",
+     "source": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/"
     }
    ]
   },
@@ -2313,7 +3088,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -2399,7 +3174,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
@@ -3107,7 +3882,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
@@ -3164,7 +3939,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
@@ -3780,7 +4555,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Karlsruhe",
     "lat": 49.0069,
@@ -3840,7 +4615,7 @@
      "source": "https://vrt.be/vrtnws/en/2026/11/25/data-of-1-2-million-flemings-from-82-municipalities-stolen"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "id": "ochsner-dosenbach-2026-11",
@@ -4310,11 +5085,16 @@
      "date": "2026-11-27",
      "change": "Online shop, Tolino cloud and downloads available again; branch pickup orders and phone service still limited",
      "source": "https://www.blogspan.net/hugendubel-tolino-cloud-wieder-online/"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "A second, separate attack hit Hugendubel's online systems on 19 December (see hugendubel-2026-12)",
+     "source": "https://www.blogspan.net/hugendubel-zweiter-cyberangriff-dezember/"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
    "place": {
     "name": "München",
     "lat": 48.1351,

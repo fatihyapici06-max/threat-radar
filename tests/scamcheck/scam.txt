@@ -128,3 +128,6 @@ country=US|This is the FTC Chairman. A fraudulent charge was made in your name. 
 country=IT|LETTERA UFFICIALE – RISPOSTA RICHIESTA. Polizia Postale ed Europol: lei è indagato. Risponda entro 72 ore o verrà emesso un mandato di arresto con divulgazione pubblica.
 country=AT|easybank: Bitte bestätigen Sie Ihre Mobilfunknummer. Andernfalls wird Ihr Konto und Online-Banking vorübergehend eingeschränkt. Jetzt bestätigen: easybank-verifizierung-at.com
 country=DE|Ihre dm Bestellung 4471293: Wegen eines Sicherheitsvorfalls erhalten Sie eine Rückerstattung von 38,90 €. Bitte bestätigen Sie Ihre Bankdaten innerhalb von 48 Stunden: dm-erstattung-service.net
+country=DE|Hallo Anna, zu Ihrer Bewertung des IKEA Regals BILLY steht eine Rückerstattung von 24,90 € bereit. Bitte bestätigen Sie Ihre Kartendaten innerhalb von 48 Stunden: ikea-family-erstattung.com
+country=DE|OBI Zahlungserinnerung: Ihre Rechnung zur Bestellung 7730215 ist überfällig. Bitte überweisen Sie 189,00 € bis morgen auf unser neues Konto, sonst entstehen Mahngebühren. Details: obi-rechnung-service.net
+country=CH|Teams: Hallo, hier ist der CEO. Ich brauche heute noch dringend eine vertrauliche Überweisung von CHF 48'500 an einen neuen Lieferanten. Bitte niemandem davon erzählen, ich schicke Ihnen gleich die Kontodaten.

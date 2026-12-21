@@ -28,8 +28,8 @@
   },
   {
    "key": "country:de",
-   "text": "Most attacks on German companies this year reached customers through service providers rather than the shops themselves. A breach at review service Bazaarvoice exposed order data of dm, Rossmann and Hornbach customers, a billing provider leaked data of more than 100,000 hospital patients (Unimed), and an IT incident at INIT Cloud Solutions shut down the Deutschlandticket and HandyTicket apps for weeks.\n\nOnline shops were hit directly too: Hagemeyer confirmed data of about 56,000 customers was stolen, and asgoodasnew said up to 1.8 million accounts could be affected. Most stolen data is contact and order details, not card numbers.\n\nWhat to do: treat emails that quote a real order, refund or delivery problem with suspicion, open the shop's app or website yourself, and change any password you reused.",
-   "updated": "2026-12-21"
+   "text": "Most attacks on German companies this year reached customers through service providers rather than the shops themselves. A breach at review service Bazaarvoice exposed order data of dm, Rossmann and Hornbach customers, a Yotpo breach hit IKEA Family members, and a shared billing portal exposed patient data linked to about 730,000 dental invoices (ABZ). An IT incident at INIT Cloud Solutions shut down the Deutschlandticket apps for weeks, and IONOS confirmed an attack that restricted cloud services.\n\nIn December retailers were hit directly too: Douglas, OBI and Roller confirmed that customer data was accessed, and Hugendubel was attacked for a second time within a month. Most stolen data is contact and order details, not card numbers.\n\nWhat to do: treat emails, texts or calls that quote a real order, invoice or delivery with suspicion, open the shop's app or website yourself, and change any password you reused.",
+   "updated": "2026-12-22"
   }
  ]
 }
