@@ -71,7 +71,7 @@ T = {
  "site_desc": "Suchen Sie eine Firma und sehen Sie, ob sie gehackt wurde, welche Daten gestohlen wurden und was Sie tun sollten. Jeder Vorfall als bestätigt, gemeldet oder behauptet gekennzeichnet, dazu Warnungen vor Betrugsmaschen.",
  "hero_h1": "Wurde eine Firma, die Sie nutzen, gehackt?",
  "hero_p": "Geben Sie einen Shop, eine Bank, eine Airline oder eine App ein. Sehen Sie, was passiert ist, welche Daten betroffen sind und was Sie tun sollten.",
- "hero_ph": "Firmenname, z. B. Galaxus, Nestlé…",
+ "hero_ph": "z. B. Galaxus, Swisscom…",
  "recent": "Kürzlich betroffen:", "your_country": "Ihr Land:", "all_countries": "Alle Länder",
  "stat_7d": "Firmen und Organisationen betroffen, letzte 7 Tage", "stat_rec": "Personendaten offengelegt diesen Monat (bestätigte Zahlen)",
  "stat_scam": "aktive Betrugswarnungen", "stat_ctry": "betroffene Länder, letzte 30 Tage",
