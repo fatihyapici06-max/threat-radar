@@ -5273,47 +5273,6 @@
    ]
   },
   {
-   "id": "rhb-booking-2026-12",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "Rhätische Bahn",
-   "title": "Rhätische Bahn: attackers get into booking platform, 22,000 travellers informed",
-   "country": "CH",
-   "sector": "Transport",
-   "type": "data_breach",
-   "status": "confirmed",
-   "confidence": 85,
-   "summary": "Rhaetian Railway (RhB) says criminals got into its booking platform used for the Glacier and Bernina Express. About 22,000 people with upcoming trips were contacted; names, birth dates, email and postal addresses, phone numbers and order details may have been exposed. RhB says credit card data and passwords were not affected. It reported the case to the federal cybersecurity office, the data protection commissioner and the police.",
-   "sources": [
-    {
-     "name": "Nau.ch",
-     "url": "https://www.nau.ch/news/schweiz/cyber-attacke-auf-rhatische-bahn-67214106",
-     "kind": "news"
-    },
-    {
-     "name": "Netzwoche",
-     "url": "https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-dringen-in-die-buchungsplattform-der-rhaetischen-bahn-ein",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-21",
-   "records": 22000,
-   "records_basis": "confirmed",
-   "data_types": [
-    "names",
-    "dates of birth",
-    "email addresses",
-    "postal addresses",
-    "phone numbers",
-    "order details"
-   ],
-   "advice": [
-    "Be careful with messages about your Glacier or Bernina Express trip that ask you to pay or log in – check bookings on rhb.ch yourself.",
-    "RhB says passwords were not affected, but expect phishing using your real trip details."
-   ]
-  },
-  {
    "id": "hashicorp-2026-12",
    "date": "2026-12-09",
    "first_seen": "2026-12-20",

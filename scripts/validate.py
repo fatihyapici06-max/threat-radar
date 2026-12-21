@@ -13,6 +13,17 @@ REQ = ["id", "date", "title", "country", "sector", "type", "status", "confidence
 C = P.parent
 
 
+def check_duplicates(items, errors):
+    import datetime as _d, re as _r
+    seen = {}
+    for x in items:
+        if not x.get("org"): continue
+        k = _r.sub(r"[^a-z0-9]", "", x["org"].lower())
+        for y in seen.get(k, []):
+            if abs((_d.date.fromisoformat(x["date"]) - _d.date.fromisoformat(y["date"])).days) <= 14 and x.get("type") == y.get("type"):
+                errors.append(f"{x['id']}: possible duplicate of {y['id']} (same organisation, type and within 14 days) – merge them into one entry")
+        seen.setdefault(k, []).append(x)
+
 def check_extra():
     """summaries.json, weekly_intro.json, run_log.json – written by the agent, shown on the site or e-mailed."""
     errs = []
@@ -76,6 +87,7 @@ def main():
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(h.get("date", ""))) or not h.get("change"): errs.append(f"{tag}: history entries need date and change")
             if h.get("source") and not str(h["source"]).startswith("https://"): errs.append(f"{tag}: history source must be https")
     errs += check_extra()
+    check_duplicates(data.get("items", []), errs)
     if errs:
         print("\n".join(errs)); sys.exit(1)
     # Warnings: allowed, but the agent should fix them on its next update pass (AGENT.md section 2).

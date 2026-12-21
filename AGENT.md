@@ -35,6 +35,9 @@ continue next run – except steps 1–3, which always run.
    `"coverage": {"checked": N, "missing_found": M}` – M should fall towards 0 over time.
    Search in the local language of each country ("Cyberangriff", "cyberattaque", "attacco informatico",
    "ciberataque", "datalek", "cyberatak"), not only in English.
+   **Before adding any incident, search `content/incidents.json` for the organisation's name (and its brand
+   names) – if it is already there, update that entry instead of creating a new one.** The validator rejects two
+   entries for the same organisation and type within 14 days.
 4b. **Discovery pass** – incidents from the last 72 hours. Run many searches, at least 25 per run, covering:
    - Every region with equal weight: North America, Latin America, Europe (incl. UK),
      Middle East, Africa, South Asia, East Asia, Southeast Asia, Oceania.
