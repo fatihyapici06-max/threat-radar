@@ -46,6 +46,10 @@ slug = lambda s: re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", s.lower
 GENERATED = []  # every file we write, so stale ones can be removed
 
 
+import hashlib as _hl, os
+def _v(name):
+    try: return _hl.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","site","assets",name),"rb").read()).hexdigest()[:8]
+    except OSError: return "0"
 def out(rel, text):
     p = SITE / rel
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -126,8 +130,8 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
 <link rel="canonical" href="{e(canon)}">{alt}{ver}
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}"><meta property="og:image" content="{BASE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{p}assets/style.css">
-<script src="{p}assets/site-config.js"></script>{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
+<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{p}assets/style.css?v={_v("style.css")}">
+<script src="{p}assets/site-config.js?v={_v("site-config.js")}"></script>{extra}</head><body data-lang="{ed.lang}" data-prefix="{p}">"""
 
 
 def header(ed, file_rel, alternates):
@@ -157,7 +161,7 @@ def footer(ed, file_rel):
 <div><b data-brand>{e(BRAND)}</b> · {e(L['foot1'])}<br>{e(L['foot2'])}</div>
 <div class="links"><a href="{p}{ed.root}guides/">{e(L['nav_guides'])}</a><a href="{p}{ed.root}weekly/">{e(L['weekly_label'])}</a><a href="{p}{ed.root}about.html">{e(L['about'])}</a><a href="{p}{ed.root}contact.html">{e(L['contact'])}</a><a href="{p}privacy.html">{e(L['privacy'])}</a><a href="{p}impressum.html">{e(L['imprint'])}</a><a href="{p}terms.html">{e(L['ai_terms'])}</a></div>
 </div></footer>
-<script src="{p}assets/site.js"></script>"""
+<script src="{p}assets/site.js?v={_v("site.js")}"></script>"""
 
 
 def card(ed, x, p, short=True):
@@ -277,7 +281,7 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 <script>window.I18N={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"""
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": ed.url(), "inLanguage": ed.lang}, ensure_ascii=False)
     out(f, head(ed, f, f"{BRAND} – {L['site_title']}", L["site_desc"], alts, extra=f'<script type="application/ld+json">{ld}</script>')
-        + header(ed, f, alts) + body + footer(ed, f) + f'<script src="{p}assets/app.js"></script></body></html>')
+        + header(ed, f, alts) + body + footer(ed, f) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script></body></html>')
     # data for the page script
     out(f"data/incidents.{ed.lang}.json", json.dumps({"updated": NOW.isoformat(), "items": [
         {k: v for k, v in x.items() if k not in ("history", "sources", "status_note")} | {"impact": impact_idx(x), "n_src": len(x.get("sources") or [])} for x in items]},
@@ -464,14 +468,14 @@ def build_tools(ed, alts_for):
             "ai_buy1", "ai_buy5", "ai_pack_note", "ai_need_text", "ai_need_email", "ai_need_consent", "ai_redirect", "ai_wait", "ai_wait_pay", "ai_err",
             "ai_code_bad", "ai_res_h", "ai_free_p", "ai_free_btn", "ai_email_opt", "ai_limit", "ai_busy", "ai_left_today", "ai_consent_free", "ai_conf", "ai_flags", "ai_good", "ai_todo", "ai_disclaimer", "ai_code_issued", "ai_left", "ai_emailed", "ai_v"]
     page(ed, f, f"{L['ck_title']} | {BRAND}", L["ck_intro"], alts_for(f), body, tool="scam",
-         scripts=i18n_js(ed, keys) + "<script>window.CNAMES=" + json.dumps({c: ed.country(c) for c in ["CH", "DE", "AT", "FR", "IT", "ES", "GB", "IE", "NL", "US", "CA", "AU", "NZ"]}, ensure_ascii=False) + ";</script>" + f'<script src="{P_}assets/scamcore.js"></script><script src="{P_}assets/tools.js"></script>')
+         scripts=i18n_js(ed, keys) + "<script>window.CNAMES=" + json.dumps({c: ed.country(c) for c in ["CH", "DE", "AT", "FR", "IT", "ES", "GB", "IE", "NL", "US", "CA", "AU", "NZ"]}, ensure_ascii=False) + ";</script>" + f'<script src="{P_}assets/scamcore.js?v={_v("scamcore.js")}"></script><script src="{P_}assets/tools.js?v={_v("tools.js")}"></script>')
     f = "tools/risk-check.html"
     body = f"""<main class="wrap article"><h1>{e(L['rk_title'])}</h1><p>{e(L['rk_intro'])}</p>
 <div id="rk-picker" class="picker"><input type="search" placeholder="{e(L['rk_ph'])}" autocomplete="off"><div class="sug"></div><div class="chips"></div></div>
 <div id="rk-popular" class="recent-chips"></div><p><button id="rk-clear" class="chip">{e(L['rk_clear'])}</button></p>
 <div id="rk-result" aria-live="polite"></div><div class="ad ad-wide" data-slot="top"></div></main>"""
     page(ed, f, f"{L['rk_title']} | {BRAND}", L["rk_intro"], alts_for(f), body, tool="risk",
-         scripts=i18n_js(ed, ["rk_none", "rk_found", "rk_todo", "rk_suggest", "rk_tasks"]) + f'<script src="{pfx(f)}assets/tools.js"></script>')
+         scripts=i18n_js(ed, ["rk_none", "rk_found", "rk_todo", "rk_suggest", "rk_tasks"]) + f'<script src="{pfx(f)}assets/tools.js?v={_v("tools.js")}"></script>')
     f = "alerts.html"
     body = f"""<main class="wrap article"><h1>{e(L['al_title'])}</h1><p>{e(L['al_intro'])}</p>
 <form id="al-form" method="post" target="_blank" class="alerts-form">
@@ -483,7 +487,7 @@ def build_tools(ed, alts_for):
 <label for="al-email"><b>{e(L['al_email'])}</b></label><input type="email" id="al-email" name="email" required placeholder="you@example.com">
 <button type="submit" class="btn">{e(L['al_btn'])}</button><p class="hint">{e(L['al_note'])}</p><p id="al-msg" class="hint" aria-live="polite"></p></form></main>"""
     page(ed, f, f"{L['al_title']} | {BRAND}", L["al_intro"], alts_for(f), body, tool="alerts",
-         scripts=i18n_js(ed, ["al_soon", "al_need", "al_add"]) + f'<script src="{depth_prefix(ed.file(f))}assets/tools.js"></script>')
+         scripts=i18n_js(ed, ["al_soon", "al_need", "al_add"]) + f'<script src="{depth_prefix(ed.file(f))}assets/tools.js?v={_v("tools.js")}"></script>')
     return ["tools/scam-check.html", "tools/risk-check.html", "alerts.html"]
 
 
