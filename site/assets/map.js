@@ -36,7 +36,7 @@
       <b><a href="${href(x)}">${esc(x.title)}</a></b>
       <div class="hint">${esc(dfmt(x.date))} · ${where(x)}</div>
       <p>${esc((x.summary || "").slice(0, 220))}${(x.summary || "").length > 220 ? "…" : ""}</p>
-      <a href="${href(x)}">${esc(I.full)} →</a></div>`;
+      <a href="${href(x)}">${esc(I.full)}</a></div>`;
   }
 
   const pass = (x) => {
