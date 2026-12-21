@@ -3,9 +3,9 @@
   const I = window.I18N || {};
   const S = window.SITE || {};
   const $ = (s) => document.querySelector(s);
-  const lang = document.body.dataset.lang || "en";
+  const lang = document.body.dataset.lang || "de";
   const P = document.body.dataset.prefix || "";
-  const root = P + (lang === "en" ? "" : lang + "/");
+  const root = P + (lang === "de" ? "" : lang + "/");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const slug = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
@@ -13,7 +13,7 @@
     const [inc, sc] = await Promise.all(["incidents", "scams"].map((n) => fetch(`${P}data/${n}.${lang}.json`).then((r) => r.json()).catch(() => ({ items: [] }))));
     return { inc: inc.items || [], scams: sc.items || [] };
   };
-  const href = (x) => `${x.tr === false ? P : root}incident/${encodeURIComponent(x.id)}.html`;
+  const href = (x) => `${x.tr === false ? P + "en/" : root}incident/${encodeURIComponent(x.id)}.html`;
 
   // ---------- company picker (shared by risk check and alerts) ----------
   // Suggestions appear only while typing and disappear when the field is empty.

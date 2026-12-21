@@ -2,12 +2,15 @@
 # Each edition only shows incidents the agent translated for it (see AGENT.md).
 
 LANGS = {
-    "en": {"name": "English", "locale": "en_GB", "path": ""},
-    "de": {"name": "Deutsch", "locale": "de_CH", "path": "de"},
+    # German is the main edition (site root). English is the source language of the data
+    # (the agent writes English and German, see AGENT.md); FR/IT are machine-translated.
+    "de": {"name": "Deutsch", "locale": "de_CH", "path": ""},
+    "en": {"name": "English", "locale": "en_GB", "path": "en"},
     "fr": {"name": "Français", "locale": "fr_CH", "path": "fr"},
     "it": {"name": "Italiano", "locale": "it_CH", "path": "it"},
-    "es": {"name": "Español", "locale": "es_ES", "path": "es"},
 }
+MAIN_LANG = "de"
+EN_ROOT = "en/"
 
 T = {
 "en": {

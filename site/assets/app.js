@@ -3,9 +3,9 @@
 (() => {
   const I = window.I18N || {};
   const $ = (s) => document.querySelector(s);
-  const lang = document.body.dataset.lang || "en";
+  const lang = document.body.dataset.lang || "de";
   const P = document.body.dataset.prefix || "";
-  const root = P + (lang === "en" ? "" : lang + "/");
+  const root = P + (lang === "de" ? "" : lang + "/");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtN = (n) => (n >= 1e9 ? (n / 1e9).toFixed(1) + " bn" : n >= 1e6 ? (n / 1e6).toFixed(1) + " M" : Number(n).toLocaleString("de-CH"));
   const locale = { en: "en-GB", de: "de-CH", fr: "fr-CH", it: "it-CH", es: "es-ES" }[lang];
@@ -27,7 +27,7 @@
   const F = { q: "", status: "", type: "", country: "", data: false, month: "" };
 
   function card(x) {
-    const href = `${x.tr === false ? P : root}incident/${encodeURIComponent(x.id)}.html`;
+    const href = `${x.tr === false ? P + "en/" : root}incident/${encodeURIComponent(x.id)}.html`;
     const facts = [esc(dfmt(x.date)), esc(cname(x.country)), esc(sector(x.sector)), esc(I.type[x.type] || x.type)];
     if (x.actor) facts.push(`${esc(I.actor)}: <b>${esc(x.actor)}</b>`);
     if (x.records) facts.push(`${esc(I.records)}: <b>${fmtN(x.records)}</b>`);

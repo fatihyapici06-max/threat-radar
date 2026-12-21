@@ -24,7 +24,7 @@ from babel import Locale
 from babel.dates import format_date
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from i18n import LANGS, T, IMPACT_RULES  # noqa: E402
+from i18n import LANGS, T, IMPACT_RULES, MAIN_LANG, EN_ROOT  # noqa: E402
 from i18n_extra import X  # noqa: E402
 from i18n_scam import SC  # noqa: E402
 for _l in T:
@@ -37,7 +37,7 @@ SITE = ROOT / "site"
 CONTENT = ROOT / "content"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
 BASE = CFG["site_url"].rstrip("/")
-BRAND = CFG.get("brand", "Threat Radar")
+BRAND = CFG.get("brand", "Cyber Warning")
 MIN = CFG.get("landing_min", {"country": 5, "sector": 5, "company": 2})
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date()
@@ -121,8 +121,8 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
     p = depth_prefix(file_rel)
     canon = f"{BASE}/{file_rel}".replace("/index.html", "/")
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{e(u)}">' for l, u in alternates.items())
-    if "en" in alternates:
-        alt += f'<link rel="alternate" hreflang="x-default" href="{e(alternates["en"])}">'
+    if MAIN_LANG in alternates:
+        alt += f'<link rel="alternate" hreflang="x-default" href="{e(alternates[MAIN_LANG])}">'
     ver = f'<meta name="google-site-verification" content="{e(CFG["google_site_verification"])}">' if CFG.get("google_site_verification") else ""
     return f"""<!DOCTYPE html><html lang="{ed.lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -166,7 +166,7 @@ def footer(ed, file_rel):
 
 def card(ed, x, p, short=True):
     L = ed.L
-    href = f"{p}{ed.root if x.get('tr', True) else ''}incident/{e(x['id'])}.html"
+    href = f"{p}{ed.root if x.get('tr', True) else EN_ROOT}incident/{e(x['id'])}.html"
     facts = [ed.date(x["date"]), ed.country(x["country"]), ed.sector(x["sector"]), L["type"].get(x["type"], x["type"])]
     if x.get("actor"):
         facts.append(f"{L['actor']}: <b>{e(x['actor'])}</b>")
@@ -324,7 +324,7 @@ def build_incident(ed, x, items, alts):
 {scorecard(ed, x.get('org'), [r for r in items if r.get('org') == x.get('org')], p) if x.get('org') else ''}
 <div id="aff-slot" data-aff="{','.join(aff_kinds(x))}"></div>
 <div class="ad ad-wide" data-slot="mid"></div>
-{('<h2>' + e(L['related']) + '</h2><ul class="related">' + ''.join(f'<li><a href="{e(r["id"]) + ".html" if r.get("tr", True) else p + "incident/" + e(r["id"]) + ".html"}">{e(r["title"])}</a> <span class="hint">{e(ed.date(r["date"]))}</span></li>' for r in rel) + '</ul>') if rel else ''}
+{('<h2>' + e(L['related']) + '</h2><ul class="related">' + ''.join(f'<li><a href="{e(r["id"]) + ".html" if r.get("tr", True) else p + EN_ROOT + "incident/" + e(r["id"]) + ".html"}">{e(r["title"])}</a> <span class="hint">{e(ed.date(r["date"]))}</span></li>' for r in rel) + '</ul>') if rel else ''}
 </main>"""
     weak = x["status"] in ("claimed", "unverified") and len(x.get("sources") or []) < 2
     robots = '<meta name="robots" content="noindex,follow">' if weak else ""
@@ -527,7 +527,7 @@ def build_guides(ed, guides, all_guides, alts_for, urls):
     rest = [g for g in GUIDES_EN if g["slug"] not in mine]
     pf = depth_prefix(ed.file(f))
     body = f"""<main class="wrap article"><h1>{e(L['guides_h'])}</h1><p>{e(L['guides_p'])}</p>
-<div class="guide-grid">{''.join(f'<a class="guide-card" href="{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in guides)}{''.join(f'<a class="guide-card" href="{pf}guides/{e(g["slug"])}.html" hreflang="en"><b>{e(g["title"])}</b><span>{e(g["description"])} (English)</span></a>' for g in rest)}</div></main>"""
+<div class="guide-grid">{''.join(f'<a class="guide-card" href="{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in guides)}{''.join(f'<a class="guide-card" href="{pf}{EN_ROOT}guides/{e(g["slug"])}.html" hreflang="en"><b>{e(g["title"])}</b><span>{e(g["description"])} (English)</span></a>' for g in rest)}</div></main>"""
     page(ed, f, f"{L['guides_h']} | {BRAND}", L["guides_p"], a, body)
     urls.append((ed.url("guides/"), TODAY.isoformat(), a))
 
@@ -670,7 +670,7 @@ def main():
         out(f"data/scams.{l}.json", json.dumps({"items": scams[l]}, ensure_ascii=False, separators=(",", ":")))
 
     # 404 (GitHub Pages serves /404.html for every missing page)
-    ed = eds["en"]
+    ed = eds[MAIN_LANG]
     nf = '<main class="wrap article"><h1>Page not found</h1><p>This page doesn\'t exist or the incident was removed.</p><ul>' + "".join(
         f'<li><a href="/{LANGS[l]["path"] + "/" if LANGS[l]["path"] else ""}">{e(T[l]["nf_home"])}</a> ({LANGS[l]["name"]})</li>' for l in LANGS) + "</ul></main>"
     out("404.html", head(ed, "404.html", f"404 | {BRAND}", "Page not found", {}).replace('href="assets/', 'href="/assets/').replace('src="assets/', 'src="/assets/') + nf + "</body></html>")

@@ -1,4 +1,4 @@
-# Threat Radar – go-live guide
+# Cyber Warning – go-live guide
 
 A static website that needs no server. An **incident agent** (Claude, on a schedule)
 researches cyber incidents worldwide and writes them into `content/incidents.json`.

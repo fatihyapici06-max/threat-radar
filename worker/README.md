@@ -34,7 +34,7 @@ Resend has a free tier (a few thousand e-mails per month).
    npx wrangler secret put STRIPE_SECRET_KEY
    npx wrangler secret put RESEND_API_KEY
    ```
-5. Deploy: `npx wrangler deploy`. Note the address it prints (e.g. `https://threat-radar-ai.<you>.workers.dev`),
+5. Deploy: `npx wrangler deploy`. Note the address it prints (e.g. `https://cyber-warning-ai.<you>.workers.dev`),
    or connect a subdomain like `ai.your-domain.com` in Cloudflare.
 6. Stripe → Developers → Webhooks → add endpoint `https://<worker address>/stripe-webhook`,
    events `checkout.session.completed` and `checkout.session.async_payment_succeeded`.

@@ -5,7 +5,7 @@ import worker, { verifyStripe, parseResult, reportEmail, buildPrompt } from "../
 
 const kv = new Map();
 const STORE = { async get(k, t) { const v = kv.get(k); return v == null ? null : t === "json" ? JSON.parse(v) : v; }, async put(k, v) { kv.set(k, v); } };
-const env = { MODE: "both", STORE, ALLOWED_ORIGINS: "https://site.test", STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ANTHROPIC_API_KEY: "ak", RESEND_API_KEY: "re", MAIL_FROM: "x@site.test", PRICE_SINGLE: "250", PRICE_PACK: "900", PACK_SIZE: "5", BRAND: "Threat Radar" };
+const env = { MODE: "both", STORE, ALLOWED_ORIGINS: "https://site.test", STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ANTHROPIC_API_KEY: "ak", RESEND_API_KEY: "re", MAIL_FROM: "x@site.test", PRICE_SINGLE: "250", PRICE_PACK: "900", PACK_SIZE: "5", BRAND: "Cyber Warning" };
 const calls = [];
 let paid = false, claudeFails = 0;
 const sessions = {};

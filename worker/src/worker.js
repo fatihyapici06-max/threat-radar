@@ -119,7 +119,7 @@ async function checkout(req, env) {
     mode: "payment",
     "line_items[0][price_data][currency]": env.CURRENCY || "chf",
     "line_items[0][price_data][unit_amount]": String(amount),
-    "line_items[0][price_data][product_data][name]": pack === 5 ? `${size} AI scam checks – ${env.BRAND || "Threat Radar"}` : `AI scam check – ${env.BRAND || "Threat Radar"}`,
+    "line_items[0][price_data][product_data][name]": pack === 5 ? `${size} AI scam checks – ${env.BRAND || "Cyber Warning"}` : `AI scam check – ${env.BRAND || "Cyber Warning"}`,
     "line_items[0][quantity]": "1",
     customer_email: b.email,
     locale: input.lang,
@@ -368,7 +368,7 @@ async function mail(env, to, subject, html, text) {
   if (!r.ok) throw new Error("resend " + r.status + " " + (await r.text()));
 }
 async function sendReport(env, to, lang, r, code, left) {
-  const m = reportEmail(lang, r, code, left, env.BRAND || "Threat Radar");
+  const m = reportEmail(lang, r, code, left, env.BRAND || "Cyber Warning");
   await mail(env, to, m.subject, m.html, m.text);
 }
 async function sendFailure(env, to, lang, code) {

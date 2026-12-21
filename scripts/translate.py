@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Machine-translates incident and scam texts into DE/FR/IT/ES before the site is built.
+Machine-translates incident and scam texts into DE/FR/IT before the site is built.
 
 Every text is translated once and stored in content/translations/<lang>.json
 (a translation memory), so later runs only pay for new or changed text.
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 TR = CONTENT / "translations"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
-LANGS = ["de", "fr", "it", "es"]
+LANGS = ["de", "fr", "it"]
 FIELDS = ["title", "summary", "status_note", "advice", "data_types", "channel", "looks_like", "do", "basis"]
 LIMIT = int(CFG.get("translate_max_chars_per_run", 120000))
 

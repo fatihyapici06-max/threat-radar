@@ -1,19 +1,20 @@
-name: Update data and deploy
+name: Check, translate and send alerts
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes
+    - cron: "7 * * * *"   # every hour
   push:
     branches: [main]
   workflow_dispatch:
 
+# The website itself is built and hosted by Cloudflare Pages (project "cyber-warning"),
+# which rebuilds automatically on every push to main. This workflow checks the data,
+# fills the translation memory and sends the alert e-mails.
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: site
   cancel-in-progress: true
 
 jobs:
@@ -58,32 +59,13 @@ jobs:
           git add content/translations
           git diff --cached --quiet || (git commit -m "translations: update [skip ci]" && git push)
 
-      - name: Build site
+      - name: Test build
         run: python scripts/update.py
-
-      - uses: actions/cache/save@v4
-        with:
-          path: site/data
-          key: data-${{ github.run_id }}
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
 
   # Company alerts + Monday weekly briefing (Buttondown). Runs after the site is live,
   # so links in emails always work.
   notify:
-    needs: deploy
+    needs: build
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -93,6 +75,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
+      - name: Wait for Cloudflare to publish the new pages
+        run: sleep 180
       - name: Send alerts
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}

@@ -6,7 +6,7 @@ Subscribers sign up on /alerts.html. Their choices become Buttondown tags:
   company-<name>   alerts for that company
   major            alerts for every breach with 1 million+ people
   weekly           the weekly briefing
-  lang-<xx>        their language (en, de, fr, it, es)
+  lang-<xx>        their language (de, en, fr, it)
 
 Safety:
   * The first run only records existing incidents – nobody gets emails about old news.
@@ -30,10 +30,15 @@ CONTENT = ROOT / "content"
 STATE = CONTENT / "notify_state.json"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
 BASE = CFG["site_url"].rstrip("/")
-BRAND = CFG.get("brand", "Threat Radar")
+BRAND = CFG.get("brand", "Cyber Warning")
 MODE = CFG.get("email_mode", "draft")
 API = "https://api.buttondown.com/v1/emails"
-LANGS = ["en", "de", "fr", "it", "es"]
+LANGS = ["de", "en", "fr", "it"]
+
+
+def lroot(lang):
+    """URL folder of an edition: German is the site root, the others have their own folder."""
+    return "" if lang == "de" else f"{lang}/"
 MAJOR = 1_000_000
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from i18n import T  # noqa: E402
@@ -57,7 +62,7 @@ def tr(x, lang, m):
     """Translated title/summary/advice, and the matching page URL (English page if not translated)."""
     ok = lang == "en" or (x["title"] in m and x["summary"] in m)
     t = (lambda s: m.get(s, s)) if lang != "en" and ok else (lambda s: s)
-    root = "" if lang == "en" or not ok else f"{lang}/"
+    root = lroot(lang) if ok else "en/"
     return t(x["title"]), t(x["summary"]), [t(a) for a in x.get("advice") or []], f"{BASE}/{root}incident/{x['id']}.html"
 
 
@@ -152,7 +157,7 @@ def weekly(key, items, scams, state):
             title, summary, _, url = tr(x, lang, m)
             rows.append(f"- **[{title}]({url})** – {L['status'][x['status']]}")
         scam_rows = [f"- {m.get(s['title'], s['title']) if lang != 'en' else s['title']}" for s in sc]
-        root = "" if lang == "en" else f"{lang}/"
+        root = lroot(lang)
         wi = next((x["text"] for x in json.loads((CONTENT / "weekly_intro.json").read_text()).get("items", []) if x["week"] == pk), None) if (CONTENT / "weekly_intro.json").exists() else None
         intro = (m.get(wi, wi if lang == "en" else None) if wi else None) or M["intro"]
         body = (f"{intro}\n\n" + "\n".join(rows)
@@ -196,7 +201,7 @@ def owner_report(key, state):
         dead = json.loads(lr.read_text()).get("dead", [])
         if dead:
             lines.append(f"Dead source links still open: {len(dead)}")
-    create(key, f"Threat Radar – weekly agent report {wk}", "\n".join(lines), {"predicate": "and", "groups": [], "filters": [tag("owner")]})
+    create(key, f"Cyber Warning – weekly agent report {wk}", "\n".join(lines), {"predicate": "and", "groups": [], "filters": [tag("owner")]})
     state["last_owner"] = wk
     print("[notify] owner report prepared")
 

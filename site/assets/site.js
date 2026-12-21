@@ -3,8 +3,23 @@
   const S = window.SITE || {};
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const lang = document.body.dataset.lang || "en";
+  const lang = document.body.dataset.lang || "de";
   if (S.brand) document.querySelectorAll("[data-brand]").forEach((e) => (e.textContent = S.brand));
+
+  // ---- own ad (house ad, e.g. bot-service.ch) – always labelled as advertising ----
+  const H = S.houseAd || {};
+  const onPage = (H.pages || []).some((p) => location.pathname.includes("/" + p + "/"));
+  if (H.enabled && onPage) {
+    const t = (H.text || {})[lang] || (H.text || {}).de || {};
+    const lbl = { de: "Werbung", en: "Advertisement", fr: "Publicité", it: "Pubblicità" }[lang] || "Werbung";
+    (H.slots || ["mid"]).forEach((name) => {
+      const el = document.querySelector(`.ad[data-slot="${name}"]`);
+      if (!el || !t.title) return;
+      el.removeAttribute("data-slot"); el.classList.remove("placeholder"); el.style.display = "";
+      el.innerHTML = `<div class="house-ad"><span class="ad-label">${esc(lbl)}</span><b>${esc(t.title)}</b><p>${esc(t.body || "")}</p>` +
+        `<a class="cta" href="${esc(/^https:/.test(H.url || "") ? H.url : "#")}" target="_blank" rel="sponsored noopener">${esc(t.cta || "→")}</a></div>`;
+    });
+  }
 
   // ---- ads ----
   const slots = document.querySelectorAll(".ad[data-slot]");
@@ -39,7 +54,7 @@
 
   // ---- suggest the visitor's language edition ----
   try {
-    const want = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => ["en", "de", "fr", "it", "es"].includes(l));
+    const want = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => ["de", "en", "fr", "it"].includes(l));
     const link = want && want !== lang && document.querySelector(`.langs a[hreflang="${want}"]`);
     if (link && !localStorage.getItem("langHintDismissed")) {
       const I = window.I18N?.langs?.[want]?.hint || link.textContent;

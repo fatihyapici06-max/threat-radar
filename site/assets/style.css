@@ -249,3 +249,8 @@ mark.hl{background:#ffe08a;border-radius:3px;padding:0 2px}mark.hl sup{font-size
 #scams .scam > ul{display:none}
 #scams .scam.open > ul{display:block}
 #scams .scam .more-btn{background:none;border:0;padding:0;color:var(--link,#0b5cad);font:inherit;cursor:pointer;margin-top:6px}
+
+/* own ad (house ad) */
+.house-ad{border:1px solid var(--line,#e3e8ee);border-radius:10px;padding:14px 16px;background:#fff;width:100%;text-align:left;color:var(--text,#1b2430);letter-spacing:0;font-size:15px}
+.house-ad b{display:block;font-size:16px;margin:2px 0 4px}.house-ad p{margin:0 0 8px;color:var(--muted,#5b6675)}
+.house-ad .ad-label{text-align:left}

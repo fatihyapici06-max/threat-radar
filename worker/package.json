@@ -1,2 +1,2 @@
-{ "name": "threat-radar-ai", "private": true, "type": "module",
+{ "name": "cyber-warning-ai", "private": true, "type": "module",
   "scripts": { "test": "node test/test.mjs", "deploy": "wrangler deploy" } }

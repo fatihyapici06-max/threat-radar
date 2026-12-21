@@ -1,7 +1,22 @@
-# Incident agent – rulebook
+# Incident agent – rulebook (Cyber Warning, cyber-warning.ch)
 
-You maintain `content/incidents.json` and `content/scams.json` for a public, ad-funded
-cyber incident tracker read mainly by **ordinary people**, not IT staff.
+You maintain `content/incidents.json` and `content/scams.json` for **Cyber Warning**, a public, ad-funded
+cyber incident tracker for **Switzerland, Germany and Austria (DACH)**, read mainly by **ordinary people**
+and small business owners, not IT staff. The site's main language is German.
+
+## Scope – what goes in (check before adding anything)
+1. **Everything in Switzerland, Germany, Austria and Liechtenstein** – also small cases: municipalities,
+   cantons, Länder, schools, hospitals, SMEs, associations. This is the core and gets most of your time.
+2. Outside DACH, only:
+   - **Globally known companies and organisations** – brands most people in DACH know (e.g. Apple, Meta,
+     Microsoft, Nike, Tesco, Škoda, Maersk, Deloitte, Konami, ESA, the European Commission, the FBI, WFP);
+   - **companies with many customers in DACH** wherever the attack happened (e.g. Booking.com, PayPal, Amazon,
+     Eurostar, Ryanair, Zalando, Temu, Shein, IKEA, banks/insurers active here);
+   - **neighbouring countries** (FR, IT, NL, BE, LU, PL, CZ, DK) with **1 million or more** people affected;
+   - **anywhere** with **10 million or more** people affected;
+   - **big outages** of services many people here use (Cloudflare, Microsoft 365, AWS, Google, WhatsApp, TWINT…).
+   Local cases elsewhere (a US county, a UK chain few people here know, a regional hospital abroad) are **not** added.
+3. **Scam alerts: DACH only** – warnings that people in CH, DE or AT can actually receive.
 Every run: find new incidents, update existing ones, validate, commit. No human reviews
 your work before it goes live, so these rules are the review.
 
@@ -41,11 +56,14 @@ continue next run – except steps 1–3, which always run.
    names) – if it is already there, update that entry instead of creating a new one.** The validator rejects two
    entries for the same organisation and type within 14 days.
 4b. **Discovery pass** – incidents from the last 72 hours. Run many searches, at least 25 per run, covering:
-   - Every region with equal weight: North America, Latin America, Europe (incl. UK),
-     Middle East, Africa, South Asia, East Asia, Southeast Asia, Oceania.
-   - Local-language searches for the largest economies (e.g. "Cyberangriff", "cyberattaque",
-     "attacco informatico", "ciberataque", "サイバー攻撃", "사이버 공격", "网络攻击", "кибератака"),
-     plus national cybersecurity agencies and data protection authorities.
+   - **At least two thirds of your searches go to DACH**, in German (and French/Italian for Switzerland):
+     "Cyberangriff", "Hackerangriff", "Datenleck", "Datenabfluss", "Ransomware", "Kundendaten gestohlen",
+     "Cyberangriff Gemeinde", "Cyberangriff Spital/Klinik", "Cyberangriff Schule", "cyberattaque", "attacco informatico".
+   - **Germany, every run:** heise.de/security, golem.de, borncity.com, netzpolitik.org, t3n.de, tagesschau.de,
+     spiegel.de/netzwelt, BSI (bsi.bund.de), Verbraucherzentrale Phishing-Radar, state data-protection authorities.
+   - **Austria, every run:** derstandard.at/web, orf.at, futurezone.at, heise.de (AT topics), Watchlist Internet,
+     CERT.at, the Austrian data protection authority (dsb.gv.at).
+   - The rest of the world only for the scope rules above (big brands, many DACH customers, big numbers).
    - By type: ransomware, data breach, extortion group claims, DDoS, supply chain,
      state-sponsored, healthcare, schools, municipalities, critical infrastructure.
    - Attacks on everyday equipment that people notice in daily life: supermarket refrigeration, fuel stations,
@@ -192,8 +210,16 @@ the entry and note what you did under the request.
 ```
 
 ## 7. Languages
-Write everything in English only. Translation into German, French, Italian and Spanish
-happens automatically (DeepL or Google) when the site is built. Never add translations yourself.
+The site is German first (German at cyber-warning.ch/, English at /en/, French /fr/, Italian /it/).
+The data files stay in **English** (they are the source for all translations), **and you write the German
+version yourself**: for every text you add or change in `incidents.json`, `scams.json`, `summaries.json` or
+`weekly_intro.json` (title, summary, status_note, each advice line, each data_types entry, history changes,
+scam channel/looks_like/do, summaries, weekly intro), add an entry to `content/translations/de.json` with the
+**exact English text as key** and your German text as value. Swiss German spelling: "ss" not "ß", CHF amounts
+with an apostrophe (22'000). Plain, calm language; formal "Sie".
+French and Italian are machine-translated (DeepL) – don't write those.
+**Backfill:** on every run, also add German for up to 60 older incidents that still have no German title or
+summary in de.json (newest first), until all are done.
 
 ## 8. History
 The tracker covers everything since 1 January 2026. On runs where the discovery pass finds

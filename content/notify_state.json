@@ -143,16 +143,6 @@
   "woolworths-2026-12"
  ],
  "initialized": true,
- "anon": [
-  "clop-claim-energy-2026-08",
-  "clop-claim-health-tech-2026-08",
-  "clop-claim-industrial-2026-08",
-  "crimson-claim-us-isp-2026-01",
-  "cz-ministry-network-2026-12",
-  "data-sale-claim-it-services-2026-07",
-  "gentlemen-claim-us-payments-2026-10",
-  "lockbit-claim-us-lender-2026-08",
-  "safepay-claim-au-accounting-2026-07"
- ],
+ "anon": [],
  "named": []
 }
