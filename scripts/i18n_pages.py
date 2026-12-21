@@ -2,6 +2,9 @@
 # German (Swiss spelling, "ss", formal "Sie") is the main edition.
 PG = {
     "de": {
+        "n_map": "Karte", "map_title": "Karte der Vorfälle", "map_intro": "Zoomen Sie in die Karte und klicken Sie auf einen Punkt, um den Fall zu sehen. Fälle aus der Schweiz, Deutschland und Österreich stehen am Firmensitz oder Ort des Vorfalls; andere Länder in der Landesmitte. Zahlen in Kreisen bündeln mehrere Fälle – hineinzoomen oder anklicken.",
+        "map_v_ch": "Schweiz", "map_v_dach": "DACH", "map_v_eu": "Europa", "map_v_world": "Welt", "map_in_view": "{n} von {t} Fällen im Kartenausschnitt", "map_none": "Keine Fälle in diesem Ausschnitt – herauszoomen oder Filter ändern.",
+        "map_no_town": "genauer Ort unbekannt", "map_more": "Es werden die 30 neuesten Fälle im Ausschnitt gezeigt – hineinzoomen für mehr.", "map_legend": "Farbe = Kennzeichnung:", "map_open": "Interaktive Karte öffnen",
         "n_msg": "Nachricht prüfen", "n_company": "Firma prüfen", "n_warn": "Warnungen", "n_inc": "Vorfälle",
         "n_guides": "Ratgeber", "n_alert": "E-Mail-Alarm", "n_home": "Start",
         "h_title": "Betrug und Datenlecks in der Schweiz – einfach erklärt",
@@ -36,6 +39,9 @@ PG = {
         "more_cases": "Mehr Fälle",
     },
     "en": {
+        "n_map": "Map", "map_title": "Incident map", "map_intro": "Zoom into the map and click a point to see the case. Cases in Switzerland, Germany and Austria sit at the company's head office or where it happened; other countries at the country's centre. Numbers in circles group several cases – zoom in or click them.",
+        "map_v_ch": "Switzerland", "map_v_dach": "DACH", "map_v_eu": "Europe", "map_v_world": "World", "map_in_view": "{n} of {t} cases in the visible area", "map_none": "No cases in this area – zoom out or change the filters.",
+        "map_no_town": "exact place unknown", "map_more": "Showing the 30 newest cases in view – zoom in for more.", "map_legend": "Colour = label:", "map_open": "Open the interactive map",
         "n_msg": "Check a message", "n_company": "Check a company", "n_warn": "Warnings", "n_inc": "Incidents",
         "n_guides": "Guides", "n_alert": "Email alerts", "n_home": "Home",
         "h_title": "Scams and data breaches in Switzerland – explained simply",
@@ -70,6 +76,9 @@ PG = {
         "more_cases": "More cases",
     },
     "fr": {
+        "n_map": "Carte", "map_title": "Carte des incidents", "map_intro": "Zoomez et cliquez sur un point pour voir le cas. Les cas en Suisse, en Allemagne et en Autriche sont placés au siège de l'entreprise ou au lieu de l'incident; les autres pays au centre du pays. Les chiffres regroupent plusieurs cas – zoomez ou cliquez.",
+        "map_v_ch": "Suisse", "map_v_dach": "DACH", "map_v_eu": "Europe", "map_v_world": "Monde", "map_in_view": "{n} sur {t} cas dans la zone visible", "map_none": "Aucun cas dans cette zone – dézoomez ou changez les filtres.",
+        "map_no_town": "lieu exact inconnu", "map_more": "Les 30 cas les plus récents de la zone sont affichés – zoomez pour plus.", "map_legend": "Couleur = statut :", "map_open": "Ouvrir la carte interactive",
         "n_msg": "Vérifier un message", "n_company": "Vérifier une entreprise", "n_warn": "Alertes", "n_inc": "Incidents",
         "n_guides": "Guides", "n_alert": "Alerte e-mail", "n_home": "Accueil",
         "h_title": "Arnaques et fuites de données en Suisse – expliquées simplement",
@@ -104,6 +113,9 @@ PG = {
         "more_cases": "Plus de cas",
     },
     "it": {
+        "n_map": "Mappa", "map_title": "Mappa degli incidenti", "map_intro": "Ingrandite la mappa e cliccate su un punto per vedere il caso. I casi in Svizzera, Germania e Austria sono alla sede dell'azienda o nel luogo dell'incidente; gli altri paesi al centro del paese. I numeri raggruppano più casi – ingrandite o cliccate.",
+        "map_v_ch": "Svizzera", "map_v_dach": "DACH", "map_v_eu": "Europa", "map_v_world": "Mondo", "map_in_view": "{n} di {t} casi nell'area visibile", "map_none": "Nessun caso in quest'area – riducete lo zoom o cambiate i filtri.",
+        "map_no_town": "luogo esatto sconosciuto", "map_more": "Sono mostrati i 30 casi più recenti dell'area – ingrandite per altri.", "map_legend": "Colore = stato:", "map_open": "Aprire la mappa interattiva",
         "n_msg": "Verifica messaggio", "n_company": "Verifica azienda", "n_warn": "Avvisi", "n_inc": "Incidenti",
         "n_guides": "Guide", "n_alert": "Avviso e-mail", "n_home": "Home",
         "h_title": "Truffe e fughe di dati in Svizzera – spiegate in modo semplice",

@@ -140,7 +140,7 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
 
 
 NAV = [("tools/scam-check.html", "n_msg"), ("check.html", "n_company"), ("warnings.html", "n_warn"),
-       ("incidents.html", "n_inc"), ("guides/", "n_guides"), ("alerts.html", "n_alert")]
+       ("incidents.html", "n_inc"), ("map.html", "n_map"), ("guides/", "n_guides"), ("alerts.html", "n_alert")]
 
 
 def header(ed, file_rel, alternates):
@@ -336,8 +336,7 @@ def build_incidents_page(ed, items, alts, landing):
 <div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in ([y for y in items if y['country'] == 'CH'] + [y for y in items if y['country'] != 'CH'])[:10])}</div>
 <button id="more" class="more" type="button"{'' if len(items) > 10 else ' hidden'}>{e(L['show_more'])}</button></section>
 <div class="ad ad-wide" data-slot="mid"></div>
-<section id="map" class="card"><div class="card-head"><h2>{e(L['map_h'].format(y=TODAY.year))}</h2><span class="hint">{e(L['map_hint'])}</span></div>
-<div class="map-box" id="map-box"></div>
+<section class="card"><div class="card-head"><h2>{e(L['map_title'])}</h2><a class="btn" href="{p}{ed.root}map.html">{e(L['map_open'])} →</a></div>
 <div class="side-lists"><h3>{e(L['by_status'])}</h3><ol class="bars">{bars([(L['status'][k], n) for k, n in tally(items, lambda x: x['status'])], len(items))}</ol>
 <h3>{e(L['by_sector'])}</h3><ol class="bars alt">{bars([(ed.sector(k), n) for k, n in tally(items, lambda x: x['sector'])[:6]])}</ol>
 <h3>{e(L['by_type'])}</h3><ol class="bars alt">{bars([(L['type'].get(k, k), n) for k, n in tally(items, lambda x: x['type'])[:6]])}</ol></div></section>
@@ -345,6 +344,32 @@ def build_incidents_page(ed, items, alts, landing):
 </div><aside class="side-col"><div class="ad ad-tall sticky" data-slot="side"></div></aside></main>"""
     page(ed, "incidents.html", f"{L['incs_title']} | {BRAND}", L["inc_intro"], alts, body,
          scripts=page_js(ed, p) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script>')
+
+
+def build_map(ed, items, alts):
+    L, f = ed.L, ed.file("map.html")
+    p = depth_prefix(f)
+    cdn = "https://cdn.jsdelivr.net/npm/"
+    headx = (f'<link rel="stylesheet" href="{cdn}leaflet@1.9.4/dist/leaflet.css">'
+             f'<link rel="stylesheet" href="{cdn}leaflet.markercluster@1.5.3/dist/MarkerCluster.css">'
+             f'<link rel="stylesheet" href="{cdn}leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">')
+    js = {"status": L["status"], "full": L["full"], "load_err": L["load_err"], "in_view": L["map_in_view"], "none": L["map_none"], "no_town": L["map_no_town"]}
+    legend = "".join(f'<span><i class="dot {k}"></i>{e(L["status"][k])}</span>' for k in ("confirmed", "reported", "claimed", "unverified", "denied"))
+    body = f"""<main class="wrap map-page">
+<h1>{e(L['map_title'])}</h1><p class="lead">{e(L['map_intro'])}</p>
+<div class="toolbar map-tools"><span class="view-btns">{''.join(f'<button type="button" class="chip" data-view="{v}">{e(L["map_v_" + v])}</button>' for v in ("ch", "dach", "eu", "world"))}</span>
+<input id="m-q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
+<select id="m-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
+<select id="m-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
+<select id="m-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select></div>
+<div id="map" class="map-big" role="region" aria-label="{e(L['map_title'])}"></div>
+<p class="map-legend hint">{e(L['map_legend'])} {legend}</p>
+<section class="card"><div class="card-head"><h2 id="map-count" aria-live="polite"></h2></div><ul id="map-list" class="mini-list"></ul><p id="map-more" class="hint" hidden>{e(L['map_more'])}</p></section>
+</main>"""
+    scripts = (f"<script>window.MAPI={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"
+               f'<script src="{cdn}leaflet@1.9.4/dist/leaflet.js"></script><script src="{cdn}leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>'
+               f'<script src="{p}assets/map.js?v={_v("map.js")}"></script>')
+    page(ed, "map.html", f"{L['map_title']} | {BRAND}", L["map_intro"], alts, body, extra_head=headx, scripts=scripts)
 
 
 def build_warnings(ed, scams, alts):
@@ -712,7 +737,7 @@ def main():
         }
         home_alts = alts_for("", LANGS)
         build_home(ed, items[l], scams[l], home_alts, lk, guides[l])
-        for rel, fn in (("check.html", lambda a: build_check(ed, items[l], a)), ("incidents.html", lambda a: build_incidents_page(ed, items[l], a, lk)), ("warnings.html", lambda a: build_warnings(ed, scams[l], a))):
+        for rel, fn in (("check.html", lambda a: build_check(ed, items[l], a)), ("incidents.html", lambda a: build_incidents_page(ed, items[l], a, lk)), ("warnings.html", lambda a: build_warnings(ed, scams[l], a)), ("map.html", lambda a: build_map(ed, items[l], a))):
             fn(alts_for(rel, LANGS))
             urls.append((ed.url(rel), TODAY.isoformat(), alts_for(rel, LANGS)))
         for rel in build_tools(ed, lambda r: alts_for(r, LANGS)):

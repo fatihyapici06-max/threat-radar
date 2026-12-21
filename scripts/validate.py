@@ -83,6 +83,11 @@ def main():
         if st == "confirmed" and len(srcs) < 1: errs.append(f"{tag}: confirmed needs a source")
         if len(x.get("summary", "")) > 900: errs.append(f"{tag}: summary too long (copyright/readability)")
         if x.get("hibp") and not re.fullmatch(r"[A-Za-z0-9]{2,60}", str(x["hibp"])): errs.append(f"{tag}: hibp must be the breach Name from haveibeenpwned.com/breach/<Name>")
+        pl = x.get("place")
+        if pl is not None and not (isinstance(pl, dict) and pl.get("name") and isinstance(pl.get("lat"), (int, float)) and isinstance(pl.get("lon"), (int, float)) and -90 <= pl["lat"] <= 90 and -180 <= pl["lon"] <= 180):
+            errs.append(f"{tag}: place needs name, lat and lon (AGENT.md section 4)")
+        if x.get("country") in ("CH", "DE", "AT", "LI") and not pl:
+            errs.append(f"{tag}: Swiss/German/Austrian incidents need 'place' (town + coordinates) for the map")
         for h in x.get("history") or []:
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(h.get("date", ""))) or not h.get("change"): errs.append(f"{tag}: history entries need date and change")
             if h.get("source") and not str(h["source"]).startswith("https://"): errs.append(f"{tag}: history source must be https")

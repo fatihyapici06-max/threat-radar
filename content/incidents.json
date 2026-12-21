@@ -36,7 +36,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "tim-2026-12",
@@ -57,7 +62,12 @@
      "kind": "news"
     }
    ],
-   "org": "Ti&m"
+   "org": "Ti&m",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "clubmed-2026-12",
@@ -145,7 +155,12 @@
      "change": "Added Transa's own statement as second source",
      "source": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "birkenstock-2026-12",
@@ -183,7 +198,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Bonn",
+    "lat": 50.7374,
+    "lon": 7.0982
+   }
   },
   {
    "id": "ibu-2026-12",
@@ -217,7 +237,12 @@
    "advice": [
     "If you use the IBU Membercenter, change your password and any password you reused.",
     "Watch your bank account and be wary of messages about visas or travel payments."
-   ]
+   ],
+   "place": {
+    "name": "Salzburg",
+    "lat": 47.8095,
+    "lon": 13.055
+   }
   },
   {
    "id": "galaxus-2026-12",
@@ -274,7 +299,12 @@
      "source": "https://www.blick.ch/schweiz/hacker-angriffe-grosse-uebersicht-fuer-die-schweiz/nw1g1c7"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "orlen-2026-12",
@@ -358,7 +388,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886
+   }
   },
   {
    "id": "eurostar-2026-12",
@@ -506,7 +541,12 @@
      "kind": "news"
     }
    ],
-   "org": "Axpo"
+   "org": "Axpo",
+   "place": {
+    "name": "Baden",
+    "lat": 47.4733,
+    "lon": 8.3059
+   }
   },
   {
    "id": "vodafoneziggo-2026-12",
@@ -615,7 +655,12 @@
      "change": "Checked against SIG statement via Swissinfo and La Télé: data types expanded (email, phone, customer numbers)",
      "source": "https://www.swissinfo.ch/eng/various/geneva-sig-falls-victim-to-a-customer-data-breach/92562402"
     }
-   ]
+   ],
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "us-doj-2026-12",
@@ -708,7 +753,12 @@
      "change": "Added",
      "source": "https://latele.ch/articles/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "terre-des-hommes-2026-12",
@@ -746,7 +796,12 @@
    "advice": [
     "Check the IBAN on any donation slip against the one on the charity's official website before paying.",
     "Be wary of letters or calls asking for an urgent or 'corrected' donation."
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "dolder-grand-2026-12",
@@ -783,7 +838,12 @@
    "advice": [
     "Don't pay extra charges requested by WhatsApp, SMS or email, even if they quote your real booking – call the hotel on the number on its website.",
     "Never enter card details through a link sent in a message about your stay."
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "laudinella-2026-12",
@@ -818,7 +878,12 @@
    "advice": [
     "Don't pay through links in WhatsApp messages about your hotel stay – contact the hotel directly.",
     "Real booking details in a message don't prove it is genuine."
-   ]
+   ],
+   "place": {
+    "name": "St. Moritz",
+    "lat": 46.4908,
+    "lon": 9.8355
+   }
   },
   {
    "id": "galliker-2026-12",
@@ -840,7 +905,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Dagmersellen",
+    "lat": 47.2128,
+    "lon": 7.9886
+   }
   },
   {
    "id": "titlis-2026-12",
@@ -873,7 +943,12 @@
    ],
    "advice": [
     "If you bought Titlis tickets online, check your card statement and report unknown charges to your bank."
-   ]
+   ],
+   "place": {
+    "name": "Engelberg",
+    "lat": 46.8211,
+    "lon": 8.4013
+   }
   },
   {
    "id": "konami-2026-12",
@@ -969,7 +1044,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Biel",
+    "lat": 47.1368,
+    "lon": 7.2468
+   }
   },
   {
    "id": "efj-cantons-2026-12",
@@ -997,7 +1077,12 @@
     }
    ],
    "checked": "2026-12-21",
-   "status_note": "Related to the Ti&m incident (tim-2026-12)."
+   "status_note": "Related to the Ti&m incident (tim-2026-12).",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "feldschloesschen-2026-12",
@@ -1028,7 +1113,12 @@
      "kind": "news"
     }
    ],
-   "org": "Feldschlösschen"
+   "org": "Feldschlösschen",
+   "place": {
+    "name": "Rheinfelden",
+    "lat": 47.5541,
+    "lon": 7.7951
+   }
   },
   {
    "id": "atlascopco-2026-12",
@@ -1137,7 +1227,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Winterthur",
+    "lat": 47.4988,
+    "lon": 8.7237
+   }
   },
   {
    "id": "trezor-2026-12",
@@ -1547,7 +1642,12 @@
      "kind": "news"
     }
    ],
-   "org": "Bedag Informatik"
+   "org": "Bedag Informatik",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "aleno-2026-12",
@@ -1591,7 +1691,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "suntory-2026-12",
@@ -1659,7 +1764,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "wilen-school-2026-12",
@@ -1681,7 +1791,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Wilen",
+    "lat": 47.4517,
+    "lon": 9.0303
+   }
   },
   {
    "id": "vestiaire-collective-2026-12",
@@ -1734,7 +1849,12 @@
      "kind": "news"
     }
    ],
-   "org": "Abacus"
+   "org": "Abacus",
+   "place": {
+    "name": "St. Gallen",
+    "lat": 47.4245,
+    "lon": 9.3767
+   }
   },
   {
    "id": "nestle-2026-12",
@@ -1771,7 +1891,12 @@
     }
    ],
    "org": "Nestlé",
-   "hibp": "Nestle"
+   "hibp": "Nestle",
+   "place": {
+    "name": "Vevey",
+    "lat": 46.4628,
+    "lon": 6.8419
+   }
   },
   {
    "id": "changi-2026-12",
@@ -1897,7 +2022,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Chur",
+    "lat": 46.8508,
+    "lon": 9.532
+   }
   },
   {
    "id": "hostelworld-2026-12",
@@ -2041,7 +2171,12 @@
      "change": "Added DHL's own statement; corrected 'customer data' to limited business-customer and employee data and noted private customers not affected",
      "source": "https://www.dhl.com/de-de/home/wichtige-informationen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html"
     }
-   ]
+   ],
+   "place": {
+    "name": "Bonn",
+    "lat": 50.7374,
+    "lon": 7.0982
+   }
   },
   {
    "id": "tesco-whoosh-2026-12",
@@ -2135,7 +2270,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   }
   },
   {
    "id": "nius-2026-12",
@@ -2173,7 +2313,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "hashicorp-2026-12",
@@ -2261,7 +2406,12 @@
      "change": "Group Ven0m published the data; it claims about 20,000 email addresses incl. work addresses of Valais public bodies and some 500–600 police and justice staff",
      "source": "https://www.gmx.ch/magazine/politik/hackerangriff-schweiz-tausende-polizei-justizdaten-erbeutet-43072594"
     }
-   ]
+   ],
+   "place": {
+    "name": "Sitten",
+    "lat": 46.2331,
+    "lon": 7.3606
+   }
   },
   {
    "id": "guebelin-2026-12",
@@ -2291,7 +2441,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Luzern",
+    "lat": 47.0502,
+    "lon": 8.3093
+   }
   },
   {
    "id": "csbe-2026-12",
@@ -2319,7 +2474,12 @@
     }
    ],
    "checked": "2026-12-21",
-   "actor": "Bravox (claimed)"
+   "actor": "Bravox (claimed)",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "munichre-2026-12",
@@ -2345,7 +2505,12 @@
      "kind": "news"
     }
    ],
-   "org": "Munich Re"
+   "org": "Munich Re",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   }
   },
   {
    "id": "state-dept-2026-12",
@@ -2449,7 +2614,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "hyundai-card-2026-12",
@@ -2550,7 +2720,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-12-08/phisher-erlangen-zugriff-auf-helsana-konten"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "stanchart-2026-12",
@@ -2659,7 +2834,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "avant-2026-12",
@@ -2846,7 +3026,12 @@
      "change": "German retailers dm, Rossmann and Hornbach confirmed they were hit by the same Bazaarvoice breach",
      "source": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/"
     }
-   ]
+   ],
+   "place": {
+    "name": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886
+   }
   },
   {
    "id": "woolworths-2026-12",
@@ -2929,7 +3114,12 @@
      "change": "Added",
      "source": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations"
     }
-   ]
+   ],
+   "place": {
+    "name": "Köln",
+    "lat": 50.9375,
+    "lon": 6.9603
+   }
   },
   {
    "id": "roche-2026-12",
@@ -2981,7 +3171,12 @@
      "change": "Rechecked: Roche still only confirms an investigation with external experts",
      "source": "https://www.swissinfo.ch/eng/pharma-health/the-roche-group-hit-by-a-cyberattack/92486092"
     }
-   ]
+   ],
+   "place": {
+    "name": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886
+   }
   },
   {
    "id": "doordash-2026-12",
@@ -3085,7 +3280,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Heidelberg",
+    "lat": 49.3988,
+    "lon": 8.6724
+   }
   },
   {
    "id": "webgo-2026-12",
@@ -3119,7 +3319,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Hamburg",
+    "lat": 53.5511,
+    "lon": 9.9937
+   }
   },
   {
    "id": "moncucco-2026-12",
@@ -3158,7 +3363,12 @@
      "change": "Added",
      "source": "https://www.tio.ch/ticino/cronaca/1966803/attacco-informatico-alle-cliniche-moncucco-e-santa-chiara"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lugano",
+    "lat": 46.0037,
+    "lon": 8.9511
+   }
   },
   {
    "id": "laederach-2026-12",
@@ -3205,7 +3415,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Bilten",
+    "lat": 47.1497,
+    "lon": 9.0261
+   }
   },
   {
    "id": "tpg-webshop-2026-12",
@@ -3236,7 +3451,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "native-instruments-2026-12",
@@ -3268,7 +3488,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "maerki-baumann-2026-12",
@@ -3323,7 +3548,12 @@
      "change": "Verified via bank statement reported by finews and swissinfo; data types and summary corrected",
      "source": "https://www.finews.com/news/english-news/74756-maerki-baumann-cyberattack-data-breach-private-bank-zurich-it-provider"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "hornbach-bazaarvoice-2026-12",
@@ -3357,7 +3587,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Bornheim",
+    "lat": 49.2222,
+    "lon": 8.1636
+   }
   },
   {
    "id": "rossmann-bazaarvoice-2026-11",
@@ -3394,7 +3629,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Burgwedel",
+    "lat": 52.4925,
+    "lon": 9.8597
+   }
   },
   {
    "id": "dm-bazaarvoice-2026-11",
@@ -3443,7 +3683,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Karlsruhe",
+    "lat": 49.0069,
+    "lon": 8.4037
+   }
   },
   {
    "id": "lucky-bike-2026-11",
@@ -3476,7 +3721,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Essen",
+    "lat": 51.4556,
+    "lon": 7.0116
+   }
   },
   {
    "id": "init-deutschlandticket-2026-11",
@@ -3530,7 +3780,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Karlsruhe",
+    "lat": 49.0069,
+    "lon": 8.4037
+   }
   },
   {
    "id": "be-municipalities-2026-11",
@@ -3654,7 +3909,12 @@
      "change": "Sneaker shop Solebox (Deichmann group) emailed its customers about access to online order data with the same data categories",
      "source": "https://retail-news.de/solebox-cyberangriff-kundendaten-onlineshop/"
     }
-   ]
+   ],
+   "place": {
+    "name": "Spreitenbach",
+    "lat": 47.4227,
+    "lon": 8.3638
+   }
   },
   {
    "id": "planzer-2026-11",
@@ -3708,7 +3968,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-26/cyberkriminelle-greifen-daten-von-planzer-ab"
     }
-   ]
+   ],
+   "place": {
+    "name": "Dietikon",
+    "lat": 47.4017,
+    "lon": 8.4001
+   }
   },
   {
    "id": "fifa-2026-11",
@@ -3754,7 +4019,12 @@
      "change": "Added",
      "source": "https://therecord.media/fifa-data-breach-limited"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "samsung-sec-2026-11",
@@ -3947,7 +4217,12 @@
      "change": "Added",
      "source": "https://www.laregione.ch/cantone/ticino/1963907/dati-usi-accesso-particolare-ateneo?noamp=mobile"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lugano",
+    "lat": 46.0037,
+    "lon": 8.9511
+   }
   },
   {
    "id": "basel-landschaft-2026-11",
@@ -3994,7 +4269,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an"
     }
-   ]
+   ],
+   "place": {
+    "name": "Liestal",
+    "lat": 47.4842,
+    "lon": 7.7335
+   }
   },
   {
    "id": "hugendubel-2026-11",
@@ -4034,7 +4314,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   }
   },
   {
    "id": "metlife-2026-11",
@@ -4138,7 +4423,12 @@
      "change": "Added",
      "source": "https://www.bluewin.ch/en/digital/reka-falls-victim-to-an-attack-now-scammers-are-after-your-money-li.3675386"
     }
-   ]
+   ],
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "ms365-outage-nov-2026-11",
@@ -4268,7 +4558,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-09/cyberkriminelle-erbeuten-patienten-und-mitarbeiterdaten-von-churer"
     }
-   ]
+   ],
+   "place": {
+    "name": "Chur",
+    "lat": 46.8508,
+    "lon": 9.532
+   }
   },
   {
    "id": "ch-refrigeration-2026-11",
@@ -4290,7 +4585,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Köniz",
+    "lat": 46.9244,
+    "lon": 7.4146
+   }
   },
   {
    "id": "holcim-2026-11",
@@ -4321,7 +4621,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-04/hacker-erbeuten-360-gigabyte-daten-von-holcim"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zug",
+    "lat": 47.1662,
+    "lon": 8.5155
+   }
   },
   {
    "id": "de-supermarkets-fridges-2026-11",
@@ -4352,7 +4657,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Wuppertal",
+    "lat": 51.2562,
+    "lon": 7.1508
+   }
   },
   {
    "id": "swiss-basketball-2026-11",
@@ -4400,7 +4710,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-03/hacker-stiehlt-daten-des-schweizer-basketballverbands"
     }
-   ]
+   ],
+   "place": {
+    "name": "Fribourg",
+    "lat": 46.8065,
+    "lon": 7.1615
+   }
   },
   {
    "id": "amadeus-airlines-2026-11",
@@ -4498,7 +4813,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-02/daten-von-41500-personen-bei-waadtlaender-schulen-gestohlen"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "arara-2026-11",
@@ -4586,7 +4906,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "sihf-2026-10",
@@ -4630,7 +4955,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-28/tor-fuer-cyberkriminelle-hacker-klauen-daten-des-schweizer-eishockeyverbands"
     }
-   ]
+   ],
+   "place": {
+    "name": "Ittigen",
+    "lat": 46.9778,
+    "lon": 7.4806
+   }
   },
   {
    "id": "tcs-camping-2026-10",
@@ -4673,7 +5003,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-27/nach-angriff-ueber-php-sicherheitsluecke-nehmen-betrueger-camper-ins-visier"
     }
-   ]
+   ],
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "pizza-hut-jp-2026-10",
@@ -4776,7 +5111,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-19/onlinemagazin-republik-meldet-datenabfluss"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "offerz-2026-10",
@@ -4822,7 +5162,12 @@
      "change": "Added",
      "source": "https://www.itreseller.ch/Artikel/106410/Hackerangriff_auf_Offerz_betrifft_115000_Kunden.html"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "jp-ai-attacks-2026-10",
@@ -4886,7 +5231,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-09/ricardo-meldet-datenabfluss-bei-890000-userkonten"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zug",
+    "lat": 47.1662,
+    "lon": 8.5155
+   }
   },
   {
    "id": "pk-softech-2026-10",
@@ -4944,7 +5294,12 @@
      "change": "Added",
      "source": "https://www.srf.ch/news/schweiz/pensionskasse-des-bundes-name-ahv-nummer-lohn-angreifer-erbeuten-sensible-daten"
     }
-   ]
+   ],
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "vaud-security-installer-2026-10",
@@ -4974,7 +5329,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-08/cyberangriff-auf-waadtlaender-firma-legt-sensible-sicherheitsdaten-offen"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "asos-2026-10",
@@ -5102,7 +5462,12 @@
      "change": "Added",
      "source": "https://www.swissinfo.ch/eng/workplace/staff-data-stolen-in-cyberattack-on-swiss-public-broadcaster/92131693"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "fbi-shinyhunters-2026-09",
@@ -5262,7 +5627,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-09-15/salt-meldet-moeglichen-sicherheitsvorfall"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "oomnium-2026-09",
@@ -5303,7 +5673,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-09-10/oomnium-wird-opfer-eines-cyberangriffs"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "conde-nast-2026-09",
@@ -5455,7 +5830,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-09-02/onkologiekonzern-novocure-erleidet-einen-cyberangriff"
     }
-   ]
+   ],
+   "place": {
+    "name": "Baar",
+    "lat": 47.1963,
+    "lon": 8.5295
+   }
   },
   {
    "id": "mckesson-2026-08",
@@ -5557,7 +5937,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-08-26/hacker-greifen-hwz-daten-ueber-externen-dienstleister-ab"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "martigny-combe-2026-08",
@@ -5587,7 +5972,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Martigny-Combe",
+    "lat": 46.0794,
+    "lon": 7.0331
+   }
   },
   {
    "id": "ringcentral-2026-08",
@@ -5684,7 +6074,12 @@
      "change": "Added",
      "source": "https://www.bleepingcomputer.com/news/security/swiss-government-sharepoint-breach-compromised-200-accounts/"
     }
-   ]
+   ],
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   }
   },
   {
    "id": "ms-outage-jul-2026-07",
@@ -5824,7 +6219,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Neckarsulm",
+    "lat": 49.1913,
+    "lon": 9.2249
+   }
   },
   {
    "id": "msg-2026-06",
@@ -6034,7 +6434,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-06-04/cyberkriminelle-hacken-medizintechkonzern-belimed"
     }
-   ]
+   ],
+   "place": {
+    "name": "Steinhausen",
+    "lat": 47.1964,
+    "lon": 8.4858
+   }
   },
   {
    "id": "carnival-2026-05",
@@ -6106,7 +6511,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Leipzig",
+    "lat": 51.3397,
+    "lon": 12.3731
+   }
   },
   {
    "id": "ifage-2026-05",
@@ -6149,7 +6559,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-05-18/genfer-stiftung-fuer-erwachsenenbildung-verliert-personaldaten"
     }
-   ]
+   ],
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   }
   },
   {
    "id": "salt-ddos-2026-05",
@@ -6185,7 +6600,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-05-18/salt-bestaetigt-netzwerkausfall-durch-cyberangriff"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "skoda-2026-05",
@@ -6271,7 +6691,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-05-07/cyberangriff-legt-westschweizer-radiologie-netzwerk-erneut-lahm"
     }
-   ]
+   ],
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   },
   {
    "id": "instructure-2026-05",
@@ -6531,7 +6956,12 @@
     "Social Security numbers",
     "bank account numbers",
     "salary data"
-   ]
+   ],
+   "place": {
+    "name": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886
+   }
   },
   {
    "id": "basic-fit-2026-04",
@@ -6613,7 +7043,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Vétroz",
+    "lat": 46.2219,
+    "lon": 7.2797
+   }
   },
   {
    "id": "tedox-2026-04",
@@ -6647,7 +7082,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Hildesheim",
+    "lat": 52.1508,
+    "lon": 9.9512
+   }
   },
   {
    "id": "die-linke-2026-04",
@@ -6687,7 +7127,12 @@
      "source": "https://therecord.media/hackers-threaten-to-leak-german-political-party-data"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "inp-schweiz-2026-03",
@@ -6718,7 +7163,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-03-25/inp-schweiz-meldet-cyberangriff"
     }
-   ]
+   ],
+   "place": {
+    "name": "Turgi",
+    "lat": 47.4917,
+    "lon": 8.2536
+   }
   },
   {
    "id": "crunchyroll-2026-03",
@@ -6824,7 +7274,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "lexisnexis-2026-03",
@@ -6935,7 +7390,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-03-04/business-software-anbieter-soreco-wird-opfer-eines-ransomware-angriffs"
     }
-   ]
+   ],
+   "place": {
+    "name": "Schwerzenbach",
+    "lat": 47.3825,
+    "lon": 8.6575
+   }
   },
   {
    "id": "cegedim-2026-02",
@@ -6999,7 +7459,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Greifswald",
+    "lat": 54.0865,
+    "lon": 13.3923
+   }
   },
   {
    "id": "cargurus-2026-02",
@@ -7296,7 +7761,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   }
   },
   {
    "id": "jal-baggage-2026-02",
@@ -7374,7 +7844,12 @@
      "date": "2026-12-21",
      "change": "Second source added (blue News)"
     }
-   ]
+   ],
+   "place": {
+    "name": "Triengen",
+    "lat": 47.2347,
+    "lon": 8.0758
+   }
   },
   {
    "id": "ec-ivanti-2026-02",
@@ -7735,7 +8210,12 @@
      "change": "Added",
      "source": "https://www.securitymagazine.com/articles/102094-dresden-state-art-collections-targeted-in-cyber-breach"
     }
-   ]
+   ],
+   "place": {
+    "name": "Dresden",
+    "lat": 51.0504,
+    "lon": 13.7373
+   }
   },
   {
    "id": "rhb-vereina-2026-01",
@@ -7763,7 +8243,12 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Chur",
+    "lat": 46.8508,
+    "lon": 9.532
+   }
   },
   {
    "id": "energy-schweiz-2026-01",
@@ -7815,7 +8300,12 @@
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-01-23/hacker-erbeuten-daten-von-energy-schweiz-nutzern"
     }
-   ]
+   ],
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   }
   },
   {
    "id": "under-armour-2026-01",
@@ -7948,7 +8438,12 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "place": {
+    "name": "Schorndorf",
+    "lat": 48.8053,
+    "lon": 9.5277
+   }
   },
   {
    "id": "cloudflare-dns-outage-2026-01",

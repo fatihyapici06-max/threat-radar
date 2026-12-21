@@ -169,6 +169,7 @@ A genuinely new attack on the same organisation gets a new id.
   "org": "Company or organisation name as people search for it (e.g. DoorDash)",
   "title": "Plain, factual headline that matches the status wording",
   "country": "CH",                       // ISO alpha-2 of the victim's main location
+  "place": {"name": "Basel", "lat": 47.5596, "lon": 7.5886},  // REQUIRED for CH, DE, AT, LI: town of the head office or of the incident (German town name), for the map. Other countries: leave out (shown at the country centre).
   "sector": "Retail",
   "type": "data_breach",                 // ransomware | data_breach | extortion | intrusion | disruption | ddos | supply_chain | state_sponsored | phishing_campaign | fraud | vulnerability_exploitation | outage | other
   "status": "confirmed",
@@ -185,6 +186,8 @@ A genuinely new attack on the same organisation gets a new id.
   "history": [{"date": "2026-12-20", "change": "status claimed → confirmed after company statement", "source": "https://… (optional)"}]
 }
 ```
+
+Map: every Swiss, German, Austrian and Liechtenstein incident needs `place` (town name in German, e.g. "Genf", "Zürich", "Sitten"; coordinates of the town centre, 4 decimals). Check it when you add or update such an incident; if an older one lacks it, add it.
 
 ## 5. Corrections
 If `content/corrections.md` contains a request, handle it first: fix, downgrade or remove
