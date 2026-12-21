@@ -23,7 +23,7 @@
     try { return TZ[Intl.DateTimeFormat().resolvedOptions().timeZone] || ""; } catch { return ""; }
   }
 
-  let ALL = [], shown = 20, MY = "";
+  let ALL = [], shown = 10, MY = "";
   const F = { q: "", status: "", type: "", country: "", data: false, month: "" };
 
   function card(x) {
@@ -51,9 +51,11 @@
     let html = "";
     if (plain && MY && list.some((x) => x.country === MY)) {
       const mine = list.filter((x) => x.country === MY), rest = list.filter((x) => x.country !== MY);
-      html = `<h3 class="sect">${esc(I.near.replace("{country}", cname(MY)))}</h3>` + mine.map(card).join("") +
-        (rest.length ? `<h3 class="sect">${esc(I.rest)}</h3>` + rest.slice(0, Math.max(0, shown - mine.length)).map(card).join("") : "");
-      $("#more").hidden = mine.length + rest.length <= shown;
+      // Your country first, but never more than the page size: about half yours, half the rest of the world.
+      const nMine = Math.min(mine.length, rest.length ? Math.max(5, shown - 5) : shown), nRest = Math.max(0, shown - nMine);
+      html = `<h3 class="sect">${esc(I.near.replace("{country}", cname(MY)))}</h3>` + mine.slice(0, nMine).map(card).join("") +
+        (rest.length && nRest ? `<h3 class="sect">${esc(I.rest)}</h3>` + rest.slice(0, nRest).map(card).join("") : "");
+      $("#more").hidden = nMine >= mine.length && nRest >= rest.length;
     } else {
       html = list.slice(0, shown).map(card).join("") || `<p class="hint">${esc(I.no_match)}</p>`;
       $("#more").hidden = list.length <= shown;
@@ -152,5 +154,16 @@
     if (!t) return;
     try { sessionStorage.setItem("ckText", t); } catch (e) {}
     location.href = f.getAttribute("action");
+  });
+})();
+
+// Home page scam alerts: short by default, "What to do" opens the full advice.
+(function () {
+  const lbl = { en: ["What to do →", "Show less"], de: ["Was tun →", "Weniger"], fr: ["Que faire →", "Moins"], it: ["Cosa fare →", "Meno"], es: ["Qué hacer →", "Menos"] }[document.documentElement.lang] || ["What to do →", "Show less"];
+  document.querySelectorAll("#scams .scam").forEach((c) => {
+    if (!c.querySelector("ul")) return;
+    const b = document.createElement("button"); b.className = "more-btn"; b.type = "button"; b.textContent = lbl[0];
+    b.onclick = () => { b.textContent = c.classList.toggle("open") ? lbl[1] : lbl[0]; };
+    c.appendChild(b);
   });
 })();

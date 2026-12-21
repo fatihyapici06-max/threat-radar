@@ -262,14 +262,14 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 <div class="side-lists"><h3>{e(L['by_status'])}</h3><ol class="bars">{bars([(L['status'][k], n) for k, n in tally(items, lambda x: x['status'])], len(items))}</ol>
 <h3>{e(L['by_sector'])}</h3><ol class="bars alt">{bars([(ed.sector(k), n) for k, n in tally(items, lambda x: x['sector'])[:6]])}</ol>
 <h3>{e(L['by_type'])}</h3><ol class="bars alt">{bars([(L['type'].get(k, k), n) for k, n in tally(items, lambda x: x['type'])[:6]])}</ol></div></section>
-<section id="incidents" class="card"><div class="card-head"><h2>{e(L['inc_h'])}</h2><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(20, len(items)), t=len(items)))}</span></div>
+<section id="incidents" class="card"><div class="card-head"><h2>{e(L['inc_h'])}</h2><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
 <div class="toolbar"><input id="q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
 <select id="f-status" aria-label="{e(L['by_status'])}"><option value="">{e(L['any_certainty'])}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in L['status'].items() if k != 'resolved')}</select>
 <select id="f-type" aria-label="{e(L['by_type'])}"><option value="">{e(L['anything'])}</option>{''.join(f'<option value="{k}">{e(L["type"].get(k, k))}</option>' for k in sorted({x["type"] for x in items}))}</select>
 <select id="f-month" aria-label="{e(L['month_all'])}"><option value="">{e(L['month_all'])}</option>{''.join(f'<option value="{m}">{e(ed.date(m + "-01", "MMMM y"))}</option>' for m in sorted({x["date"][:7] for x in items}, reverse=True))}</select>
 <button id="f-data" class="chip" aria-pressed="false">{e(L['data_chip'])}</button></div>
 <details class="legend"><summary>{e(L['labels_q'])}</summary><ul>{''.join(f'<li><span class="badge {k}">{e(L["status"][k])}</span> {e(t)}</li>' for k, t in zip(["confirmed", "reported", "claimed", "unverified", "denied"], L['legend']))}</ul><p>{e(L['legend_p'])} <a href="{p}{ed.root}contact.html">{e(L['mistake'])}</a></p></details>
-<div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in items[:20])}</div>
+<div id="incident-list" class="incidents">{''.join(card(ed, x, p) for x in items[:10])}</div>
 <button id="more" class="more"{'' if len(items) > 20 else ' hidden'}>{e(L['show_more'])}</button></section>
 <div class="ad ad-wide" data-slot="mid"></div>
 {('<section class="card" id="guides"><div class="card-head"><h2>' + e(L['guides_h']) + '</h2><a href="' + p + ed.root + 'guides/">' + e(L['more_guides']) + ' →</a></div><div class="guide-grid">' + ''.join(f'<a class="guide-card" href="{p}{ed.root}guides/{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in list(guides)[:3]) + '</div></section>') if guides else ''}

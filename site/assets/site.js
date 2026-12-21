@@ -9,7 +9,9 @@
   // ---- ads ----
   const slots = document.querySelectorAll(".ad[data-slot]");
   if (!S.adsenseClient) {
-    slots.forEach((el) => { el.classList.add("placeholder"); el.textContent = "Ad"; });
+    // No ad account yet: remove the empty ad spaces (add ?showads to the address to see where they go).
+    if (/[?&]showads\b/.test(location.search)) slots.forEach((el) => { el.classList.add("placeholder"); el.textContent = "Ad"; });
+    else slots.forEach((el) => { el.style.display = "none"; });
   } else {
     const s = document.createElement("script");
     s.async = true; s.crossOrigin = "anonymous";

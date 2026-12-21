@@ -154,8 +154,9 @@ h2{font-size:21px;margin:0}
   .side-lists h3{margin-top:10px}
 }
 @media (max-width:640px){
-  nav{display:none}
-  .top-in{justify-content:space-between}
+  .top-in{flex-wrap:wrap;justify-content:space-between;row-gap:2px;height:auto;min-height:58px;padding-top:6px}
+  nav{order:3;flex:0 0 100%;gap:16px;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
+  nav a{font-size:14px}
   .wrap{padding:0 14px}
   .card{padding:16px}
   .stat .num{font-size:24px}
@@ -239,3 +240,12 @@ mark.hl{background:#ffe08a;border-radius:3px;padding:0 2px}mark.hl sup{font-size
 .timeline{list-style:none;padding:0;border-left:2px solid var(--line);margin-left:6px}.timeline li{padding:4px 0 10px 14px;position:relative}
 .timeline li:before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
 .hibp .btn{display:inline-block;margin-top:4px}.lead{font-size:18px;line-height:1.5}
+
+/* compact lists on the home page – full text is on each incident's own page */
+#incident-list .inc > p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#incident-list .inc .todo{display:none}
+#scams .scam > p:not(.hint){display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#scams .scam.open > p{display:block;-webkit-line-clamp:unset}
+#scams .scam > ul{display:none}
+#scams .scam.open > ul{display:block}
+#scams .scam .more-btn{background:none;border:0;padding:0;color:var(--link,#0b5cad);font:inherit;cursor:pointer;margin-top:6px}
