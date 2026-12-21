@@ -93,7 +93,7 @@ def impact_idx(x):
 
 
 TRMEM = {}
-TR_FIELDS = ["title", "summary", "status_note", "advice", "data_types", "channel", "looks_like", "do", "basis"]
+TR_FIELDS = ["org", "title", "summary", "status_note", "advice", "data_types", "channel", "looks_like", "do", "basis"]
 
 
 def localize(x, lang):
