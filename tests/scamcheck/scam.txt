@@ -107,3 +107,15 @@ WhatsApp: Hi, I'm the recruiter from Amazon. Part-time online job, earn 300 per 
 Government of Alberta: due to the recent data breach, please confirm your social insurance number and banking details to keep your benefits active. Call 1-825-555-0142 today.
 Bonjour, ici Club Med. Pour confirmer votre séjour à Cefalù du 12 au 19 avril (réf. CM48213), merci de régler le solde via ce lien sécurisé : clubmed-reservation.help/pay
 Renfe: por seguridad tras el incidente, actualiza tu contraseña y verifica tu tarjeta aquí: renfe-seguridad.top
+ELSTER: Ihre Steuererstattung ist in Bearbeitung. Es fehlen persoenliche Angaben. Bitte bestaetigen Sie Ihre Daten bis 24.12. unter elster-erstattung-portal.info, sonst drohen Kontosperre und Bussgeld.
+Your ELSTER tax refund is being processed but your details are incomplete. Confirm your name, address and date of birth by 24 December at steuer-erstattung-elster.net to avoid a fine.
+Deutsche Rentenversicherung: Ihr aktueller Rentenbescheid - Neuberechnung abgeschlossen (2 847,36 EUR). Bescheid jetzt oeffnen: drv-rentenbescheid-online.info
+Your pension has been recalculated to EUR 2,847.36 per month. Open your new pension notice now at rentenbescheid-drv-service.com
+Commerzbank: Bitte aktualisieren Sie photoTAN bis zum 17.12. Andernfalls wird Ihr Zugang eingeschraenkt. Jetzt pruefen: commerz-phototan-update.info
+Commerzbank security notice: a mandatory photoTAN update is required. Verify your account today at phototan-sicherheit-cb.net
+HYPO Online-Banking: Bitte bestaetigen Sie die neuen Nutzungsbedingungen innerhalb von 24 Stunden, sonst werden Zahlungen gesperrt: hypo-nutzungsbedingungen.info
+Dear customer, new online banking terms apply. Accept them within 2 days to avoid your payments being blocked: elba-hypo-bestaetigung.com
+Ihre Tischreservierung am 24.12. wird storniert, wenn nicht innerhalb von 24 Stunden eine Anzahlung von 200 EUR geleistet wird: restaurant-reservierung-bestaetigen.info
+Guest service: please confirm your hotel booking card details today, otherwise your reservation will be removed from the system: booking-confirm-guestdesk.com
+Hi Mum, my phone got wet and stopped reading my sim, save this as my new number x can you help me pay a bill really quick, I'll pay you back tomorrow
+Hey Dad it's me, dropped my phone in the toilet. This is my new number. I need to pay an urgent invoice of $4,850 today, can you transfer it for me?

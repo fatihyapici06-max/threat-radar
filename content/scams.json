@@ -1,6 +1,55 @@
 {
  "items": [
   {
+   "id": "hypo-phishing-2026-12",
+   "date": "2026-12-18",
+   "title": "Fake HYPO bank emails about new online-banking terms steal logins",
+   "channel": "Email",
+   "impersonates": "HYPO Oberösterreich and other HYPO banks",
+   "related": null,
+   "countries": [
+    "AT"
+   ],
+   "looks_like": "A mass email with a generic greeting asks you to accept new terms of use for online banking within one or two days, or payments will be blocked. The link leads to a page where you pick your bank, then to a copy of its login page that asks for your username, password and more personal data. Afterwards it says a bank employee will contact you.",
+   "do": [
+    "Don't click the link – log in only through your bank's official app or by typing its web address yourself.",
+    "Never enter passwords or approval codes on a page you reached from an email.",
+    "If you already entered details, call your bank and card issuer on their official numbers right away and have your card blocked.",
+    "Be wary of any \"bank employee\" who calls you afterwards – it is likely the scammers."
+   ],
+   "basis": "Official warning from Watchlist Internet (Austria).",
+   "sources": [
+    {
+     "name": "Watchlist Internet",
+     "url": "https://www.watchlist-internet.at/news/hypo-phishing/"
+    }
+   ]
+  },
+  {
+   "id": "elster-phishing-2026-12",
+   "date": "2026-12-18",
+   "title": "Fake ELSTER emails about a tax refund ask for your personal details",
+   "channel": "Email",
+   "impersonates": "ELSTER (German tax portal)",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email titled \"Ihre Steuererstattung ist in Bearbeitung\" (your tax refund is being processed) says personal details are missing. It asks you to confirm your name, address, date of birth, email and phone number on a linked form by 24 December 2026, and threatens restricted account access, a fine or legal steps.",
+   "do": [
+    "Don't click the link or fill in the form – move the email to your spam folder.",
+    "Check for real tax notices only by logging in to the ELSTER portal yourself (type elster.de into your browser).",
+    "If you already entered your details, expect follow-up scam calls or messages that use them, and don't confirm anything to callers."
+   ],
+   "basis": "Official warning from Verbraucherzentrale (German consumer advice centres), Phishing-Radar.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale – Phishing-Radar",
+     "url": "https://verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
+  },
+  {
    "id": "alberta-gov-scams-2026-12",
    "date": "2026-12-18",
    "title": "Calls and texts pretending to be the Alberta government after its data breach",
@@ -20,29 +69,6 @@
     {
      "name": "Government of Alberta",
      "url": "https://www.alberta.ca/cybersecurity-incident"
-    }
-   ]
-  },
-  {
-   "id": "tauron-scams-2026-12",
-   "date": "2026-12-17",
-   "title": "Fraud attempts using stolen Tauron customer data",
-   "channel": "Phone, SMS and email",
-   "impersonates": "Tauron",
-   "related": "tauron-2026-12",
-   "countries": [
-    "PL"
-   ],
-   "looks_like": "A message or call about your Tauron electricity or gas contract, a refund or an unpaid bill, asking you to click a link, pay or give your PESEL or bank details.",
-   "do": [
-    "Don't click links or give personal data – log in to Tauron's eBOK yourself.",
-    "Reserve your PESEL number in mObywatel, as Tauron advises."
-   ],
-   "basis": "Tauron warned customers about fraudsters after the incident.",
-   "sources": [
-    {
-     "name": "Super Biznes",
-     "url": "https://superbiz.se.pl/wiadomosci/alarm-w-tauronie-moglo-dojsc-do-wycieku-danych-klientow-firma-ostrzega-przed-oszustami-aa-evqk-TsAg-cprB.html"
     }
    ]
   },
@@ -77,29 +103,6 @@
    ]
   },
   {
-   "id": "auspost-parcel-2026-12",
-   "date": "2026-12-09",
-   "title": "Fake parcel-delivery messages likely after Australia Post breach",
-   "channel": "SMS and email",
-   "impersonates": "Australia Post",
-   "related": "auspost-2026-12",
-   "countries": [
-    "AU"
-   ],
-   "looks_like": "A text or email saying your parcel is held and asking you to pay a small fee or confirm your address through a link.",
-   "do": [
-    "Don't click links in delivery messages – open the Australia Post app or website yourself.",
-    "Australia Post never asks for payment to release a parcel by text."
-   ],
-   "basis": "Precaution: 5 million customer records were accessed; delivery scams usually follow breaches like this.",
-   "sources": [
-    {
-     "name": "Insurance Journal (Bloomberg list)",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm"
-    }
-   ]
-  },
-  {
    "id": "galaxus-phishing-2026-12",
    "date": "2026-12-18",
    "title": "Galaxus warns customers about phishing using leaked data",
@@ -119,6 +122,177 @@
     {
      "name": "Galaxus statement",
      "url": "https://www.galaxus.ch/en/page/cyberattack-on-galaxus-what-you-need-to-know-44777"
+    }
+   ]
+  },
+  {
+   "id": "tauron-scams-2026-12",
+   "date": "2026-12-17",
+   "title": "Fraud attempts using stolen Tauron customer data",
+   "channel": "Phone, SMS and email",
+   "impersonates": "Tauron",
+   "related": "tauron-2026-12",
+   "countries": [
+    "PL"
+   ],
+   "looks_like": "A message or call about your Tauron electricity or gas contract, a refund or an unpaid bill, asking you to click a link, pay or give your PESEL or bank details.",
+   "do": [
+    "Don't click links or give personal data – log in to Tauron's eBOK yourself.",
+    "Reserve your PESEL number in mObywatel, as Tauron advises."
+   ],
+   "basis": "Tauron warned customers about fraudsters after the incident.",
+   "sources": [
+    {
+     "name": "Super Biznes",
+     "url": "https://superbiz.se.pl/wiadomosci/alarm-w-tauronie-moglo-dojsc-do-wycieku-danych-klientow-firma-ostrzega-przed-oszustami-aa-evqk-TsAg-cprB.html"
+    }
+   ]
+  },
+  {
+   "id": "commerzbank-phishing-2026-12",
+   "date": "2026-12-16",
+   "title": "Fake Commerzbank emails demand a photoTAN \"security update\"",
+   "channel": "Email",
+   "impersonates": "Commerzbank",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email titled \"Bitte aktualisieren Sie photoTan bis zum 17.12.2026\" says a mandatory photoTAN security update is due and asks you to check your account through a link before a short deadline.",
+   "do": [
+    "Don't click the link – move the email to your spam folder.",
+    "Check for real notices only in the official Commerzbank app or by typing commerzbank.de into your browser.",
+    "Never enter TANs or approve a photoTAN request you didn't start yourself; if you did, call your bank's official number immediately."
+   ],
+   "basis": "Official warning from Verbraucherzentrale (German consumer advice centres), Phishing-Radar.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale – Phishing-Radar",
+     "url": "https://verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
+  },
+  {
+   "id": "family-phone-scam-2026-12",
+   "date": "2026-12-15",
+   "title": "\"Hi Mum, I broke my phone\" messages ask parents for money",
+   "channel": "SMS, iMessage and messaging apps",
+   "impersonates": "Your child or another family member",
+   "related": null,
+   "countries": [
+    "AU",
+    "GB"
+   ],
+   "looks_like": "A message from an unknown number says it is your son or daughter, that their phone is broken or wet and this is their new number. They then ask for urgent help paying a bill or a purchase, often just under 5,000 dollars, or ask for card details, photos of your card, passwords or approval codes.",
+   "do": [
+    "Don't reply, save the number or send money – call your child on their usual number first.",
+    "If you can't reach them, ask a question only they would know, or agree a family safe word in advance.",
+    "If you already paid or shared card details, call your bank straight away.",
+    "Report it (in Australia at scamwatch.gov.au)."
+   ],
+   "basis": "Official warning from Scamwatch (ACCC, Australia); also listed in Ofcom's festive scams warning (UK).",
+   "sources": [
+    {
+     "name": "Scamwatch (ACCC)",
+     "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-scammers-pretending-to-be-your-child"
+    },
+    {
+     "name": "Ofcom",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/avoid-being-ho-ho-hoaxed-five-festive-scams-to-watch-out-for"
+    }
+   ]
+  },
+  {
+   "id": "whatsapp-booking-deposit-2026-12",
+   "date": "2026-12-15",
+   "title": "Fake WhatsApp messages asking you to confirm a hotel, restaurant or voucher booking",
+   "channel": "WhatsApp",
+   "impersonates": "Hotels, restaurants and voucher sellers",
+   "related": null,
+   "countries": [
+    "AT"
+   ],
+   "looks_like": "A WhatsApp message, often from an unrelated business account, says your booking, table reservation or voucher will be cancelled unless you confirm it or pay a deposit (for example 200 euros) within 24 hours. A long link leads to a page that asks for your credit card details, and the card is then charged a large amount.",
+   "do": [
+    "Don't use the link – contact the hotel, restaurant or shop yourself using the details on your booking confirmation or their official website.",
+    "If you entered card details, call your card issuer immediately, block the card and ask for a chargeback.",
+    "Check your card statements over the coming weeks and report any payment you don't recognise."
+   ],
+   "basis": "Official warning from Watchlist Internet (Austria).",
+   "sources": [
+    {
+     "name": "Watchlist Internet",
+     "url": "https://www.watchlist-internet.at/news/phishing-bestaetigungen-gutscheine-tischreservierungen/"
+    }
+   ]
+  },
+  {
+   "id": "deutsche-rentenversicherung-phishing-2026-12",
+   "date": "2026-12-11",
+   "title": "Fake Deutsche Rentenversicherung emails about a recalculated pension",
+   "channel": "Email",
+   "impersonates": "Deutsche Rentenversicherung",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email titled \"Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €)\" claims your pension has been recalculated to 2,847.36 euros a month and asks you to open the new pension notice with a button. The same email is circulating many times in identical form.",
+   "do": [
+    "Don't click the button or any link – move the email to your spam folder.",
+    "Check your pension notice only by going to deutsche-rentenversicherung.de yourself or by using the letters you received by post.",
+    "If you entered login or bank details, contact your bank straight away and change the password you used."
+   ],
+   "basis": "Official warning from Verbraucherzentrale (German consumer advice centres), Phishing-Radar.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale – Phishing-Radar",
+     "url": "https://verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
+  },
+  {
+   "id": "nestle-phishing-2026-12",
+   "date": "2026-12-10",
+   "title": "Nestlé warns of messages asking for logins or payments",
+   "channel": "Email",
+   "impersonates": "Nestlé",
+   "related": "nestle-2026-12",
+   "countries": [
+    "CH"
+   ],
+   "looks_like": "Messages referring to Nestlé that ask for login credentials or payment information, or contain unknown links and attachments.",
+   "do": [
+    "Don't open unexpected attachments or links.",
+    "Never send passwords or payment details by email."
+   ],
+   "basis": "Official advice from Nestlé.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data"
+    }
+   ]
+  },
+  {
+   "id": "auspost-parcel-2026-12",
+   "date": "2026-12-09",
+   "title": "Fake parcel-delivery messages likely after Australia Post breach",
+   "channel": "SMS and email",
+   "impersonates": "Australia Post",
+   "related": "auspost-2026-12",
+   "countries": [
+    "AU"
+   ],
+   "looks_like": "A text or email saying your parcel is held and asking you to pay a small fee or confirm your address through a link.",
+   "do": [
+    "Don't click links in delivery messages – open the Australia Post app or website yourself.",
+    "Australia Post never asks for payment to release a parcel by text."
+   ],
+   "basis": "Precaution: 5 million customer records were accessed; delivery scams usually follow breaches like this.",
+   "sources": [
+    {
+     "name": "Insurance Journal (Bloomberg list)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm"
     }
    ]
   },
@@ -144,29 +318,6 @@
     {
      "name": "PCWorld",
      "url": "https://www.pcworld.com/article/3308096/doordash-didnt-tell-me-id-been-hacked-someone-else-did.html"
-    }
-   ]
-  },
-  {
-   "id": "nestle-phishing-2026-12",
-   "date": "2026-12-10",
-   "title": "Nestlé warns of messages asking for logins or payments",
-   "channel": "Email",
-   "impersonates": "Nestlé",
-   "related": "nestle-2026-12",
-   "countries": [
-    "CH"
-   ],
-   "looks_like": "Messages referring to Nestlé that ask for login credentials or payment information, or contain unknown links and attachments.",
-   "do": [
-    "Don't open unexpected attachments or links.",
-    "Never send passwords or payment details by email."
-   ],
-   "basis": "Official advice from Nestlé.",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data"
     }
    ]
   },

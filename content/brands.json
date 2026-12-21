@@ -1162,6 +1162,46 @@
    "countries": [
     "CH"
    ]
+  },
+  {
+   "brand": "Deutsche Rentenversicherung",
+   "names": [
+    "Deutsche Rentenversicherung",
+    "DRV",
+    "Rentenversicherung"
+   ],
+   "domains": [
+    "deutsche-rentenversicherung.de"
+   ],
+   "countries": [
+    "DE"
+   ]
+  },
+  {
+   "brand": "HYPO Oberösterreich",
+   "names": [
+    "HYPO Oberösterreich",
+    "HYPO OÖ"
+   ],
+   "domains": [
+    "hypo.at"
+   ],
+   "countries": [
+    "AT"
+   ]
+  },
+  {
+   "brand": "HYPO NOE",
+   "names": [
+    "HYPO NOE",
+    "HYPO Niederösterreich"
+   ],
+   "domains": [
+    "hyponoe.at"
+   ],
+   "countries": [
+    "AT"
+   ]
   }
  ]
 }
