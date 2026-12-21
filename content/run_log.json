@@ -420,6 +420,78 @@
     "About 45 country/sector/company/month pages have no summary yet (e.g. country:us, fr, gb, de; most sectors); only the 4 most changed were written this run.",
     "Many existing entries use sector names outside the AGENT.md list (Transport, Travel, Crypto, Gaming, Security…); a one-off cleanup needs an owner decision (e.g. Transport vs Logistics)."
    ]
+  },
+  {
+   "at": "2026-12-21T13:10",
+   "by": "scheduled run (first automatic run; focus: tracker-only sources, coverage 14–21 Dec, open problems)",
+   "searches": 96,
+   "coverage": {
+    "checked": 64,
+    "missing_found": 15
+   },
+   "new": [
+    "greece-gsis-2026-12",
+    "global-affairs-canada-2026-11",
+    "ircc-2026-12",
+    "arara-2026-11",
+    "gumtree-2026-12",
+    "radnet-2026-12",
+    "axa-hk-2026-12",
+    "zurich-hk-2026-12",
+    "pricerite-2026-12",
+    "crown-law-2026-12",
+    "orange-hey-2026-12",
+    "ont-2026-12",
+    "mailbird-2026-12",
+    "forit-afb-2026-12",
+    "ms365-outage-dec-2026-12"
+   ],
+   "updated": [
+    "apcoa-2026-12",
+    "fps-finance-be-2026-12",
+    "chiomenti-2026-12",
+    "vodafoneziggo-2026-12",
+    "sig-2026-12",
+    "empower-2026-12",
+    "credit-agricole-linxo-2026-12",
+    "alwaysdata-2026-12",
+    "aena-parking-2026-12",
+    "solidaris-2026-12",
+    "imperial-giftcards-2026-12",
+    "travelodge-2026-12",
+    "lot-2026-12",
+    "premier-inn-2026-12",
+    "boots-online-doctor-2026-12",
+    "dhl-2026-12",
+    "tesco-whoosh-2026-12",
+    "santa-casa-2026-12",
+    "athene-2026-12",
+    "ag-insurance-2026-12",
+    "nycers-2026-12",
+    "posthog-2026-12",
+    "nrg-2026-12",
+    "cendyn-2026-12",
+    "jysk-pl-2026-12",
+    "lifestance-2026-12",
+    "bred-2026-12",
+    "maerki-baumann-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 28,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "All 29 entries that cited only cyberattacktracker.com were rechecked: 26 now have the organisation's statement or news sources (many facts corrected – e.g. FPS Finance no longer lists ID numbers/tax data, Athene and Empower data types 'not disclosed', DHL private customers not affected). Chiomenti and Solidaris Brabant found nowhere else → downgraded to unverified and anonymised; delete after 7 days if still uncorroborated (with Unigift).",
+    "Still unreadable: watson.ch Swiss ticker, dbdigest.com, inside-it.ch, 20min.ch, BACS weekly review, cybermalveillance.gouv.fr (not found or fetch failed); Privacy Guides roundups after 4–10 Dec not yet published.",
+    "Outage check done for 14–21 Dec: only the 17 Dec Microsoft 365 sign-in outage met the bar (source is isdown.app copy of Microsoft status updates – Microsoft's own page could not be opened).",
+    "azure-outage-dec-2026-12 still single-source – Microsoft post-incident review (tracking ID YG6T-SK8) could be added; Virgin Atlantic (~100 passengers) belongs in apexx-airlines-2026-12.",
+    "Spanish Interior Ministry 'AI agent' intrusion not added: only El Mundo, AFP could not confirm.",
+    "Dates to recheck: crown-law-2026-12 (attack in Nov, first article 15 Dec), zurich-hk and axa-hk dated by article date; forit-afb-2026-12 rests on one outlet quoting FORiT.",
+    "Records_basis values normalised to the allowed forms (confirmed / claimed / verified by HIBP / estimated by <outlet>) on 14 entries.",
+    "Still open from earlier: ~45 country/sector/company pages without summaries; off-list sector names (Travel, Transport, Entertainment…) need an owner decision; 2 scam checker misses in checker_suggestions.md."
+   ]
   }
  ]
 }

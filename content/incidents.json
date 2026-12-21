@@ -362,30 +362,49 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "APCOA UK",
-   "title": "APCOA UK: Blue Badge holders' addresses and vehicle details exposed",
+   "title": "APCOA UK: Blue Badge portal users' details exposed after attack on IT supplier",
    "country": "GB",
-   "sector": "Transport",
-   "type": "data_breach",
+   "sector": "Logistics",
+   "type": "supply_chain",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 80,
    "actor": null,
    "data_types": [
-    "addresses",
-    "vehicle details"
+    "names",
+    "email addresses",
+    "home addresses",
+    "phone numbers",
+    "vehicle registrations",
+    "Blue Badge permit details",
+    "transaction history"
    ],
-   "summary": "Parking operator APCOA UK said addresses and vehicle details of Blue Badge holders were exposed through its Mobile Worker Plus system.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Parking operator APCOA UK told users of its Blue Badge portal, used to register cars for free parking at some of its car parks, that their details were exposed after a suspected attack on its technology supplier Mobile Worker Plus. Names, contact details, home addresses, vehicle registrations, Blue Badge permit details and transaction histories were involved. APCOA says payment data and passwords were not affected and it has informed the UK data protection regulator (ICO).",
+   "status_note": "Confirmed by the organisation in a notice to affected customers.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing calls, texts or emails that mention your Blue Badge – APCOA will not ask for bank details this way.",
+    "Don't click links in unexpected messages; go to the official APCOA website yourself.",
+    "Watch out for post sent to your home address that asks for payments or personal details."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "DiarioBitcoin (citing APCOA customer notice reported by The Register)",
+     "url": "https://www.diariobitcoin.com/tecnologia/brecha-en-proveedor-de-apcoa-expone-datos-de-titulares-de-blue-badge/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against APCOA customer notice (via news): system was a supplier (Mobile Worker Plus), data types expanded, sector Transport→Logistics, type→supply_chain, confidence 85→80",
+     "source": "https://www.diariobitcoin.com/tecnologia/brecha-en-proveedor-de-apcoa-expone-datos-de-titulares-de-blue-badge/"
+    }
+   ]
   },
   {
    "id": "gls-es-2026-12",
@@ -425,23 +444,74 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "FPS Finance",
-   "title": "Belgian Finance ministry: data of about 600,000 people stolen",
+   "title": "Belgian Finance ministry (FPS Finance): data of about 600,000 people stolen",
    "country": "BE",
    "sector": "Government",
    "type": "data_breach",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
    "data_types": [
     "names",
-    "national ID numbers",
-    "tax data"
+    "postcodes",
+    "addresses",
+    "bank account numbers"
    ],
-   "summary": "Belgium's Federal Public Service Finance said data of about 600,000 people was stolen.",
+   "summary": "Belgium's Federal Public Service Finance said on 18 December that personal data was stolen in a cyberattack in the preceding days. A spokesperson put the number of people at about 600,000; for most the stolen data is a name and postcode, but for roughly 27,000 people an address and bank account number were also taken, from files dating from before mid-2020. The ministry is informing those affected and has notified the national cybersecurity centre, the data protection authority and the federal police.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "The tax office won't ask you to pay or give bank details via SMS or email links.",
-    "Your ID or passport details may be exposed: watch for accounts or loans opened in your name."
+    "Be wary of messages that quote your name or bank account number to seem genuine.",
+    "Watch your bank account for unexpected direct debits."
+   ],
+   "sources": [
+    {
+     "name": "cyberattacktracker.com (breach list)",
+     "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "Paris Match Belgique (Belga)",
+     "url": "https://www.parismatch.be/actualites/economie/2026/12/18/le-spf-finances-victime-dune-cyberattaque-des-donnees-derobees-VSQ6BS5PTVHXXCM7QQF235P4NI/",
+     "kind": "news"
+    },
+    {
+     "name": "De Belegger",
+     "url": "https://www.debelegger.nl/post/hack-belgische-fiscus-600000-mensen-bankrekeningnummers",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "records": 600000,
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against ministry statement via Belga/De Belegger: data types corrected (names, postcodes; ~27,000 with address and bank account number; no national ID or tax data mentioned), 600,000 figure from spokesperson",
+     "source": "https://www.debelegger.nl/post/hack-belgische-fiscus-600000-mensen-bankrekeningnummers"
+    }
+   ]
+  },
+  {
+   "id": "chiomenti-2026-12",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "title": "Italian law firm reportedly breached; attackers claim to have taken client files",
+   "country": "IT",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "unverified",
+   "confidence": 20,
+   "actor": null,
+   "data_types": [
+    "client documents"
+   ],
+   "summary": "A single breach-tracker site reports that a large Italian law firm suffered a data breach and that a group claims to have taken deal drafts and tax files. We found no statement from the firm and no news coverage, so we do not name it and the claims are unverified.",
+   "status_note": "Anonymised until the organisation confirms or a second independent source reports it.",
+   "advice": [
+    "Clients of Italian law firms: be wary of emails with changed bank details or unexpected attachments.",
+    "Confirm any payment instruction by phone using a number you already know."
    ],
    "sources": [
     {
@@ -451,38 +521,58 @@
     }
    ],
    "checked": "2026-12-21",
-   "records": 600000,
-   "records_basis": "official"
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "status confirmed → unverified (confidence 85→20) and anonymised: searches in English and Italian found no statement from the firm and no news coverage beyond the tracker",
+     "source": "https://cyberattacktracker.com/data-breaches/"
+    }
+   ]
   },
   {
-   "id": "chiomenti-2026-12",
+   "id": "alwaysdata-2026-12",
    "date": "2026-12-18",
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "org": "Chiomenti",
-   "title": "Law firm Chiomenti confirms breach",
-   "country": "IT",
-   "sector": "Legal",
-   "type": "data_breach",
+   "org": "alwaysdata",
+   "title": "Host alwaysdata: attacker inside systems for over 30 hours",
+   "country": "FR",
+   "sector": "IT services",
+   "type": "intrusion",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 80,
    "actor": null,
    "data_types": [
-    "client documents"
+    "passwords",
+    "SSH keys",
+    "API tokens"
    ],
-   "summary": "Italian law firm Chiomenti confirmed a breach. A group claims to have taken draft deals and tax files; those claims are not verified.",
-   "status_note": "Breach confirmed; data claims come from the attackers.",
+   "summary": "French web host alwaysdata said an attacker was inside its systems for about 30 hours on 15–16 December. The intruder scanned customer files for passwords, SSH keys and API tokens and copied them; other hosted data such as emails and databases was reachable, but the company found no sign it was copied. alwaysdata reset its own credentials, renewed all API tokens and on 18 December told all customers to change their passwords.",
+   "status_note": "Confirmed by the organisation in a security bulletin to customers.",
    "advice": [
-    "Clients: be wary of emails with changed bank details or unexpected attachments."
+    "If you host with alwaysdata, change all passwords, SSH keys and API tokens – including those for outside services stored in your site files.",
+    "Check your sites and connected services for logins or changes you don't recognise."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Mediaterranee (citing alwaysdata security bulletin)",
+     "url": "https://www.mediaterranee.com/1852026-un-pirate-derobe-des-mots-de-passe-et-des-cles-ssh-chez-alwaysdata.html",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against alwaysdata bulletin (via Mediaterranee): intrusion 15–16 Dec, SSH keys added, date changed to first public notice (18 Dec)",
+     "source": "https://www.mediaterranee.com/1852026-un-pirate-derobe-des-mots-de-passe-et-des-cles-ssh-chez-alwaysdata.html"
+    }
+   ]
   },
   {
    "id": "galaxus-2026-12",
@@ -646,7 +736,7 @@
    "confidence": 95,
    "actor": null,
    "records": 54000,
-   "records_basis": "official",
+   "records_basis": "confirmed",
    "data_types": [
     "names",
     "emails",
@@ -758,6 +848,47 @@
     }
    ],
    "checked": "2026-12-21"
+  },
+  {
+   "id": "ms365-outage-dec-2026-12",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Microsoft 365",
+   "title": "Microsoft 365 sign-in outage locks out users across Europe – no sign of an attack",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 80,
+   "actor": null,
+   "summary": "On 17 December, many users could not sign in to Microsoft 365 desktop apps such as Outlook, Teams and OneDrive, seeing repeated login prompts or error pages. Microsoft's status updates confirmed impact in the UK, Germany, the Netherlands, France and Poland. Service was restored after about four and a half hours. It followed several other Microsoft 365 and Azure problems since 12 December, including a network issue on 14 December that hit Teams, SharePoint and OneDrive in Western Europe.",
+   "status_note": "Not a cyberattack as far as is known: Microsoft logged it as a service incident (MO1596765) and has not published a cause. The separate Azure storage outage of 13–14 December is listed under azure-outage-dec-2026-12.",
+   "sources": [
+    {
+     "name": "Microsoft 365 status updates (via IsDown)",
+     "url": "https://isdown.app/status/microsoft365/incidents/713050-some-users-in-europe-may-be-unable-to-sign-in-to-multiple-microsoft-365-applications",
+     "kind": "official"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://androidauthority.com/microsoft-365-outage-december-2026-3747641",
+     "kind": "news"
+    },
+    {
+     "name": "American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/17/microsoft-365-outage-disrupts-sign-ins-services-restored-494808/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://androidauthority.com/microsoft-365-outage-december-2026-3747641"
+    }
+   ]
   },
   {
    "id": "axpo-2026-12",
@@ -942,27 +1073,49 @@
    "sector": "Telecom",
    "type": "supply_chain",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
    "data_types": [
     "names",
-    "contact details"
+    "email addresses",
+    "phone numbers",
+    "customer numbers",
+    "voucher details"
    ],
-   "summary": "Dutch telecom operator VodafoneZiggo said a breach at FrontWave, the supplier running online stores and a voucher scheme for Vodafone, Ziggo and hollandsnieuwe, exposed data of about 148,000 customers and staff.",
+   "summary": "VodafoneZiggo said a breach at Frontwave, the outside partner that runs its voucher scheme, exposed data of about 148,000 customers and employees. Names and email addresses were involved, and in some cases mobile numbers, customer numbers and voucher details; the company says no passwords, bank details or home addresses leaked. It paused voucher redemptions through the partner, reported the breach to the Dutch data protection authority and is contacting those affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "Be wary of messages or calls about vouchers, rewards or your customer number.",
+    "VodafoneZiggo will not ask for your password or bank details by text or phone."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "DutchNews.nl (citing NOS)",
+     "url": "https://www.dutchnews.nl/2026/12/almost-150000-hit-in-latest-data-leak-through-vodafoneziggo/",
+     "kind": "news"
+    },
+    {
+     "name": "Techzine",
+     "url": "https://www.techzine.eu/news/security/146620/major-supply-chain-hack-at-dutch-telco-affects-148k-customers-and-employees/",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-21",
    "records": 148000,
-   "records_basis": "official"
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against company statement via DutchNews/NOS: supplier described as voucher-scheme partner (online-store claim not found), data types corrected",
+     "source": "https://www.dutchnews.nl/2026/12/almost-150000-hit-in-latest-data-leak-through-vodafoneziggo/"
+    }
+   ]
   },
   {
    "id": "sig-2026-12",
@@ -970,7 +1123,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "SIG (Services Industriels de Genève)",
-   "title": "Geneva utility SIG: names, addresses and contract numbers stolen via online form",
+   "title": "Geneva utility SIG: customer details stolen via online form",
    "country": "CH",
    "sector": "Energy",
    "type": "data_breach",
@@ -979,22 +1132,44 @@
    "actor": null,
    "data_types": [
     "names",
-    "addresses",
+    "postal addresses",
+    "email addresses",
+    "phone numbers",
+    "customer numbers",
     "contract numbers"
    ],
-   "summary": "Geneva's utility SIG said names, addresses and contract numbers were stolen through an online form.",
+   "summary": "Geneva's utility company SIG (Services Industriels de Genève) said customer data was stolen through one of its online forms. Names, postal and email addresses, phone numbers, customer numbers and contract numbers were taken; SIG says no bank details or passwords were involved and no misuse has been seen. It disabled the form, fixed the flaw and emailed affected customers.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Be wary of messages about electricity or water bills asking you to pay through a link."
+    "Be wary of messages about electricity or water bills asking you to pay through a link.",
+    "Don't open attachments or links in unexpected messages claiming to be from SIG; log in to your account directly.",
+    "Be suspicious of callers who quote your customer or contract number."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/various/geneva-sig-falls-victim-to-a-customer-data-breach/92562402",
+     "kind": "news"
+    },
+    {
+     "name": "Léman Bleu / La Télé",
+     "url": "https://latele.ch/articles/geneve-les-sig-victimes-d-un-vol-de-donnees-de-clients",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against SIG statement via Swissinfo and La Télé: data types expanded (email, phone, customer numbers)",
+     "source": "https://www.swissinfo.ch/eng/various/geneva-sig-falls-victim-to-a-customer-data-breach/92562402"
+    }
+   ]
   },
   {
    "id": "us-doj-2026-12",
@@ -1131,6 +1306,106 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://latele.ch/articles/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees"
+    }
+   ]
+  },
+  {
+   "id": "aena-parking-2026-12",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Aena",
+   "title": "Aena Parking customer data accessed; airports unaffected",
+   "country": "ES",
+   "sector": "Aviation",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "data_types": [
+    "names",
+    "email addresses",
+    "phone numbers",
+    "licence plates"
+   ],
+   "summary": "Spanish airport operator Aena said an outside attacker accessed several of its systems and took information from document repositories; it learned of the incident on 14 December. Aena Parking customers were emailed that names, email addresses, phone numbers and car licence plates linked to their bookings may have been taken. Airport operations were not affected, and Aena has informed the police and the Spanish data protection agency.",
+   "status_note": "Confirmed by the organisation.",
+   "advice": [
+    "Treat messages about parking bookings, refunds or problems with suspicion; check bookings only in your account.",
+    "Don't pay or share card details through links in unexpected emails or texts claiming to be from Aena."
+   ],
+   "sources": [
+    {
+     "name": "cyberattacktracker.com (breach list)",
+     "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "Aena press release (16 Dec 2026)",
+     "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+     "kind": "official"
+    },
+    {
+     "name": "Escudo Digital",
+     "url": "https://www.escudodigital.com/ciberseguridad/aena-parking-reconoce-una-brecha-de-seguridad-en-plena-oleada-de-fraudes-que-explotan-datos-reales-de-reservas.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against Aena press release and customer email (via Escudo Digital): official source added, data types corrected, date set to public announcement (16 Dec)",
+     "source": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "imperial-giftcards-2026-12",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Imperial Oil (Esso, Mobil)",
+   "title": "Imperial Oil: Esso and Mobil gift cards in Canada compromised through gift card provider",
+   "country": "CA",
+   "sector": "Energy",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "gift card details"
+   ],
+   "summary": "Imperial Oil said a breach at the outside company that runs its gift card service compromised an unknown number of activated Esso and Mobil gift cards in Canada. Activating, redeeming and checking the balance of gift cards online were suspended while the problem is fixed. Imperial said it has no sign that customers' payment or contact details were taken.",
+   "status_note": "Confirmed by Imperial Oil in a statement reported by CP24 and BNN Bloomberg. Imperial has not said how many cards were affected or how much money was lost.",
+   "advice": [
+    "Keep your Esso/Mobil gift cards and the purchase receipts until the service is back.",
+    "Check your card balance once Imperial restores the service, and contact Imperial if money is missing.",
+    "Follow updates for affected customers on Esso's official website rather than links in emails or texts."
+   ],
+   "sources": [
+    {
+     "name": "cyberattacktracker.com (breach list)",
+     "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "CP24",
+     "url": "https://www.cp24.com/local/toronto/2026/12/17/esso-mobil-gift-card-services-temporarily-unavailable-following-cybersecurity-incident/",
+     "kind": "news"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/esso-mobil-gift-card-services-temporarily-unavailable-following-cybersecurity-incident/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added Imperial's statement (via CP24/BNN Bloomberg); corrected cause to a breach at the third-party gift card provider, type fraud → supply_chain, date to statement date; removed unconfirmed claim that cards were drained",
+     "source": "https://www.cp24.com/local/toronto/2026/12/17/esso-mobil-gift-card-services-temporarily-unavailable-following-cybersecurity-incident/"
     }
    ]
   },
@@ -1332,25 +1607,38 @@
    "sector": "Finance",
    "type": "data_breach",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 80,
    "actor": null,
    "data_types": [
-    "names",
-    "account data"
+    "customer data (types not disclosed)"
    ],
-   "summary": "Retirement provider Empower said data of a subset of customers was accessed.",
+   "summary": "US retirement provider Empower said on 15 December that it had found unauthorized access to a subset of customer data. It says the access is contained, no customer funds were taken and services were not interrupted, and it is investigating with outside experts and has told law enforcement. Empower has not said what data was involved or how many people are affected; it plans to notify them and offer free credit monitoring.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Watch your retirement account for changes and turn on two-step login."
+    "Watch your retirement account for changes and turn on two-step login.",
+    "Be wary of calls or emails claiming to be from Empower that ask you to confirm details or move money.",
+    "When you get Empower's notification letter, take up the free credit monitoring."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "401(k) Specialist (Empower statement)",
+     "url": "https://401kspecialistmag.com/empower-data-breach/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Checked against Empower statement (via 401(k) Specialist): data types not disclosed, so 'names, account data' replaced; confidence 85→80",
+     "source": "https://401kspecialistmag.com/empower-data-breach/"
+    }
+   ]
   },
   {
    "id": "allstate-2026-12",
@@ -1434,6 +1722,45 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.wect.com/2026/12/15/cybersecurity-incident-affects-systems-dosher-memorial-hospital/"
+    }
+   ]
+  },
+  {
+   "id": "crown-law-2026-12",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Crown Law (New Zealand)",
+   "title": "Crown Law cyberattack: about 40GB including confidential legal advice compromised",
+   "country": "NZ",
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "confidential legal advice to government bodies"
+   ],
+   "summary": "New Zealand's Crown Law office, which advises the government on legal matters, was hit by a cyberattack in November. The acting Attorney-General said about 40GB of data was compromised, including some confidential legal advice to government bodies, but that trials and prosecutions are not at risk. Crown Law says it contained the attack quickly, brought in outside specialists and informed the authorities.",
+   "status_note": "Confirmed by the acting Attorney-General and Crown Law. It is not yet known whether personal details were included. The exact date it was first reported is unclear; the earliest article we found is from 15 December.",
+   "sources": [
+    {
+     "name": "NZ Lawyer",
+     "url": "https://www.thelawyermag.com/nz/news/general/crown-law-hack-spurs-investigation/601087",
+     "kind": "news"
+    },
+    {
+     "name": "The Spinoff",
+     "url": "https://thespinoff.co.nz/politics/17-12-2026/government-accused-of-downplaying-cyber-attack-risks",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://www.thelawyermag.com/nz/news/general/crown-law-hack-spurs-investigation/601087"
     }
    ]
   },
@@ -1740,7 +2067,7 @@
    ],
    "checked": "2026-12-21",
    "records": 114133,
-   "records_basis": "official"
+   "records_basis": "confirmed"
   },
   {
    "id": "credit-agricole-linxo-2026-12",
@@ -1748,118 +2075,74 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Crédit Agricole (Linxo)",
-   "title": "Linxo (Crédit Agricole): IBANs and transactions of up to 400,000 users reportedly stolen",
+   "title": "Linxo (Crédit Agricole): bank details and transactions of up to 400,000 users stolen",
    "country": "FR",
    "sector": "Finance",
    "type": "data_breach",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
    "data_types": [
+    "names",
+    "email addresses",
     "IBANs",
-    "transactions"
+    "account balances",
+    "transaction history"
    ],
-   "summary": "Crédit Agricole's budgeting app Linxo reported a 'malicious act'. Up to 400,000 users' IBANs and transaction data were reportedly stolen.",
-   "status_note": "Incident confirmed; the 400,000 figure is reported, not official.",
+   "summary": "Crédit Agricole said its budgeting app Linxo was hit by a 'malicious act' on 14 December and that about 400,000 direct users of the app may be affected. Names, email addresses, IBANs, account balances and transaction histories were taken. Linxo told users the logins for their linked bank accounts were not compromised and no payment can be made without their consent; the group has filed a police complaint.",
+   "status_note": "Confirmed by Crédit Agricole, which gave the 400,000 figure as potentially affected users.",
    "advice": [
     "Watch your bank account for unexpected direct debits or transfers.",
-    "Be wary of fake bank advisers who know your recent transactions."
+    "Be wary of fake bank advisers who know your recent transactions or balance – hang up and call your bank yourself.",
+    "Never approve a payment or share a code because a caller asks you to."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "MoneyVox (AFP)",
+     "url": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees",
+     "kind": "news"
+    },
+    {
+     "name": "Plataforma Media",
+     "url": "https://www.plataformamedia.com/en/2026/12/17/linxo-cyberattack-may-have-exposed-banking-data-belonging-to-400000-users-in-france/",
      "kind": "news"
     }
    ],
    "checked": "2026-12-21",
    "records": 400000,
-   "records_basis": "estimate"
-  },
-  {
-   "id": "alwaysdata-2026-12",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "alwaysdata",
-   "title": "Host alwaysdata: attacker inside systems for over 30 hours",
-   "country": "FR",
-   "sector": "IT services",
-   "type": "intrusion",
-   "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
-   "data_types": [
-    "passwords",
-    "API tokens"
-   ],
-   "summary": "French host alwaysdata said an attacker was in its systems for more than 30 hours, targeting secrets, passwords and API tokens.",
-   "status_note": "Confirmed by the organisation.",
-   "advice": [
-    "If you host with alwaysdata, rotate all passwords, SSH keys and API tokens."
-   ],
-   "sources": [
+   "records_basis": "confirmed",
+   "history": [
     {
-     "name": "cyberattacktracker.com (breach list)",
-     "url": "https://cyberattacktracker.com/data-breaches/",
-     "kind": "news"
+     "date": "2026-12-21",
+     "change": "Checked against Crédit Agricole statement to AFP: 400,000 figure is official (potentially affected), data types expanded",
+     "source": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees"
     }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "aena-parking-2026-12",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "Aena",
-   "title": "Aena Parking customer data accessed; airports unaffected",
-   "country": "ES",
-   "sector": "Aviation",
-   "type": "data_breach",
-   "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
-   "data_types": [
-    "names",
-    "emails",
-    "licence plates",
-    "booking details"
-   ],
-   "summary": "Spanish airport operator Aena said customer data from its Aena Parking service was accessed; airport operations were not affected.",
-   "status_note": "Confirmed by the organisation.",
-   "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
-   ],
-   "sources": [
-    {
-     "name": "cyberattacktracker.com (breach list)",
-     "url": "https://cyberattacktracker.com/data-breaches/",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-21"
+   ]
   },
   {
    "id": "solidaris-2026-12",
    "date": "2026-12-14",
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "org": "Solidaris Brabant",
-   "title": "Solidaris Brabant: member register and bank account numbers stolen",
+   "title": "Belgian health insurance fund reportedly has member data stolen",
    "country": "BE",
    "sector": "Insurance",
    "type": "data_breach",
-   "status": "confirmed",
-   "confidence": 85,
+   "status": "unverified",
+   "confidence": 20,
    "actor": null,
    "data_types": [
     "names",
     "addresses",
     "IBANs"
    ],
-   "summary": "Belgian health fund Solidaris Brabant said its member register and bank account numbers were stolen; the member portal was suspended.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "A breach-tracking website lists a data theft at a Belgian health insurance fund, saying member details and bank account numbers were taken and the member portal was suspended. We could not find a statement from the fund, a regulator notice or any news coverage, so none of this is confirmed yet.",
+   "status_note": "Anonymised until the organisation confirms or a second independent source reports it.",
    "advice": [
     "Watch your bank account for unexpected direct debits or transfers.",
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
@@ -1871,7 +2154,14 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Downgraded confirmed → unverified and anonymised: no statement from the organisation, regulator notice or news coverage found (French, Dutch and English searches); the only source is a tracker listing",
+     "source": "https://cyberattacktracker.com/data-breaches/"
+    }
+   ]
   },
   {
    "id": "trend-micro-2026-12",
@@ -1901,36 +2191,6 @@
     {
      "name": "Privacy Guides roundup (BleepingComputer)",
      "url": "https://www.privacyguides.org/news/2026/12/18/data-breach-roundup-dec-11-17-2026/",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "imperial-giftcards-2026-12",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "Imperial (Esso, Mobil)",
-   "title": "Esso and Mobil gift cards suspended in Canada; some cards drained",
-   "country": "CA",
-   "sector": "Energy",
-   "type": "fraud",
-   "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
-   "data_types": [
-    "gift card balances"
-   ],
-   "summary": "Imperial suspended Esso and Mobil gift cards in Canada after some cards were drained.",
-   "status_note": "Confirmed by the organisation.",
-   "advice": [
-    "Check your Esso/Mobil gift card balance and keep the receipt; contact Imperial if it was emptied."
-   ],
-   "sources": [
-    {
-     "name": "cyberattacktracker.com (breach list)",
-     "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
     }
    ],
@@ -2033,6 +2293,198 @@
    ]
   },
   {
+   "id": "athene-2026-12",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Athene (Apollo)",
+   "title": "Athene: 'substantial number' of people's personal information accessed",
+   "country": "US",
+   "sector": "Insurance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "personal information (types not yet disclosed)"
+   ],
+   "summary": "Apollo-owned retirement insurer Athene said in a regulatory filing on 14 December 2026 that it found unauthorised activity on 9 December that gave access to personal information of a 'substantial number' of people. It took some systems offline, notified police and regulators, and says it has found no loss of customer funds. Athene has not yet said what kinds of data were involved or how many people are affected, and plans to notify them as required by law.",
+   "status_note": "Confirmed by Athene in a Form 8-K filing. Data types and number of people affected not yet disclosed.",
+   "advice": [
+    "If you have an Athene annuity or retirement plan, watch for an official notification letter and take up any free credit monitoring offered.",
+    "Be wary of calls or emails claiming to be Athene that ask you to confirm personal or account details – call the number on your policy documents instead.",
+    "Watch for accounts or loans opened in your name."
+   ],
+   "sources": [
+    {
+     "name": "cyberattacktracker.com (breach list)",
+     "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "Claims Journal (Bloomberg)",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/15/341822.htm",
+     "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/data-breach/news-athene-cyberattack-personal-data-exposure/",
+     "kind": "news"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/ip-law/athene-cyberattack-hit-substantial-number-of-individuals-1",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added filing coverage (Bloomberg via Claims Journal, eSecurity Planet); corrected date to the 14 Dec filing (detected 9 Dec); removed unconfirmed data types (SSNs, policy data)",
+     "source": "https://www.claimsjournal.com/news/national/2026/12/15/341822.htm"
+    }
+   ]
+  },
+  {
+   "id": "axa-hk-2026-12",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "AXA Hong Kong and Macau",
+   "title": "AXA Hong Kong and Macau confirms unauthorised access to client data",
+   "country": "HK",
+   "sector": "Insurance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "personal information of clients",
+    "personal information of financial consultants"
+   ],
+   "summary": "AXA's Hong Kong and Macau unit said in a notice on its website that someone gained unauthorised access to personal information of some clients and its financial consultants through an internal, non-customer-facing system. It suspended the affected function, notified regulators and is contacting affected people. AXA has not said how many people are affected or which data fields were taken.",
+   "status_note": "Confirmed by AXA in a website notice reported by Reuters. Number of people affected not disclosed.",
+   "advice": [
+    "If you are an AXA client in Hong Kong or Macau, watch for a message from AXA and follow its steps.",
+    "AXA warns of suspicious calls, texts and emails. Call AXA back on the number on your policy documents before sharing anything."
+   ],
+   "sources": [
+    {
+     "name": "Insurance Journal (Reuters)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/14/895672.htm",
+     "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/axa-finds-unauthorised-access-to-some-hong-kong-and-macau-client-data",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://www.insurancejournal.com/news/international/2026/12/14/895672.htm"
+    }
+   ]
+  },
+  {
+   "id": "zurich-hk-2026-12",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Zurich Insurance Hong Kong",
+   "title": "Zurich Insurance Hong Kong breach affects about 38,600 customers, data offered for sale",
+   "country": "HK",
+   "sector": "Insurance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 38583,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "ID card and passport numbers",
+    "dates of birth",
+    "emails",
+    "phone numbers"
+   ],
+   "summary": "Hong Kong's privacy regulator says Zurich's Hong Kong insurance companies reported a data breach on 17 November, and a further Zurich unit was added on 23 November. Preliminary findings put the number of affected people at 38,583, with names, ID and passport numbers, birth dates, emails and phone numbers possibly exposed. Related data was later offered for sale online for a few hundred US dollars.",
+   "status_note": "The breach notifications were confirmed by Hong Kong's Privacy Commissioner (PCPD). The dark-web sale comes from a security researcher and was not confirmed by Zurich. Notifications were made in November; it was widely reported on 14 December.",
+   "advice": [
+    "If you hold a Zurich policy in Hong Kong, watch for a letter from Zurich and follow its steps.",
+    "Your ID or passport number may be exposed, so be wary of anyone who 'confirms' it to gain your trust on the phone.",
+    "Don't click links in texts or emails about your policy. Contact Zurich through the numbers on your policy documents."
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+     "kind": "news"
+    },
+    {
+     "name": "GovInfoSecurity",
+     "url": "https://www.govinfosecurity.com/breach-roundup-us-doj-blames-ai-attacks-for-outage-a-33741",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web"
+    }
+   ]
+  },
+  {
+   "id": "mailbird-2026-12",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Mailbird",
+   "title": "Mailbird confirms official Windows downloads were rigged with malware",
+   "country": "US",
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "anything on infected PCs (remote access malware)"
+   ],
+   "summary": "Attackers swapped some official Windows installers and updates for the Mailbird Next email app, version 4.38.2, with copies that installed remote-access malware. Mailbird says the malware gave attackers broad access to infected computers and was not aimed at email data specifically. It has removed the bad downloads and released version 4.39.1, which includes a scanner. It has not said how many users are affected.",
+   "status_note": "Confirmed by Mailbird. Not every 4.38.2 install was affected, because clean and rigged files used the same version number.",
+   "advice": [
+    "If you use Mailbird Next on Windows, update to version 4.39.1 or later and run a full antivirus scan.",
+    "From a different, clean device, change your email and other important passwords, sign out of all sessions and turn on two-step login.",
+    "If the PC holds sensitive data, Mailbird recommends reinstalling Windows."
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware",
+     "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/malware/news-mailbird-next-windows-installer-malware/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware"
+    }
+   ]
+  },
+  {
    "id": "azure-outage-dec-2026-12",
    "date": "2026-12-13",
    "first_seen": "2026-12-20",
@@ -2060,7 +2512,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Travelodge",
-   "title": "Travelodge: guest names, contacts and booking details exposed",
+   "title": "Travelodge: booking system accessed; guest names, contact details and stay dates exposed",
    "country": "GB",
    "sector": "Travel",
    "type": "data_breach",
@@ -2069,22 +2521,43 @@
    "actor": null,
    "data_types": [
     "names",
-    "contact details",
-    "booking details"
+    "phone numbers",
+    "postal addresses",
+    "email addresses",
+    "hotel locations and stay dates"
    ],
-   "summary": "Travelodge said guest names, contact details and booking details were exposed.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Travelodge told customers that an outsider got into its booking system and may have taken names, phone numbers, postal and email addresses and booking details such as hotel and stay dates. It says there is no sign that payment card or financial details were accessed. The chain reported the incident to the UK data protection regulator (ICO) and paused online booking changes and cancellations as a precaution.",
+   "status_note": "Confirmed by Travelodge in emails to customers and statements reported by LBC. Number of affected guests not disclosed.",
    "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
+    "Treat emails, texts or WhatsApp messages that quote your real booking with suspicion; check bookings only in your Travelodge account or app.",
+    "Never give card details or pay a 'deposit' through a link in a message about your stay.",
+    "Expect phishing that uses your real name and address – don't click links, go to the official website yourself."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "LBC",
+     "url": "https://lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2",
+     "kind": "news"
+    },
+    {
+     "name": "Daily Security Review",
+     "url": "https://dailysecurityreview.com/cyber-security/travelodge-confirms-booking-system-breach-a-week-after-premier-inn/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added LBC and Daily Security Review sources; detailed data types, ICO report and no-payment-data statement",
+     "source": "https://lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2"
+    }
+   ]
   },
   {
    "id": "redis-2026-12",
@@ -2144,7 +2617,7 @@
     "passenger data"
    ],
    "records": 575000,
-   "records_basis": "reported"
+   "records_basis": "estimated by The Next Web"
   },
   {
    "id": "lot-2026-12",
@@ -2152,7 +2625,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "LOT Polish Airlines",
-   "title": "LOT: passenger data taken from claims provider",
+   "title": "LOT Polish Airlines: some data stolen via provider running its complaints system",
    "country": "PL",
    "sector": "Aviation",
    "type": "supply_chain",
@@ -2160,23 +2633,39 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "names",
-    "contact details",
-    "booking details"
+    "passenger complaint and claims data (exact details not disclosed)"
    ],
-   "summary": "LOT Polish Airlines said passenger data was taken from a provider handling passenger claims.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "LOT's parent company Polska Grupa Lotnicza said attackers used login details stolen from an outside company that runs LOT's complaints and claims systems, and downloaded some data before the access was blocked. LOT reported the incident to Poland's data protection authority (UODO). The airline has not said which data was taken or how many passengers are affected.",
+   "status_note": "Confirmed by Polska Grupa Lotnicza and a LOT spokesperson. Data types and number of people affected not yet disclosed.",
    "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
+    "If you filed a complaint or compensation claim with LOT, treat messages about it with suspicion and check its status only on lot.com.",
+    "Don't give bank or card details to anyone who contacts you about a LOT refund or compensation payout."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Pasazer.com",
+     "url": "https://www.pasazer.com/news/471374/cyberatak,na,lot,hakerzy,przejeli,czesc,danych,przewoznika.html",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/poland-airline-cyberattack-europe",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added PGL/LOT statement sources and UODO notification; removed unconfirmed data types (names, contact, booking details) — LOT has not said what was taken",
+     "source": "https://www.pasazer.com/news/471374/cyberatak,na,lot,hakerzy,przejeli,czesc,danych,przewoznika.html"
+    }
+   ]
   },
   {
    "id": "fr-tresor-2026-12",
@@ -2216,6 +2705,55 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.clubic.com/actualite-644140-cyberattaque-direction-generale-tresor-faille-microsoft.html"
+    }
+   ]
+  },
+  {
+   "id": "pricerite-2026-12",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Pricerite",
+   "title": "Pricerite data breach exposes details of 1.3 million Hong Kong members",
+   "country": "HK",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 1340000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "emails",
+    "membership numbers",
+    "phone numbers and addresses (about 18 members)"
+   ],
+   "summary": "Hong Kong home-goods retailer Pricerite reported a suspected hack to the privacy regulator on 18 November, after member data was accessed on 9 November. The regulator says about 1.34 million members are affected, mainly names, email addresses and membership numbers. Scammers have used details such as past purchases to pose as Pricerite staff, and the company has issued a fraud warning.",
+   "status_note": "Confirmed by Pricerite and Hong Kong's privacy regulator. The Standard reports the breach came through a platform run by an outside supplier; Pricerite has not named it.",
+   "advice": [
+    "Pricerite says it never sends links for bank transfers or refunds, so treat any such message as a scam.",
+    "If someone claiming to be Pricerite staff mentions your past purchases, hang up and call the company's official number.",
+    "Never share bank details or one-time codes to get a 'refund'."
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+     "kind": "news"
+    },
+    {
+     "name": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/351198/Pricerite-suffers-data-breach-exposing-13m-member-records",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://www.thestandard.com.hk/news/article/351198/Pricerite-suffers-data-breach-exposing-13m-member-records"
     }
    ]
   },
@@ -2390,7 +2928,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Premier Inn",
-   "title": "Premier Inn: guest names, contacts and bookings accessed",
+   "title": "Premier Inn: guest names, contact details and bookings accessed",
    "country": "GB",
    "sector": "Travel",
    "type": "data_breach",
@@ -2399,22 +2937,47 @@
    "actor": null,
    "data_types": [
     "names",
-    "contact details",
-    "booking details"
+    "phone numbers",
+    "email addresses",
+    "hotel locations and stay dates"
    ],
-   "summary": "Hotel chain Premier Inn said guests' names, contact details and booking details were accessed. No card data was involved.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Whitbread-owned hotel chain Premier Inn emailed guests to say an outsider accessed names, phone numbers, email addresses and booking details such as hotel and stay dates. It says no payment card or other financial details were accessed. Premier Inn paused online changes and cancellations, is issuing new booking numbers for stays from 14 December 2026, and warned of scam messages, including on WhatsApp.",
+   "status_note": "Confirmed by Premier Inn in emails to guests and on its website. Number of affected guests not disclosed.",
    "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
+    "Treat emails, texts or WhatsApp messages that quote your real booking with suspicion; check bookings only in your Premier Inn account or app.",
+    "If your stay is from 14 December 2026, use the new booking number Premier Inn sends you, and ignore messages quoting the old one.",
+    "Never pay or give card details through a link in a message about your booking."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Retail Technology Innovation Hub",
+     "url": "https://retailtechinnovationhub.com/home/2026/12/11/customer-details-exposed-as-uk-hotel-chain-premier-inn-is-hit-by-online-security-incident",
+     "kind": "news"
+    },
+    {
+     "name": "Tageskarte",
+     "url": "https://www.tageskarte.io/hotellerie/detail/premier-inn-bestaetigt-unbefugten-zugriff-auf-gaestedaten.html",
+     "kind": "news"
+    },
+    {
+     "name": "LBC",
+     "url": "https://lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added RTIH, Tageskarte and LBC sources; detailed data types, new booking numbers and WhatsApp phishing warning",
+     "source": "https://retailtechinnovationhub.com/home/2026/12/11/customer-details-exposed-as-uk-hotel-chain-premier-inn-is-hit-by-online-security-incident"
+    }
+   ]
   },
   {
    "id": "boots-online-doctor-2026-12",
@@ -2422,7 +2985,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Boots Online Doctor",
-   "title": "Boots Online Doctor: a small share of customers' data accessed",
+   "title": "Boots Online Doctor: consultation and prescription details of some customers accessed",
    "country": "GB",
    "sector": "Healthcare",
    "type": "data_breach",
@@ -2430,21 +2993,45 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "customer data"
+    "home addresses",
+    "services used and consultation outcomes",
+    "medicines prescribed",
+    "chosen pharmacy",
+    "Boots Advantage Card numbers",
+    "security questions and answers"
    ],
-   "summary": "Boots said data of a 'small proportion' of Boots Online Doctor customers was accessed.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Boots said an outsider got into information about a 'small proportion' of Boots Online Doctor customers and emailed those affected on 11 December 2026. The data at risk includes which service people used, consultation results, medicines prescribed, home addresses, Advantage Card numbers and identity-check questions and answers. Boots says it found no sign that passwords or payment details were accessed.",
+   "status_note": "Confirmed by Boots in emails to affected customers. Number of affected customers not disclosed.",
    "advice": [
-    "Be wary of messages about prescriptions or consultations that ask you to pay or log in through a link."
+    "Be wary of messages about prescriptions or consultations that ask you to pay or log in through a link.",
+    "If you used the same security questions and answers elsewhere, change them there.",
+    "Be alert to scams or pressure that mention your health or medicines – Boots will not ask for payment by message."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Retail Gazette",
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/boots-warns-cyber-attack-may-have-exposed-prescriptions-and-consultation-records/",
+     "kind": "news"
+    },
+    {
+     "name": "The Grocer",
+     "url": "https://www.thegrocer.co.uk/news/personal-data-of-boots-online-doctor-customers-accessed-by-hacker-in-cyberattack/726874.article",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added Retail Gazette and The Grocer sources; specified data types (consultation, prescription, address, Advantage Card, security Q&A)",
+     "source": "https://www.retailgazette.co.uk/blog/2026/12/boots-warns-cyber-attack-may-have-exposed-prescriptions-and-consultation-records/"
+    }
+   ]
   },
   {
    "id": "seur-2026-12",
@@ -2601,6 +3188,186 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html"
+    }
+   ]
+  },
+  {
+   "id": "santa-casa-2026-12",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Jogos Santa Casa",
+   "title": "Jogos Santa Casa: cyberattack disrupts Portuguese lottery website and app; some players' data exposed",
+   "country": "PT",
+   "sector": "Entertainment",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "personal data of registered players (fields not disclosed)"
+   ],
+   "summary": "Santa Casa da Misericórdia said a cyberattack on 11 December 2026 hit the website and app of Jogos Santa Casa, Portugal's national lottery and betting operator, and exposed personal data of a 'small fraction' of registered players. It says bets, player card balances and prize data were not affected, and services have been restored. All registered players were emailed and a forensic investigation was opened with the authorities.",
+   "status_note": "Confirmed by Santa Casa da Misericórdia (via Lusa). Number of affected players and exact data fields not disclosed.",
+   "advice": [
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "Change your password for this service, and anywhere else you used the same one."
+   ],
+   "sources": [
+    {
+     "name": "cyberattacktracker.com (breach list)",
+     "url": "https://cyberattacktracker.com/data-breaches/",
+     "kind": "news"
+    },
+    {
+     "name": "Diário de Notícias (Lusa)",
+     "url": "https://www.dn.pt/sociedade/ciberataque-aos-jogos-santa-casa-exps-dados-de-pequena-frao-de-apostadores",
+     "kind": "news"
+    },
+    {
+     "name": "SCCG",
+     "url": "https://sccgmanagement.com/sccg-articles/2026/12/15/portugals-jogos-santa-casa-cyberattack-compromises-player-data/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added Santa Casa statement (via DN/Lusa); corrected date to 11 Dec, noted services restored and that bets, balances and prizes were not affected",
+     "source": "https://www.dn.pt/sociedade/ciberataque-aos-jogos-santa-casa-exps-dados-de-pequena-frao-de-apostadores"
+    }
+   ]
+  },
+  {
+   "id": "gumtree-2026-12",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Gumtree",
+   "title": "Gumtree confirms data breach exposing users' names, emails and hashed passwords",
+   "country": "GB",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "hashed passwords",
+    "phone numbers (some users)"
+   ],
+   "summary": "UK classifieds site Gumtree emailed affected users on 11 December, saying attackers briefly got into part of its systems and copied user data. Names, email addresses and hashed passwords were taken, and phone numbers for users who had added one. Gumtree says no payment card or bank details were involved, and it has told the UK data protection regulator (ICO). It has not said how many users are affected.",
+   "status_note": "Confirmed by Gumtree. The Register reported that an extortion group had listed Gumtree as a victim before the disclosure, but a link has not been established.",
+   "advice": [
+    "Change your Gumtree password, and change it anywhere else you used the same one.",
+    "Gumtree says its real security notices never contain login or password-reset links, so ignore messages that do.",
+    "Never share two-step codes or bank details with anyone claiming to be from Gumtree."
+   ],
+   "sources": [
+    {
+     "name": "Neowin",
+     "url": "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "Start With Identity",
+     "url": "https://startwithidentity.com/blog/2026-12-11-gumtree-tells-users-to-change-passwords-after-attackers-copied-names-emails-and-password-hashes/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/"
+    }
+   ]
+  },
+  {
+   "id": "radnet-2026-12",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "RadNet (DeepHealth)",
+   "title": "RadNet discloses three cyber incidents at DeepHealth, patient data likely exposed",
+   "country": "US",
+   "sector": "Healthcare",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "patient data"
+   ],
+   "summary": "US medical imaging company RadNet told the SEC that its DeepHealth unit was hit by three incidents in October, November and December. The first two, involving its eRAD radiology software and a data-transfer server, exposed patient data. The December attack hit DeepHealth's cloud systems and disrupted some customers and imaging centres. RadNet has not said how many patients are affected.",
+   "status_note": "Confirmed in RadNet's SEC filing. No group has claimed the attacks. RadNet says it is seeing more AI-driven intrusion attempts but has not blamed AI for these incidents.",
+   "advice": [
+    "If you had a scan at a RadNet imaging centre or a clinic using eRAD software, watch for a notification letter.",
+    "Check your health insurer's statements for treatments you didn't receive.",
+    "Be wary of calls or emails about your scan results or bills that ask for personal or payment details."
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://therecord.media/radnet-radiology-company-reports-cyberattacks"
+    }
+   ]
+  },
+  {
+   "id": "ont-2026-12",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Spanish National Transplant Organisation (ONT)",
+   "title": "Spanish National Transplant Organisation (ONT) hit by cyberattack, transplants continue on backup system",
+   "country": "ES",
+   "sector": "Healthcare",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "Spain's National Transplant Organisation, which coordinates organ donation nationwide, was hit by a cyberattack on 11 December. Remote access between the ONT and hospitals was cut and a backup plan started, so donation data was coordinated by phone. Transplants went ahead, but more slowly. The National Cryptologic Centre is investigating, and the ONT says no sensitive information was compromised.",
+   "status_note": "Confirmed by the ONT and its director general. No group has claimed it. AFP reported the incident lasted from 11 to 13 December.",
+   "sources": [
+    {
+     "name": "Euronews (Spanish)",
+     "url": "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento",
+     "kind": "news"
+    },
+    {
+     "name": "ARA",
+     "url": "https://en.ara.cat/society/they-hack-the-systems-of-the-national-transplant-organization_1_5939693.html",
+     "kind": "news"
+    },
+    {
+     "name": "CRHoy (AFP)",
+     "url": "https://crhoy.com/mundo/ola-de-ciberataques-afecta-a-empresas-y-organismos-en-espana/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento"
     }
    ]
   },
@@ -2932,7 +3699,7 @@
    "confidence": 85,
    "actor": null,
    "records": 22000,
-   "records_basis": "official",
+   "records_basis": "confirmed",
    "data_types": [
     "names",
     "gender",
@@ -3050,30 +3817,49 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "DHL Group",
-   "title": "DHL: two employee accounts used to download internal and customer data",
+   "title": "DHL Group: two internal accounts used to download internal, business-customer and staff data",
    "country": "DE",
    "sector": "Logistics",
    "type": "intrusion",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
    "data_types": [
-    "customer data",
-    "internal documents"
+    "internal documents",
+    "business customer data",
+    "employee data"
    ],
-   "summary": "DHL Group said attackers used two employee accounts to download internal documents and customer data.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "DHL Group said outsiders got into two internal user accounts and downloaded mostly low-sensitivity internal information, plus a limited amount of data about business customers and employees. DHL says private customers are not affected as far as it knows, parcel services were not disrupted, and there is no sign the data has been published. It will contact business customers whose data is confirmed to be affected.",
+   "status_note": "Confirmed by DHL Group in a statement dated 10 December 2026.",
    "advice": [
-    "Fake DHL delivery SMS and emails are common – track parcels only in the official DHL app or website."
+    "Fake DHL delivery SMS and emails are common – track parcels only in the official DHL app or website.",
+    "If your company is a DHL business customer, watch for unusual invoices or payment-detail change requests and verify them by phone."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "DHL Group statement",
+     "url": "https://www.dhl.com/de-de/home/wichtige-informationen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html",
+     "kind": "official"
+    },
+    {
+     "name": "Logistik Heute",
+     "url": "https://logistik-heute.de/en/news/cybersecurity-dhl-reports-unauthorized-access-internal-systems-297486.html",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added DHL's own statement; corrected 'customer data' to limited business-customer and employee data and noted private customers not affected",
+     "source": "https://www.dhl.com/de-de/home/wichtige-informationen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html"
+    }
+   ]
   },
   {
    "id": "tesco-whoosh-2026-12",
@@ -3081,7 +3867,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Tesco",
-   "title": "Tesco Whoosh delivery customers' data may be exposed via partner",
+   "title": "Tesco Whoosh: customer data may have been accessed at delivery partner Stuart",
    "country": "GB",
    "sector": "Retail",
    "type": "supply_chain",
@@ -3094,50 +3880,37 @@
     "phone numbers",
     "dates of birth"
    ],
-   "summary": "Tesco said customer names, addresses, phone numbers and dates of birth may have been accessed at a partner involved in its Whoosh rapid-delivery service.",
-   "status_note": "Confirmed by the organisation.",
-   "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
-   ],
-   "sources": [
-    {
-     "name": "cyberattacktracker.com (breach list)",
-     "url": "https://cyberattacktracker.com/data-breaches/",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "santa-casa-2026-12",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "Jogos Santa Casa",
-   "title": "Portuguese lottery Jogos Santa Casa offline after attack; some player data exposed",
-   "country": "PT",
-   "sector": "Entertainment",
-   "type": "disruption",
-   "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
-   "data_types": [
-    "player data"
-   ],
-   "summary": "A cyberattack took the website and app of Portugal's national lottery operator offline; data of some players was exposed.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Tesco said names, addresses, phone numbers and dates of birth of some Whoosh rapid-delivery customers may have been accessed in a breach at its delivery partner Stuart. Tesco moved all Whoosh orders to other delivery companies as a precaution. It says its own systems were not compromised and payment details and passwords remain secure.",
+   "status_note": "Confirmed by Tesco. Number of affected customers not disclosed.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
-    "Change your password for this service, and anywhere else you used the same one."
+    "Be wary of calls or messages about a Tesco delivery that ask for card details or a 'redelivery fee'."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Retail Gazette",
+     "url": "https://retailgazette.co.uk/blog/2026/12/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach",
+     "kind": "news"
+    },
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/tesco-delivery-whoosh-cyber-attack-5HjdpJK_2/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added Retail Gazette and LBC sources; named delivery partner Stuart and added Tesco's statement that payment details and passwords are safe",
+     "source": "https://retailgazette.co.uk/blog/2026/12/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach"
+    }
+   ]
   },
   {
    "id": "indigo-2026-12",
@@ -3304,6 +4077,112 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://bankingdive.com/news/huntington-investigates-social-engineering-incident/885921"
+    }
+   ]
+  },
+  {
+   "id": "orange-hey-2026-12",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Orange Belgium (hey!)",
+   "title": "Orange Belgium's hey! confirms theft of ID data of 29,946 customers",
+   "country": "BE",
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 29946,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "national register numbers",
+    "ID card numbers",
+    "SIM card, bank account or VAT numbers (some customers)"
+   ],
+   "summary": "Orange Belgium said attackers got into an IT platform of its digital brand hey! and copied data of 29,946 customers who ordered between 2021 and January 2023. Names, dates of birth, national register numbers and ID card numbers were taken, and for some customers SIM card, bank account or VAT numbers too. Orange has filed a complaint with prosecutors, notified the authorities and contacted every affected customer.",
+   "status_note": "Confirmed by Orange Belgium. It says there are no signs yet that the data has been misused.",
+   "advice": [
+    "Assume criminals know your national register and ID card numbers, and be very wary of unexpected calls, texts or emails.",
+    "Never give codes or passwords to someone who calls you, even if they know your personal details.",
+    "If your ID card number was exposed and you are worried about fraud, ask your municipality about reporting it or getting a new card."
+   ],
+   "sources": [
+    {
+     "name": "ITdaily",
+     "url": "https://itdaily.com/blogs/security/hey-orange-hack-national-registry-numbers/",
+     "kind": "news"
+    },
+    {
+     "name": "CallMePower",
+     "url": "https://callmepower.be/nl/telecom/nieuws/datalek-hey-rijksregisternummer-wat-nu",
+     "kind": "news"
+    },
+    {
+     "name": "DH (Belga)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/les-donnees-didentification-de-30000-clients-de-hey-piratees-ZTBTWITGN5BJXHZBW7WNNPMBRQ/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://itdaily.com/blogs/security/hey-orange-hack-national-registry-numbers/"
+    }
+   ]
+  },
+  {
+   "id": "forit-afb-2026-12",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "FORiT (afb)",
+   "title": "FORiT confirms breach of afb affiliate service, up to 490,000 partner records including bank details",
+   "country": "JP",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 490000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "dates of birth",
+    "hashed passwords",
+    "bank account details",
+    "payment records"
+   ],
+   "summary": "Japanese company FORiT said an intruder accessed the database of its affiliate marketing service afb on 5 and 6 December and downloaded data. Up to about 480,000 affiliate partners and 10,000 advertisers may be affected. Partner data includes names, contact details, birth dates, hashed passwords and bank account details. FORiT has reported the breach to Japan's privacy regulator, reset advertiser passwords and says no misuse has been confirmed.",
+   "status_note": "Confirmed by FORiT. The 490,000 figure is records that may have been exposed, not confirmed victims.",
+   "advice": [
+    "If you use afb, log in only through a bookmark or the official site and change your password, plus any reused passwords elsewhere.",
+    "Check that the bank details saved in afb are still yours and compare recent commission payments with your bank statements.",
+    "Confirm any request to change payment or billing details by calling a contact you already know."
+   ],
+   "sources": [
+    {
+     "name": "eSecurity Planet (Japanese)",
+     "url": "https://www.esecurityplanet.com/ja/threats/news-forit-afb-data-breach-apac-japan-ja/",
+     "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet weekly roundup",
+     "url": "https://www.esecurityplanet.com/weekly-roundup/ransomware-disruptions-supply-chain-attacks-and-mega-breaches-define-the-week/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://www.esecurityplanet.com/ja/threats/news-forit-afb-data-breach-apac-japan-ja/"
     }
    ]
   },
@@ -3484,39 +4363,7 @@
    ],
    "checked": "2026-12-21",
    "records": 192000,
-   "records_basis": "official"
-  },
-  {
-   "id": "athene-2026-12",
-   "date": "2026-12-09",
-   "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "org": "Athene (Apollo)",
-   "title": "Athene: 'substantial number' of people's personal data accessed",
-   "country": "US",
-   "sector": "Insurance",
-   "type": "data_breach",
-   "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
-   "data_types": [
-    "names",
-    "SSNs",
-    "policy data"
-   ],
-   "summary": "Apollo-owned insurer Athene said a substantial number of people's personal data was accessed.",
-   "status_note": "Confirmed by the organisation.",
-   "advice": [
-    "Your ID or passport details may be exposed: watch for accounts or loans opened in your name."
-   ],
-   "sources": [
-    {
-     "name": "cyberattacktracker.com (breach list)",
-     "url": "https://cyberattacktracker.com/data-breaches/",
-     "kind": "news"
-    }
-   ],
-   "checked": "2026-12-21"
+   "records_basis": "confirmed"
   },
   {
    "id": "munichre-2026-12",
@@ -3705,29 +4552,57 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "AG Insurance",
-   "title": "AG Insurance: copies of customer data may have leaked from cloud systems",
+   "title": "AG Insurance: customer data may have been copied in attack on cloud systems",
    "country": "BE",
    "sector": "Insurance",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 60,
+   "status": "confirmed",
+   "confidence": 90,
    "actor": null,
    "data_types": [
-    "customer data"
+    "names",
+    "postal addresses",
+    "email addresses",
+    "bank account numbers (some customers)",
+    "national register numbers (some customers)"
    ],
-   "summary": "Belgian insurer AG said copies of customer data may have leaked from cloud systems.",
-   "status_note": "Company says data may have leaked; not confirmed.",
+   "summary": "Belgian insurer AG said it found a cyber incident in several supporting cloud systems and stopped it. Copies of customer data may have been taken, mainly names, postal and email addresses; for a limited number of customers bank account numbers or national register numbers may be involved. AG says contracts and medical data were not affected and services run normally. It has not said how many of its customers are affected.",
+   "status_note": "Incident confirmed by AG; the investigation into which customers are affected is ongoing.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "AG will not ask for passwords or codes by email or phone; call AG on its official number if in doubt.",
+    "Watch your bank account for unexpected direct debits."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "AG newsroom statement",
+     "url": "https://newsroom.ag.be/cyberincident-bij-ag-incident-onder-controle-dienstverlening-verloopt-normaal",
+     "kind": "official"
+    },
+    {
+     "name": "ITdaily",
+     "url": "https://itdaily.com/blogs/security/ag-insurance-data-breach-cyber-incident/",
+     "kind": "news"
+    },
+    {
+     "name": "Paris Match Belgique",
+     "url": "https://www.parismatch.be/lifestyle/technologie/2026/12/08/cyberattaque-chez-ag-des-donnees-de-clients-pourraient-avoir-fait-lobjet-dune-fuite-LJ5LABKGVZEDTLQKEMMIYRG3SE/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified against AG's own statement and news coverage; status confirmed, data types corrected, sources added",
+     "source": "https://newsroom.ag.be/cyberincident-bij-ag-incident-onder-controle-dienstverlening-verloopt-normaal"
+    }
+   ]
   },
   {
    "id": "ibc-bank-2026-12",
@@ -4041,7 +4916,7 @@
    "confidence": 85,
    "actor": null,
    "records": 10000,
-   "records_basis": "official",
+   "records_basis": "confirmed",
    "data_types": [
     "customer identification data"
    ],
@@ -4131,7 +5006,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "NYCERS",
-   "title": "New York City pension system: vendor ransomware hits member data",
+   "title": "NYCERS: New York City pension system hit by ransomware at a vendor",
    "country": "US",
    "sector": "Government",
    "type": "ransomware",
@@ -4139,21 +5014,41 @@
    "confidence": 85,
    "actor": "INC Ransom",
    "data_types": [
-    "member data"
+    "names",
+    "addresses",
+    "Social Security numbers (claimed by attackers)"
    ],
-   "summary": "The New York City Employees' Retirement System reported ransomware at a vendor; the INC group claims member data.",
-   "status_note": "Vendor incident confirmed; data claim from the attackers.",
+   "summary": "The New York City Employees' Retirement System said a third-party vendor suffered a cyber incident; the city comptroller said NYCERS' own systems were not breached. The INC ransomware group listed NYCERS on its leak site and claims names, addresses and Social Security numbers. NYCERS has not confirmed what data was taken or how many of its roughly 430,000 members are affected.",
+   "status_note": "Vendor incident confirmed by NYCERS and the comptroller; data details come from the attackers.",
    "advice": [
-    "Your ID or passport details may be exposed: watch for accounts or loans opened in your name."
+    "Never share passwords, PINs or one-time codes with anyone who contacts you by email, text or phone.",
+    "Your Social Security number may be exposed: consider a credit freeze and watch for accounts opened in your name."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+     "kind": "news"
+    },
+    {
+     "name": "NYC Comptroller statement",
+     "url": "https://comptroller.nyc.gov/newsroom/comptroller-levine-statement-on-nycers-cyber-attack/",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via NYCERS statement (The Record) and Comptroller statement; summary and data types corrected",
+     "source": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+    }
+   ]
   },
   {
    "id": "posthog-2026-12",
@@ -4166,24 +5061,40 @@
    "sector": "Software",
    "type": "intrusion",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 95,
    "actor": null,
    "data_types": [
-    "API keys"
+    "AI provider API keys",
+    "names",
+    "email addresses"
    ],
-   "summary": "Analytics company PostHog said an attacker stole 329 API keys for AI providers stored by customers.",
+   "summary": "Analytics company PostHog said an attacker chained several bugs in its systems between 6 and 8 December and searched logs and AI traces for secrets. The attacker took 329 AI provider keys that customers had sent in plain text, and viewed names and email addresses of 321 customers. PostHog says fewer than 0.5% of its organisations were affected and has emailed those involved.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "PostHog customers: revoke and replace AI provider keys you stored there."
+    "PostHog customers: follow the steps in any email from PostHog and replace AI provider keys you stored or sent there.",
+    "Never put secrets in prompts, events or traces.",
+    "PostHog security emails come only from security@posthog.com and it will never ask for a key or password."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "PostHog blog",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified against PostHog's own post-mortem; summary detail and advice updated",
+     "source": "https://posthog.com/blog/posthog-attack-dec-2026"
+    }
+   ]
   },
   {
    "id": "liberty-mutual-2026-12",
@@ -4419,20 +5330,20 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "NRG Energy",
-   "title": "NRG Energy: names, addresses and birth dates taken",
+   "title": "NRG Energy: customer names, addresses and birth dates stolen",
    "country": "US",
    "sector": "Energy",
    "type": "data_breach",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
    "data_types": [
     "names",
     "addresses",
     "dates of birth"
    ],
-   "summary": "NRG Energy said names, addresses and dates of birth were taken; power plants were not affected.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "US power company NRG Energy told the SEC that hackers stole data on customers and prospective customers, which may include names, addresses and dates of birth. NRG says there is no evidence that financial data was taken and that power generation and customer service were not affected. It has not said how many people are affected; separately, the LockBit group listed its subsidiary Direct Energy, but it is unclear if the two are linked.",
+   "status_note": "Confirmed by the organisation in an SEC filing; number affected not disclosed.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
    ],
@@ -4441,9 +5352,31 @@
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "NRG Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm",
+     "kind": "official"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/us-power-giant-nrg-reveals-customer-data-theft",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified against NRG's SEC 8-K and news coverage; summary corrected, sources added",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm"
+    }
+   ]
   },
   {
    "id": "cendyn-2026-12",
@@ -4451,7 +5384,7 @@
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
    "org": "Cendyn",
-   "title": "Hotel software firm Cendyn: guest data at Las Vegas hotels exposed",
+   "title": "Cendyn: hotel booking provider breach exposes Las Vegas guest data",
    "country": "US",
    "sector": "Software",
    "type": "supply_chain",
@@ -4459,23 +5392,40 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "names",
-    "contact details",
-    "stay details"
+    "guest details",
+    "reservation details"
    ],
-   "summary": "Hotel software provider Cendyn reported a breach exposing guest data at SAHARA and other Las Vegas hotels.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Hotel booking software provider Cendyn found unauthorised access to guest and reservation information in its systems. SAHARA Las Vegas said its own systems were not compromised but its guests were affected, as were other Las Vegas hotels including Golden Nugget. Cendyn said it hired forensic specialists; the exact data and number of guests have not been disclosed.",
+   "status_note": "Confirmed by Cendyn and affected hotels; exact data types not yet disclosed.",
    "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
+    "Treat messages that quote your real booking with suspicion; check bookings only in your account or by calling the hotel.",
+    "Hotels will not ask for payment details by unsolicited email, text or WhatsApp."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "KTNV Las Vegas",
+     "url": "https://www.ktnv.com/news/sahara-las-vegas-confirms-guest-information-accessed-in-security-incident",
+     "kind": "news"
+    },
+    {
+     "name": "Casino.org",
+     "url": "https://www.casino.org/news/las-vegas-golden-nugget-warns-guests-of-phishing-attempts-after-3rd-party-data-breach/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via Cendyn spokesperson and SAHARA statement (KTNV); data types corrected",
+     "source": "https://www.ktnv.com/news/sahara-las-vegas-confirms-guest-information-accessed-in-security-incident"
+    }
+   ]
   },
   {
    "id": "deutz-serdia-2026-12",
@@ -4519,6 +5469,111 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations"
+    }
+   ]
+  },
+  {
+   "id": "greece-gsis-2026-12",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Greek government IT systems (AADE / TAXISnet)",
+   "title": "Greek government IT systems behind TAXISnet and the AADE tax portal hit by cyberattack",
+   "country": "GR",
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "login credentials (suspected)"
+   ],
+   "summary": "Greece's Ministry of Digital Governance said on 4 December that the state IT infrastructure behind online tax services and hundreds of other government applications had been attacked. The myAADE tax portal went offline for almost three hours the next day, and officials told citizens to change their TAXISnet passwords. Officials say there is no evidence so far that citizens' personal data was leaked, and the government is now requiring TAXISnet password changes every six months.",
+   "status_note": "The ministry confirmed the attack. Who was behind it has not been established: Greek media reported suspicions about Chinese and North Korean groups, but officials have confirmed nothing.",
+   "advice": [
+    "Change your TAXISnet password if you have not done so since early December, and do not reuse it anywhere else.",
+    "Turn on two-step login wherever gov.gr offers it.",
+    "Be wary of emails or texts about tax refunds or TAXISnet that ask you to click a link. Go to the official site yourself."
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+     "kind": "news"
+    },
+    {
+     "name": "Proto Thema",
+     "url": "https://en.protothema.gr/2026/12/06/cyberattack-on-greek-government-systems-ongoing-as-official-urges-users-to-change-taxisnet-passwords/",
+     "kind": "news"
+    },
+    {
+     "name": "Greek City Times",
+     "url": "https://greekcitytimes.com/2026/12/13/taxisnet-password-renewal-mitsotakis/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://therecord.media/greece-tax-portal-myaade-disruption"
+    }
+   ]
+  },
+  {
+   "id": "ircc-2026-12",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
+   "title": "IRCC confirms cyberattack on staff access-card system affecting about 18,000 people",
+   "country": "CA",
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 18000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "employee building access card data",
+    "personal information"
+   ],
+   "summary": "Canada's immigration department confirmed a cybersecurity incident that exposed personal data of about 18,000 people. The affected system manages employees' building access cards. IRCC says it learned of the incident on 5 November, shut the system down, notified affected people and is investigating with the Canadian Centre for Cyber Security and police. Immigration applicants' files are not reported to be affected.",
+   "status_note": "Confirmed by IRCC. The department says this is not linked to the Global Affairs Canada breach. It has not said exactly which data fields were taken.",
+   "advice": [
+    "If you hold an IRCC access card, read the notification letter and follow its steps.",
+    "Watch for phishing that uses your name and workplace, and report suspicious messages to your IT security team."
+   ],
+   "sources": [
+    {
+     "name": "CP24 (Canadian Press)",
+     "url": "https://cp24.com/news/canada/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack",
+     "kind": "news"
+    },
+    {
+     "name": "VisaVerge",
+     "url": "https://www.visaverge.com/immigration/ircc-employees-told-building-access-pass-data-may/",
+     "kind": "news"
+    },
+    {
+     "name": "Narcity",
+     "url": "https://www.narcity.com/immigration-department-confirms-hack-breached-data",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://cp24.com/news/canada/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack"
     }
    ]
   },
@@ -4613,7 +5668,7 @@
    "status": "confirmed",
    "confidence": 80,
    "records": 55000,
-   "records_basis": "confirmed (maximum)",
+   "records_basis": "confirmed",
    "data_types": [
     "customer names",
     "contact details"
@@ -4737,7 +5792,7 @@
    ],
    "checked": "2026-12-21",
    "records": 100000,
-   "records_basis": "official"
+   "records_basis": "confirmed"
   },
   {
    "id": "moncucco-2026-12",
@@ -4792,7 +5847,7 @@
    "confidence": 90,
    "actor": null,
    "records": 36500,
-   "records_basis": "official",
+   "records_basis": "confirmed",
    "data_types": [
     "names",
     "addresses",
@@ -4830,8 +5885,8 @@
    "date": "2026-12-02",
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "org": "JYSK Poland",
-   "title": "JYSK Poland: invoice data of about 30,000 business customers taken",
+   "org": "JYSK",
+   "title": "JYSK: data and invoices of about 30,000 business customers taken from B2B web shop",
    "country": "PL",
    "sector": "Retail",
    "type": "data_breach",
@@ -4839,24 +5894,49 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "company names",
-    "invoices"
+    "names",
+    "email addresses",
+    "phone numbers",
+    "invoice details"
    ],
-   "summary": "JYSK said invoice data of about 30,000 business customers in Poland was taken.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Furniture retailer JYSK said unauthorised people accessed the business-to-business part of its online shop and downloaded customer data and invoice information. About 30,000 business customers were affected, according to the company statement reported in Poland; business customers in Greece were also notified. JYSK says ordinary online shoppers were not affected and it has reported the incident to the authorities.",
+   "status_note": "Confirmed by the organisation; it is not clear whether the 30,000 figure covers only Poland.",
    "advice": [
-    "Businesses: double-check any request to change JYSK's bank details by phone."
+    "Businesses: double-check any request to change JYSK's bank details by phone on a known number.",
+    "Be wary of unexpected emails, texts or calls that seem to come from JYSK."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Money.pl (PAP)",
+     "url": "https://www.money.pl/biznes/jysk-informuje-o-wycieku-danych-nieuprawnione-podmioty-uzyskaly-dostep-7361094503045600a.html",
+     "kind": "news"
+    },
+    {
+     "name": "TVP Info",
+     "url": "https://www.tvp.info/97020264/wyciek-danych-w-jysk-jakie-dane-wyciekly-gdzie-sprawdzic-jakie-zagrozenie-nieuprawnione-osoby-pobraly-dane-30-tys-klientow-biznesowych",
+     "kind": "news"
+    },
+    {
+     "name": "SecNews (Greece)",
+     "url": "https://www.secnews.gr/en/757938/jysk-b2b-cybernetics-timologia/",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-21",
    "records": 30000,
-   "records_basis": "official"
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via JYSK statement reported by PAP and Greek coverage; org renamed to JYSK, data types and scope corrected",
+     "source": "https://www.money.pl/biznes/jysk-informuje-o-wycieku-danych-nieuprawnione-podmioty-uzyskaly-dostep-7361094503045600a.html"
+    }
+   ]
   },
   {
    "id": "lifestance-2026-12",
@@ -4869,25 +5949,43 @@
    "sector": "Healthcare",
    "type": "supply_chain",
    "status": "confirmed",
-   "confidence": 85,
-   "actor": null,
+   "confidence": 90,
+   "actor": "Redwire",
    "data_types": [
     "names",
     "contact details"
    ],
-   "summary": "Mental-health provider LifeStance said there was unauthorised access through a marketing vendor. An extortion group claims data of 2.1 million patients; that number is not confirmed.",
-   "status_note": "Access confirmed; the 2.1 million figure comes from the attackers.",
+   "summary": "Mental-health provider LifeStance said a third party gained unauthorised access to patient data held by a marketing vendor, including names, phone numbers and email addresses. It says Social Security numbers, insurance and financial data were not shared with that vendor and its medical records were not accessed. The Redwire extortion group claims about 2.1 million patient records and has leaked data; LifeStance has not confirmed the number.",
+   "status_note": "Access confirmed by LifeStance; the 2.1 million figure comes from the attackers.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "LifeStance says it will not ask for sensitive information by unsolicited call, text or email."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/blog/news/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via LifeStance notice (HIPAA Journal) and news; actor and data details added",
+     "source": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"
+    }
+   ]
   },
   {
    "id": "tpg-webshop-2026-12",
@@ -4966,14 +6064,14 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "names",
-    "contact details",
-    "account data"
+    "identity data",
+    "IBANs (some clients)"
    ],
-   "summary": "French bank BRED confirmed that client data was stolen.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "French bank BRED Banque Populaire found an intrusion on 1 December in which identity data and, for some clients, IBAN account numbers were stolen. The bank said fewer than 3% of its clients are affected and that their money is safe. It temporarily shut its website and app, filed a complaint and notified the data regulator CNIL.",
+   "status_note": "Confirmed by the organisation; exact number of clients not disclosed.",
    "advice": [
     "Your bank will never ask for codes or to 'secure' your account by phone – hang up and call the number on your card.",
+    "Change your BRED password, and any other password where you reused it.",
     "Watch your bank account for unexpected direct debits or transfers."
    ],
    "sources": [
@@ -4981,9 +6079,26 @@
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Clubic (AFP)",
+     "url": "https://clubic.com/actualite-642439-identite-et-iban-de-clients-voles-lors-d-une-cyberattaque-contre-la-bred.html",
+     "kind": "news"
+    },
+    {
+     "name": "Next",
+     "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via BRED statements reported by AFP/Clubic; data types corrected",
+     "source": "https://clubic.com/actualite-642439-identite-et-iban-de-clients-voles-lors-d-une-cyberattaque-contre-la-bred.html"
+    }
+   ]
   },
   {
    "id": "maerki-baumann-2026-12",
@@ -4999,22 +6114,97 @@
    "confidence": 85,
    "actor": null,
    "data_types": [
-    "names",
-    "account data"
+    "client data",
+    "employee data",
+    "IBANs (per press sources)"
    ],
-   "summary": "Zurich private bank Maerki Baumann said archived client and employee data was taken through an attack on an IT provider.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Zurich private bank Maerki Baumann said cybercriminals took client and employee data through an attack on an external IT provider. The bank says attackers had no access to accounts or logins, client assets were never at risk and banking services stayed available. Press sources say the data was archived and included IBANs; the bank filed a criminal complaint and informed FINMA.",
+   "status_note": "Confirmed by the organisation; number affected not disclosed.",
    "advice": [
-    "Your bank will never ask for login codes by phone – hang up and call back on the official number."
+    "Your bank will never ask for login codes by phone – hang up and call back on the official number.",
+    "Be wary of anyone posing as the bank asking you to move money or confirm details."
    ],
    "sources": [
     {
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "finews.com",
+     "url": "https://www.finews.com/news/english-news/74756-maerki-baumann-cyberattack-data-breach-private-bank-zurich-it-provider",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/finance-banking/swiss-private-bank-maerki-baumann-hit-by-cyberattack/92469830",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-01/cyberkriminelle-erbeuten-daten-der-privatbank-maerki-baumann",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Verified via bank statement reported by finews and swissinfo; data types and summary corrected",
+     "source": "https://www.finews.com/news/english-news/74756-maerki-baumann-cyberattack-data-breach-private-bank-zurich-it-provider"
+    }
+   ]
+  },
+  {
+   "id": "global-affairs-canada-2026-11",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Global Affairs Canada",
+   "title": "Global Affairs Canada confirms breach of up to 125,000 files in AI-assisted cyberattack",
+   "country": "CA",
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 4600,
+   "records_basis": "confirmed",
+   "data_types": [
+    "government documents",
+    "export permit records"
+   ],
+   "summary": "Canada's foreign ministry confirmed a serious breach, including its NEXCOL export-permit system. Up to 125,000 documents were affected, along with about 4,600 people and organisations. Foreign Minister Anita Anand said the attackers used AI-enabled tools. The Canadian Centre for Cyber Security said the intrusion was quickly contained, that affected people and organisations were notified, and that a military recruitment portal taken offline as a precaution was not breached.",
+   "status_note": "Confirmed by the minister and the Canadian Centre for Cyber Security. No attacker has been named. A separate incident at the immigration department (IRCC) is unrelated, according to IRCC.",
+   "advice": [
+    "If you or your company used Canada's export-permit system (NEXCOL), check for a notification from Global Affairs Canada.",
+    "Treat unexpected emails that refer to export permits or Global Affairs files with suspicion, and confirm through official contact details."
+   ],
+   "sources": [
+    {
+     "name": "Canadian Centre for Cyber Security",
+     "url": "https://cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment",
+     "kind": "official"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+     "kind": "news"
+    },
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment"
+    }
+   ]
   },
   {
    "id": "mondo-convenienza-2026-12",
@@ -5077,7 +6267,7 @@
    ],
    "actor": "Ghost Hunters",
    "records": 1200000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Cyber Management Alliance",
    "data_types": [
     "resident data"
    ]
@@ -6060,6 +7250,58 @@
    ]
   },
   {
+   "id": "arara-2026-11",
+   "date": "2026-11-02",
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "org": "Arara (Arara Message)",
+   "title": "Arara email service breach exposes 82 million email addresses from 369 Japanese companies",
+   "country": "JP",
+   "sector": "IT services",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 82035384,
+   "records_basis": "confirmed",
+   "data_types": [
+    "email addresses",
+    "customer profile data held by client companies"
+   ],
+   "summary": "Japanese bulk-email provider Arara confirmed that attackers broke into its Arara Message service in late October, partly through a database flaw on its servers. In its final report on 4 December, Arara said 82 million email addresses were taken from the systems of 369 client companies, including SEGA and Bic Camera. About 47 million of these came with extra profile data. The attackers also used the service to send up to 7.13 million phishing emails posing as credit card companies before Arara shut it down on 31 October.",
+   "status_note": "Confirmed by Arara and its parent, PayCloud Holdings, which reported the incident to Japan's privacy regulator and the police. The count is of email addresses, not individual people.",
+   "advice": [
+    "If you got a message from a Japanese company saying your data was involved in the Arara incident, expect convincing phishing emails that use your real name.",
+    "Don't click links in emails about card payments or account checks. Open your card company's app or website yourself.",
+    "If you entered card details after a suspicious email, call your card issuer and have the card blocked."
+   ],
+   "sources": [
+    {
+     "name": "Arara final report (PDF, Japanese)",
+     "url": "https://www.arara.com/dcms_media/other/arara_20261204.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/threats/news-arara-message-breach-77-million-email-addresses-japan-apac/",
+     "kind": "news"
+    },
+    {
+     "name": "SMTPedia",
+     "url": "https://smtpedia.com/arara-breach-final-report-sql-injection-82-million-emails-369-companies/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "Added",
+     "source": "https://smtpedia.com/arara-breach-final-report-sql-injection-82-million-emails-369-companies/"
+    }
+   ]
+  },
+  {
    "id": "sihf-2026-10",
    "date": "2026-10-28",
    "first_seen": "2026-12-21",
@@ -6657,7 +7899,7 @@
     }
    ],
    "records": 8800000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Bright Defense",
    "data_types": [
     "national ID numbers",
     "names",
@@ -6774,7 +8016,7 @@
     }
    ],
    "records": 3000000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Bright Defense",
    "data_types": [
     "personnel records"
    ]
@@ -6840,7 +8082,7 @@
    ],
    "checked": "2026-12-21",
    "records": 390000,
-   "records_basis": "official"
+   "records_basis": "confirmed"
   },
   {
    "id": "salt-2026-09",
@@ -7325,7 +8567,7 @@
     }
    ],
    "records": 1600000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Privacy Guides",
    "data_types": [
     "account information"
    ],
@@ -7567,7 +8809,7 @@
    "confidence": 85,
    "actor": "ShinyHunters (claimed)",
    "records": 14458982,
-   "records_basis": "estimated by breach trackers citing regulatory filings (reported by SecurityWeek, not independently verified)",
+   "records_basis": "estimated by SecurityWeek",
    "data_types": [
     "names",
     "Social Security numbers",
@@ -7654,7 +8896,7 @@
     }
    ],
    "records": 70000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Cyber Management Alliance",
    "data_types": [
     "personal information"
    ]
@@ -7680,7 +8922,7 @@
     }
    ],
    "records": 26000000,
-   "records_basis": "reported",
+   "records_basis": "estimated by eSecurity Planet",
    "data_types": [
     "contact details",
     "facial recognition data"
@@ -7754,7 +8996,7 @@
    ],
    "actor": "ShinyHunters",
    "records": 2600000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Bright Defense",
    "data_types": [
     "patient data"
    ],
@@ -8338,7 +9580,7 @@
    ],
    "actor": "ShinyHunters",
    "records": 5500000,
-   "records_basis": "reported",
+   "records_basis": "estimated by SOCRadar",
    "data_types": [
     "personal data"
    ],
@@ -8417,7 +9659,7 @@
     }
    ],
    "records": 1000000,
-   "records_basis": "reported",
+   "records_basis": "estimated by Passbolt monthly roundup",
    "data_types": [
     "member data"
    ]
@@ -8789,7 +10031,7 @@
     }
    ],
    "records": 38000000,
-   "records_basis": "estimated",
+   "records_basis": "estimated by Kaseya Week in Breach",
    "data_types": [
     "customer data"
    ]
@@ -9842,7 +11084,7 @@
    "confidence": 80,
    "actor": null,
    "records": 9600000,
-   "records_basis": "estimated by Korean authorities (via The Korea Times)",
+   "records_basis": "estimated by The Korea Times",
    "data_types": [
     "customer account data"
    ],
