@@ -324,7 +324,7 @@ def build_incidents_page(ed, items, alts, landing):
                 parts.append(f"<p><b>{e(label)}:</b> " + " · ".join(f'<a href="{p}{ed.root}{kind}/{e(s)}.html">{e(n)}</a>' for s, n in landing[kind]) + "</p>")
         browse = f'<section class="card browse"><h2>{e(L["browse"])}</h2>{"".join(parts)}</section>'
     body = f"""<main class="wrap layout"><div class="main-col">
-<h1>{e(L['inc_title'])}</h1><p class="lead">{e(L['inc_intro'])}</p>
+<h1>{e(L['incs_title'])}</h1><p class="lead">{e(L['inc_intro'])}</p>
 <section id="incidents" class="card"><div class="card-head"><span class="hint" id="inc-count">{e(L['n_of'].format(n=min(10, len(items)), t=len(items)))}</span></div>
 <div class="toolbar"><input id="q" type="search" placeholder="{e(L['search_ph'])}" aria-label="{e(L['search_ph'])}">
 <select id="my-country" aria-label="{e(L['your_country'])}"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select>
@@ -343,7 +343,7 @@ def build_incidents_page(ed, items, alts, landing):
 <h3>{e(L['by_type'])}</h3><ol class="bars alt">{bars([(L['type'].get(k, k), n) for k, n in tally(items, lambda x: x['type'])[:6]])}</ol></div></section>
 {browse}
 </div><aside class="side-col"><div class="ad ad-tall sticky" data-slot="side"></div></aside></main>"""
-    page(ed, "incidents.html", f"{L['inc_title']} | {BRAND}", L["inc_intro"], alts, body,
+    page(ed, "incidents.html", f"{L['incs_title']} | {BRAND}", L["inc_intro"], alts, body,
          scripts=page_js(ed, p) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script>')
 
 
