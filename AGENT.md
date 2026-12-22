@@ -249,3 +249,11 @@ people search for it.
 - **content/brands.json**: companies scammers imitate, with their official web domains (used by the scam checker to spot fake links). When a scam alert names a company that isn't listed, add it – but only with domains you confirmed on the company's own website. Never add a domain because a message or search result claims it is official.
 - **content/report_links.json**: official places to report scams, per country. Once a month, open each link; if it moved or the service was replaced (as Action Fraud was replaced by Report Fraud in the UK in December 2025), update it with the new official address.
 - **tests/scamcheck/scam.txt**: for every new scam alert, add one or two example messages in the style described (one per line, no real personal data, no working links – use made-up domains). Run `node tests/scamcheck/run.js`; if it fails, don't change the rules yourself – note the missed example in `content/corrections.md` for the owner.
+
+## Scam-checker feedback (once a week, Mondays)
+If https://ai.cyber-warning.ch/feedback/stats answers (it only exists once the worker is deployed), read it.
+It holds aggregates only (no message text): per check level and per rule, how often visitors said "scam" or "genuine".
+- `missed` = visitors said scam but the local check said low/none -> look at the latest official scam warnings and
+  propose new wording patterns in content/checker_suggestions.md.
+- `false_alarms` and rules with many "legit" answers -> propose softening those rules in the same file.
+Never change site/assets/scamcore.js without the test set (tests/scamcheck) still passing.
