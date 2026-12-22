@@ -1485,6 +1485,58 @@
     "Unchecked leads for a later run: Laclinic Montreux (Qilin listing, May 2026, no news coverage found), Wein- und Ferienregion Bernkastel-Kues GmbH (cyberattack, borncity 25 June 2026, too few details), unnamed 'GKV-Dienstleister' data leak (Tagesspiegel Background, date unknown), Gemeinde Reichenau an der Rax (SafePay, Sept 2026, not in tracker), Gîtes de France and Belambra (France, May 2026, below or near the 1-million threshold).",
     "zara-2026-04 was added to April (Inditex disclosure 16 April 2026), found during the May pass."
    ]
+  },
+  {
+   "at": "2026-12-22T17:45",
+   "by": "scheduled run: backfill-2 July/August (search-results only, no page fetches)",
+   "searches": 200,
+   "new": [],
+   "updated": [
+    "odido-2026-02",
+    "berlin-senate-2026-09"
+   ],
+   "backfilled": [
+    "pdag-2026-07",
+    "wagerenhof-2026-07",
+    "autismuslink-2026-07",
+    "netze-bw-2026-07",
+    "austria-turla-2026-07",
+    "ey-2026-07",
+    "psn-outage-2026-07",
+    "xbox-outage-2026-07",
+    "chatgpt-outage-2026-07",
+    "stadtwerke-windsbach-2026-07",
+    "rhein-nahe-2026-07",
+    "doebeln-2026-07",
+    "coca-cola-fairlife-2026-07",
+    "amgen-2026-07",
+    "threema-ddos-2026-08"
+   ],
+   "second_sources": 0,
+   "followups": [
+    "odido-2026-02"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "backfill_stats": {
+    "2026-07": {
+     "before": 12,
+     "after": 26,
+     "searches": 176
+    },
+    "2026-08": {
+     "before": 15,
+     "after": 16,
+     "searches": 24
+    }
+   },
+   "problems": [
+    "August backfill incomplete: the run hit the 200-search limit after only ~24 August searches (July took ~176). August is still at 16 incidents – please run another August backfill.",
+    "KDDI July entry dropped as duplicate: a parallel run had already added kddi-2026-06.",
+    "Not added, date or details unclear from search snippets: TKMS/Atlas Elektronik attack in Bremen (The Gentlemen claim; reported by buten un binnen and ComputerBase, date not confirmed); IDOS Bonn security incident (July 2026, official statements 7/17/20 Aug, no details); Enseco metering provider breach (Stromnetz Berlin warned 135,000 customers, EVI Hildesheim checking – date unclear, possibly linked to netze-bw-2026-07); Hamburger Energienetze (117,000 customers, date unclear); inside-it.ch 23 July 2026 'Cyberangriff legt Westschweizer Behördendaten offen' (victim not identifiable from title); inside-it.ch 19 Aug 2026 Dübendorf real-estate trust firm (unnamed SME); Swiss law firm attack (inside-it 16 July, unnamed).",
+    "Leads for the next August run: DGFiP (French tax administration) data leak around 20–27 Aug; Meta data leak mentioned by dcod.ch 13 Aug; Framework laptop maker breach (7 Aug); BIOSYNEX intrusion 31 Jul–2 Aug (cyberveille.ch, Swiss link unclear); Berlin–Russia ambassador summons over cyberattacks (date unclear)."
+   ]
   }
  ]
 }

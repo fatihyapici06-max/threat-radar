@@ -333,6 +333,11 @@
      "name": "Euronews",
      "url": "https://de.euronews.com/2026/09/05/mega-datenleck-berlin-hochsensible-staatsdaten-darknet",
      "kind": "news"
+    },
+    {
+     "name": "Borns IT-Blog",
+     "url": "https://borncity.com/blog/2026/08/17/cyberangriff-auf-berliner-landesnetz-senatsverwaltungen-offline-14-8-2026/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
@@ -343,6 +348,11 @@
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.gamestar.de/artikel/hackerangriff-berlin-daten-darknet,3459180.html"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "The attack on the Berlin state network was noticed on 14 August 2026; several Senate administrations went offline",
+     "source": "https://borncity.com/blog/2026/08/17/cyberangriff-auf-berliner-landesnetz-senatsverwaltungen-offline-14-8-2026/"
     }
    ]
   },
@@ -19238,6 +19248,56 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.inside-it.ch/bio-strath-erleidet-ransomware-angriff-20260930"
+    }
+   ]
+  },
+  {
+   "id": "threema-ddos-2026-08",
+   "date": "2026-08-15",
+   "org": "Threema",
+   "title": "Threema: large DDoS attacks on Swiss messenger and hosting partner Nine disrupt service for about two days",
+   "country": "CH",
+   "place": {
+    "name": "Pfäffikon SZ",
+    "lat": 47.201,
+    "lon": 8.7794
+   },
+   "sector": "Telecom",
+   "type": "ddos",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "The Swiss secure messenger Threema was hit by a series of large overload (DDoS) attacks in mid-August 2026 that also targeted its colocation partner, the Zurich hosting company Nine. According to the companies, the attacks reached up to 600 Gbit/s and disrupted Threema's service for about two days. Threema confirmed the attacks in a blog post; Nine later published a post-mortem.",
+   "status_note": "Confirmed by Threema and Nine; a DDoS attack overloads services but does not by itself mean that data was stolen.",
+   "sources": [
+    {
+     "name": "Threema (blog)",
+     "url": "https://threema.com/en/blog/outage-august-2026",
+     "kind": "official"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/ddos-bei-nine-und-threema-ein-postmortem-20260821",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-08-24/ddos-angriff-mit-bis-zu-600-gbits-hat-nine-und-threema-ueberlastet",
+     "kind": "news"
+    },
+    {
+     "name": "CyberInsider",
+     "url": "https://cyberinsider.com/threema-messenger-says-ddos-attacks-disrupted-its-service-for-two-days/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://threema.com/en/blog/outage-august-2026"
     }
    ]
   }
