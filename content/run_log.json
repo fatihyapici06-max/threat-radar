@@ -1192,6 +1192,90 @@
     "Clop/PTC campaign: separate entries for Shell and Philips (GE named in the Philips entry); other DACH victims of the same campaign were not checked.",
     "Swiss coverage still relies on inside-it/netzwoche/ictjournal headlines; BACS weekly reviews and the watson/20min tickers could not be read through search results."
    ]
+  },
+  {
+   "at": "2026-12-22T09:30",
+   "by": "scheduled one-off history backfill (September to November 2026)",
+   "searches": 118,
+   "new": [
+    "stadtwerke-landsberg-2026-09",
+    "fresenius-medical-care-2026-09",
+    "stadt-wien-2026-09",
+    "ai-chatbots-outage-2026-09",
+    "beyond-gravity-2026-10",
+    "medienwerkstatt-2026-10",
+    "notebooksbilliger-2026-10",
+    "pyur-2026-11",
+    "casinos-austria-2026-11",
+    "brenner-base-tunnel-2026-11",
+    "mindfactory-2026-11",
+    "mittwald-2026-11",
+    "office-partner-2026-11",
+    "erowa-2026-11",
+    "quantum-systems-2026-11",
+    "deutsche-bank-leak-2026-11",
+    "domainfactory-2026-11",
+    "austria-foreign-ministry-2026-11",
+    "ch-ai-agent-attacks-2026-11",
+    "1password-2026-11",
+    "pcloud-2026-11",
+    "bringhen-2026-11"
+   ],
+   "updated": [
+    "feratel-2026-10"
+   ],
+   "backfilled": [
+    "stadtwerke-landsberg-2026-09",
+    "fresenius-medical-care-2026-09",
+    "stadt-wien-2026-09",
+    "ai-chatbots-outage-2026-09",
+    "beyond-gravity-2026-10",
+    "medienwerkstatt-2026-10",
+    "notebooksbilliger-2026-10",
+    "pyur-2026-11",
+    "casinos-austria-2026-11",
+    "brenner-base-tunnel-2026-11",
+    "mindfactory-2026-11",
+    "mittwald-2026-11",
+    "office-partner-2026-11",
+    "erowa-2026-11",
+    "quantum-systems-2026-11",
+    "deutsche-bank-leak-2026-11",
+    "domainfactory-2026-11",
+    "austria-foreign-ministry-2026-11",
+    "ch-ai-agent-attacks-2026-11",
+    "1password-2026-11",
+    "pcloud-2026-11",
+    "bringhen-2026-11"
+   ],
+   "months": {
+    "2026-09": {
+     "before": 13,
+     "after": 17
+    },
+    "2026-10": {
+     "before": 15,
+     "after": 18
+    },
+    "2026-11": {
+     "before": 34,
+     "after": 49
+    }
+   },
+   "second_sources": 1,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Research used WebSearch result titles, snippets and URLs only (no page fetches, as instructed); the 22 new entries should be rechecked against the articles on a normal run.",
+    "Dates estimated from URL dates/neighbouring articles, please check: fresenius-medical-care-2026-09 and stadtwerke-landsberg-2026-09 (borncity post 23 Sept; attacks may be a few days earlier), notebooksbilliger-2026-10 (late October, exact day unknown), casinos-austria-2026-11 (early November, approx. 4 Nov), 1password-2026-11 and pcloud-2026-11 (date of first DACH report).",
+    "Place unverified: quantum-systems-2026-11 set to Gilching (registered seat); the company may now be headquartered in Moosburg an der Isar. office-partner-2026-11 set to Gescher.",
+    "Not added – Swiss Bitcoin Pay (suspected breach of merchant emails/IBANs, ~14 Sept 2026): Swiss town of the company could not be confirmed for the map; please add with the correct place.",
+    "Not added – SoftwareOne: ransomware claim reported only by inside-it.ch (28 Oct); needs a second independent source or a company comment before it can be named.",
+    "Outside this run's months but missing from the tracker: Deutsche Bank supplier breach claimed by the UnSafe group (July 2026, Deutsche Bank later confirmed customer data exposed at a provider); Spotify outage on 29 Sept 2026 was left out because duration/scale could not be confirmed from snippets.",
+    "deutsche-bank-leak-2026-11 is a leak of internal files reported by media; it is unclear whether a cyberattack was involved – status 'reported'."
+   ]
   }
  ]
 }

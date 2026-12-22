@@ -16161,6 +16161,55 @@
      "source": "https://www.netzwoche.ch/news/2026-11-30/hacker-greifen-passwortmanager-von-pcloud-an"
     }
    ]
+  },
+  {
+   "id": "bringhen-2026-11",
+   "date": "2026-11-17",
+   "org": "Bringhen Group",
+   "title": "Bringhen Group: Upper Valais family firm paralysed by ransomware group The Gentlemen, refuses to pay",
+   "country": "CH",
+   "place": {
+    "name": "Visp",
+    "lat": 46.2934,
+    "lon": 7.8817
+   },
+   "sector": "Retail",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "The Gentlemen",
+   "summary": "The Bringhen Group, a family-owned building supplies and sanitary company based in Upper Valais, was hit by a cyberattack in November 2026 that largely paralysed its operations, according to Blick. The ransomware group The Gentlemen is behind the attack. The company told Le Nouvelliste that it will not pay any ransom.",
+   "status_note": "Attack confirmed by the company; what data may have been taken was not stated in the sources used.",
+   "advice": [
+    "If you are a customer or supplier of Bringhen, confirm any change of bank details or unusual payment request by phone before paying."
+   ],
+   "sources": [
+    {
+     "name": "Le Nouvelliste",
+     "url": "https://www.lenouvelliste.ch/valais/haut-valais/victime-dune-cyberattaque-lentreprise-valaisanne-bringhen-tient-tete-aux-pirates-nous-ne-paierons-rien-1521878",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/wirtschaft/weltbekannte-gentlemen-hacker-greifen-bringhen-group-im-wallis-an/vsqlnzn",
+     "kind": "news"
+    },
+    {
+     "name": "Blick (FR)",
+     "url": "https://www.blick.ch/fr/suisse/valais-des-pirates-paralysent-une-entreprise-familiale/xmll9vc",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.lenouvelliste.ch/valais/haut-valais/victime-dune-cyberattaque-lentreprise-valaisanne-bringhen-tient-tete-aux-pirates-nous-ne-paierons-rien-1521878"
+    }
+   ]
   }
  ]
 }
