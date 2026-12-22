@@ -18210,6 +18210,431 @@
      "source": "https://www.trenitalia.com/content/trenitalia/it/informazioni/notifica-clienti-unico.html"
     }
    ]
+  },
+  {
+   "id": "pdag-2026-07",
+   "date": "2026-07-08",
+   "org": "Psychiatrische Dienste Aargau (PDAG)",
+   "title": "Psychiatrische Dienste Aargau: phishing attack – staff email accounts misused",
+   "country": "CH",
+   "place": {
+    "name": "Windisch",
+    "lat": 47.479,
+    "lon": 8.218
+   },
+   "sector": "Healthcare",
+   "type": "phishing_campaign",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The Psychiatrische Dienste Aargau (PDAG), the cantonal psychiatric services in Windisch, reported in early July 2026 that they had fallen victim to a phishing attack. Attackers gained access to employee email accounts and misused them to send further messages. The sources used do not say whether patient data was affected.",
+   "status_note": "Confirmed by PDAG; the extent of any data access is not clear from the sources used.",
+   "advice": [
+    "Be careful with unexpected emails that seem to come from PDAG and ask you to click a link or open an attachment.",
+    "If you are unsure whether a message is genuine, call PDAG using the number on its official website."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/cyberangriff-auf-psychiatrische-dienste-aargau-20260708",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-07-09/psychiatrische-dienste-aargau-werden-opfer-eines-phishing-angriffs",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/cyberangriff-auf-psychiatrische-dienste-aargau-20260708"
+    }
+   ]
+  },
+  {
+   "id": "wagerenhof-2026-07",
+   "date": "2026-07-17",
+   "org": "Stiftung Wagerenhof",
+   "title": "Stiftung Wagerenhof: ransomware attack encrypts data of Uster care foundation",
+   "country": "CH",
+   "place": {
+    "name": "Uster",
+    "lat": 47.3471,
+    "lon": 8.7209
+   },
+   "sector": "Healthcare",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The Stiftung Wagerenhof in Uster, which cares for people with disabilities, said on 17 July 2026 that hackers had encrypted its data and demanded a ransom. The foundation informed the police and the authorities and worked with external specialists; care for residents continued. In August it said the full extent was still unclear, and in October it expected to return to normal operations by the end of November.",
+   "status_note": "Confirmed by the foundation in a press release; whether personal data was taken was still being investigated according to the sources used.",
+   "advice": [
+    "If you are a resident, relative or employee, be careful with unexpected emails, letters or calls that refer to the Wagerenhof and ask for money or personal details.",
+    "Follow the foundation's own updates on its website for information on whether your data is affected."
+   ],
+   "sources": [
+    {
+     "name": "Stiftung Wagerenhof (press release)",
+     "url": "https://www.wagerenhof.ch/fileadmin/user_upload/Dokumente-Allgemein/Medien/Medienmitteilungen/Wagerenhof_Medienmitteilung-Hackerangriff_260717.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Tages-Anzeiger",
+     "url": "https://www.tagesanzeiger.ch/ransomware-angriff-stiftung-wagerenhof-in-uster-gehackt-841429476353",
+     "kind": "news"
+    },
+    {
+     "name": "Zürcher Oberländer",
+     "url": "https://www.zo-online.ch/blaulicht/2026-07-17/hackerangriff-auf-stiftung-wagerenhof-in-uster",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/cyberangriff-auf-stiftung-wagerenhof-20260720",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.wagerenhof.ch/fileadmin/user_upload/Dokumente-Allgemein/Medien/Medienmitteilungen/Wagerenhof_Medienmitteilung-Hackerangriff_260717.pdf"
+    },
+    {
+     "date": "2026-08-24",
+     "change": "Foundation said the extent of the attack was still unclear",
+     "source": "https://www.zo-online.ch/gesellschaft/2026-08-24/nach-hackerangriff-auf-stiftung-wagerenhof-ausmass-noch-unklar"
+    },
+    {
+     "date": "2026-10-22",
+     "change": "Foundation expected normal operations by the end of November",
+     "source": "https://www.zo-online.ch/gesellschaft/2026-10-22/ustermer-wagerenhof-rechnet-ende-november-mit-normalbetrieb"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "autismuslink-2026-07",
+   "date": "2026-07-24",
+   "org": "Stiftung Autismuslink",
+   "title": "Stiftung Autismuslink: ransomware attack on Bern autism foundation, INC Ransom claims it",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Healthcare",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "INC Ransom",
+   "summary": "The Bern-based Stiftung Autismuslink, which supports people with autism and their families, was hit by a ransomware attack in July 2026. Swiss media reported that the foundation had been hacked, and the INC Ransom group listed it on its leak site around 24 July. What data may have been taken has not been confirmed.",
+   "status_note": "The attack was reported by Der Bund and inside-it.ch; the data theft and its extent are claims by INC Ransom.",
+   "advice": [
+    "If you are in contact with Autismuslink, be careful with unexpected messages that refer to the foundation and ask for money, passwords or personal details.",
+    "Do not search for or download leaked data – it may contain malware and is illegal to share."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/ransomware-angriff-auf-berner-stiftung-autismuslink-20260724",
+     "kind": "news"
+    },
+    {
+     "name": "Der Bund",
+     "url": "https://www.derbund.ch/cyberangriff-berner-stiftung-autismuslink-gehackt-510874013423",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/ransomware-angriff-auf-berner-stiftung-autismuslink-20260724"
+    }
+   ]
+  },
+  {
+   "id": "netze-bw-2026-07",
+   "date": "2026-07-09",
+   "org": "Netze BW",
+   "title": "Netze BW and Stuttgart Netze: customer data stolen in attack on external metering service provider",
+   "country": "DE",
+   "place": {
+    "name": "Stuttgart",
+    "lat": 48.7758,
+    "lon": 9.1829
+   },
+   "sector": "Energy",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "addresses",
+    "meter data"
+   ],
+   "summary": "The grid operators Netze BW (part of EnBW) and Stuttgart Netze reported in July 2026 that criminals had stolen customer data in a cyberattack on an external service provider. Thousands of households in Baden-Württemberg that had recently received new electricity meters were affected. The companies' own systems were not reported as breached.",
+   "status_note": "Confirmed by the grid operators; other German grid operators later reported data theft at the metering provider Enseco, but the sources used do not say whether it is the same provider.",
+   "advice": [
+    "If you had a new electricity meter installed recently, be alert to calls, letters or emails about your meter or bills that ask for bank details or payments.",
+    "Your grid operator will not ask for passwords or card details – check any request by calling the number on your official bill.",
+    "Watch your bank account for unexpected direct debits."
+   ],
+   "sources": [
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/bei-stuttgart-netze-und-enbw-exklusiv-kriminelle-hacker-greifen-daten-von-stromkunden-ab-79303957.html",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/kundendaten-netze-bw-stuttgart-netze",
+     "kind": "news"
+    },
+    {
+     "name": "Business-Magazin Baden-Württemberg",
+     "url": "https://www.businessmagazin-bw.de/datenpanne-bei-netzebw-und-stuttgart-netze-trifft-tausende/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/bei-stuttgart-netze-und-enbw-exklusiv-kriminelle-hacker-greifen-daten-von-stromkunden-ab-79303957.html"
+    }
+   ]
+  },
+  {
+   "id": "austria-turla-2026-07",
+   "date": "2026-07-14",
+   "org": "Austrian Foreign Ministry",
+   "title": "Austria attributes 2019/2020 Foreign Ministry hack to Russian group Turla and summons Russian ambassador",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "state_sponsored",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Turla",
+   "summary": "In July 2026 Austria said that the long-running espionage attack on its Foreign Ministry in 2019 and 2020 was carried out by Turla, a hacker group linked to the Russian state, after the investigation was completed. Vienna summoned the Russian ambassador over the attack. The attribution concerns an old intrusion, not a new one; no new data theft was reported.",
+   "status_note": "Attribution announced by the Austrian government; Russia has not accepted it.",
+   "sources": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3436189/",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/spionage-angriff-auf-aussenministerium-russische-hackergruppe-als-drahtzieher-art-331842",
+     "kind": "news"
+    },
+    {
+     "name": "Heute",
+     "url": "https://www.heute.at/s/cyberangriff-auf-oesterreich-spur-fuehrt-nach-russland-120223289",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://orf.at/stories/3436189/"
+    }
+   ]
+  },
+  {
+   "id": "ey-2026-07",
+   "date": "2026-07-20",
+   "org": "EY (Ernst & Young)",
+   "title": "EY confirms data theft from support system after ShinyHunters extortion claim",
+   "country": "GB",
+   "sector": "Other",
+   "type": "extortion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "ShinyHunters",
+   "summary": "The ShinyHunters extortion group claimed in July 2026 that it had stolen data from the audit and consulting firm EY and threatened to publish it unless paid, setting a deadline of 31 July. EY confirmed that data had been taken from a support system run with a third party. Which client or staff data was affected has not been fully disclosed.",
+   "status_note": "EY confirmed a data outflow; the size and content of the stolen data are claims by ShinyHunters.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/ernst-and-young-discloses-data-breach-after-support-system-hack",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/ey-beklagt-datenabfluss-20260720",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/shinyhunters-claims-ernst-young-hack/amp/",
+     "kind": "news"
+    },
+    {
+     "name": "Hackread",
+     "url": "https://hackread.com/shinyhunters-ernst-young-ey-data-breach-threat-leak/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://bleepingcomputer.com/news/security/ernst-and-young-discloses-data-breach-after-support-system-hack"
+    }
+   ]
+  },
+  {
+   "id": "psn-outage-2026-07",
+   "date": "2026-07-24",
+   "org": "Sony PlayStation",
+   "title": "PlayStation Network outage – worldwide disruption for several hours, not reported as an attack",
+   "country": "JP",
+   "sector": "Media",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 85,
+   "summary": "Sony's PlayStation Network went down worldwide on 24 July 2026. Players could not sign in, use online services or, in some cases, start downloaded games for several hours before most services were restored. Sony gave no detailed cause; there were no reports of a cyberattack.",
+   "status_note": "Outage; no indication of a cyberattack in the sources used.",
+   "sources": [
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/psa/2026/07/24/all-playstation-network-services-are-down",
+     "kind": "news"
+    },
+    {
+     "name": "Game Informer (update)",
+     "url": "https://gameinformer.com/psa/2026/07/24/update-the-majority-of-playstation-network-services-are-back-online",
+     "kind": "news"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Sony-restores-PlayStation-Network-after-global-outage.1351613.0.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://gameinformer.com/psa/2026/07/24/all-playstation-network-services-are-down"
+    }
+   ]
+  },
+  {
+   "id": "xbox-outage-2026-07",
+   "date": "2026-07-27",
+   "org": "Microsoft Xbox",
+   "title": "Xbox network outage of up to 16 hours locks players out of games – not a cyberattack",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 90,
+   "summary": "On 27 July 2026 the Xbox network failed for many hours worldwide; players could not sign in and even some disc-based games would not start. Microsoft restored the services later that day and called the outage unacceptable. It blamed a licensing service outside the Xbox platform; no attack was involved.",
+   "status_note": "Outage caused by a failure in a licensing service according to Microsoft; not a cyberattack.",
+   "sources": [
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2225136",
+     "kind": "news"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/07/27/update-xbox-online-services-fully-restored-after-hours-long-outage",
+     "kind": "news"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/video-games/xbox/xbox-blames-a-licensing-service-outside-xbox-for-the-16-hour-outage-that-blocked-disc-games",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.engadget.com/2225136"
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-outage-2026-07",
+   "date": "2026-07-23",
+   "org": "OpenAI",
+   "title": "ChatGPT hit by several worldwide outages in late July – not a cyberattack",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 85,
+   "summary": "OpenAI's ChatGPT suffered several worldwide outages in the second half of July 2026, including on 19, 23 and 25 July, leaving many users in Europe and elsewhere unable to log in or get answers. OpenAI confirmed the disruptions on its status page and published write-ups. There was no indication of an attack.",
+   "status_note": "Technical outages confirmed by OpenAI; not a cyberattack.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-is-down-worldwide/",
+     "kind": "news"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/chatgpt-july-23-outage-3690900/",
+     "kind": "news"
+    },
+    {
+     "name": "OECD AI incidents monitor",
+     "url": "https://oecd.ai/en/incidents/2026-07-19-9e55",
+     "kind": "news"
+    },
+    {
+     "name": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2620215/is-chatgpt-down-massive-outage-leaves-users-locked-out-worldwide",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-is-down-worldwide/"
+    }
+   ]
   }
  ]
 }
