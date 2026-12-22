@@ -9489,7 +9489,7 @@
    "id": "odido-2026-02",
    "date": "2026-02-12",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Odido",
    "title": "Odido confirms hack exposing data of 6.2 million customer accounts",
    "country": "NL",
@@ -9512,6 +9512,11 @@
     {
      "name": "TechRadar",
      "url": "https://www.techradar.com/pro/security/major-telco-breach-sees-6-2-million-users-have-personal-info-leaked-heres-what-we-know-so-far",
+     "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/dutch-police-suspect-dutch-hackers-in-odido-data-breach",
      "kind": "news"
     }
    ],
@@ -9537,9 +9542,14 @@
      "date": "2026-12-21",
      "change": "status reported → confirmed after Odido statement (via NOS); data types added",
      "source": "https://nos.nl/l/2602080"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "July 2026: Dutch police said they suspect Dutch hackers were involved in the breach",
+     "source": "https://www.scworld.com/brief/dutch-police-suspect-dutch-hackers-in-odido-data-breach"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "hibp": "Odido"
   },
   {
@@ -18633,6 +18643,242 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-is-down-worldwide/"
+    }
+   ]
+  },
+  {
+   "id": "stadtwerke-windsbach-2026-07",
+   "date": "2026-07-07",
+   "org": "Stadtwerke Windsbach",
+   "title": "Stadtwerke Windsbach: ransomware attack on municipal utility's IT, customer data affected",
+   "country": "DE",
+   "place": {
+    "name": "Windsbach",
+    "lat": 49.2481,
+    "lon": 10.8264
+   },
+   "sector": "Energy",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "customer data"
+   ],
+   "summary": "The municipal utility of Windsbach in Middle Franconia (Bavaria) reported an IT security incident on 7 July 2026: attackers had encrypted parts of its IT systems. The utility and the town informed customers that customer data was affected and reported the incident to the data protection authority. The utility published an update on the investigation on 12 August.",
+   "status_note": "Confirmed by Stadtwerke Windsbach and the town of Windsbach; which customer data was taken is not detailed in the sources used.",
+   "advice": [
+    "If you are a customer of Stadtwerke Windsbach, be careful with letters, emails or calls about your contract or bills that ask for bank details or payments.",
+    "Check your bank account for unexpected direct debits."
+   ],
+   "sources": [
+    {
+     "name": "Stadtwerke Windsbach",
+     "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach",
+     "kind": "official"
+    },
+    {
+     "name": "Stadt Windsbach",
+     "url": "https://www.windsbach.de/rathaus-service/das-rathaus-informiert/1125/cyberangriff-auf-die-it-der-stadtwerke-windsbach-wichtige-informationen",
+     "kind": "official"
+    },
+    {
+     "name": "Stadtwerke Windsbach (update 12 August)",
+     "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/update-zum-it-sicherheitsvorfall-vom-07072026-stand-12082026",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach"
+    }
+   ]
+  },
+  {
+   "id": "rhein-nahe-2026-07",
+   "date": "2026-07-16",
+   "org": "Verbandsgemeinde Rhein-Nahe",
+   "title": "Verbandsgemeinde Rhein-Nahe: cyberattack restricts citizen services",
+   "country": "DE",
+   "place": {
+    "name": "Bingen am Rhein",
+    "lat": 49.9667,
+    "lon": 7.899
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "The administration of the Verbandsgemeinde Rhein-Nahe in Rhineland-Palatinate was hit by a cyberattack in mid-July 2026. Citizen services were restricted while IT systems were checked and restored. Whether data was taken is not stated in the sources used.",
+   "status_note": "Reported by local media and the municipal incident register Kommunaler Notbetrieb; details of the attack and any data theft are not public in the sources used.",
+   "sources": [
+    {
+     "name": "Wochenblatt Reporter",
+     "url": "https://www.wochenblatt-reporter.de/c-ratgeber/cyberangriff-in-rhein-nahe-buergerdienste-eingeschraenkt_a846282",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunaler Notbetrieb",
+     "url": "https://kommunaler-notbetrieb.de/2026/07/16/verbandsverwaltung-rhein-nahe/",
+     "kind": "researcher"
+    },
+    {
+     "name": "Kommunal-EDV",
+     "url": "https://www.kommunal-edv.de/2026/08/07/cyberangriff-auf-verbandsgemeinde-rhein-nahe/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.wochenblatt-reporter.de/c-ratgeber/cyberangriff-in-rhein-nahe-buergerdienste-eingeschraenkt_a846282"
+    }
+   ]
+  },
+  {
+   "id": "doebeln-2026-07",
+   "date": "2026-07-23",
+   "org": "Stadt Döbeln",
+   "title": "Döbeln: hacker attack on Saxon town's administration",
+   "country": "DE",
+   "place": {
+    "name": "Döbeln",
+    "lat": 51.1194,
+    "lon": 13.1106
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "reported",
+   "confidence": 65,
+   "summary": "The town administration of Döbeln in Saxony was hit by a hacker attack in late July 2026, which disrupted parts of its IT. Local media later reported on how far the damage had been repaired. The sources used do not say whether personal data was taken.",
+   "status_note": "Attack reported by Freie Presse and listed by the municipal incident register Kommunaler Notbetrieb; details of any data theft are not public in the sources used.",
+   "sources": [
+    {
+     "name": "Freie Presse",
+     "url": "https://www.freiepresse.de/mittelsachsen/rochlitz/hackerangriff-auf-stadtverwaltung-doebeln-ist-der-schaden-behoben-artikel14350768",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunaler Notbetrieb",
+     "url": "https://kommunaler-notbetrieb.de/2026/07/23/stadtverwaltung-doebeln/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.freiepresse.de/mittelsachsen/rochlitz/hackerangriff-auf-stadtverwaltung-doebeln-ist-der-schaden-behoben-artikel14350768"
+    }
+   ]
+  },
+  {
+   "id": "coca-cola-fairlife-2026-07",
+   "date": "2026-07-16",
+   "org": "Coca-Cola (fairlife)",
+   "title": "Coca-Cola: ransomware attack on dairy subsidiary fairlife halts US milk production",
+   "country": "US",
+   "sector": "Food & beverage",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "The Coca-Cola Company disclosed in a filing with the US securities regulator on 16 July 2026 that its dairy subsidiary fairlife had been hit by a ransomware attack. Production at fairlife's US plants was temporarily halted while systems were restored. The sources used do not report any effect on Coca-Cola's drinks business.",
+   "status_note": "Confirmed by Coca-Cola in an SEC filing.",
+   "sources": [
+    {
+     "name": "Coca-Cola (SEC Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000021344/000162828026048466/ko-20260716.htm",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coca-cola-says-fairlife-ransomware-attack-halts-us-dairy-production/",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/07/17/coca-cola-fairlife-ransomware-attack/",
+     "kind": "news"
+    },
+    {
+     "name": "FoodNavigator",
+     "url": "https://www.foodnavigator.com/Article/2026/07/17/coca-cola-confirms-ransomware-attack-as-fairlife-us-production-halts/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.sec.gov/Archives/edgar/data/0000021344/000162828026048466/ko-20260716.htm"
+    }
+   ]
+  },
+  {
+   "id": "amgen-2026-07",
+   "date": "2026-07-29",
+   "org": "Amgen",
+   "title": "Amgen confirms theft of patient health data and company information from third-party cloud services",
+   "country": "US",
+   "sector": "Pharma",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "health information",
+    "personal data",
+    "internal documents"
+   ],
+   "summary": "The biotech company Amgen told the US securities regulator on 29 July 2026 that attackers had stolen data from cloud services run by third parties. According to the company, the stolen data includes patients' health information and proprietary company information. Amgen said it was notifying affected people and authorities; how many people are affected was not stated in the sources used.",
+   "status_note": "Confirmed by Amgen in an SEC filing and on its website.",
+   "advice": [
+    "If you take part in an Amgen patient programme or study and receive a notification letter, follow its instructions and accept any free monitoring offered.",
+    "Be careful with calls or emails that mention your treatment or medication and ask for personal or payment details."
+   ],
+   "sources": [
+    {
+     "name": "Amgen (SEC Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm",
+     "kind": "official"
+    },
+    {
+     "name": "Amgen",
+     "url": "https://www.amgen.com/cybersecurity-event",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/amgen-says-cloud-data-breach-exposed-patient-health-proprietary-info/",
+     "kind": "news"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-07-31/amgen-reports-theft-of-patient-data-in-cyber-incident",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm"
     }
    ]
   }
