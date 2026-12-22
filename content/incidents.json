@@ -17791,6 +17791,425 @@
      "source": "https://www.bloomberg.com/news/articles/2026-04-16/inditex-flags-contractor-data-leak-says-client-records-safe"
     }
    ]
+  },
+  {
+   "id": "spotify-outage-2026-05",
+   "date": "2026-05-12",
+   "org": "Spotify",
+   "title": "Spotify outage: music streaming fails worldwide for several hours",
+   "country": "SE",
+   "sector": "Media",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "On 12 May 2026, Spotify stopped working for many users around the world, including in Germany, Austria and Switzerland: the app showed no internet connection, songs would not play and some playlists appeared to be missing. Spotify confirmed the problems and restored service after several hours. A pro-Iranian hacker group later claimed to have caused the outage with an overload (DDoS) attack, but Spotify did not confirm this and security reporters called the claim unverified.",
+   "status_note": "Outage confirmed by Spotify; a hacker group's claim that it caused the outage with a DDoS attack is unverified.",
+   "sources": [
+    {
+     "name": "MS Aktuell",
+     "url": "https://ms-aktuell.de/welt/spotify-stoerung-mai-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "5 Minuten (Austria)",
+     "url": "https://www.5min.at/oesterreich/5202605121927/spotify-down-mehrere-user-melden-ausfaelle/",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar (live report)",
+     "url": "https://www.techradar.com/news/live/spotify-outage-may-2026",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar (hacker claim)",
+     "url": "https://www.techradar.com/pro/security/pro-iran-hackers-claim-recent-spotify-outage-was-revenge-for-us-action-in-their-country",
+     "kind": "news"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/weltweite-stoerung-bei-spotify-nutzer-melden-ausfaelle-und-verschwundene-playlists-10035978",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://ms-aktuell.de/welt/spotify-stoerung-mai-2026/"
+    }
+   ]
+  },
+  {
+   "id": "ms365-files-outage-2026-06",
+   "date": "2026-06-01",
+   "org": "Microsoft 365",
+   "title": "Microsoft 365 outage: Office files could not be opened in the browser and in Teams",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "On 1 June 2026, many Microsoft 365 users worldwide could not open Word, Excel or PowerPoint files in Office for the web or inside Microsoft Teams. Microsoft confirmed the incident in its service health notice MO1329446 and later reported that service had been restored. The disruption came only three days after a separate Copilot outage linked to an Azure data centre. There was no indication of a cyberattack.",
+   "status_note": "Confirmed by Microsoft (service health incident MO1329446); not an attack.",
+   "sources": [
+    {
+     "name": "Microsoft 365 service health (MO1329446, mirrored)",
+     "url": "https://groups.google.com/g/a-pl/c/D3HF4RG7eaY",
+     "kind": "official"
+    },
+    {
+     "name": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-confirms-outage-affecting-office-files-and-teams/",
+     "kind": "news"
+    },
+    {
+     "name": "Windows Forum",
+     "url": "https://windowsforum.com/windows-news.4/microsoft-365-outage-june-1-2026-users-couldnt-open-office-web-files-in-teams.421302/",
+     "kind": "news"
+    },
+    {
+     "name": "TechRepublic",
+     "url": "https://www.techrepublic.com/de/article/news-microsoft-teams-file-outage-fallbacks/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://groups.google.com/g/a-pl/c/D3HF4RG7eaY"
+    }
+   ]
+  },
+  {
+   "id": "saarland-uni-2026-06",
+   "date": "2026-06-03",
+   "org": "Universität des Saarlandes (Saarland University)",
+   "title": "Saarland University: attackers accessed Moodle learning platform, data of students stolen",
+   "country": "DE",
+   "place": {
+    "name": "Saarbrücken",
+    "lat": 49.2402,
+    "lon": 6.9969
+   },
+   "sector": "Education",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Saarland University in Saarbrücken announced on 3 June 2026 that attackers had broken into its Moodle learning platform in April. According to reports, profiles of around 40,000 students were affected, and the attackers tried to extort the university. Student profiles on learning platforms usually contain names, university email addresses and course information, which can be misused for targeted phishing.",
+   "status_note": "Attack confirmed by the university; the number of profiles and the extortion attempt come from media reports.",
+   "data_types": [
+    "names",
+    "email addresses",
+    "course information"
+   ],
+   "advice": [
+    "If you study or studied at Saarland University, be careful with emails that refer to your courses or ask you to log in; check links before entering your password.",
+    "Change your university password if you also use it for other services."
+   ],
+   "sources": [
+    {
+     "name": "Universität des Saarlandes",
+     "url": "https://www.uni-saarland.de/aktuell/angriff-im-april-auf-lernmanagementsystem-moodle-46947.html",
+     "kind": "official"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/hacker-moodle-erpresst-hochschule",
+     "kind": "news"
+    },
+    {
+     "name": "Universität des Saarlandes (press review: 40,000 profiles)",
+     "url": "https://www.uni-saarland.de/aktuell/40000-profile-von-studenten-der-saar-uni-auf-der-plattform-moodle-gehackt-49087.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.uni-saarland.de/aktuell/angriff-im-april-auf-lernmanagementsystem-moodle-46947.html"
+    }
+   ]
+  },
+  {
+   "id": "v-bank-2026-06",
+   "date": "2026-06-16",
+   "org": "V-Bank",
+   "title": "V-Bank confirms data outflow after hackers attacked an IT service provider",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1374,
+    "lon": 11.5755
+   },
+   "sector": "Finance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "summary": "V-Bank, a Munich custodian bank used by many independent asset managers and their clients, confirmed in June 2026 that attackers had accessed customer data through an IT service provider. The bank informed affected customers and published a notice and a question-and-answer page on its website. The German financial supervisor BaFin then warned banks about weaknesses in outsourced IT systems. Stolen bank customer data can be used for convincing fake calls and emails.",
+   "status_note": "Data outflow confirmed by V-Bank; the number of affected customers has not been published in the sources found.",
+   "data_types": [
+    "customer data"
+   ],
+   "advice": [
+    "If you hold an account at V-Bank, for example through an asset manager, be careful with calls or emails asking you to confirm transactions or give out access codes.",
+    "Never give a TAN or login code to anyone on the phone, even if the caller says they are from the bank."
+   ],
+   "sources": [
+    {
+     "name": "V-Bank (notice)",
+     "url": "https://www.v-bank.com/en/wichtige-mitteilung",
+     "kind": "official"
+    },
+    {
+     "name": "IT Finanzmagazin",
+     "url": "https://www.it-finanzmagazin.de/hacker-greifen-v-bank-ueber-it-dienstleister-an-bank-bestaetigt-datenabfluss-246277/",
+     "kind": "news"
+    },
+    {
+     "name": "Börse Online",
+     "url": "https://www.boerse-online.de/nachrichten/geldundvorsorge/hackerangriff-auf-v-bank-cyberattacke-trifft-kunden-20402851.html",
+     "kind": "news"
+    },
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/banken-finanzen/hackerattacke-auf-v-bank-alarmiert-die-bafin",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.v-bank.com/en/wichtige-mitteilung"
+    }
+   ]
+  },
+  {
+   "id": "council-of-europe-2026-06",
+   "date": "2026-06-15",
+   "org": "Council of Europe",
+   "title": "ShinyHunters claims theft of Council of Europe staff and payroll data; organisation investigating",
+   "country": "FR",
+   "sector": "Government",
+   "type": "extortion",
+   "status": "claimed",
+   "confidence": 50,
+   "actor": "ShinyHunters",
+   "summary": "The extortion group ShinyHunters claims to have stolen human resources and payroll data from the Council of Europe in Strasbourg, the international organisation behind the European Court of Human Rights, of which Switzerland, Germany, Austria and Liechtenstein are members. According to reports, the data came from the organisation's Oracle PeopleSoft system and the group threatened to publish it. The Council of Europe said it was investigating the claims. The incident appears to affect staff data rather than the general public.",
+   "status_note": "Claim by ShinyHunters reported by several outlets; the Council of Europe has said it is investigating but has not confirmed data theft.",
+   "data_types": [
+    "staff HR records",
+    "payroll data"
+   ],
+   "advice": [
+    "If you work or worked for the Council of Europe, be alert to emails or calls that use your HR or salary details to appear trustworthy."
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/council-of-europe-investigates-shinyhunters-data-breach-claims/",
+     "kind": "news"
+    },
+    {
+     "name": "The Register",
+     "url": "https://theregister.com/cyber-crime/2026/06/15/council-of-europe-hacked-in-shinyhunters-peoplesoft-heist/5255757",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/shinyhunters-claims-council-of-europe-hack/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.bleepingcomputer.com/news/security/council-of-europe-investigates-shinyhunters-data-breach-claims/"
+    }
+   ]
+  },
+  {
+   "id": "disney-plus-outage-2026-06",
+   "date": "2026-06-19",
+   "org": "Disney+",
+   "title": "Disney+ outage: streaming service unavailable for several hours worldwide",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "On 19 June 2026, many Disney+ subscribers around the world, including in Germany, could not log in or start videos for about four hours. Outage trackers recorded tens of thousands of reports at the peak. Disney said the problem had been resolved and service was restored. There was no indication that a cyberattack caused the outage.",
+   "status_note": "Outage acknowledged by Disney; no indication of an attack.",
+   "sources": [
+    {
+     "name": "Inside the Magic",
+     "url": "https://insidethemagic.net/2026/06/disney-plus-users-locked-out-for-hours-in-a-major-overnight-outage-el1/",
+     "kind": "news"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/disney-plus-restored-after-global-outage-1803731",
+     "kind": "news"
+    },
+    {
+     "name": "ARY News",
+     "url": "https://arynews.tv/disney-resolves-widespread-global-outage-after-login-errors",
+     "kind": "news"
+    },
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/ist-down/179248-disney-plus-nutzer-melden-login-problemeso-loest-womoeglich.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://insidethemagic.net/2026/06/disney-plus-users-locked-out-for-hours-in-a-major-overnight-outage-el1/"
+    }
+   ]
+  },
+  {
+   "id": "kddi-2026-06",
+   "date": "2026-06-24",
+   "org": "KDDI",
+   "title": "KDDI: breach of email system exposes up to 14.2 million email accounts at six Japanese internet providers",
+   "country": "JP",
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 14200000,
+   "records_basis": "confirmed",
+   "summary": "The Japanese telecom group KDDI announced in June 2026 that attackers had gained unauthorised access to an email system it operates for its own customers and for several other Japanese internet providers. Up to 14.2 million email accounts at six providers may be affected, including email addresses and login data; KDDI first spoke of about 12 million. Customers in Germany, Austria and Switzerland are only affected if they use an email address from one of these Japanese providers.",
+   "status_note": "Confirmed by KDDI in its own announcements; the number of accounts is KDDI's figure.",
+   "data_types": [
+    "email addresses",
+    "login credentials"
+   ],
+   "advice": [
+    "If you have an email address from a Japanese provider such as au, change its password and the password of any account that uses the same one.",
+    "Be careful with emails that ask you to reset your password via a link."
+   ],
+   "sources": [
+    {
+     "name": "KDDI (press release)",
+     "url": "https://newsroom.kddi.com/english/news/assets/2026/kddi_nr-1114_4644/kddi_nr-1114_4644_pdf_01.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/data-breach-exposes-up-to-142-million-email-logins-at-six-isps/",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/194387/data-breach/kddi-data-breach-impacts-up-to-14-2-million-email-accounts-at-six-isps.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://newsroom.kddi.com/english/news/assets/2026/kddi_nr-1114_4644/kddi_nr-1114_4644_pdf_01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "trenitalia-2026-06",
+   "date": "2026-06-26",
+   "org": "Trenitalia",
+   "title": "Trenitalia confirms hackers accessed personal data of rail customers",
+   "country": "IT",
+   "sector": "Transport",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "summary": "Italy's national rail operator Trenitalia, whose trains also connect Italy with Switzerland, Austria and Germany, informed customers on 26 June 2026 under the EU data protection rules that attackers had accessed personal data. Italian media reported that the data of millions of customers may be involved, including names, phone numbers, email addresses, loyalty card numbers, travel details and identity document data, and that it may have been exposed for about eight months via an IT service provider. Trenitalia said payment data and account passwords were not affected and warned customers about suspicious messages.",
+   "status_note": "Breach confirmed by Trenitalia in its official notice to customers; the number of people affected has not been confirmed.",
+   "data_types": [
+    "names",
+    "phone numbers",
+    "email addresses",
+    "loyalty card numbers",
+    "travel details",
+    "ID document details"
+   ],
+   "advice": [
+    "If you have travelled with Trenitalia or have a CartaFRECCIA card, be suspicious of SMS, emails or calls about refunds, fines or your loyalty points.",
+    "Do not click links in such messages; log in only through the official Trenitalia website or app.",
+    "If your ID document details may be affected, watch for unexpected contracts or accounts opened in your name."
+   ],
+   "sources": [
+    {
+     "name": "Trenitalia (notice to customers)",
+     "url": "https://www.trenitalia.com/content/trenitalia/it/informazioni/notifica-clienti-unico.html",
+     "kind": "official"
+    },
+    {
+     "name": "Sky TG24",
+     "url": "https://tg24.sky.it/cronaca/2026/06/26/attacco-hacker-trenitalia-violazione-dati-personali",
+     "kind": "news"
+    },
+    {
+     "name": "Il Sole 24 Ore",
+     "url": "https://en.ilsole24ore.com/art/trenitalia-hit-by-hacker-attack-some-customer-data-compromised-AIC4mGtD",
+     "kind": "news"
+    },
+    {
+     "name": "Unione Sarda",
+     "url": "https://www.unionesarda.it/en/italy/trenitalia-hacked-millions-of-customers39-data-breached-cell-phones-emails-loyalty-cards-and-documents-cxa13rlu",
+     "kind": "news"
+    },
+    {
+     "name": "Déplacements Pros",
+     "url": "https://www.deplacementspros.com/mobility-management/cyberattaque-des-donnees-de-voyageurs-trenitalia-exposees-depuis-8-mois",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.trenitalia.com/content/trenitalia/it/informazioni/notifica-clienti-unico.html"
+    }
+   ]
   }
  ]
 }

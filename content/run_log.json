@@ -1438,6 +1438,53 @@
     "Not added, date unconfirmed: Langenzersdorf (AT) municipality cyberattack (meinbezirk.at, probably early March 2026); In4MD Service GmbH, Magdeburg, SAP service provider security incident (borncity 22 March 2026, single source); Starbucks employee-portal breach (889 staff, exact date unknown); Steam outage 13 March 2026 (duration unknown); Instagram outage 11 March 2026 (one dated source).",
     "Bundestag Signal case (bundestag-signal-2026-04) added as its own entry; the February BfV/BSI warning entry got a history link. Decide whether to merge."
    ]
+  },
+  {
+   "at": "2026-12-22T17:40",
+   "by": "scheduled run: backfill-2 May/June (search-results only, no page fetches)",
+   "searches": 200,
+   "new": [],
+   "updated": [],
+   "backfilled": [
+    "foxconn-2026-05",
+    "discord-outage-2026-05",
+    "copilot-outage-2026-05",
+    "portraitbox-2026-05",
+    "pierre-vacances-2026-05",
+    "bouygues-telecom-2026-05",
+    "spotify-outage-2026-05",
+    "zara-2026-04",
+    "ms365-files-outage-2026-06",
+    "saarland-uni-2026-06",
+    "v-bank-2026-06",
+    "council-of-europe-2026-06",
+    "disney-plus-outage-2026-06",
+    "kddi-2026-06",
+    "trenitalia-2026-06"
+   ],
+   "backfill_stats": {
+    "2026-05": {
+     "before": 14,
+     "after": 21,
+     "searches": 152
+    },
+    "2026-06": {
+     "before": 13,
+     "after": 20,
+     "searches": 48
+    }
+   },
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Backfill target of 35 incidents per month not reached: May ends at 21, June at 20. Search results return only titles and URLs (no snippets) and page fetches were not allowed, so most DACH leads could not be dated or described well enough to publish.",
+    "Search budget for this run (200 searches) was used up during June; June got only about 48 searches. A further June pass is needed.",
+    "Unchecked leads for a later run: Laclinic Montreux (Qilin listing, May 2026, no news coverage found), Wein- und Ferienregion Bernkastel-Kues GmbH (cyberattack, borncity 25 June 2026, too few details), unnamed 'GKV-Dienstleister' data leak (Tagesspiegel Background, date unknown), Gemeinde Reichenau an der Rax (SafePay, Sept 2026, not in tracker), Gîtes de France and Belambra (France, May 2026, below or near the 1-million threshold).",
+    "zara-2026-04 was added to April (Inditex disclosure 16 April 2026), found during the May pass."
+   ]
   }
  ]
 }
