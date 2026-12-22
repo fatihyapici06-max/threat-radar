@@ -13687,6 +13687,304 @@
      "source": "https://techcrunch.com/2026/04/01/hasbro-hacked-may-take-several-weeks-to-recover/"
     }
    ]
+  },
+  {
+   "id": "stuttgart-2026-05",
+   "date": "2026-05-19",
+   "org": "Stadt Stuttgart",
+   "title": "Stuttgart: ransomware group Rhysida claims data theft from city administration",
+   "country": "DE",
+   "place": {
+    "name": "Stuttgart",
+    "lat": 48.7758,
+    "lon": 9.1829
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "claimed",
+   "confidence": 45,
+   "actor": "Rhysida (claimed)",
+   "summary": "The ransomware group Rhysida listed the city of Stuttgart on its leak site in May 2026 and claims to have stolen data from the city administration. Heise and other outlets reported the claim and that the group is trying to extort the city. In the sources used, the city had not confirmed a data theft, and it is unknown which data might be affected.",
+   "status_note": "Claim by Rhysida, reported by heise, Borns IT-Blog and Tagesspiegel Background; not confirmed by the city in the sources used.",
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11301876",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/05/19/cyberangriffe-auf-stuttgart-arwini-n8n-schwachstelle-und-mehr/",
+     "kind": "news"
+    },
+    {
+     "name": "Tagesspiegel Background",
+     "url": "https://background.tagesspiegel.de/it-und-cybersicherheit/briefing/ransomware-gruppe-erpresst-stuttgart",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://heise.de/-11301876"
+    }
+   ]
+  },
+  {
+   "id": "arwini-2026-05",
+   "date": "2026-05-18",
+   "org": "ARWINI (prescription auditing, Lower Saxony)",
+   "title": "ARWINI: ransomware attack on Lower Saxony prescription auditor, up to 70,000 records may be affected",
+   "country": "DE",
+   "place": {
+    "name": "Hannover",
+    "lat": 52.3759,
+    "lon": 9.732
+   },
+   "sector": "Healthcare",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "records": 70000,
+   "records_basis": "estimated by Apotheke Adhoc",
+   "data_types": [
+    "patient data from prescriptions",
+    "practice data"
+   ],
+   "summary": "ARWINI, which checks prescription bills for health insurers in Lower Saxony, was hit by a ransomware attack in May 2026, and data was taken from its systems. The attackers demanded a ransom. According to Apotheke Adhoc, up to about 70,000 records could be affected; the regional association of statutory health insurance physicians (KV Niedersachsen) and the state ministry told practices and patients to be careful.",
+   "status_note": "Attack and possible data theft confirmed by the organisation according to medical trade press; final number of affected people not yet known.",
+   "advice": [
+    "Be careful with calls, letters or emails that mention your prescriptions or health insurer and ask for money or personal data.",
+    "Doctors' practices and pharmacies in Lower Saxony should check unexpected invoices or payment requests carefully, even if they contain real prescription details."
+   ],
+   "sources": [
+    {
+     "name": "Apotheke Adhoc",
+     "url": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/hacker-angriff-auf-rezeptpruefer/",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11298035",
+     "kind": "news"
+    },
+    {
+     "name": "Deutsches Ärzteblatt",
+     "url": "https://www.aerzteblatt.de/news/hackerangriff-auf-rezeptprufer-c259a70c-595b-4770-9d84-87f6c8338c0c",
+     "kind": "news"
+    },
+    {
+     "name": "Ärzte Zeitung",
+     "url": "https://www.aerztezeitung.de/Wirtschaft/Praxis-und-Patientendaten-gehackt-KV-Niedersachsen-und-Ministerium-raten-zur-Vorsicht-463245.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/hacker-angriff-auf-rezeptpruefer/"
+    }
+   ]
+  },
+  {
+   "id": "github-2026-05",
+   "date": "2026-05-20",
+   "org": "GitHub",
+   "title": "GitHub confirms hackers stole thousands of internal code repositories",
+   "country": "US",
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "internal source code",
+    "enterprise customer data"
+   ],
+   "summary": "GitHub, the code platform owned by Microsoft, confirmed in May 2026 that attackers copied data from about 3,800 of its internal code repositories after an employee installed a poisoned extension for the VS Code editor. GitHub later raised the number to about 4,300 internal repositories and said some data of enterprise customers was also exposed. GitHub said the damage was limited to the May intrusion.",
+   "status_note": "Confirmed by GitHub; the scope was revised upwards in later statements.",
+   "advice": [
+    "If your company uses GitHub Enterprise, read GitHub's notices and replace access tokens and keys that may be stored in code.",
+    "Be wary of emails that claim to come from GitHub and ask you to sign in or install something."
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/github-confirms-hackers-stole-thousands-of-internal-code-repositories-after-employee-installed-a-poisoned-vs-code-extension",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+     "kind": "news"
+    },
+    {
+     "name": "Canadian Centre for Cyber Security",
+     "url": "https://cyber.gc.ca/en/alerts-advisories/al26-013-security-incident-impacting-github-internal-repositories",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://thenextweb.com/news/github-confirms-hackers-stole-thousands-of-internal-code-repositories-after-employee-installed-a-poisoned-vs-code-extension"
+    }
+   ]
+  },
+  {
+   "id": "7-eleven-2026-05",
+   "date": "2026-05-26",
+   "org": "7-Eleven",
+   "title": "7-Eleven confirms data breach affecting 185,000 people after ShinyHunters extortion",
+   "country": "US",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": "ShinyHunters (claimed)",
+   "records": 185000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "other personal information"
+   ],
+   "summary": "7-Eleven confirmed a cyberattack in May 2026 after the hacking group ShinyHunters demanded a ransom. In notifications to US regulators the company said personal information of about 185,000 people was exposed; reports link much of the data to franchise applicants. The hackers had claimed to have taken around 600,000 records.",
+   "status_note": "Breach and number of affected people confirmed by 7-Eleven in regulatory filings; the higher number is the hackers' claim. The breach is listed on Have I Been Pwned as '7-Eleven'.",
+   "advice": [
+    "If you applied for a 7-Eleven franchise or received a notification letter, watch out for phishing emails and calls that use your details.",
+    "Do not share passwords or bank details in reply to messages about this breach."
+   ],
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/05/26/7-eleven-data-breach-shinyhunters/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/7-eleven-data-breach-exposes-personal-information-of-185-000-people/amp/",
+     "kind": "news"
+    },
+    {
+     "name": "California Attorney General (notification)",
+     "url": "https://oag.ca.gov/system/files/7-Eleven%20-%20California%20Notification.pdf",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.helpnetsecurity.com/2026/05/26/7-eleven-data-breach-shinyhunters/"
+    }
+   ]
+  },
+  {
+   "id": "bwh-hotels-2026-05",
+   "date": "2026-05-11",
+   "org": "BWH Hotels (Best Western)",
+   "title": "BWH Hotels (Best Western): hackers had access to guest reservation data for six months",
+   "country": "US",
+   "sector": "Travel",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "contact details",
+    "reservation details"
+   ],
+   "summary": "BWH Hotels, the group behind Best Western, SureStay and WorldHotels, confirmed in May 2026 that attackers had access to a web application with guest reservation data for about six months. Guests' names, contact details and booking information may have been exposed. Earlier in 2026 Best Western had already warned guests about phishing messages that use real booking details.",
+   "status_note": "Confirmed by BWH Hotels; the number of affected guests was not given in the sources used.",
+   "advice": [
+    "Be suspicious of emails, SMS or WhatsApp messages about a hotel booking that ask you to confirm card details or pay again.",
+    "Check bookings only through the hotel's official website or app, not through links in messages."
+   ],
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/05/11/best-western-hotels-confirms-web-app-data-breach/5238020",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/bwh-hotels-says-hackers-had-access-to-reservation-data-for-6-months",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/192038/data-breach/hackers-accessed-bwh-hotels-reservation-system-for-months.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.theregister.com/security/2026/05/11/best-western-hotels-confirms-web-app-data-breach/5238020"
+    }
+   ]
+  },
+  {
+   "id": "ch-ticket-giveaway-scam-2026-05",
+   "date": "2026-05-28",
+   "title": "Zurich police warn of fake ticket giveaways on social media",
+   "country": "CH",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   },
+   "sector": "Other",
+   "type": "phishing_campaign",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The Zurich cantonal police warned in May 2026 about fraudsters who run fake competitions on social media that promise tickets for events. People who take part are led to fake pages where they are asked for personal or payment details, which are then misused. Genuine giveaways do not ask winners to pay or to enter card details.",
+   "status_note": "Official police warning, reported by Netzwoche.",
+   "advice": [
+    "Do not enter card details or pay a fee to claim a prize from a social media competition.",
+    "Check whether the account behind a giveaway is the organiser's verified official account."
+   ],
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-05-28/betrueger-locken-mit-falschen-ticket-gewinnspielen-auf-social-media",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.netzwoche.ch/news/2026-05-28/betrueger-locken-mit-falschen-ticket-gewinnspielen-auf-social-media"
+    }
+   ]
   }
  ]
 }
