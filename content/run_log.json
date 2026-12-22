@@ -1347,6 +1347,55 @@
     "Yotpo: German shops Flaconi, Lampenwelt and Caseking added to yotpo-2026-12 rather than as separate entries – decide whether separate DE pages are wanted.",
     "Weekly scam-alert count W52: 2 of 3 so far."
    ]
+  },
+  {
+   "at": "2026-12-22T16:04",
+   "by": "scheduled run (search-results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 11,
+    "missing_found": 4
+   },
+   "new": [
+    "haendlerbund-2026-12",
+    "genios-2026-12",
+    "tui-cruises-2026-11",
+    "joe-bonus-club-2026-12",
+    "xbox-outage-2026-12"
+   ],
+   "updated": [
+    "ochsner-dosenbach-2026-11",
+    "clubmed-2026-12",
+    "fbi-shinyhunters-2026-09",
+    "skoda-2026-05",
+    "wfp-2026-06",
+    "hugging-face-2026-07",
+    "pentagon-2026-09"
+   ],
+   "backfilled": [],
+   "second_sources": 6,
+   "followups": [
+    "wfp-2026-06",
+    "pentagon-2026-09",
+    "fbi-shinyhunters-2026-09"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "finanzonline-bmf-2026-12",
+    "thurgau-fake-police-2026-12",
+    "hanseatic-bank-phishing-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "Possible duplicate needs a decision: fbi-shinyhunters-2026-09 (September claim, ~5,000 records) and fbi-hr-2026-12 (December Raskin letter, 100,000+) describe the same FBIJobs portal breach. Both were already e-mailed, so neither was deleted; cross-referenced via history. Decide whether to merge.",
+    "Viato hotel booking-software breach (Nov 2026, confirmed by viato.net; booking data used for WhatsApp phishing) not added: head-office town could not be confirmed from search results (possibly Austria). Please supply the location or add it.",
+    "Not added: Untereisesheim municipality leak (attack dates from October 2025, before the tracker's start); LUP-Kliniken Ludwigslust (February 2025); Lighthouse hotel software (Belgium/Netherlands, up to 1,200 hotels, below scope thresholds); UK Atomic Energy Authority (UK agency, local case under scope rules – owner may decide otherwise); Katholisches Krankenhaus Hagen (only ransomware tracker and aggregator coverage visible, date unclear – recheck next run); 'EasyBank gehackt?' (borncity 22 Dec, rumour only).",
+    "SNIPES added to the Deichmann group entry (ochsner-dosenbach-2026-11) instead of a separate page – decide whether a separate DE entry is wanted.",
+    "xbox-outage-2026-12: outage still ongoing at time of run; duration and cause to be filled in next run.",
+    "thurgau-fake-police-2026-12: date (20 Dec) estimated from the polizeiticker article order; the police wave is confirmed by several reports from 4 Dec onward.",
+    "Scam checker missed the new Hanseatic Bank example (rated low) – suggestion added to checker_suggestions.md. Hanseatic Bank not added to brands.json (official domains not confirmed).",
+    "Weekly scam-alert count W52: 4 (target met). Steps 9 (backfill March, 15 incidents) not done this run – third run today; steps 8 (link_report empty), 11, 12 not needed."
+   ]
   }
  ]
 }

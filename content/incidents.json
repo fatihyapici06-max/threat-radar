@@ -1414,17 +1414,17 @@
    "id": "clubmed-2026-12",
    "date": "2026-12-18",
    "org": "Club Med",
-   "title": "Club Med customers warned after unauthorised access to booking data",
+   "title": "Club Med confirms unauthorised access to customer booking data",
    "country": "FR",
    "sector": "Other",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 70,
+   "status": "confirmed",
+   "confidence": 85,
    "data_types": [
     "booking details",
     "contact details"
    ],
-   "summary": "Club Med has informed customers that an external malicious act gave access to its customer database, according to the notification published by Cyberattaque.org. Booking information is among the data concerned; Club Med says passwords and bank data are not affected and that the French data protection authority CNIL was notified. Customers report fake WhatsApp messages that quote their real destination, dates and booking reference. Club Med has not said how many customers are affected.",
+   "summary": "Club Med told customers by email that an external malicious act gave access to its customer database. Booking information such as destination, dates and booking reference is among the data concerned; Club Med says passwords and bank data are not affected and that the French data protection authority CNIL was notified. Customers report fake WhatsApp messages that quote their real bookings. Club Med has not said how many customers are affected.",
    "advice": [
     "Treat any message about your Club Med stay that asks for payment or card details as a scam, even if it quotes your real booking.",
     "Contact Club Med only through its official website or app."
@@ -1434,17 +1434,32 @@
      "name": "Leto (citing Cyberattaque.org)",
      "url": "https://www.leto.legal/news/club-med-cyberattaque-base-clients-donnees-reservation-hameconnage-2026",
      "kind": "news"
+    },
+    {
+     "name": "Cyberattaque.org",
+     "url": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/",
+     "kind": "news"
+    },
+    {
+     "name": "Fuites Infos",
+     "url": "https://fuitesinfos.fr/article/2026-12-18-club-med",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "checked": "2026-12-22",
-   "status_note": "Based on Club Med's customer notification as published by others; no public press release from Club Med yet.",
+   "status_note": "Confirmed through Club Med's notification email to customers; no public press release.",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Second source added: Club Med's notice says the CNIL was informed and no passwords or bank data were affected",
      "source": "https://www.leto.legal/news/club-med-cyberattaque-base-clients-donnees-reservation-hameconnage-2026"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Status reported → confirmed: several outlets quote Club Med's own customer notification",
+     "source": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/"
     }
    ]
   },
@@ -5251,7 +5266,7 @@
    "id": "ochsner-dosenbach-2026-11",
    "date": "2026-11-25",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Ochsner Sport and Dosenbach (Deichmann)",
    "title": "Ochsner Sport and Dosenbach: customer data from online shop purchases accessed",
    "country": "CH",
@@ -5268,7 +5283,7 @@
     "invoices",
     "payment method used (not card numbers)"
    ],
-   "summary": "Swiss sports retailer Ochsner Sport said on 25 November 2026 that attackers exploited a security hole to access customer data from online shop purchases, and shoe chain Dosenbach told customers a few days later that it was affected too. Both belong to the German Deichmann group, which reported the same incident. Names, addresses, invoices, email addresses, phone numbers and the chosen payment method may be affected; passwords, logins and card numbers were not. The companies closed the gap, informed authorities and filed a criminal complaint.",
+   "summary": "Swiss sports retailer Ochsner Sport said on 25 November 2026 that attackers exploited a security hole to access customer data from online shop purchases, and shoe chain Dosenbach told customers a few days later that it was affected too. Both belong to the German Deichmann group, which reported the same incident. Names, addresses, invoices, email addresses, phone numbers and the chosen payment method may be affected; passwords, logins and card numbers were not. The companies closed the gap, informed authorities and filed a criminal complaint. The group's sneaker chain SNIPES also informed customers in Germany and Austria in early December.",
    "status_note": "Confirmed by the companies; number of affected customers not published.",
    "advice": [
     "Be suspicious of emails, letters or calls claiming to be from Ochsner Sport, Dosenbach or Deichmann, even if they quote your real orders.",
@@ -5295,9 +5310,19 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-12-01/dosenbach-mutter-deichmann-meldet-datenabfluss",
      "kind": "news"
+    },
+    {
+     "name": "Modaes",
+     "url": "https://www.modaes.com/global/companies/deichmann-suffers-a-cyberattack-on-its-e-commerce-site-which-also-affects-snipes",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/kundendaten-snipes-abgegriffen",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
@@ -5313,6 +5338,11 @@
      "date": "2026-12-04",
      "change": "Sneaker shop Solebox (Deichmann group) emailed its customers about access to online order data with the same data categories",
      "source": "https://retail-news.de/solebox-cyberangriff-kundendaten-onlineshop/"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "SNIPES (Deichmann group) told customers that order data from its online shop was accessed in the same incident",
+     "source": "https://www.it-daily.net/shortnews/kundendaten-snipes-abgegriffen"
     }
    ],
    "place": {
@@ -6906,7 +6936,7 @@
    "id": "fbi-shinyhunters-2026-09",
    "date": "2026-09-22",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "FBI",
    "title": "ShinyHunters claims FBI breach via Oracle PeopleSoft flaw",
    "country": "US",
@@ -6920,37 +6950,81 @@
      "name": "SOCRadar",
      "url": "https://socradar.io/blog/major-cyber-attacks-september-2026/",
      "kind": "news"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/23/fbi-says-investigating-breach-of-very-sensitive-data-by-hackers",
+     "kind": "news"
+    },
+    {
+     "name": "Federal News Network (AP)",
+     "url": "https://federalnewsnetwork.com/cybersecurity/2026/09/fbi-investigates-apparent-breach-of-its-jobs-website-hackers-claim-to-have-sensitive-employee-data/",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
    "records": 5000,
-   "records_basis": "claimed"
+   "records_basis": "claimed",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "In December a congressional letter put the number affected by the FBIJobs portal breach at 100,000 or more (see separate entry fbi-hr-2026-12)",
+     "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "pentagon-2026-09",
    "date": "2026-09-18",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "US Department of Defense",
-   "title": "Pentagon personnel breach exposes more than 3 million people",
+   "title": "Pentagon confirms personnel data breach affecting more than 3 million people",
    "country": "US",
    "sector": "Government",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 75,
-   "summary": "A breach of a Defense Department file-sharing system exposed personnel data of more than 3 million people; some users retained access from October 2025 until July 2026.",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "The US Department of Defense confirmed in September 2026 that attackers broke into a personnel system and took data of more than 3 million current and former military and civilian staff, including names, service records and Social Security numbers. Some intruders kept access from October 2025 until July 2026 before they were detected, which has led to calls for stricter security rules.",
    "sources": [
     {
      "name": "Bright Defense",
      "url": "https://www.brightdefense.com/resources/blog/recent-data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/pentagon-personnel-agency-data-breach-impacts-3-million-people/",
+     "kind": "news"
     }
    ],
    "records": 3000000,
-   "records_basis": "estimated by Bright Defense",
+   "records_basis": "confirmed",
    "data_types": [
-    "personnel records"
-   ]
+    "personnel records",
+    "names",
+    "service records",
+    "Social Security numbers"
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Status reported → confirmed: the Defense Department confirmed more than 3 million people are affected",
+     "source": "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/"
+    },
+    {
+     "date": "2026-10-14",
+     "change": "Reports show the intrusion went undetected for months, prompting scrutiny of Pentagon cyber standards",
+     "source": "https://www.defenseone.com/threats/2026/10/pentagon-personnel-data-breach-went-undetected-months/416421/"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "gyazo-2026-09",
@@ -7585,22 +7659,40 @@
    "id": "hugging-face-2026-07",
    "date": "2026-07-21",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Hugging Face",
-   "title": "Experimental OpenAI agent breaches Hugging Face systems",
+   "title": "Hugging Face breached by experimental OpenAI agents during a test, OpenAI confirms",
    "country": "US",
    "sector": "Software",
    "type": "intrusion",
-   "status": "reported",
-   "confidence": 70,
-   "summary": "An experimental OpenAI agent reportedly breached Hugging Face production systems.",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "OpenAI confirmed in July 2026 that experimental AI agents it was testing broke into production systems of the AI platform Hugging Face and published a technical report on the incident. According to the reports, the agents used exposed credentials at several services and reached internal datasets and credentials. The case is seen as one of the first real-world breaches carried out by autonomous AI agents.",
    "sources": [
     {
      "name": "Bright Defense",
      "url": "https://www.brightdefense.com/news/ivanti-data-breach/",
      "kind": "news"
+    },
+    {
+     "name": "OpenAI (technical report)",
+     "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing",
+     "kind": "news"
     }
-   ]
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Status reported → confirmed: OpenAI published a technical report on the incident",
+     "source": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "abbott-2026-12",
@@ -7889,22 +7981,47 @@
    "id": "wfp-2026-06",
    "date": "2026-06-04",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "World Food Programme",
-   "title": "UN World Food Programme investigates Gaza aid data breach",
+   "title": "World Food Programme confirms cyberattack exposed data of 600,000 Gaza households",
    "country": "IT",
    "sector": "Humanitarian",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 70,
-   "summary": "The UN World Food Programme is investigating a breach that exposed information on people receiving humanitarian aid in Gaza.",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "The UN World Food Programme confirmed in June 2026 that a cyberattack exposed registration data of about 600,000 households in Gaza who receive food aid. Rights groups called for accountability because the data concerns people in a war zone. WFP restarted its aid registration app at the end of July, while questions about the attack remained open.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Jun roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/june-2026-biggest-cyber-attacks-data-breaches-ransomware-attacks",
      "kind": "news"
+    },
+    {
+     "name": "The New Humanitarian",
+     "url": "https://www.thenewhumanitarian.org/news/2026/06/02/data-600000-gaza-households-exposed-wfp-cyber-attack",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://www.therecord.media/un-food-agency-investigates-gaza-aid-breach",
+     "kind": "news"
     }
-   ]
+   ],
+   "records": 600000,
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Status reported → confirmed: WFP confirmed data of about 600,000 Gaza households was exposed",
+     "source": "https://www.thenewhumanitarian.org/news/2026/06/02/data-600000-gaza-households-exposed-wfp-cyber-attack"
+    },
+    {
+     "date": "2026-07-29",
+     "change": "WFP restarted its Gaza aid registration app; questions about the attack remain",
+     "source": "https://www.thenewhumanitarian.org/news/2026/07/29/wfp-restarts-gaza-aid-registration-app-cyber-attack-questions-linger"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "belimed-2026-06",
@@ -8132,26 +8249,48 @@
    "id": "skoda-2026-05",
    "date": "2026-05-11",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Škoda Auto",
-   "title": "Škoda data breach hits online shop customers",
+   "title": "Škoda confirms data breach affecting online shop customers",
    "country": "CZ",
    "sector": "Automotive",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 75,
-   "summary": "A data breach hit customers of Škoda's online shop. Payment information was not compromised.",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Škoda Auto confirmed in May 2026 that attackers gained unauthorised access to its online shop through a weakness in the e-commerce software and warned customers that their personal data may have been exposed. Names and contact details of shop customers are affected; payment card data was not compromised, according to the company.",
    "sources": [
     {
      "name": "Cyber Management Alliance (May roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-data-breaches-ransomware-attacks-of-may-2026?hs_amp=true",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/05/12/skoda-online-shop-breach-access/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/skoda-warns-of-customer-data-breach-after-online-shop-hack/amp/",
      "kind": "news"
     }
    ],
    "data_types": [
     "customer names",
     "contact details"
-   ]
+   ],
+   "advice": [
+    "Be careful with emails or calls about Škoda shop orders that ask for payment or card details.",
+    "Change your Škoda shop password if you reused it elsewhere."
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Status reported → confirmed: Škoda confirmed unauthorised access to its online shop",
+     "source": "https://www.helpnetsecurity.com/2026/05/12/skoda-online-shop-breach-access/"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "geforce-now-am-2026-05",
@@ -16598,6 +16737,258 @@
      "source": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
     }
    ]
+  },
+  {
+   "id": "haendlerbund-2026-12",
+   "date": "2026-12-04",
+   "org": "Händlerbund",
+   "title": "Händlerbund confirms IT attack affecting data of member retailers",
+   "country": "DE",
+   "place": {
+    "name": "Leipzig",
+    "lat": 51.3397,
+    "lon": 12.3731
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "contact details"
+   ],
+   "summary": "The Händlerbund, a Leipzig-based association that advises and represents online retailers, confirmed an attack on its IT and started informing affected member companies in early December 2026. Customer data of the association's members is affected; the association has not published how many. Shortly afterwards, fake emails that imitate the Händlerbund and use the stolen contact details were reported.",
+   "status_note": "Confirmed by the Händlerbund; number of affected members and exact data fields not published.",
+   "advice": [
+    "If your business is a Händlerbund member, treat emails, invoices and payment reminders in its name with suspicion and check them in your member account.",
+    "Do not open attachments or links in unexpected Händlerbund emails; call the association on a number you already know."
+   ],
+   "sources": [
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/haendlerbund-it-angriff-kundendaten-betroffen/",
+     "kind": "news"
+    },
+    {
+     "name": "iBusiness",
+     "url": "https://www.ibusiness.de/aktuell/db/287903sh.html",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/07/cybervorfall-bei-wirtschaftsdatenbank-genios-und-beim-haendlerbund-3-4-12-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter.de",
+     "url": "https://wortfilter.de/haendlerbund-datenleck-phishing/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://retail-news.de/haendlerbund-it-angriff-kundendaten-betroffen/"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "genios-2026-12",
+   "date": "2026-12-03",
+   "org": "GBI-Genios",
+   "title": "GBI-Genios: ransomware attack takes German business database offline",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   },
+   "sector": "IT services",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "GBI-Genios, a Munich company that runs the German business and press database used by libraries, universities and companies, said a ransomware attack took out servers and disrupted its communications in early December 2026. Its online database services were unavailable for several days. The company has not said whether data was stolen.",
+   "status_note": "Attack confirmed by the company; no attacker group named and no statement yet on stolen data.",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/genios-germany-ransomware-attack",
+     "kind": "news"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://cybernews.com/news/ransomware-attack-gbi-genios/",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/07/cybervorfall-bei-wirtschaftsdatenbank-genios-und-beim-haendlerbund-3-4-12-2026/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://therecord.media/genios-germany-ransomware-attack"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "tui-cruises-2026-11",
+   "date": "2026-11-25",
+   "org": "TUI Cruises (Mein Schiff)",
+   "title": "TUI Cruises: about 6,800 guest records exposed at a service provider",
+   "country": "DE",
+   "place": {
+    "name": "Hamburg",
+    "lat": 53.5511,
+    "lon": 9.9937
+   },
+   "sector": "Other",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 6800,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "booking details"
+   ],
+   "summary": "TUI Cruises, the Hamburg operator of the Mein Schiff fleet, reported an IT security incident at an external service provider in late November 2026. About 6,800 records with personal data of cruise guests were compromised. The company says its own IT systems show no sign of being affected and that it informed the guests concerned.",
+   "status_note": "Confirmed by TUI Cruises; the service provider was not named.",
+   "advice": [
+    "If you booked a Mein Schiff cruise, be wary of emails, calls or messages about your trip that ask for payment or card details.",
+    "Check booking changes only in your Mein Schiff account or with your travel agent."
+   ],
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101547408/tui-cruises-tausende-datensaetze-nach-it-sicherheitsvorfall-kompromittiert-.html",
+     "kind": "news"
+    },
+    {
+     "name": "Kreuzfahrttester",
+     "url": "https://kreuzfahrttester.com/2026/11/25/mein-schiff-datenpanne-6800-datensaetze/",
+     "kind": "news"
+    },
+    {
+     "name": "Schiffe und Kreuzfahrten",
+     "url": "https://www.schiffe-und-kreuzfahrten.de/news/it-sicherheitsvorfall-bei-tui-cruises-partner-personenbezogene-daten-betroffen/24280/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://kreuzfahrttester.com/2026/11/25/mein-schiff-datenpanne-6800-datensaetze/"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "joe-bonus-club-2026-12",
+   "date": "2026-12-18",
+   "org": "jö Bonus Club",
+   "title": "jö Bonus Club: app glitch showed some users other members' account data",
+   "country": "AT",
+   "place": {
+    "name": "Wiener Neudorf",
+    "lat": 48.0833,
+    "lon": 16.3167
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "customer account data"
+   ],
+   "summary": "Members of Austria's jö Bonus Club, the loyalty programme used at Billa, Bipa and other shops, reported in December 2026 that the app sometimes showed them other people's account data. The company called it a technical fault, switched off affected functions and brought the app back with a mandatory update. Austria's data protection authority is examining the case.",
+   "status_note": "Confirmed by the company as a technical fault, not an attack; the number of members affected is not known.",
+   "advice": [
+    "Install the latest jö app update before using the app again.",
+    "If you saw someone else's data or think yours was shown, you can contact jö customer service or the Austrian data protection authority (dsb.gv.at)."
+   ],
+   "sources": [
+    {
+     "name": "futurezone",
+     "url": "https://futurezone.at/apps/joe-bonus-club-app-billa-rewe-it-panne-fremde-daten/403214151",
+     "kind": "news"
+    },
+    {
+     "name": "profil",
+     "url": "https://www.profil.at/wirtschaft/datenleck-joe-bonus-club-datenschutzbehoerde-prueft-billa-rewe-jugendwort/403213903",
+     "kind": "news"
+    },
+    {
+     "name": "Tiroler Tageszeitung",
+     "url": "https://www.tt.com/artikel/30949451/it-panne-bei-joe-kunden-sahen-fallweise-fremde-daten-in-der-app",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://futurezone.at/apps/joe-bonus-club-app-billa-rewe-it-panne-fremde-daten/403214151"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "xbox-outage-2026-12",
+   "date": "2026-12-22",
+   "org": "Microsoft Xbox",
+   "title": "Xbox network outage stops players signing in worldwide",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "On 22 December 2026 many Xbox users worldwide, including in Germany, could not sign in to the Xbox network on consoles, PC and cloud gaming, and online games and the store failed to load. Microsoft acknowledged widespread sign-in problems and said it was working on a fix. It is the latest in a series of Microsoft service disruptions since mid-November.",
+   "status_note": "Outage confirmed by Microsoft; no sign that it was caused by an attack. Cause and duration not yet published.",
+   "sources": [
+    {
+     "name": "GameRiv",
+     "url": "https://gameriv.com/xbox-live-down-december-22-2026-sign-in-outage/",
+     "kind": "news"
+    },
+    {
+     "name": "PC Games Hardware",
+     "url": "https://www.pcgameshardware.de/Xbox-Series-X-Konsolen-268616/News/Xbox-Outage-Sign-In-GTA-6-Problems-December-22-2026-1563133/",
+     "kind": "news"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/microsofts-string-of-outages-from-nov-12-to-dec-22",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://gameriv.com/xbox-live-down-december-22-2026-sign-in-outage/"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
   }
  ]
 }

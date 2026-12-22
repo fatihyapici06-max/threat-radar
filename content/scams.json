@@ -513,6 +513,94 @@
      "url": "https://borncity.com/blog/2026/12/21/reisebuchungen-sicherheitsvorfaelle-bei-amadeus-euro-star-voffice-trivago/"
     }
    ]
+  },
+  {
+   "id": "finanzonline-bmf-2026-12",
+   "date": "2026-12-21",
+   "title": "Fake FinanzOnline messages, calls and websites in the name of the Austrian Finance Ministry",
+   "channel": "Email, SMS, phone calls and fake websites",
+   "impersonates": "Austrian Finance Ministry (BMF) / FinanzOnline",
+   "related": null,
+   "countries": [
+    "AT"
+   ],
+   "looks_like": "A message or call claiming to be from the tax office or FinanzOnline: a refund is waiting, your data must be updated, or a notice is in your DataBox – with a link to a fake login page or a request for bank details.",
+   "do": [
+    "Never log in to FinanzOnline through a link in an email or SMS – type finanzonline.bmf.gv.at yourself.",
+    "The tax office does not ask for card details or passwords by phone, email or SMS.",
+    "If you entered your login or bank data, call your bank and change your FinanzOnline password."
+   ],
+   "basis": "Official warning from the Austrian Federal Ministry of Finance (21 December 2026).",
+   "sources": [
+    {
+     "name": "BMF press release (OTS)",
+     "url": "https://www.ots.at/presseaussendung/OTS_20261221_OTS0081/bmf-warnt-vor-betruegerischen-nachrichten-fake-anrufen-und-gefaelschten-webseiten"
+    },
+    {
+     "name": "Watchlist Internet",
+     "url": "https://www.watchlist-internet.at/bmf/"
+    }
+   ]
+  },
+  {
+   "id": "thurgau-fake-police-2026-12",
+   "date": "2026-12-20",
+   "title": "New wave of calls from fake police officers in eastern Switzerland",
+   "channel": "Phone calls (often local 071 numbers)",
+   "impersonates": "Police",
+   "related": null,
+   "countries": [
+    "CH"
+   ],
+   "looks_like": "A caller says they are from the police: criminals have been arrested nearby or a relative is in trouble, and your cash, jewellery or bank savings must be handed over or \"secured\".",
+   "do": [
+    "Hang up – the real police never ask for money, valuables or bank details on the phone.",
+    "Call 117 yourself to check, and tell older relatives about this scam.",
+    "Do not hand over anything to people who come to your door claiming to be police."
+   ],
+   "basis": "Warnings from the Thurgau cantonal police about repeated waves of fake police calls in December 2026.",
+   "sources": [
+    {
+     "name": "nau.ch (Kantonspolizei Thurgau)",
+     "url": "https://www.nau.ch/ort/region-frauenfeld/kanton-thurgau-betruger-geben-sich-am-telefon-als-polizisten-aus-67211516"
+    },
+    {
+     "name": "polizeiticker.ch",
+     "url": "https://polizeiticker.ch/artikel/kanton-thurgau-erneute-welle-von-telefonbetrugsversuchen-297461"
+    },
+    {
+     "name": "Polizeinews.ch",
+     "url": "https://www.polizeinews.ch/2026/12/04/mehrere-dutzend-meldungen-zu-telefonbetrug-falsche-polizisten-nutzen-071er-nummern/"
+    }
+   ]
+  },
+  {
+   "id": "hanseatic-bank-phishing-2026-12",
+   "date": "2026-12-08",
+   "title": "Fake Hanseatic Bank emails about a required 'security update'",
+   "channel": "Email",
+   "impersonates": "Hanseatic Bank",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "An email in the bank's name says a security update for payment confirmation is required and you must activate it via a link, otherwise your card or account will be restricted.",
+   "do": [
+    "Don't click – open the Hanseatic Bank app or website yourself.",
+    "The bank does not ask you to confirm data or activate security features through email links.",
+    "If you entered data, call the bank and block your card."
+   ],
+   "basis": "Consumer warnings about a phishing wave in Hanseatic Bank's name (December 2026).",
+   "sources": [
+    {
+     "name": "Verbraucherschutzforum Berlin",
+     "url": "https://verbraucherschutzforum.berlin/2026-12-08/phishing-warnung-fuer-kunden-der-hanseatic-bank-betrueger-taeuschen-notwendiges-sicherheitsupdate-vor-452881/"
+    },
+    {
+     "name": "Mimikama",
+     "url": "https://www.mimikama.org/warnradar/hanseatic-bank-sicherheitsupdate-falle/"
+    }
+   ]
   }
  ]
 }

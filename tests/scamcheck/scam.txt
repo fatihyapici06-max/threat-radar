@@ -135,3 +135,7 @@ country=DE|PayPal: Ihre Kontodaten sind veraltet. Bitte führen Sie innerhalb vo
 country=DE|Sehr geehrter Kunde, aus Sicherheitsgründen müssen Sie Ihr PayPal-Konto bestätigen. Ohne Bestätigung wird Ihr Konto innerhalb von 24 Stunden gesperrt: paypal-kontopruefung.net/login
 Hallo, hier ist das Hotel zu Ihrer trivago-Buchung vom 27.12. Ihre Kartenzahlung wurde abgelehnt. Bitte bestätigen Sie innert 12 Stunden, sonst wird storniert: https://trivago-booking-confirm.top/r/8812
 Dear guest, your trivago reservation (check-in 28 Dec) needs verification. Pay the deposit now to avoid cancellation: www.hotel-verify-trivago.click
+country=AT|FinanzOnline: Ihre Stammdaten sind nicht mehr aktuell. Eine Rückerstattung von EUR 412,80 kann erst nach Bestätigung ausbezahlt werden. Jetzt anmelden: finanzonline-bmf-rueckerstattung.info/login
+country=AT|Bundesministerium für Finanzen: Ein neuer Bescheid liegt in Ihrer DataBox. Bitte bestätigen Sie innerhalb von 48 Stunden Ihre Bankverbindung: https://databox-finanzonline-at.com/bescheid
+country=CH|Grüezi, hier ist die Kantonspolizei. In Ihrem Quartier wurden Einbrecher festgenommen, auf einer Liste steht Ihre Adresse. Ein Kollege holt Ihr Bargeld und Ihren Schmuck heute zur sicheren Verwahrung ab. Sagen Sie niemandem etwas.
+country=DE|Hanseatic Bank: Wichtiges Sicherheitsupdate erforderlich. Aktivieren Sie die neue Zahlungsbestätigung bis morgen, sonst wird Ihre Karte vorübergehend gesperrt: hanseatic-sicherheitsupdate.net/aktivieren
