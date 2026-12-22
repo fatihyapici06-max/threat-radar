@@ -1067,6 +1067,66 @@
     "Eichstätt city administration cyberattack and the Steiermark school case (Bildungsdirektion called an early report false) could not be dated/verified from titles – not added.",
     "March and April remain below the 40-incident target (15 and 22): Swiss sources show relatively few named incidents for these months (BACS/Check Point reported fewer attacks in March); German municipal and SME cases from kommunaler-notbetrieb.de and konbriefing need page access to list completely."
    ]
+  },
+  {
+   "at": "2026-12-22T06:00",
+   "by": "scheduled one-off history backfill (May and June 2026)",
+   "searches": 108,
+   "new": [
+    "stuttgart-2026-05",
+    "arwini-2026-05",
+    "github-2026-05",
+    "7-eleven-2026-05",
+    "bwh-hotels-2026-05",
+    "ch-ticket-giveaway-scam-2026-05",
+    "ruag-2026-06",
+    "vienna-airport-2026-06",
+    "munich-schools-2026-06",
+    "oranienburg-2026-06",
+    "cloudflare-outage-2026-06",
+    "lastpass-2026-06"
+   ],
+   "updated": [],
+   "backfilled": [
+    "stuttgart-2026-05",
+    "arwini-2026-05",
+    "github-2026-05",
+    "7-eleven-2026-05",
+    "bwh-hotels-2026-05",
+    "ch-ticket-giveaway-scam-2026-05",
+    "ruag-2026-06",
+    "vienna-airport-2026-06",
+    "munich-schools-2026-06",
+    "oranienburg-2026-06",
+    "cloudflare-outage-2026-06",
+    "lastpass-2026-06"
+   ],
+   "months": {
+    "2026-05": {
+     "before": 8,
+     "after": 14
+    },
+    "2026-06": {
+     "before": 7,
+     "after": 13
+    }
+   },
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Research used WebSearch result titles and URLs only (no page fetches, as instructed); summaries of the 12 new entries rest on headlines of several outlets and should be rechecked against the articles on a normal run.",
+    "Swiss coverage for May/June stays thin: BACS weekly reviews (26w18–26w26), the watson/20min tickers and suisse-guard.ch could not be read through search results, so smaller Swiss cases may still be missing.",
+    "Dates set from article URLs/weeks, please check: arwini-2026-05 (18 May, from blog post order), oranienburg-2026-06 (16 June, only 'KW25' known). arwini place set to Hannover without confirmation of the head office.",
+    "munich-schools-2026-06: victim named as the city's school IT based on media headlines; one blog names 'LHM Services' – check the city's statement and correct org if needed.",
+    "7-eleven-2026-05: listed on Have I Been Pwned as '7-Eleven', but validate.py rejects hyphens in 'hibp', so the field was left out – the validator rule may need to allow '-'.",
+    "Not added (Swiss): Apfelkiste.ch / SkySale Schweiz GmbH (about 19,000 customer support pages publicly indexed; Federal Administrative Court confirmed FDPIC order to inform customers, May 2026) – head office town and exact date could not be verified from search results. Sources: blick.ch id21929320, edoeb.admin.ch/en/fac-confirms-practice-fdpic.",
+    "Not added (Swiss): Qilin claim against a Montreux private clinic (~8 May 2026) – only threat-intel trackers, no news coverage found; leave anonymous unless media report it.",
+    "Not added (Germany): Wein- und Ferienregion Bernkastel-Kues GmbH cyberattack (25 June 2026, borncity only – needs a second source); Hochschule Emden/Leer attack around 1 May 2026 (year of the local report could not be confirmed); 4SELLERS (attack 30 April 2026 – belongs to April).",
+    "Found outside May/June but missing from the tracker: City of Vienna data theft (5,824 people, vienna.at 10504202), AK Oberösterreich cyberattack (August 2026, ~270,000 Salzburg members affected per salzburg24), Stiftung Brandenburgische Gedenkstätten IT attack (around August 2026) – please add on a normal run."
+   ]
   }
  ]
 }

@@ -13985,6 +13985,298 @@
      "source": "https://www.netzwoche.ch/news/2026-05-28/betrueger-locken-mit-falschen-ticket-gewinnspielen-auf-social-media"
     }
    ]
+  },
+  {
+   "id": "ruag-2026-06",
+   "date": "2026-06-08",
+   "org": "RUAG",
+   "title": "RUAG: US subsidiary paid ransom to Akira hackers, against federal advice",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": "Akira",
+   "summary": "In June 2026 it became public that the US subsidiary of RUAG, the Swiss federally owned defence group, paid a ransom to the Akira ransomware group after an attack on the US unit that had been disclosed in November 2025. The payment went against the federal government's recommendation not to pay ransoms and caused criticism in parliament. The defence department (VBS) examined the case and later considered the payment lawful.",
+   "status_note": "Ransom payment confirmed by RUAG according to SRF and Netzwoche; the attack itself was first reported in November 2025.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/nach-erpressung-in-den-usa-bundeskonzern-ruag-zahlt-loesegeld-an-hackergruppe",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-06-08/update-us-amerikanische-ruag-tochter-zahlt-loesegeld-an-ransomware-erpresser",
+     "kind": "news"
+    },
+    {
+     "name": "cash.ch",
+     "url": "https://www.cash.ch/news/top-news/entgegen-bundesempfehlung-ruag-hat-nach-hackerangriff-losegeld-an-erpresser-bezahlt-943138",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/nach-cyberangriff-loesegeldzahlung-der-ruag-an-hackergruppe-war-gesetzeskonform",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.srf.ch/news/schweiz/nach-erpressung-in-den-usa-bundeskonzern-ruag-zahlt-loesegeld-an-hackergruppe"
+    }
+   ]
+  },
+  {
+   "id": "vienna-airport-2026-06",
+   "date": "2026-06-25",
+   "org": "Flughafen Wien (Vienna Airport)",
+   "title": "Vienna Airport: hacker group claims email theft, airport says one mailbox affected",
+   "country": "AT",
+   "place": {
+    "name": "Schwechat",
+    "lat": 48.1411,
+    "lon": 16.4786
+   },
+   "sector": "Aviation",
+   "type": "extortion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "APT73 / Bashe (claimed)",
+   "summary": "In June 2026 the extortion group APT73 (also known as Bashe) claimed an attack on Vienna Airport, published documents and tried to extort the airport; according to aeroTelegraph it offered around 500,000 emails for sale. The airport confirmed an incident but said only a single email mailbox was affected. The claimed amount of data has not been confirmed.",
+   "status_note": "Access to one mailbox confirmed by Vienna Airport; the size of the theft is the group's claim.",
+   "sources": [
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/niederoesterreich/5202606250735/nur-ein-postfach-betroffen-hacker-wollen-flughafen-wien-erpressen/",
+     "kind": "news"
+    },
+    {
+     "name": "Der Standard",
+     "url": "https://www.derstandard.at/story/3000000328608/hackergruppe-will-den-fughafen-wien-angegriffen-haben",
+     "kind": "news"
+    },
+    {
+     "name": "Vienna.at",
+     "url": "https://www.vienna.at/hackers-publish-documents-vienna-airport-responds/10277045",
+     "kind": "news"
+    },
+    {
+     "name": "aeroTelegraph",
+     "url": "https://www.aerotelegraph.com/flughaefen/hacker-bieten-500000-e-mails-vom-flughafen-wien-im-darknet-an/36h9ms1",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.5min.at/niederoesterreich/5202606250735/nur-ein-postfach-betroffen-hacker-wollen-flughafen-wien-erpressen/"
+    }
+   ]
+  },
+  {
+   "id": "munich-schools-2026-06",
+   "date": "2026-06-15",
+   "org": "City of Munich (school IT)",
+   "title": "Munich: data of about 120,000 school students reportedly published on the dark web",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1374,
+    "lon": 11.5755
+   },
+   "sector": "Education",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 60,
+   "records": 120000,
+   "records_basis": "estimated by heise and t-online",
+   "data_types": [
+    "names",
+    "student records",
+    "teacher data"
+   ],
+   "summary": "In mid-June 2026 several media reported that data of more than 120,000 students, and of teachers, at Munich schools had appeared on the dark web, apparently taken from the city's school IT. Reports also mention an extortion demand in the millions. The exact source of the leak and the full scope were still unclear in the sources used.",
+   "status_note": "Reported by heise, t-online and News4teachers; the city's own statement on scope was not found in the sources used.",
+   "advice": [
+    "Parents and students in Munich should be wary of emails or messages that mention their school and ask for data, payments or logins.",
+    "If your school or the city sends a notice, follow its instructions and change school account passwords."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11334202",
+     "kind": "news"
+    },
+    {
+     "name": "t-online",
+     "url": "https://muenchen.t-online.de/region/muenchen/id_101296738/muenchen-daten-von-120000-schuelern-offenbar-im-darknet.html",
+     "kind": "news"
+    },
+    {
+     "name": "News4teachers",
+     "url": "https://www.news4teachers.de/2026/06/hacker-stehlen-daten-tausender-schueler-und-lehrkraefte-und-veroeffentlichen-sie-im-darknet-frei-fuer-kriminellen-missbrauch/",
+     "kind": "news"
+    },
+    {
+     "name": "Deskmodder",
+     "url": "https://www.deskmodder.de/blog/2026/06/15/muenchen-daten-von-mehr-als-120-000-schuelern-sollen-im-darknet-aufgetaucht-sein/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://heise.de/-11334202"
+    }
+   ]
+  },
+  {
+   "id": "oranienburg-2026-06",
+   "date": "2026-06-16",
+   "org": "Stadt Oranienburg",
+   "title": "Oranienburg: town shuts down administration network after suspected cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Oranienburg",
+    "lat": 52.7545,
+    "lon": 13.2369
+   },
+   "sector": "Government",
+   "type": "disruption",
+   "status": "reported",
+   "confidence": 65,
+   "summary": "The town of Oranienburg in Brandenburg switched off its administration network in June 2026 after signs of a cyberattack. For a time the town hall could only be reached by phone. Whether data was stolen was not reported in the sources used.",
+   "status_note": "Network shutdown reported by Berliner Zeitung and it-daily; attackers and data theft unknown.",
+   "sources": [
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/10111871",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/cyberangriff-stadt-oranienburg",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.berliner-zeitung.de/article/10111871"
+    }
+   ]
+  },
+  {
+   "id": "cloudflare-outage-2026-06",
+   "date": "2026-06-22",
+   "org": "Cloudflare",
+   "title": "Cloudflare network problem takes down X, Reddit, Teams, Zoom and other services – not an attack",
+   "country": "US",
+   "sector": "IT services",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 85,
+   "summary": "On 22 June 2026 many websites and apps were unreachable or very slow worldwide, including X, Reddit, Microsoft Teams, Zoom and Fortnite. The disruption was linked to problems in Cloudflare's network; reports point to a routing failure after a fibre cut. Services were restored later the same day.",
+   "status_note": "No sign of a cyberattack in the sources used; reports describe a network and routing failure.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/06/22/internet-outage-x-cloudflare-reddit/",
+     "kind": "news"
+    },
+    {
+     "name": "Tom's Guide",
+     "url": "https://www.tomsguide.com/news/live/reddit-down-live-outage-6-22-2026",
+     "kind": "news"
+    },
+    {
+     "name": "WindowsForum",
+     "url": "https://windowsforum.com/windows-news.4/x-reddit-fortnite-zoom-outage-routing-issue-behind-internet-is-down.429281/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.thenationalnews.com/future/technology/2026/06/22/internet-outage-x-cloudflare-reddit/"
+    }
+   ]
+  },
+  {
+   "id": "lastpass-2026-06",
+   "date": "2026-06-23",
+   "org": "LastPass",
+   "title": "LastPass: customer contact and support case data stolen via breach at partner Klue",
+   "country": "US",
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "names",
+    "contact details",
+    "customer support case data"
+   ],
+   "summary": "Password manager maker LastPass said in June 2026 that hackers stole customer contact details and data from customer support cases after breaking into Klue, a third-party provider connected to LastPass's Salesforce environment. Several other security companies were also affected by the Klue breach. The sources used do not report that password vaults were accessed.",
+   "status_note": "Confirmed by LastPass; the number of affected customers was not given in the sources used.",
+   "advice": [
+    "Expect phishing emails that refer to your LastPass account or a support case; LastPass will never ask for your master password.",
+    "Turn on two-factor authentication for your password manager if you have not done so."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/06/23/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/lastpass-confirms-data-breach-in-klue-supply-chain-attack",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/06/24/lastpass-klue-data-breach-salesforce-environment/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://techcrunch.com/2026/06/23/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach/"
+    }
+   ]
   }
  ]
 }
