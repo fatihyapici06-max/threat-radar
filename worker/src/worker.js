@@ -3,7 +3,7 @@
 // result shown on the site and e-mailed via Resend. 5-check packs get a code by e-mail.
 // Message text and screenshot are deleted as soon as the analysis is done.
 
-const MAX_TEXT = 6000;
+const MAX_TEXT = 3000;
 const MAX_IMAGE = 2_500_000; // characters of the base64 data URL (~1.8 MB image)
 const DAY = 86400;
 
@@ -17,12 +17,15 @@ export default {
       let res;
       const paidOn = (env.MODE || "free") !== "free";
       if (url.pathname === "/free" && req.method === "POST") res = await freeCheck(req, env, ctx);
+      else if (url.pathname === "/links" && req.method === "POST") res = await linkCheck(req, env, ctx);
+      else if (url.pathname === "/feedback" && req.method === "POST") res = await feedback(req, env);
+      else if (url.pathname === "/feedback/stats" && req.method === "GET") res = await feedbackStats(env);
       else if ((url.pathname === "/checkout" || url.pathname === "/redeem") && !paidOn) res = json({ error: "disabled" }, 403);
       else if (url.pathname === "/checkout" && req.method === "POST") res = await checkout(req, env);
       else if (url.pathname === "/redeem" && req.method === "POST") res = await redeem(req, env);
       else if (url.pathname === "/result" && req.method === "GET") res = await result(url, env, ctx);
       else if (url.pathname === "/stripe-webhook" && req.method === "POST") return await webhook(req, env, ctx);
-      else if (url.pathname === "/health") res = json({ ok: true });
+      else if (url.pathname === "/health") res = json({ ok: true, ai: !!env.ANTHROPIC_API_KEY, webrisk: !!env.WEBRISK_API_KEY });
       else res = json({ error: "not_found" }, 404);
       cors.forEach((v, k) => res.headers.set(k, v));
       return res;
@@ -61,8 +64,29 @@ const emailOk = (e) => typeof e === "string" && e.length <= 200 && /^[^\s@<>"]+@
 const getJob = async (env, id) => (/^[a-f0-9]{32}$/.test(id || "") ? env.STORE.get("job:" + id, "json") : null);
 const putJob = (env, id, job, ttl) => env.STORE.put("job:" + id, JSON.stringify(job), { expirationTtl: ttl });
 
-async function rateLimit(req, env, kind, max) {
+// Visitor key: salted SHA-256 of the IP address, so no plain IP address is ever stored.
+async function visitor(req, env) {
   const ip = req.headers.get("CF-Connecting-IP") || "unknown";
+  const day = new Date().toISOString().slice(0, 10);
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode((env.IP_SALT || "cw") + "|" + day + "|" + ip));
+  return [...new Uint8Array(d)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+// Cloudflare Turnstile (invisible bot check). Skipped when TURNSTILE_SECRET is not set.
+async function human(req, env, token) {
+  if (!env.TURNSTILE_SECRET) return true;
+  if (typeof token !== "string" || !token || token.length > 4096) return false;
+  const fd = new FormData();
+  fd.append("secret", env.TURNSTILE_SECRET);
+  fd.append("response", token);
+  const ip = req.headers.get("CF-Connecting-IP");
+  if (ip) fd.append("remoteip", ip);
+  const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: fd }).then((x) => x.json()).catch(() => ({}));
+  return !!r.success;
+}
+
+async function rateLimit(req, env, kind, max) {
+  const ip = await visitor(req, env);
   const key = `rl:${kind}:${ip}:${Math.floor(Date.now() / 3600000)}`;
   const n = parseInt((await env.STORE.get(key)) || "0", 10);
   if (n >= max) return false;
@@ -225,9 +249,10 @@ async function freeCheck(req, env, ctx) {
   const b = await req.json().catch(() => ({}));
   const input = cleanInput(b);
   if (!input) return json({ error: "text" }, 400);
+  if (!(await human(req, env, b.turnstile))) return json({ error: "bot" }, 403);
   const day = new Date().toISOString().slice(0, 10);
-  const ip = req.headers.get("CF-Connecting-IP") || "unknown";
-  const perDay = parseInt(env.FREE_PER_DAY || "3", 10);
+  const ip = await visitor(req, env);
+  const perDay = parseInt(env.FREE_PER_DAY || "5", 10);
   const cap = parseInt(env.FREE_DAILY_CAP || "1000", 10);
   const kIp = `free:${day}:${ip}`, kAll = `free:${day}:all`;
   const used = parseInt((await env.STORE.get(kIp)) || "0", 10);
@@ -375,4 +400,102 @@ async function sendFailure(env, to, lang, code) {
   const t = M[lang] || M.en;
   const body = code ? f(t.fail_code, { c: code }) : t.fail;
   await mail(env, to, t.fail_s, `<p style="font-family:system-ui,sans-serif">${h(body)}</p>`, body);
+}
+
+// ---------- link check: is a link reported as dangerous, and how old is its domain? ----------
+// Only the links are sent here (never the message). Results are cached for a day per link/domain.
+const SUFFIX2 = new Set(["co.uk", "org.uk", "ac.uk", "gov.uk", "com.au", "net.au", "co.nz", "co.jp", "com.br", "com.tr", "co.za", "com.cn", "com.mx", "co.in", "co.at", "or.at"]);
+export function regDomain(host) {
+  const p = host.toLowerCase().replace(/\.$/, "").split(".");
+  if (p.length <= 2) return p.join(".");
+  const last2 = p.slice(-2).join(".");
+  return (SUFFIX2.has(last2) ? p.slice(-3) : p.slice(-2)).join(".");
+}
+async function cached(key, ttl, fn) {
+  if (typeof caches === "undefined") return fn();
+  const cache = caches.default, req = new Request("https://cache.local/" + encodeURIComponent(key));
+  const hit = await cache.match(req);
+  if (hit) return hit.json();
+  const v = await fn();
+  await cache.put(req, new Response(JSON.stringify(v), { headers: { "Cache-Control": "max-age=" + ttl } }));
+  return v;
+}
+async function webRisk(env, url) {
+  if (!env.WEBRISK_API_KEY) return null;
+  const q = new URLSearchParams({ uri: url, key: env.WEBRISK_API_KEY });
+  ["MALWARE", "SOCIAL_ENGINEERING", "UNWANTED_SOFTWARE"].forEach((t) => q.append("threatTypes", t));
+  const r = await fetch("https://webrisk.googleapis.com/v1/uris:search?" + q);
+  if (!r.ok) return null;
+  const j = await r.json();
+  return j.threat ? (j.threat.threatTypes || ["UNKNOWN"]) : [];
+}
+async function rdapBase(tld) {
+  const boot = await cached("rdap-bootstrap", 7 * DAY, async () => {
+    const r = await fetch("https://data.iana.org/rdap/dns.json");
+    return r.ok ? r.json() : { services: [] };
+  });
+  for (const [tlds, urls] of boot.services || []) if (tlds.includes(tld)) return urls.find((u) => u.startsWith("https")) || urls[0];
+  return null;
+}
+async function domainAge(dom) {
+  const base = await rdapBase(dom.split(".").pop());
+  if (!base) return null;
+  const r = await fetch(base.replace(/\/?$/, "/") + "domain/" + dom, { headers: { Accept: "application/rdap+json" } });
+  if (!r.ok) return null;
+  const j = await r.json();
+  const ev = (j.events || []).find((e) => e.eventAction === "registration");
+  if (!ev || !ev.eventDate) return null;
+  return Math.max(0, Math.floor((Date.now() - Date.parse(ev.eventDate)) / 86400000));
+}
+async function linkCheck(req, env, ctx) {
+  if (!(await rateLimit(req, env, "links", 60))) return json({ error: "limit" }, 429);
+  const b = await req.json().catch(() => ({}));
+  const urls = (Array.isArray(b.urls) ? b.urls : []).filter((u) => typeof u === "string" && u.length < 2000).slice(0, 8);
+  const out = [];
+  for (const raw of urls) {
+    let u;
+    try { u = new URL(/^https?:\/\//i.test(raw) ? raw : "http://" + raw); } catch { continue; }
+    if (!/^[a-z0-9.-]+$/i.test(u.hostname) || !u.hostname.includes(".")) continue;
+    const dom = regDomain(u.hostname);
+    const [threats, age] = await Promise.all([
+      cached("wr:" + u.href, DAY, () => webRisk(env, u.href).catch(() => null)),
+      cached("age:" + dom, DAY, () => domainAge(dom).catch(() => null)),
+    ]);
+    out.push({ url: raw, host: u.hostname, domain: dom, threats, age_days: age });
+  }
+  return json({ links: out });
+}
+
+// ---------- feedback: "this was a scam / this was genuine" (no message text is stored) ----------
+const FB_KEYS = /^[a-z0-9_:.-]{1,40}$/;
+async function feedback(req, env) {
+  if (!(await rateLimit(req, env, "fb", 20))) return json({ error: "limit" }, 429);
+  const b = await req.json().catch(() => ({}));
+  if (!["scam", "legit"].includes(b.answer) || !["high", "mid", "low", "none"].includes(b.level)) return json({ error: "input" }, 400);
+  const keys = (Array.isArray(b.keys) ? b.keys : []).filter((k) => typeof k === "string" && FB_KEYS.test(k)).slice(0, 20);
+  const day = new Date().toISOString().slice(0, 10);
+  await env.STORE.put(`fb:${day}:${randId()}`, JSON.stringify({ a: b.answer, l: b.level, k: keys, lang: LANGS.includes(b.lang) ? b.lang : "de" }), { expirationTtl: 90 * DAY });
+  return json({ ok: true });
+}
+async function feedbackStats(env) {
+  // aggregates only, last 30 days: how often each local level / rule was confirmed or contradicted
+  const since = new Date(Date.now() - 30 * DAY * 1000).toISOString().slice(0, 10);
+  const agg = { total: 0, by_level: {}, by_rule: {}, missed: 0, false_alarms: 0 };
+  let cursor;
+  do {
+    const l = await env.STORE.list({ prefix: "fb:", cursor, limit: 1000 });
+    for (const k of l.keys) {
+      if (k.name.slice(3, 13) < since) continue;
+      const v = await env.STORE.get(k.name, "json");
+      if (!v) continue;
+      agg.total++;
+      const L = (agg.by_level[v.l] ||= { scam: 0, legit: 0 });
+      L[v.a]++;
+      if (v.a === "scam" && (v.l === "none" || v.l === "low")) agg.missed++;
+      if (v.a === "legit" && (v.l === "high" || v.l === "mid")) agg.false_alarms++;
+      for (const r of v.k) { const R = (agg.by_rule[r] ||= { scam: 0, legit: 0 }); R[v.a]++; }
+    }
+    cursor = l.list_complete ? null : l.cursor;
+  } while (cursor && agg.total < 5000);
+  return json(agg);
 }

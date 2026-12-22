@@ -335,3 +335,7 @@ nav a[aria-current=page]{color:var(--text);font-weight:600;box-shadow:inset 0 -2
 .linkbtn{background:none;border:0;color:var(--accent,#c62828);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:6px 4px}
 .warn-tools{margin:8px 0 4px}
 .scam[hidden]{display:none}
+
+.ck-fb{margin:14px 0;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bad-t{color:#b3261e}
+#ai-ts{margin:8px 0}

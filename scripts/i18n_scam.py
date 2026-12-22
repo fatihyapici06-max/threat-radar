@@ -15,6 +15,7 @@ SC["en"] = {
     "ck_links_h": "Links in the message",
     "ck_link_ok": "Official {x} website",
     "ck_link_unknown": "Website not linked to any company we know – be careful",
+    "lc_checking": "Checking the links online…", "lc_threat": "Reported as dangerous by Google ({t})", "lc_new": "Website created only {n} days ago – typical for scam sites", "lc_newish": "Website only {n} days old", "lc_ok": "Not reported as dangerous", "lc_up": "The online link check found a serious warning sign – treat this message as a scam.", "lc_note": "Only the links are checked online (Google Web Risk and the domain registry), never your message.", "fb_q": "Was this message a scam?", "fb_scam": "Yes, a scam", "fb_legit": "No, it was genuine", "fb_thanks": "Thank you – this helps us improve the check. Your message was not stored.", "t_threat": {"SOCIAL_ENGINEERING": "phishing", "MALWARE": "malware", "UNWANTED_SOFTWARE": "unwanted software"},
     "ck_alert_h": "This looks like a scam we've already reported:",
     "ck_good_h": "Good signs",
     "lk": {
@@ -126,6 +127,7 @@ SC["de"] = {
     "ck_links_h": "Links in der Nachricht",
     "ck_link_ok": "Offizielle Website von {x}",
     "ck_link_unknown": "Website gehört zu keiner uns bekannten Firma – Vorsicht",
+    "lc_checking": "Links werden online geprüft…", "lc_threat": "Von Google als gefährlich gemeldet ({t})", "lc_new": "Website erst vor {n} Tagen erstellt – typisch für Betrugsseiten", "lc_newish": "Website erst {n} Tage alt", "lc_ok": "Nicht als gefährlich gemeldet", "lc_up": "Die Online-Prüfung der Links hat ein ernstes Warnzeichen gefunden – behandeln Sie diese Nachricht als Betrug.", "lc_note": "Online geprüft werden nur die Links (Google Web Risk und das Domain-Register), nie Ihre Nachricht.", "fb_q": "War diese Nachricht Betrug?", "fb_scam": "Ja, Betrug", "fb_legit": "Nein, sie war echt", "fb_thanks": "Danke – das hilft uns, die Prüfung zu verbessern. Ihre Nachricht wurde nicht gespeichert.", "t_threat": {"SOCIAL_ENGINEERING": "Phishing", "MALWARE": "Schadsoftware", "UNWANTED_SOFTWARE": "unerwünschte Software"},
     "ck_alert_h": "Das sieht aus wie eine Masche, die wir bereits gemeldet haben:",
     "ck_good_h": "Gute Zeichen",
     "lk": {
@@ -237,6 +239,7 @@ SC["fr"] = {
     "ck_links_h": "Liens dans le message",
     "ck_link_ok": "Site officiel de {x}",
     "ck_link_unknown": "Site qui n'appartient à aucune entreprise connue – prudence",
+    "lc_checking": "Vérification des liens en ligne…", "lc_threat": "Signalé comme dangereux par Google ({t})", "lc_new": "Site créé il y a seulement {n} jours – typique des arnaques", "lc_newish": "Site vieux de seulement {n} jours", "lc_ok": "Non signalé comme dangereux", "lc_up": "La vérification en ligne des liens a trouvé un signal grave – considérez ce message comme une arnaque.", "lc_note": "Seuls les liens sont vérifiés en ligne (Google Web Risk et le registre des domaines), jamais votre message.", "fb_q": "Ce message était-il une arnaque ?", "fb_scam": "Oui, une arnaque", "fb_legit": "Non, il était authentique", "fb_thanks": "Merci – cela nous aide à améliorer la vérification. Votre message n'a pas été enregistré.", "t_threat": {"SOCIAL_ENGINEERING": "hameçonnage", "MALWARE": "logiciel malveillant", "UNWANTED_SOFTWARE": "logiciel indésirable"},
     "ck_alert_h": "Cela ressemble à une arnaque que nous avons déjà signalée :",
     "ck_good_h": "Bons signes",
     "lk": {
@@ -348,6 +351,7 @@ SC["it"] = {
     "ck_links_h": "Link nel messaggio",
     "ck_link_ok": "Sito ufficiale di {x}",
     "ck_link_unknown": "Sito non collegato ad alcuna azienda che conosciamo – attenzione",
+    "lc_checking": "Controllo dei link online…", "lc_threat": "Segnalato come pericoloso da Google ({t})", "lc_new": "Sito creato solo {n} giorni fa – tipico delle truffe", "lc_newish": "Sito di soli {n} giorni", "lc_ok": "Non segnalato come pericoloso", "lc_up": "Il controllo online dei link ha trovato un segnale grave – considerate questo messaggio una truffa.", "lc_note": "Online vengono controllati solo i link (Google Web Risk e il registro dei domini), mai il vostro messaggio.", "fb_q": "Questo messaggio era una truffa?", "fb_scam": "Sì, una truffa", "fb_legit": "No, era autentico", "fb_thanks": "Grazie – ci aiuta a migliorare il controllo. Il vostro messaggio non è stato salvato.", "t_threat": {"SOCIAL_ENGINEERING": "phishing", "MALWARE": "malware", "UNWANTED_SOFTWARE": "software indesiderato"},
     "ck_alert_h": "Sembra una truffa che abbiamo già segnalato:",
     "ck_good_h": "Segnali positivi",
     "lk": {
@@ -459,6 +463,7 @@ SC["es"] = {
     "ck_links_h": "Enlaces en el mensaje",
     "ck_link_ok": "Web oficial de {x}",
     "ck_link_unknown": "Web que no pertenece a ninguna empresa que conozcamos: cuidado",
+    "lc_checking": "Comprobando los enlaces en línea…", "lc_threat": "Google lo marca como peligroso ({t})", "lc_new": "Web creada hace solo {n} días: típico de estafas", "lc_newish": "Web de solo {n} días", "lc_ok": "No marcado como peligroso", "lc_up": "La comprobación en línea encontró una señal grave: trata este mensaje como estafa.", "lc_note": "En línea solo se comprueban los enlaces (Google Web Risk y el registro de dominios), nunca tu mensaje.", "fb_q": "¿Era una estafa?", "fb_scam": "Sí, estafa", "fb_legit": "No, era auténtico", "fb_thanks": "Gracias: nos ayuda a mejorar. Tu mensaje no se ha guardado.", "t_threat": {"SOCIAL_ENGINEERING": "phishing", "MALWARE": "malware", "UNWANTED_SOFTWARE": "software no deseado"},
     "ck_alert_h": "Parece una estafa que ya hemos avisado:",
     "ck_good_h": "Buenas señales",
     "lk": {

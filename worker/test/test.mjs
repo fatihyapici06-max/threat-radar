@@ -4,7 +4,7 @@ import { createHmac } from "node:crypto";
 import worker, { verifyStripe, parseResult, reportEmail, buildPrompt } from "../src/worker.js";
 
 const kv = new Map();
-const STORE = { async get(k, t) { const v = kv.get(k); return v == null ? null : t === "json" ? JSON.parse(v) : v; }, async put(k, v) { kv.set(k, v); } };
+const STORE = { async get(k, t) { const v = kv.get(k); return v == null ? null : t === "json" ? JSON.parse(v) : v; }, async put(k, v) { kv.set(k, v); }, async list({ prefix }) { return { keys: [...kv.keys()].filter((k) => k.startsWith(prefix)).map((name) => ({ name })), list_complete: true }; } };
 const env = { MODE: "both", STORE, ALLOWED_ORIGINS: "https://site.test", STRIPE_SECRET_KEY: "sk_test_x", STRIPE_WEBHOOK_SECRET: "whsec_test", ANTHROPIC_API_KEY: "ak", RESEND_API_KEY: "re", MAIL_FROM: "x@site.test", PRICE_SINGLE: "250", PRICE_PACK: "900", PACK_SIZE: "5", BRAND: "Cyber Warning" };
 const calls = [];
 let paid = false, claudeFails = 0;
@@ -149,7 +149,58 @@ claudeFails = 1;
 envFree.FREE_DAILY_CAP = "100";
 r = await freeReq("4.4.4.4", { text: "x", lang: "en" });
 assert.equal(r.status, 500);
-assert.equal(kv.get(`free:${new Date().toISOString().slice(0, 10)}:4.4.4.4`), "0", "failed free check not counted");
+{
+  const day = new Date().toISOString().slice(0, 10);
+  const keys = [...kv.keys()].filter((k) => k.startsWith(`free:${day}:`) && !k.endsWith(":all"));
+  assert.ok(keys.every((k) => !/\d+\.\d+\.\d+\.\d+/.test(k)), "no plain IP addresses stored");
+  assert.ok(keys.some((k) => kv.get(k) === "0"), "failed free check not counted");
+}
 claudeFails = 0;
-console.log("OK: free mode – daily limit, budget cap, payment off, Haiku");
+console.log("OK: free mode – daily limit, budget cap, payment off, Haiku, hashed IPs");
+// 8. Turnstile: with a secret set, requests without a valid token are refused
+{
+  const envT = { ...envFree, TURNSTILE_SECRET: "s" };
+  const prev = globalThis.fetch;
+  globalThis.fetch = async (url, opt) => (String(url).includes("turnstile") ? new Response(JSON.stringify({ success: false })) : prev(url, opt));
+  const rq = (body) => worker.fetch(new Request("https://ai.site.test/free", { method: "POST", body: JSON.stringify(body), headers: { Origin: "https://site.test", "CF-Connecting-IP": "9.9.9.9" } }), envT, ctx);
+  assert.equal((await rq({ text: "x", lang: "en" })).status, 403, "no token refused");
+  assert.equal((await rq({ text: "x", lang: "en", turnstile: "bad" })).status, 403, "bad token refused");
+  globalThis.fetch = prev;
+  console.log("OK: Turnstile bot check");
+}
+// 9. link check: Web Risk + domain age, only links are sent
+{
+  const envL = { ...envFree, WEBRISK_API_KEY: "k" };
+  const prev = globalThis.fetch;
+  const seen = [];
+  globalThis.fetch = async (url, opt) => {
+    url = String(url); seen.push(url);
+    if (url.startsWith("https://webrisk.googleapis.com/")) return new Response(JSON.stringify(url.includes("evil") ? { threat: { threatTypes: ["SOCIAL_ENGINEERING"] } } : {}));
+    if (url === "https://data.iana.org/rdap/dns.json") return new Response(JSON.stringify({ services: [[["ch", "li"], ["https://rdap.nic.ch/"]], [["com"], ["https://rdap.verisign.com/com/v1/"]]] }));
+    if (url.startsWith("https://rdap.verisign.com/com/v1/domain/evil-post.com")) return new Response(JSON.stringify({ events: [{ eventAction: "registration", eventDate: new Date(Date.now() - 3 * 86400000).toISOString() }] }));
+    if (url.startsWith("https://rdap.nic.ch/domain/post.ch")) return new Response(JSON.stringify({ events: [{ eventAction: "registration", eventDate: "1996-01-01T00:00:00Z" }] }));
+    return prev(url, opt);
+  };
+  const res = await (await worker.fetch(new Request("https://ai.site.test/links", { method: "POST", body: JSON.stringify({ urls: ["https://login.evil-post.com/x", "post.ch", "not a url"] }), headers: { Origin: "https://site.test", "CF-Connecting-IP": "8.8.8.8" } }), envL, ctx)).json();
+  assert.equal(res.links.length, 2);
+  assert.deepEqual(res.links[0].threats, ["SOCIAL_ENGINEERING"]);
+  assert.ok(res.links[0].age_days <= 3, "new domain detected");
+  assert.equal(res.links[0].domain, "evil-post.com");
+  assert.deepEqual(res.links[1].threats, []);
+  assert.ok(res.links[1].age_days > 10000, "old domain");
+  globalThis.fetch = prev;
+  console.log("OK: link check (Web Risk + domain age)");
+}
+// 10. feedback: stored without text, aggregated
+{
+  const fb = (b) => worker.fetch(new Request("https://ai.site.test/feedback", { method: "POST", body: JSON.stringify(b), headers: { Origin: "https://site.test", "CF-Connecting-IP": "7.7.7.7" } }), envFree, ctx);
+  assert.equal((await fb({ answer: "scam", level: "none", keys: ["urgency", "<bad>"], text: "secret" })).status, 200);
+  assert.equal((await fb({ answer: "legit", level: "high", keys: ["urgency"] })).status, 200);
+  assert.equal((await fb({ answer: "maybe", level: "high" })).status, 400);
+  assert.ok(![...kv.values()].some((v) => String(v).includes("secret")), "feedback never stores text");
+  const st = await (await worker.fetch(new Request("https://ai.site.test/feedback/stats"), envFree, ctx)).json();
+  assert.equal(st.total, 2); assert.equal(st.missed, 1); assert.equal(st.false_alarms, 1);
+  assert.deepEqual(st.by_rule.urgency, { scam: 1, legit: 1 });
+  console.log("OK: feedback");
+}
 console.log("OK: worker flow – checkout, webhook, polling fallback, codes, refund, escaping");

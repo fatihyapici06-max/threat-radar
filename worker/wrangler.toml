@@ -3,16 +3,18 @@ name = "cyber-warning-ai"
 main = "src/worker.js"
 compatibility_date = "2026-01-01"
 
+routes = [{ pattern = "ai.cyber-warning.ch", custom_domain = true }]
+
 [[kv_namespaces]]
 binding = "STORE"
-id = "PASTE-YOUR-KV-NAMESPACE-ID"
+id = "PASTE-YOUR-KV-NAMESPACE-ID"   # filled in automatically by .github/workflows/worker.yml
 
 [vars]
 # MODE: "free" = only the free check (3 a day per visitor), payment switched off.
 #       "both" = free check plus paid checks and packs (needs Stripe, see README).
 MODE = "free"
-FREE_PER_DAY = "3"
-FREE_DAILY_CAP = "1000"   # all visitors together; at ~USD 0.001 a check this caps AI cost at ~USD 1 a day
+FREE_PER_DAY = "5"
+FREE_DAILY_CAP = "1000"   # all visitors together; at ~USD 0.001 a check this caps AI cost at ~USD 1 a day (also set a monthly limit in the Anthropic console)
 FREE_MODEL = "claude-haiku-5-5"
 BRAND = "Cyber Warning"
 ALLOWED_ORIGINS = "https://cyber-warning.ch,https://www.cyber-warning.ch"
@@ -24,4 +26,4 @@ MODEL = "claude-sonnet-5-5"   # used for paid checks
 MAIL_FROM = "Cyber Warning <check@cyber-warning.ch>"
 
 # Secrets – set with `npx wrangler secret put NAME`, never in this file:
-# ANTHROPIC_API_KEY and RESEND_API_KEY (free mode); STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET only for MODE = "both"
+# ANTHROPIC_API_KEY, TURNSTILE_SECRET, WEBRISK_API_KEY (Google Web Risk, optional), IP_SALT, RESEND_API_KEY (optional, e-mail copies); STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET only for MODE = "both"

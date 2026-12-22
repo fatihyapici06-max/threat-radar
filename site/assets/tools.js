@@ -77,7 +77,10 @@
     const brands = C.prepBrands(brandsRaw.items || []);
     const A = S.aiCheck || {};
     const api = (A.endpoint || "").replace(/\/$/, "");
-    function showAI() { if (api) $("#ai").hidden = false; }
+    // Is the server function reachable? Without it, everything stays local and the AI box stays hidden.
+    const health = api ? fetch(api + "/health").then((r) => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null);
+    const apiUp = health.then((h) => !!(h && h.ok));
+    function showAI() { health.then((h) => { if (h && h.ai) $("#ai").hidden = false; }); }
     const country = myCountry();
     // incident companies (for the "had a recent incident" hint)
     const STOP = new Set(["group", "bank", "banks", "international", "department", "services", "systems", "energy", "digital", "national", "health", "airport", "university", "ministry", "insurance", "securities", "communications", "solutions", "holdings", "authority", "municipalities", "supermarkets", "french", "belgian", "danish", "japan", "canada", "records", "outage", "vendor", "users", "state", "county"]);
@@ -115,8 +118,52 @@
       }
       $("#ck-result").innerHTML = html;
       showAI();
+      onlineLinks(r);
+      feedbackBox(r);
       if (r.level === "high" || r.level === "mid") $("#help").classList.add("hl-box");
     };
+
+    // ----- online link check: only the links go to our server (Google Web Risk + domain age) -----
+    let linkRun = 0;
+    async function onlineLinks(r) {
+      const box = $("#ck-links-online"), run = ++linkRun;
+      box.innerHTML = "";
+      const urls = [...new Set(r.links.filter((L) => !L.official).map((L) => L.text))].slice(0, 8);
+      if (!urls.length || !(await apiUp)) return;
+      box.innerHTML = `<p class="hint">${esc(I.lc_checking)}</p>`;
+      try {
+        const res = await fetch(api + "/links", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ urls }) });
+        if (!res.ok) throw new Error();
+        const { links } = await res.json();
+        if (run !== linkRun) return;
+        let bad = false;
+        const rows = links.map((x) => {
+          const notes = [];
+          if (x.threats && x.threats.length) { bad = true; notes.push(`<b class="bad-t">${esc(fill(I.lc_threat, { t: x.threats.map((t) => (I.t_threat || {})[t] || t).join(", ") }))}</b>`); }
+          if (x.age_days != null && x.age_days < 30) { bad = true; notes.push(`<b class="bad-t">${esc(fill(I.lc_new, { n: x.age_days }))}</b>`); }
+          else if (x.age_days != null && x.age_days < 180) notes.push(esc(fill(I.lc_newish, { n: x.age_days })));
+          if (!notes.length && x.threats) notes.push(`<span class="ok-t">${esc(I.lc_ok)}</span>`);
+          return notes.length ? `<li><code>${esc(x.host)}</code> – ${notes.join(" · ")}</li>` : "";
+        }).join("");
+        box.innerHTML = (bad ? `<div class="verdict bad">${esc(I.lc_up)}</div>` : "") + (rows ? `<ul class="ck-links">${rows}</ul>` : "") + `<p class="hint">${esc(I.lc_note)}</p>`;
+        if (bad) { last.online = "bad"; $("#help").classList.add("hl-box"); }
+      } catch { box.innerHTML = ""; }
+    }
+
+    // ----- feedback: scam or genuine? Sends only the result level and rule names, never the text -----
+    function feedbackBox(r) {
+      const box = $("#ck-fb");
+      apiUp.then((ok) => {
+        if (!ok) return;
+        box.hidden = false;
+        box.innerHTML = `<span>${esc(I.fb_q)}</span> <button type="button" class="chip" data-a="scam">${esc(I.fb_scam)}</button> <button type="button" class="chip" data-a="legit">${esc(I.fb_legit)}</button>`;
+        box.querySelectorAll("button").forEach((b) => (b.onclick = () => {
+          const keys = r.signals.map((x) => x.key).concat(r.links.flatMap((L) => L.issues.map((i) => "link_" + i.k)), r.sender.issues.map((i) => "sender_" + i.k));
+          fetch(api + "/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ answer: b.dataset.a, level: r.level, keys, lang }) }).catch(() => {});
+          box.innerHTML = `<span class="hint">${esc(I.fb_thanks)}</span>`;
+        }));
+      });
+    }
 
     // text handed over from the home page (sessionStorage, never in the address)
     try {
@@ -226,14 +273,26 @@
         location.href = r.j.url;
       } catch { msg(I.ai_err); }
     }));
+    // invisible bot check (Cloudflare Turnstile), only when a site key is configured
+    let tsToken = null;
+    if (A.turnstileSiteKey) {
+      window.cwTurnstile = () => window.turnstile.render("#ai-ts", { sitekey: A.turnstileSiteKey, size: "flexible", appearance: "interaction-only", callback: (t) => (tsToken = t), "expired-callback": () => (tsToken = null) });
+      const sc = document.createElement("script");
+      sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=cwTurnstile&render=explicit";
+      sc.async = true;
+      document.head.appendChild(sc);
+    }
     $("#ai-free").onclick = async () => {
       const b = payload();
       if (!b) return;
+      b.turnstile = tsToken;
       msg(I.ai_wait);
       $("#ai-free").disabled = true;
       try {
         const r = await post("/free", b);
+        if (A.turnstileSiteKey && window.turnstile) { window.turnstile.reset("#ai-ts"); tsToken = null; }
         if (r.status === 429) return msg(I.ai_limit);
+        if (r.status === 403) return msg(I.ai_err);
         if (r.status === 503) return msg(I.ai_busy);
         if (!r.ok) throw new Error();
         msg("");

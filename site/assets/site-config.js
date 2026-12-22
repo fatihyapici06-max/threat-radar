@@ -43,6 +43,8 @@ window.SITE = {
   // endpoint: the address of your Cloudflare Worker, e.g. "https://ai.your-domain.com".
   // Leave empty to hide the AI check. mode "free": free check with a daily limit (no payment).
   // mode "paid": paid checks and packs – also set MODE = "both" in worker/wrangler.toml. Prices shown here only.
-  aiCheck: { endpoint: "", mode: "free", priceSingle: "CHF 2.50", pricePack: "CHF 9.00", packSize: 5 },
+  // turnstileSiteKey: public site key of the Cloudflare Turnstile widget (bot check for the free AI check).
+  // If the endpoint can't be reached, the site quietly stays fully local (no AI box, no online link check).
+  aiCheck: { endpoint: "https://ai.cyber-warning.ch", mode: "free", turnstileSiteKey: "", priceSingle: "CHF 2.50", pricePack: "CHF 9.00", packSize: 5 },
   affiliateLabel: "Advertisement"
 };
