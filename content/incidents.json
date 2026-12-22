@@ -18881,6 +18881,365 @@
      "source": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm"
     }
    ]
+  },
+  {
+   "id": "swiss-bitcoin-pay-2026-09",
+   "date": "2026-09-14",
+   "org": "Swiss Bitcoin Pay",
+   "title": "Swiss Bitcoin Pay takes servers offline after suspected breach; customer emails and IBANs may be exposed",
+   "country": "CH",
+   "place": {
+    "name": "Neuenburg",
+    "lat": 46.99,
+    "lon": 6.9293
+   },
+   "sector": "Finance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "emails",
+    "IBANs"
+   ],
+   "summary": "Swiss Bitcoin Pay, a Neuchâtel-based provider that lets shops accept bitcoin payments, shut down its servers in mid-September 2026 after it suspected that its internal systems had been broken into. According to crypto and tech outlets reporting on the company's notice, customers' email addresses and bank account numbers (IBANs) may have been exposed. The reports do not give a number of affected customers.",
+   "status_note": "The company itself took its servers offline and warned customers; the extent of any data theft was not confirmed in the reports.",
+   "advice": [
+    "If you use Swiss Bitcoin Pay, expect phishing emails that mention your account or payouts, and do not click links in them.",
+    "Never share wallet recovery phrases or passwords – no genuine provider asks for them.",
+    "Check incoming payouts and bank statements for anything unusual."
+   ],
+   "sources": [
+    {
+     "name": "Crypto Times (14 Sep 2026)",
+     "url": "https://www.cryptotimes.io/2026/09/14/swiss-bitcoin-pay-shuts-down-servers-after-suspected-hack/",
+     "kind": "news"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/swiss-bitcoin-pay-data-breach",
+     "kind": "news"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/swiss-bitcoin-pay-suspected-breach/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.cryptotimes.io/2026/09/14/swiss-bitcoin-pay-shuts-down-servers-after-suspected-hack/"
+    }
+   ]
+  },
+  {
+   "id": "manno-2026-09",
+   "date": "2026-09-16",
+   "org": "Comune di Manno",
+   "title": "Municipality of Manno (Ticino) confirms cyberattack; ransomware group publishes data",
+   "country": "CH",
+   "place": {
+    "name": "Manno",
+    "lat": 46.0306,
+    "lon": 8.9183
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "SafePay",
+   "summary": "The municipality of Manno near Lugano published an official notice on 16 September 2026 informing residents of a cyberattack on its IT systems. Ticino media reported that Manno was another Ticino municipality hit by hackers, and the ransomware group SafePay later listed the municipality and published data. The municipality has not said publicly which personal data were taken.",
+   "status_note": "Attack confirmed by the municipality's official notice; the attribution to SafePay rests on the group's own claim reported by security researchers.",
+   "advice": [
+    "If you live in Manno or deal with the municipality, be careful with unexpected emails, letters or calls that refer to municipal matters, taxes or payments.",
+    "Check payment requests with the municipality by phone, using the number on its official website."
+   ],
+   "sources": [
+    {
+     "name": "Comune di Manno (official notice, 16 Sep 2026)",
+     "url": "https://www.manno.ch/manno/Informazione/albo-comunale/2026/09/Attacco-informatico/sidebar/0/items/0/file/Pubblicazione%20avviso%20attacco%20informatico.pdf.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Ticinonews",
+     "url": "https://ticinonews.ch/ticino/hackerato-anche-il-comune-di-manno-BATCN490230",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/tessiner-gemeinde-wird-opfer-von-cyberkriminellen-20260929",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.manno.ch/manno/Informazione/albo-comunale/2026/09/Attacco-informatico/sidebar/0/items/0/file/Pubblicazione%20avviso%20attacco%20informatico.pdf.pdf"
+    }
+   ]
+  },
+  {
+   "id": "revolut-2026-09",
+   "date": "2026-09-16",
+   "org": "Revolut",
+   "title": "Revolut: criminals obtain data on about 680 crypto customers, many in Switzerland, with fake official data requests",
+   "country": "GB",
+   "sector": "Finance",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "actor": null,
+   "records": 680,
+   "records_basis": "estimated by Cryptonomist",
+   "data_types": [
+    "names",
+    "identity documents",
+    "account and transaction data"
+   ],
+   "summary": "In September 2026 several outlets reported that criminals had tricked the online bank Revolut into handing over customer data by sending requests that looked like they came from a government authority. According to the reports, around 680 customers with large crypto holdings were targeted, and Swiss media including SRF and Tages-Anzeiger reported that many Swiss customers were among them. Reports say identity documents, selfies and crypto transaction history may be affected.",
+   "status_note": "Reported by several independent outlets (SRF, Tages-Anzeiger, crypto media); the exact number of affected customers comes from media reports, not from a Revolut statement we could confirm.",
+   "advice": [
+    "If you hold crypto with Revolut, be very suspicious of calls, messages or visits from people who know about your holdings.",
+    "Revolut, police or authorities will never ask you to move crypto or money to a 'safe' account.",
+    "Turn on every security option in the app and check your login devices."
+   ],
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/international/datenklau-bei-online-bank-hackerangriff-auf-revolut-trifft-viele-schweizer-bankkunden",
+     "kind": "news"
+    },
+    {
+     "name": "Tages-Anzeiger",
+     "url": "https://www.tagesanzeiger.ch/revolut-datenleck-viele-schweizer-kunden-betroffen-188905587525",
+     "kind": "news"
+    },
+    {
+     "name": "The Cryptonomist (16 Sep 2026)",
+     "url": "https://en.cryptonomist.ch/2026/09/16/revolut-crypto-breach-data/",
+     "kind": "news"
+    },
+    {
+     "name": "Frontaliere Ticino",
+     "url": "https://frontaliereticino.ch/en/swiss-articles/revolut-hacker-switzerland-pec/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.srf.ch/news/international/datenklau-bei-online-bank-hackerangriff-auf-revolut-trifft-viele-schweizer-bankkunden"
+    }
+   ]
+  },
+  {
+   "id": "gutcert-2026-09",
+   "date": "2026-09-20",
+   "org": "GUTcert",
+   "title": "GUTcert: hackers steal customer data from certification body, including audit files of energy companies",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "IT services",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "customer data",
+    "audit documents"
+   ],
+   "summary": "The Berlin certification body GUTcert, which audits and certifies management and information-security systems, confirmed a cyberattack in September 2026 in which customer data were stolen. Security researchers and trade media reported that audit documents of critical-infrastructure operators, including energy companies, were among the data, with around 640 GB said to have been taken. Customers such as the energy company ENTEGA published their own statements about the incident.",
+   "status_note": "Attack and data theft confirmed by GUTcert's own press release; the 640 GB figure comes from media reports.",
+   "sources": [
+    {
+     "name": "GUTcert (press release via PresseBox)",
+     "url": "https://www.pressebox.de/pressemitteilung/gut-certifizierungsgesellschaft-fuer-managementsysteme-mbh/cyberangriff-auf-die-gutcert-gmbh/boxid/1313139",
+     "kind": "official"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog (20 Sep 2026)",
+     "url": "https://borncity.com/blog/2026/09/20/hackerangriff-auf-die-gutcert-kundendaten-abgeflossen/",
+     "kind": "news"
+    },
+    {
+     "name": "ENTEGA AG (statement)",
+     "url": "https://www.entega.ag/aktuelles-presse/pressemeldungen/pressemeldung/pressemitteilung-zum-cyberangriff-auf-die-gutcert-gmbh-1/",
+     "kind": "official"
+    },
+    {
+     "name": "HiSolutions Research",
+     "url": "https://research.hisolutions.com/2026/10/angreifer-erbeuten-beim-zertifizierer-gutcert-auditunterlagen-von-kritis-betreibern/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.pressebox.de/pressemitteilung/gut-certifizierungsgesellschaft-fuer-managementsysteme-mbh/cyberangriff-auf-die-gutcert-gmbh/boxid/1313139"
+    }
+   ]
+  },
+  {
+   "id": "meta-outage-2026-09",
+   "date": "2026-09-20",
+   "org": "Meta",
+   "title": "Meta outage: Facebook and Instagram down for many users on 20 September",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 75,
+   "actor": null,
+   "summary": "On the evening of Sunday 20 September 2026 (US time) Facebook and Instagram stopped working for many users, according to Downdetector figures reported by Reuters and other outlets. Most reports came from the United States, and services recovered the same night. There was no indication that the outage was caused by an attack.",
+   "status_note": "Outage documented by Downdetector and several news outlets; no sign of a cyberattack. Mainly US users affected.",
+   "sources": [
+    {
+     "name": "Tom's Guide (live, 20 Sep 2026)",
+     "url": "https://tomsguide.com/news/live/facebook-instagram-down-meta-outage-9-20-2026",
+     "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/facebook-instagram-outage-downdetector-september",
+     "kind": "news"
+    },
+    {
+     "name": "Finviz (Reuters)",
+     "url": "https://finviz.com/news/393692/facebook-and-instagram-outages-reported-across-the-united-states",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://tomsguide.com/news/live/facebook-instagram-down-meta-outage-9-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "rlp-municipal-it-2026-09",
+   "date": "2026-09-26",
+   "org": "Municipal administrations in Rhineland-Palatinate",
+   "title": "Rhineland-Palatinate: security flaw takes IT of around 190 municipal administrations offline",
+   "country": "DE",
+   "place": {
+    "name": "Mainz",
+    "lat": 49.9929,
+    "lon": 8.2473
+   },
+   "sector": "Public sector IT",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "At the end of September 2026 a security vulnerability in software used by local governments forced municipal IT systems across Rhineland-Palatinate offline. Towns such as Bad Dürkheim, Kaiserslautern, Pirmasens and Lingenfeld told residents that citizens' offices and registry offices could offer only limited services; trade media counted around 194 affected administrations. The reports describe a precautionary shutdown because of the vulnerability rather than a confirmed break-in.",
+   "status_note": "Disruption confirmed by several municipalities' own notices; reports do not confirm that attackers exploited the flaw.",
+   "sources": [
+    {
+     "name": "Stadt Bad Dürkheim (notice, Sep 2026)",
+     "url": "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/pressemeldungen/2026/september/landesweite-it-stoerung-dienstleistungen-im-buergerbuero-und-standesamt-derzeit-eingeschraenkt/",
+     "kind": "official"
+    },
+    {
+     "name": "VG Lingenfeld (notice, 28 Sep 2026)",
+     "url": "https://www.vg-lingenfeld.de/neuigkeiten/2026/september/eingeschraenkter-buergerservice-it-sicherheitsluecke/",
+     "kind": "official"
+    },
+    {
+     "name": "Kommunaler Notbetrieb (ZIDKor entry, 28 Sep 2026)",
+     "url": "https://kommunaler-notbetrieb.de/2026/09/28/zweckverband-fuer-informationstechnologie-und-datenverarbeitung-der-kommunen-in-rheinland-pfalz-zidkor/",
+     "kind": "researcher"
+    },
+    {
+     "name": "Kommunal-EDV (28 Sep 2026)",
+     "url": "https://www.kommunal-edv.de/2026/09/28/it-stoerung-in-rheinland-pfalz-was-der-vorfall-ueber-kommunale-abhaengigkeiten-zeigt/",
+     "kind": "news"
+    },
+    {
+     "name": "Antenne Pfalz",
+     "url": "https://antenne-pfalz.de/sicherheitsluecke-legt-verwaltungssysteme-in-rheinland-pfalz-lahm/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/pressemeldungen/2026/september/landesweite-it-stoerung-dienstleistungen-im-buergerbuero-und-standesamt-derzeit-eingeschraenkt/"
+    }
+   ]
+  },
+  {
+   "id": "bio-strath-2026-09",
+   "date": "2026-09-28",
+   "org": "Bio-Strath",
+   "title": "Bio-Strath: Swiss maker of herbal supplements hit by ransomware attack",
+   "country": "CH",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   },
+   "sector": "Pharma",
+   "type": "ransomware",
+   "status": "reported",
+   "confidence": 70,
+   "actor": "SafePay",
+   "summary": "The Swiss company Bio-Strath, known for its herbal yeast food supplements, suffered a ransomware attack at the end of September 2026, as reported by the IT news site inside-it.ch. The ransomware group SafePay listed the company on its leak site on 28 September and claims to have stolen data. Which data were affected and whether customers are concerned has not been made public.",
+   "status_note": "Ransomware attack reported by inside-it.ch; the data-theft claim comes from the SafePay group and is not confirmed.",
+   "advice": [
+    "If you have ordered from Bio-Strath, be careful with unexpected emails or calls about orders or payments and check them directly with the company."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch (30 Sep 2026)",
+     "url": "https://www.inside-it.ch/bio-strath-erleidet-ransomware-angriff-20260930",
+     "kind": "news"
+    },
+    {
+     "name": "Yazoul threat intel (SafePay claim, 28 Sep 2026)",
+     "url": "https://www.yazoul.net/intel/claim/2026-09-28-bio-strath-ransomware-claim-by-safepay-sep-2026/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/bio-strath-erleidet-ransomware-angriff-20260930"
+    }
+   ]
   }
  ]
 }
