@@ -10097,6 +10097,1276 @@
      "source": "https://www.theblock.co/news/business/2026-01-05-ledger-customers-data-leak-payment-processor-384275"
     }
    ]
+  },
+  {
+   "id": "ch-evignette-phishing-2026-01",
+   "date": "2026-01-06",
+   "title": "Switzerland: fake e-vignette emails and overpriced resellers target drivers",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Other",
+   "type": "phishing_campaign",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The National Cyber Security Centre (NCSC) warned about emails claiming that the recipient's Swiss e-vignette is blocked. The link leads to copies of the official shop that collect card details. Scammers also buy search ads for fake sales pages, and some resellers charge more than the official price of CHF 40; fakes of the Austrian motorway operator ASFINAG were reported too.",
+   "status_note": "Official warning by the NCSC (weekly review, week 1). No victim numbers published.",
+   "advice": [
+    "Buy the e-vignette only at via.admin.ch or at official sales points – the price is CHF 40.",
+    "Ignore emails saying your vignette is blocked; the federal government does not send such messages.",
+    "If you entered card details, call your card issuer right away to block the card."
+   ],
+   "sources": [
+    {
+     "name": "NCSC weekly review week 1",
+     "url": "https://www.bacs.admin.ch/en/26w1-en",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/en/26w1-en"
+    }
+   ]
+  },
+  {
+   "id": "ch-social-account-takeover-2026-01",
+   "date": "2026-01-13",
+   "title": "Switzerland: hijacked Instagram and Facebook accounts push crypto investment scams",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Other",
+   "type": "fraud",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The NCSC reported a rise in cases where criminals take over Instagram and Facebook accounts and use them to promote fake crypto investments to the owners' friends. Tricks to steal the accounts include fake votes for an 'influencer competition', the request to forward a code sent by SMS, and AI-generated videos of the account owner.",
+   "status_note": "Official warning by the NCSC (weekly review, week 2). No victim numbers published.",
+   "advice": [
+    "Never forward a code you received by SMS or email, even to a friend.",
+    "Turn on two-step login in Instagram and Facebook.",
+    "If a friend suddenly praises a crypto investment, call them on the phone before you believe it."
+   ],
+   "sources": [
+    {
+     "name": "NCSC weekly review week 2",
+     "url": "https://www.bacs.admin.ch/en/26w2-en",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/en/26w2-en"
+    }
+   ]
+  },
+  {
+   "id": "ch-ceo-fraud-voice-clone-2026-01",
+   "date": "2026-01-27",
+   "title": "Switzerland: CEO fraud rises; Schwyz company loses millions to cloned voice",
+   "country": "CH",
+   "place": {
+    "name": "Schwyz",
+    "lat": 47.0207,
+    "lon": 8.653
+   },
+   "sector": "Other",
+   "type": "fraud",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The NCSC said reports of CEO fraud rose from 719 to 971 year on year. It cited a company in the canton of Schwyz that lost several million francs after criminals imitated a manager's voice with AI, a case reported by the Schwyz cantonal police. Scammers also posed as lawyers from real Swiss law firms to make urgent payment requests look genuine.",
+   "status_note": "Figures and case from the NCSC weekly review (week 4); the company is not named.",
+   "advice": [
+    "Confirm every unusual or urgent payment order by calling the person back on a number you already know.",
+    "Agree on a second approval for large payments in your company."
+   ],
+   "sources": [
+    {
+     "name": "NCSC weekly review week 4",
+     "url": "https://www.bacs.admin.ch/en/26w4-en",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/en/26w4-en"
+    }
+   ]
+  },
+  {
+   "id": "klinikum-dessau-2026-01",
+   "date": "2026-01-02",
+   "org": "Städtisches Klinikum Dessau",
+   "title": "Städtisches Klinikum Dessau: IT problems close emergency department for hours",
+   "country": "DE",
+   "place": {
+    "name": "Dessau-Roßlau",
+    "lat": 51.8364,
+    "lon": 12.2427
+   },
+   "sector": "Healthcare",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 60,
+   "summary": "Massive IT problems at the municipal hospital in Dessau forced its emergency department to close for several hours at the start of January 2026. Ambulances were sent to other hospitals during that time. The cause was not made public.",
+   "status_note": "Not confirmed as a cyberattack – the hospital spoke only of IT problems.",
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/03/stoerung-notfallaufnahme-am-klinikum-dessau/",
+     "kind": "news"
+    },
+    {
+     "name": "MDR",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/dessau-rosslau/klinikum-hacker-angriff-notaufnahme-geschlossen-100.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/01/03/stoerung-notfallaufnahme-am-klinikum-dessau/"
+    }
+   ]
+  },
+  {
+   "id": "halle-sirens-2026-01",
+   "date": "2026-01-11",
+   "org": "Stadt Halle (Saale)",
+   "title": "Halle (Saale): sirens play false 'active shooter' alarm, city suspects hackers",
+   "country": "DE",
+   "place": {
+    "name": "Halle (Saale)",
+    "lat": 51.4969,
+    "lon": 11.9688
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "Around 10 pm on 10 January 2026 all sirens in Halle played the English announcement 'Active shooter. Lockdown now.' The mayor said no authority had triggered the alarm and that unauthorised access from outside was most likely. The city secured the system, and the state criminal police (LKA) took over the investigation; there was no real danger.",
+   "status_note": "The city calls an outside attack highly likely; the investigation had not confirmed the cause.",
+   "sources": [
+    {
+     "name": "PC-Welt",
+     "url": "https://www.pcwelt.de/article/3030594/hacker-cyberangriff-halle-sirenen-fehlalarm.html",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/hackerangriff-warnsysteme",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/14/cyberangriffe-auf-eurail-b-v-idw-ssv-jahn-und-rewag-sowie-auf-sirenen-in-halle/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.pcwelt.de/article/3030594/hacker-cyberangriff-halle-sirenen-fehlalarm.html"
+    }
+   ]
+  },
+  {
+   "id": "ssv-jahn-rewag-2026-01",
+   "date": "2026-01-13",
+   "org": "SSV Jahn Regensburg and REWAG",
+   "title": "SSV Jahn Regensburg and REWAG websites offline after attack on hosting provider",
+   "country": "DE",
+   "place": {
+    "name": "Regensburg",
+    "lat": 49.0134,
+    "lon": 12.1016
+   },
+   "sector": "Energy",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The websites of football club SSV Jahn Regensburg, the energy utility REWAG and the Regensburg Stadtwerk went offline after a cyberattack on the outside company that runs them. A spokesperson confirmed the attack on the provider and said no sensitive data was affected and customers were not at risk.",
+   "status_note": "Provider not named publicly.",
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog (citing Wochenblatt)",
+     "url": "https://borncity.com/blog/2026/01/14/cyberangriffe-auf-eurail-b-v-idw-ssv-jahn-und-rewag-sowie-auf-sirenen-in-halle/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/01/14/cyberangriffe-auf-eurail-b-v-idw-ssv-jahn-und-rewag-sowie-auf-sirenen-in-halle/"
+    }
+   ]
+  },
+  {
+   "id": "idw-2026-01",
+   "date": "2026-01-14",
+   "org": "Institut der Wirtschaftsprüfer (IDW)",
+   "title": "Institut der Wirtschaftsprüfer (IDW): ransomware attack, personal data probably stolen",
+   "country": "DE",
+   "place": {
+    "name": "Düsseldorf",
+    "lat": 51.2277,
+    "lon": 6.7735
+   },
+   "sector": "Finance",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "The German auditors' institute IDW was hit by ransomware on 10 January 2026, which took down phone, email, web login and member services. IDW said personal data had probably been taken and later warned partners that contact, partner, finance and contract data may have leaked, with a risk of identity theft. Following advice from the BSI it did not pay a ransom and is working with the state criminal police and the data protection authority.",
+   "status_note": "Attack confirmed by IDW; no attacker group named.",
+   "data_types": [
+    "names",
+    "contact details",
+    "contract data",
+    "financial data"
+   ],
+   "advice": [
+    "If you are an IDW member or partner, watch for emails or calls that use your details to ask for payments or logins.",
+    "Check bank statements for unknown direct debits."
+   ],
+   "sources": [
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/idw-faehrt-systeme-nach-cyberattacke-wieder-hoch",
+     "kind": "news"
+    },
+    {
+     "name": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/idw-warnt-vor-moeglichen-folgen-von-cyberattacke",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/14/cyberangriffe-auf-eurail-b-v-idw-ssv-jahn-und-rewag-sowie-auf-sirenen-in-halle/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.boersen-zeitung.de/unternehmen-branchen/idw-faehrt-systeme-nach-cyberattacke-wieder-hoch"
+    }
+   ]
+  },
+  {
+   "id": "heidelberg-ddos-2026-01",
+   "date": "2026-01-14",
+   "org": "Stadt Heidelberg",
+   "title": "Stadt Heidelberg: city website under repeated DDoS attacks for weeks",
+   "country": "DE",
+   "place": {
+    "name": "Heidelberg",
+    "lat": 49.3988,
+    "lon": 8.6724
+   },
+   "sector": "Government",
+   "type": "ddos",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The city of Heidelberg said its website heidelberg.de had faced repeated overload (DDoS) attacks for several weeks. Together with its IT partner Komm.ONE it fended them off, and the site was only unreachable for minutes at a time. The mayor said such attacks rose sharply in 2025 and were continuing in 2026.",
+   "status_note": "Confirmed by the city; no attacker named and no data affected.",
+   "sources": [
+    {
+     "name": "Stadt Heidelberg",
+     "url": "https://www.heidelberg.de/HD/Presse/14_01_2026+hacker-angriffe+auf+staedtische+webseite+abgewehrt.html",
+     "kind": "official"
+    },
+    {
+     "name": "heidelberg24",
+     "url": "https://www.heidelberg24.de/heidelberg/immer-wieder-hacker-angriffe-auf-stadt-cyber-website-abwehr-it-wer-94123001.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.heidelberg.de/HD/Presse/14_01_2026+hacker-angriffe+auf+staedtische+webseite+abgewehrt.html"
+    }
+   ]
+  },
+  {
+   "id": "heinsberg-2026-01",
+   "date": "2026-01-16",
+   "org": "Stadt Heinsberg",
+   "title": "Stadt Heinsberg: phones, email and online services down, cyberattack suspected",
+   "country": "DE",
+   "place": {
+    "name": "Heinsberg",
+    "lat": 51.0631,
+    "lon": 6.0964
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "From 15 January 2026 the city of Heinsberg's phones, email and online portal were down; the city spoke of a fault that was probably caused by a cyberattack. The cybercrime unit of the Cologne prosecutor's office (ZAC NRW) opened an investigation. Residents could reach the administration only through listed mobile numbers for a while.",
+   "status_note": "The city says a cyberattack is probable; no attacker group named.",
+   "sources": [
+    {
+     "name": "it-daily (dpa)",
+     "url": "https://www.it-daily.net/?p=167638",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/16/technische-stoerung-bei-stadt-heinsberg-cyberangriff-vermutet/",
+     "kind": "news"
+    },
+    {
+     "name": "Rheinische Post",
+     "url": "https://rp-online.de/nrw/staedte/kreis-heinsberg/stadt-heinsberg-wohl-opfer-eines-hackerangriffs_aid-142403061",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.it-daily.net/?p=167638"
+    }
+   ]
+  },
+  {
+   "id": "querfurt-sirens-2026-01",
+   "date": "2026-01-20",
+   "org": "Stadt Querfurt",
+   "title": "Querfurt: sirens go off by themselves days after Halle, police check for cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Querfurt",
+    "lat": 51.3814,
+    "lon": 11.6003
+   },
+   "sector": "Government",
+   "type": "disruption",
+   "status": "reported",
+   "confidence": 55,
+   "summary": "About a week after the false alarm in Halle, the siren system in Querfurt (Saalekreis) went off on its own and played an announcement already stored in it. The state criminal police (LKA) is investigating whether it was a cyberattack. It said the two cities use systems from different makers and it saw no link to Halle.",
+   "status_note": "Cause unclear – it may also have been a technical fault.",
+   "sources": [
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/hackerangriff-warnsysteme",
+     "kind": "news"
+    },
+    {
+     "name": "Mitteldeutsche Zeitung",
+     "url": "https://www.mz.de/lokal/merseburg/sirene-alarm-lka-cyberangriff-4184205",
+     "kind": "news"
+    },
+    {
+     "name": "ComputerWeekly",
+     "url": "https://www.computerweekly.com/de/news/366637696/Die-Cyberangriffe-der-KW4-2026-im-Ueberblick",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.it-daily.net/shortnews/hackerangriff-warnsysteme"
+    }
+   ]
+  },
+  {
+   "id": "leinerstift-2026-01",
+   "date": "2026-01-21",
+   "org": "Leinerstift",
+   "title": "Leinerstift: youth welfare provider hit by apparent cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Großefehn",
+    "lat": 53.3956,
+    "lon": 7.5814
+   },
+   "sector": "Healthcare",
+   "type": "intrusion",
+   "status": "reported",
+   "confidence": 55,
+   "summary": "The Leinerstift, a social care and youth welfare provider in Großefehn (East Frisia), was apparently hit by a cyberattack on its computer systems in January 2026. It was hard to reach by phone for a while. Care for the young people and residents continued.",
+   "status_note": "Reported by the local newspaper as an apparent cyberattack; details not published.",
+   "sources": [
+    {
+     "name": "General-Anzeiger",
+     "url": "https://www.ga-online.de/artikel/1626122/Leinerstift-in-Grossefehn-Ziel-von-Cyber-Kriminellen",
+     "kind": "news"
+    },
+    {
+     "name": "ComputerWeekly",
+     "url": "https://www.computerweekly.com/de/news/366637696/Die-Cyberangriffe-der-KW4-2026-im-Ueberblick",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.ga-online.de/artikel/1626122/Leinerstift-in-Grossefehn-Ziel-von-Cyber-Kriminellen"
+    }
+   ]
+  },
+  {
+   "id": "vgmt-2026-01",
+   "date": "2026-01-21",
+   "org": "Verkehrsgesellschaft Main-Tauber (VGMT)",
+   "title": "Verkehrsgesellschaft Main-Tauber: malware attack disrupts bus company and mobility centre",
+   "country": "DE",
+   "place": {
+    "name": "Tauberbischofsheim",
+    "lat": 49.6225,
+    "lon": 9.6628
+   },
+   "sector": "Logistics",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The Main-Tauber district office announced a malware attack on the regional transport company VGMT that affected its mobility centre and operations planning. Only few details were made public. In April 2026 the district said VGMT was fully working again, about eleven weeks after the attack.",
+   "status_note": "Confirmed by the district office; type of malware not stated.",
+   "sources": [
+    {
+     "name": "Landratsamt Main-Tauber-Kreis",
+     "url": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-und-Mobilit,ätszentrale-von-Cyberangriff-betroffen.php",
+     "kind": "official"
+    },
+    {
+     "name": "ComputerWeekly",
+     "url": "https://www.computerweekly.com/de/news/366637696/Die-Cyberangriffe-der-KW4-2026-im-Ueberblick",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-und-Mobilit,ätszentrale-von-Cyberangriff-betroffen.php"
+    }
+   ]
+  },
+  {
+   "id": "conceptnet-2026-01",
+   "date": "2026-01-22",
+   "org": "CONCEPTNET",
+   "title": "CONCEPTNET: Regensburg web agency hit by ransomware",
+   "country": "DE",
+   "place": {
+    "name": "Regensburg",
+    "lat": 49.0134,
+    "lon": 12.1016
+   },
+   "sector": "IT services",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Regensburg advertising and web agency CONCEPTNET GmbH was hit by ransomware that encrypted its systems on 15 January 2026, probably including web and mail servers. The company replaced its website with a notice saying IT specialists had been working on the incident since that day. No attacker was named and no restoration date was given.",
+   "status_note": "Confirmed by the company's own website notice.",
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/22/concept-net-gmbh-opfer-von-ransomware/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/01/22/concept-net-gmbh-opfer-von-ransomware/"
+    }
+   ]
+  },
+  {
+   "id": "at-finanzonline-phishing-2026-01",
+   "date": "2026-01-14",
+   "org": "Austrian Finance Ministry (BMF)",
+   "title": "Austrian Finance Ministry warns of fake FinanzOnline emails to businesses",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "phishing_campaign",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Austria's Finance Ministry warned businesses about fake emails in its name asking them to 'check and update' their company data in FinanzOnline. The link leads to a fake form that collects personal and payment details. The ministry says it never asks for passwords, card or bank account data by email.",
+   "status_note": "Official warning by the ministry; no victim numbers published.",
+   "advice": [
+    "Log in to FinanzOnline only by typing finanzonline.bmf.gv.at yourself, never via a link in an email.",
+    "If you entered card details, block the card with your bank right away."
+   ],
+   "sources": [
+    {
+     "name": "Bundesministerium für Finanzen",
+     "url": "https://bmf.gv.at/presse/pressemeldungen/2026/jaenner-2026/phishing-warnung.html",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://bmf.gv.at/presse/pressemeldungen/2026/jaenner-2026/phishing-warnung.html"
+    }
+   ]
+  },
+  {
+   "id": "pinzgau-company-ransomware-2026-01",
+   "date": "2026-01-26",
+   "title": "Pinzgau: ransomware damages 30 computers and backups at a Salzburg company",
+   "country": "AT",
+   "place": {
+    "name": "Zell am See",
+    "lat": 47.3237,
+    "lon": 12.7966
+   },
+   "sector": "Other",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Salzburg police reported a ransomware attack on a company in the Pinzgau region. The attack damaged 30 computers, four servers, the phone system and several backups. The financial damage was not yet known and the police are investigating.",
+   "status_note": "Confirmed by the police; the company was not named.",
+   "sources": [
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/oesterreich/5202601261709/30-computer-beschaedigt-salzburger-firma-opfer-eines-cyberangriffs/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.5min.at/oesterreich/5202601261709/30-computer-beschaedigt-salzburger-firma-opfer-eines-cyberangriffs/"
+    }
+   ]
+  },
+  {
+   "id": "gady-2026-01",
+   "date": "2026-01-26",
+   "org": "Gady Family",
+   "title": "Gady Family: IT security incident disrupts Styrian car dealer group",
+   "country": "AT",
+   "place": {
+    "name": "Lebring",
+    "lat": 46.847,
+    "lon": 15.53
+   },
+   "sector": "Retail",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Styrian family business Gady, known for its BMW dealerships, reported an IT security incident on Sunday 25 January 2026. Landlines and email were down and staff could only be reached by mobile phone for a while. The company said it was checking whether data of staff, customers or partners was affected and would notify people as required by law.",
+   "status_note": "Incident confirmed by the company; ransomware not confirmed, no attacker named.",
+   "data_types": [
+    "customer data"
+   ],
+   "advice": [
+    "If you are a Gady customer, be careful with emails or calls about your car or invoices that ask for payment or personal details – call the dealer on its known number."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/01/27/cyberangriffe-bmw-vertragshaendler-gady-staatliche-kunstsammlungen-dresden/",
+     "kind": "news"
+    },
+    {
+     "name": "Kleine Zeitung",
+     "url": "https://www.kleinezeitung.at/wirtschaft/20518614/steirischer-familienbetrieb-gady-meldet-it-sicherheitsvorfall",
+     "kind": "news"
+    },
+    {
+     "name": "ComputerWeekly",
+     "url": "https://www.computerweekly.com/de/news/366638136/Die-Cyberangriffe-der-KW5-2026-im-Ueberblick",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/01/27/cyberangriffe-bmw-vertragshaendler-gady-staatliche-kunstsammlungen-dresden/"
+    }
+   ]
+  },
+  {
+   "id": "tu-wien-2026-01",
+   "date": "2026-01-30",
+   "org": "TU Wien",
+   "title": "TU Wien: attacker controlled admin accounts, user directory data exposed",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Education",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Vienna University of Technology (TU Wien) found on 23 January 2026 that an attacker had controlled administrator accounts in its central user directory since at least 21 January. Names, usernames, email addresses and password hashes of all users were exposed, plus job details and office contacts for staff; the university informed the data protection authority and reset all passwords on 30 January. VPN and file services were offline for days, and the investigation closed in February found no evidence of large-scale data access but could not rule it out.",
+   "status_note": "Confirmed by TU Wien; number of affected accounts not published.",
+   "data_types": [
+    "names",
+    "usernames",
+    "emails",
+    "password hashes",
+    "job titles",
+    "phone numbers"
+   ],
+   "advice": [
+    "If you use the same password elsewhere as at TU Wien, change it there too.",
+    "Expect phishing emails that look like TU Wien IT messages – never enter your password via a link in an email."
+   ],
+   "sources": [
+    {
+     "name": "TU Wien",
+     "url": "https://www.tuwien.at/tu-wien/organisation/zentrale-bereiche/information-security/security-incident-jaenner-2026",
+     "kind": "official"
+    },
+    {
+     "name": "ORF Wien",
+     "url": "https://wien.orf.at/stories/3339959/",
+     "kind": "news"
+    },
+    {
+     "name": "Der Standard",
+     "url": "https://www.derstandard.at/story/3000000308115/sicherheitsvorfall-auf-der-tu-wien-das-ist-passiert",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.tuwien.at/tu-wien/organisation/zentrale-bereiche/information-security/security-incident-jaenner-2026"
+    }
+   ]
+  },
+  {
+   "id": "la-poste-ddos-2026-01",
+   "date": "2026-01-01",
+   "org": "La Poste / La Banque Postale",
+   "title": "La Poste and La Banque Postale: DDoS attack knocks out online banking on New Year's Day",
+   "country": "FR",
+   "sector": "Finance",
+   "type": "ddos",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "NoName057(16) (claimed)",
+   "summary": "A second overload (DDoS) attack in ten days hit French postal group La Poste from about 3:30 am on 1 January 2026. La Banque Postale's app and online banking, the laposte.net webmail login and some Colissimo parcel services were unavailable or slow for millions of customers. Card payments kept working, and La Poste confirmed a cyberattack; the pro-Russian group NoName057(16) claimed it.",
+   "status_note": "Attack confirmed by La Poste; the group's claim is not verified. No data was stolen.",
+   "sources": [
+    {
+     "name": "Clubic",
+     "url": "https://clubic.com//actualite-593269-catastrophe-la-poste-et-la-banque-postale-touches-par-une-cyberattaque-ce-jeudi-1er-janvier-2026.html",
+     "kind": "news"
+    },
+    {
+     "name": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/01/05/cyberattaques-a-repetition-la-poste-sous-pression-des-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "La Poste Groupe",
+     "url": "https://www.lapostegroupe.com/en/news/cyberattack-interview-with-philippe-bertrand",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://clubic.com//actualite-593269-catastrophe-la-poste-et-la-banque-postale-touches-par-une-cyberattaque-ce-jeudi-1er-janvier-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "fft-2026-01",
+   "date": "2026-01-12",
+   "org": "Fédération Française de Tennis",
+   "title": "Fédération Française de Tennis: data of about 1.2 million members stolen",
+   "country": "FR",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 1200000,
+   "records_basis": "confirmed",
+   "summary": "The French Tennis Federation said attackers got into a club management platform and a large membership database. About 1.2 million members are affected, with names, postal addresses, email addresses and phone numbers exposed, but no bank or medical data. The federation reported the incident to the data protection authority CNIL and the cyber agency ANSSI and filed a criminal complaint.",
+   "data_types": [
+    "names",
+    "addresses",
+    "emails",
+    "phone numbers"
+   ],
+   "advice": [
+    "Expect phishing emails and calls that mention your tennis club or licence – the federation will not ask for passwords or bank details.",
+    "Do not pay for 'licence renewals' via links in emails; log in to your club or federation account directly."
+   ],
+   "sources": [
+    {
+     "name": "Mac4Ever",
+     "url": "https://www.mac4ever.com/securite/194104-la-federation-francaise-de-tennis-piratee-1-2-million-de-licencies-concernes",
+     "kind": "news"
+    },
+    {
+     "name": "Next",
+     "url": "https://next.ink/218887/tennis-speleologie-nouvelles-fuites-de-donnees-chez-les-federations-sportives/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.mac4ever.com/securite/194104-la-federation-francaise-de-tennis-piratee-1-2-million-de-licencies-concernes"
+    }
+   ]
+  },
+  {
+   "id": "endesa-2026-01",
+   "date": "2026-01-12",
+   "org": "Endesa (Energía XXI)",
+   "title": "Endesa confirms customer data breach; seller claims over 20 million people",
+   "country": "ES",
+   "sector": "Energy",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 20000000,
+   "records_basis": "claimed",
+   "summary": "Spanish energy company Endesa, part of Italy's Enel group, found unauthorised access to a commercial platform holding customer data of its brands Endesa and Energía XXI. It said exposed data may include identity and contact details, national ID numbers, contract data and some bank account numbers (IBANs), but no passwords; customers and the Spanish data protection authority were informed. A seller on a hacker forum claims data on more than 20 million people, which Endesa has not confirmed.",
+   "status_note": "Breach confirmed by Endesa; the 20 million figure comes from the seller.",
+   "data_types": [
+    "names",
+    "contact details",
+    "national ID numbers",
+    "contract data",
+    "IBANs"
+   ],
+   "advice": [
+    "Check your bank account for unknown direct debits if you are an Endesa or Energía XXI customer.",
+    "Be wary of calls or emails about your energy contract that ask you to confirm bank details or switch tariffs."
+   ],
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/01/14/endesa_breach/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/spanish-energy-giant-endesa-discloses-data-breach-affecting-customers/",
+     "kind": "news"
+    },
+    {
+     "name": "INCIBE",
+     "url": "https://www.incibe.es/ciudadania/avisos/endesa-notifica-sus-clientes-una-filtracion-de-datos-personales",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.theregister.com/2026/01/14/endesa_breach/"
+    }
+   ]
+  },
+  {
+   "id": "poland-energy-grid-2026-01",
+   "date": "2026-01-13",
+   "org": "Polish energy sector",
+   "title": "Poland: Russia-linked attack on wind, solar and heating plants repelled",
+   "country": "PL",
+   "sector": "Energy",
+   "type": "state_sponsored",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Sandworm (attributed by ESET)",
+   "summary": "Poland's government said attackers tried in late December 2025 to cut communication between about 30 renewable energy sites and combined heat-and-power plants and the grid operators, partly using data-wiping malware. Ministers said the country came close to a blackout, but the attack was repelled and no power cuts occurred. Poland blamed Russia; security firm ESET attributes it to the group Sandworm, and the national CERT published a report.",
+   "status_note": "Attack confirmed by the Polish government and CERT Polska; attribution comes from the government and ESET.",
+   "sources": [
+    {
+     "name": "Notes from Poland",
+     "url": "https://notesfrompoland.com/2026/01/14/poland-suffers-major-cyberattack-on-power-grid-says-russia-likely-responsible/",
+     "kind": "news"
+    },
+    {
+     "name": "CERT Polska",
+     "url": "https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/",
+     "kind": "official"
+    },
+    {
+     "name": "ESET",
+     "url": "https://eset.com/blog/en/research/eset-research-sandworm-cyberattack-poland-power-grid-late-2025/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://notesfrompoland.com/2026/01/14/poland-suffers-major-cyberattack-on-power-grid-says-russia-likely-responsible/"
+    }
+   ]
+  },
+  {
+   "id": "x-outages-2026-01",
+   "date": "2026-01-13",
+   "org": "X (Twitter)",
+   "title": "X (Twitter) hit by two global outages within a week",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 75,
+   "summary": "Social network X had problems for several hours from about 2 pm Central European Time on 13 January 2026, with thousands of reports from the US, UK and India. A second outage on 16 January lasted about one to one and a half hours and drew nearly 75,000 reports on Downdetector; some users saw Cloudflare error pages. X did not explain the causes.",
+   "status_note": "No sign of an attack was reported; X gave no statement.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/01/13/x-down-outage-twitter-musk/",
+     "kind": "news"
+    },
+    {
+     "name": "Tom's Guide",
+     "url": "https://www.tomsguide.com/live/news/twitter-x-outage-jan-16",
+     "kind": "news"
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://new.intellinews.com/articles/x-platform-suffers-second-major-outage-in-week-affecting-thousands-globally-420578",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.thenationalnews.com/future/technology/2026/01/13/x-down-outage-twitter-musk/"
+    }
+   ]
+  },
+  {
+   "id": "eurail-2026-01",
+   "date": "2026-01-13",
+   "org": "Eurail / Interrail",
+   "title": "Eurail confirms theft of Interrail customer data, including passport numbers",
+   "country": "NL",
+   "sector": "Logistics",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Eurail, the Dutch company behind the Interrail and Eurail rail passes, confirmed that attackers stole customer data including names, dates of birth, contact details and passport numbers. For young people travelling with the EU's DiscoverEU programme, ID copies, bank references and health data may also be affected. Swiss Federal Railways (SBB) said Swiss customers must be assumed affected, although its own systems were not breached; in February Eurail confirmed the data was offered for sale on the dark web.",
+   "status_note": "Confirmed by Eurail and the European Commission; no attacker identified.",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "emails",
+    "phone numbers",
+    "passport numbers"
+   ],
+   "advice": [
+    "If you bought an Interrail or Eurail pass, watch for phishing that mentions your trip or pass.",
+    "Consider renewing your passport or ID card if you fear misuse, and report misuse to the police.",
+    "Never send copies of your ID in reply to an email claiming to come from Interrail."
+   ],
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/internet-kriminalitaet-hacker-klauen-daten-von-interrail-kunden",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-01-16/cyberkriminelle-stehlen-interrail-daten",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11140309",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/eurail-says-stolen-traveler-data-now-up-for-sale-on-dark-web/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/internet-kriminalitaet-hacker-klauen-daten-von-interrail-kunden"
+    }
+   ]
+  },
+  {
+   "id": "fr-45m-records-exposed-2026-01",
+   "date": "2026-01-15",
+   "title": "France: open server exposed about 45 million records on French residents",
+   "country": "FR",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 65,
+   "records": 45000000,
+   "records_basis": "estimated by Cybernews",
+   "summary": "Researchers at Cybernews found an unprotected server in France that combined data from at least five earlier leaks, totalling about 45 million records. It included more than 23 million voter and demographic entries, about 9.2 million records on health professionals, millions of contacts and about 6 million financial profiles with bank account numbers. The owner, probably a data broker, is unknown; the server was taken offline after the host was alerted.",
+   "status_note": "Researcher finding; no organisation has confirmed ownership.",
+   "data_types": [
+    "names",
+    "addresses",
+    "phone numbers",
+    "emails",
+    "IBANs"
+   ],
+   "advice": [
+    "If you live in France, expect targeted phishing using your name and address.",
+    "Check your bank account for unknown direct debits (SEPA mandates)."
+   ],
+   "sources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/massive-breach-leaks-45-million-french-records-demographic-healthcare-and-financial-data-all-leaked-heres-what-we-know",
+     "kind": "news"
+    },
+    {
+     "name": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/01/15/alerte-aux-francais-45-millions-de-donnees-tres-compromettantes-circulent-librement/",
+     "kind": "news"
+    },
+    {
+     "name": "CERT-EU",
+     "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-02/",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.techradar.com/pro/security/massive-breach-leaks-45-million-french-records-demographic-healthcare-and-financial-data-all-leaked-heres-what-we-know"
+    }
+   ]
+  },
+  {
+   "id": "urssaf-2026-01",
+   "date": "2026-01-19",
+   "org": "Urssaf",
+   "title": "Urssaf: data of up to 12 million French employees exposed via stolen partner login",
+   "country": "FR",
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 12000000,
+   "records_basis": "confirmed",
+   "summary": "France's social security contribution agency Urssaf said attackers used a partner's stolen login to query its pre-hiring declaration (DPAE) service. Data on up to 12 million employees hired in the past three years may be exposed: name, date of birth, employer and hiring date. Urssaf says no social security numbers, contact details or bank data were involved; it blocked the account, informed the CNIL and filed a complaint.",
+   "status_note": "Confirmed by Urssaf; 12 million is the agency's own upper estimate.",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "employer",
+    "hire dates"
+   ],
+   "advice": [
+    "Be careful with emails or calls that mention your employer and hiring date and ask for bank details or a payment.",
+    "Urssaf will not ask you for passwords or card numbers by phone or email."
+   ],
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/actualites/lire-piratage-de-l-urssaf-les-donnees-de-12-millions-de-personnes-exposees-99089.html",
+     "kind": "news"
+    },
+    {
+     "name": "Clubic",
+     "url": "https://clubic.com//actualite-596026-l-urssaf-victime-d-une-gigantesque-fuite-de-donnees-jusqu-a-12-millions-de-salaries-concernes-alors-que-faire.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.lemondeinformatique.fr/actualites/lire-piratage-de-l-urssaf-les-donnees-de-12-millions-de-personnes-exposees-99089.html"
+    }
+   ]
+  },
+  {
+   "id": "ms365-outage-2026-01",
+   "date": "2026-01-22",
+   "org": "Microsoft 365",
+   "title": "Microsoft 365 outage disrupts Outlook and Teams for about ten hours",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "From about 8:40 pm Central European Time on 22 January 2026, part of Microsoft's North American infrastructure stopped handling traffic properly. Outlook, Teams, OneDrive, SharePoint and security services failed or were slow for about eight to ten hours, and a first fix made things worse. Users mainly in North America saw email errors; Downdetector peaked at about 16,000 reports.",
+   "status_note": "Confirmed by Microsoft (incident MO1221364); a technical fault, not an attack.",
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/01/23/microsoft_365_outage/",
+     "kind": "news"
+    },
+    {
+     "name": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-microsoft-january-2026-outage/",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/news/live/microsoft-outlook-365-outage-january-22-2026",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.theregister.com/2026/01/23/microsoft_365_outage/"
+    }
+   ]
+  },
+  {
+   "id": "infostealer-149m-2026-01",
+   "date": "2026-01-23",
+   "title": "149 million stolen logins for Gmail, Facebook, iCloud and banks found in open database",
+   "country": "US",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "records": 149000000,
+   "records_basis": "estimated by Jeremiah Fowler",
+   "summary": "Security researcher Jeremiah Fowler found an unprotected online database with about 149 million usernames and passwords, apparently collected by password-stealing malware on infected computers. It contained logins for Gmail, Facebook, Instagram, iCloud, TikTok, the crypto exchange Binance, banks and government systems. The hosting provider took it offline; the services themselves were not hacked.",
+   "status_note": "Researcher finding; the platforms named were not breached – the logins came from infected devices.",
+   "data_types": [
+    "usernames",
+    "passwords",
+    "emails"
+   ],
+   "advice": [
+    "Change passwords you have reused on several sites and turn on two-step login.",
+    "Check your email address on haveibeenpwned.com.",
+    "Run a virus scan on your computer if you notice logins you did not make."
+   ],
+   "sources": [
+    {
+     "name": "Wired",
+     "url": "https://www.wired.com/story/149-million-stolen-usernames-passwords/",
+     "kind": "news"
+    },
+    {
+     "name": "INCIBE-CERT",
+     "url": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/149-million-credentials-exposed-platforms-such-binance-instagram-facebook",
+     "kind": "official"
+    },
+    {
+     "name": "Security Magazine",
+     "url": "https://www.securitymagazine.com/articles/102110-7-data-breaches-exposures-to-know-about-january-2026",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.wired.com/story/149-million-stolen-usernames-passwords/"
+    }
+   ]
+  },
+  {
+   "id": "bumble-2026-01",
+   "date": "2026-01-28",
+   "org": "Bumble",
+   "title": "Bumble confirms brief network intrusion via phished contractor account",
+   "country": "US",
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "ShinyHunters (claimed)",
+   "summary": "Dating app Bumble confirmed a 'brief unauthorized access to a small portion of our network' after a contractor's account was taken over through phishing. Bumble says its member database, accounts, messages and profiles were not accessed. The extortion group ShinyHunters, which also targeted Match Group in the same wave, claims to have stolen thousands of internal documents.",
+   "status_note": "Intrusion confirmed by Bumble; the group's claims about stolen documents are unverified.",
+   "sources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/dating-apps-bumble-and-match-reportedly-hit-in-cyberattack",
+     "kind": "news"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/01/29/shinyhunters_match_group/",
+     "kind": "news"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/01/29/856100.htm",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.techradar.com/pro/security/dating-apps-bumble-and-match-reportedly-hit-in-cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "chat-ask-ai-2026-01",
+   "date": "2026-01-29",
+   "org": "Chat & Ask AI (Codeway)",
+   "title": "Chat & Ask AI app exposed about 300 million chatbot messages of 25 million users",
+   "country": "TR",
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 65,
+   "records": 25000000,
+   "records_basis": "estimated by 404 Media",
+   "summary": "A security researcher found that the popular app 'Chat & Ask AI', which lets people use ChatGPT, Claude and Gemini, left its database open because of a misconfigured Firebase setup. About 300 million messages from more than 25 million users could be read, including complete chat histories, some on very personal topics. According to reports the gap was closed within hours of being reported.",
+   "status_note": "Researcher finding reported by two outlets; no statement from the developer seen.",
+   "data_types": [
+    "chat messages"
+   ],
+   "advice": [
+    "Do not share names, health details or other private information with chatbot apps from smaller providers.",
+    "Delete old chats in AI apps you no longer use, or delete the account."
+   ],
+   "sources": [
+    {
+     "name": "404 Media",
+     "url": "https://www.404media.co/massive-ai-chat-app-leaked-millions-of-users-private-conversations/",
+     "kind": "news"
+    },
+    {
+     "name": "Privacy Guides",
+     "url": "https://www.privacyguides.org/news/2026/01/30/data-breach-roundup-jan-23-jan-29-2026/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.404media.co/massive-ai-chat-app-leaked-millions-of-users-private-conversations/"
+    }
+   ]
   }
  ]
 }
