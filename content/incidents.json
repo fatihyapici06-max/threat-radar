@@ -17411,6 +17411,386 @@
      "source": "https://ibtimes.com.au/x-twitter-down-right-now-users-report-app-feed-issues-april-7-outages-continue-plague-1865651"
     }
    ]
+  },
+  {
+   "id": "foxconn-2026-05",
+   "date": "2026-05-12",
+   "org": "Foxconn",
+   "title": "Foxconn confirms cyberattack on North American factories; Nitrogen ransomware group claims data theft",
+   "country": "TW",
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Nitrogen",
+   "summary": "Foxconn, the Taiwanese electronics manufacturer that builds devices and servers for Apple, Nvidia and many other brands, confirmed in May 2026 that a cyberattack had hit several of its factories in North America and disrupted production there. The ransomware group Nitrogen claims to have stolen around 8 terabytes, or about 11 million files, including project documents of Foxconn's customers. Foxconn has not confirmed what data was taken. Consumers are not directly affected, as no customer databases are reported to be involved.",
+   "status_note": "Attack and production disruption confirmed by Foxconn; the amount and content of stolen data is only claimed by the Nitrogen group.",
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-05-13/foxconn-bestaetigt-cyberangriff",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/foxconn-confirms-cyberattack-north-american-factories",
+     "kind": "news"
+    },
+    {
+     "name": "Focus Taiwan (CNA)",
+     "url": "https://focustaiwan.tw/business/202605130008",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/?p=192099",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.netzwoche.ch/news/2026-05-13/foxconn-bestaetigt-cyberangriff"
+    }
+   ]
+  },
+  {
+   "id": "discord-outage-2026-05",
+   "date": "2026-05-09",
+   "org": "Discord",
+   "title": "Discord outage: messaging, voice and logins fail for users worldwide",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "On 8 and 9 May 2026 (depending on time zone), the chat platform Discord failed for many users around the world. Messages, voice channels and logins did not work, and the outage tracker Downdetector counted more than 60,000 problem reports at the peak. Discord acknowledged problems with server (guild) availability on its status page and later restored service. There was no sign that the outage was caused by an attack.",
+   "status_note": "Outage acknowledged on Discord's status page; no indication of a cyberattack.",
+   "sources": [
+    {
+     "name": "IsDown (mirror of Discord status page)",
+     "url": "https://isdown.app/status/discord/incidents/585181-guild-session-availability",
+     "kind": "official"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.com/Discord-fuer-viele-Nutzer-aktuell-offline.1292757.0.html",
+     "kind": "news"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/discord-down-3665259/",
+     "kind": "news"
+    },
+    {
+     "name": "Ground News (Downdetector reports)",
+     "url": "https://ground.news/article/whats-wrong-with-discord-more-than-60-000-reports-on-downdetector_752c7f",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://isdown.app/status/discord/incidents/585181-guild-session-availability"
+    }
+   ]
+  },
+  {
+   "id": "copilot-outage-2026-05",
+   "date": "2026-05-29",
+   "org": "Microsoft Copilot",
+   "title": "Microsoft Copilot outage after power fault in an Azure data centre",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "On 29 May 2026, many users could not use Microsoft's AI assistant Copilot, including inside Microsoft 365 apps such as Word, Outlook and Teams, or found it very slow. Microsoft confirmed the problem on its service status channels, and reports traced it to a power fault in an Azure data centre. The disruption lasted several hours for some customers and showed how much everyday office work now depends on a few cloud data centres. It was not caused by a cyberattack.",
+   "status_note": "Microsoft acknowledged the incident; cause reported as a power fault in Azure infrastructure, not an attack.",
+   "sources": [
+    {
+     "name": "IsDown (mirror of Microsoft 365 status)",
+     "url": "https://isdown.app/status/microsoft-office-365/incidents/597623-users-may-be-unable-to-use-microsoft-copilot",
+     "kind": "official"
+    },
+    {
+     "name": "ITPro",
+     "url": "https://www.itpro.com/software/microsoft/microsofts-precarious-ai-ecosystem-laid-bare-in-wake-of-major-service-outage",
+     "kind": "news"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://androidauthority.com/microsoft-copilot-outage-3672706",
+     "kind": "news"
+    },
+    {
+     "name": "Windows News",
+     "url": "https://windowsnews.ai/article/may-29-azure-power-fault-cripples-microsoft-copilot-exposing-ai-reliability-gaps.420796",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://isdown.app/status/microsoft-office-365/incidents/597623-users-may-be-unable-to-use-microsoft-copilot"
+    }
+   ]
+  },
+  {
+   "id": "portraitbox-2026-05",
+   "date": "2026-05-21",
+   "org": "Portraitbox",
+   "title": "Portraitbox: hackers steal tens of thousands of school and kindergarten photos from online gallery platform",
+   "country": "DE",
+   "place": {
+    "name": "Paderborn",
+    "lat": 51.7189,
+    "lon": 8.7575
+   },
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Portraitbox GmbH from Paderborn runs online galleries through which many school and kindergarten photographers in Germany, Austria and Switzerland sell pictures to parents. In May 2026 the company reported a cyber incident in which attackers copied photos from these galleries; reports speak of tens of thousands of children's pictures. According to heise, the company may be facing extortion. Craft chambers in Germany and the Austrian Chamber of Commerce wrote to affected photographers, and Swiss children's photos are also reported to be among the stolen data.",
+   "status_note": "Incident confirmed by Portraitbox and in letters from craft chambers to photographers; extortion and the exact number of photos are not officially confirmed.",
+   "data_types": [
+    "photos of children",
+    "gallery access data"
+   ],
+   "advice": [
+    "If your child was photographed at school or kindergarten in recent years, ask the photographer whether the gallery was hosted on Portraitbox.",
+    "If you receive a message that mentions your child's photos and demands money, do not pay and do not reply; keep the message and report it to the police.",
+    "If you used a password for a Portraitbox gallery that you also use elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "Borncity",
+     "url": "https://borncity.com/blog/2026/05/21/cybervorfall-bei-portraitbox-gmbh-online-fotogalerie/",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11304582",
+     "kind": "news"
+    },
+    {
+     "name": "Freie Presse",
+     "url": "https://www.freiepresse.de/nachrichten/sachsen/zehntausende-kinderbilder-von-plattform-portraitbox-gestohlen-das-sollten-eltern-jetzt-tun-artikel14270738",
+     "kind": "news"
+    },
+    {
+     "name": "Handwerkskammer Lübeck (letter to photographers)",
+     "url": "https://www.hwk-luebeck.de/_Resources/Persistent/7/c/3/a/7c3a63bd6f68ffccc332ce202abec587c836430f/Informationsschreiben%20an%20Fotografenbetriebe.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "WKO Wien (Berufsfotografie)",
+     "url": "https://www.wko.at/wien/gewerbe-handwerk/berufsfotografie/datenschutzvorfall-handlungsbedarf",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://borncity.com/blog/2026/05/21/cybervorfall-bei-portraitbox-gmbh-online-fotogalerie/"
+    }
+   ]
+  },
+  {
+   "id": "pierre-vacances-2026-05",
+   "date": "2026-05-18",
+   "org": "Pierre & Vacances-Center Parcs",
+   "title": "Pierre & Vacances-Center Parcs: data breach exposes about 1.6 million booking records",
+   "country": "FR",
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 1600000,
+   "records_basis": "estimated by IT-Connect",
+   "summary": "The French holiday group Pierre & Vacances-Center Parcs, which also runs Center Parcs resorts in Germany and the Netherlands and the Maeva rental platform, announced a data breach on 18 May 2026. According to French media, about 1.6 million booking records were exposed, and some outlets put the number of affected customers as high as 4.5 million. The same weekend, other French holiday providers such as Belambra and Gîtes de France also reported data theft. Booking data typically include names, contact details and travel dates, which fraudsters can use for convincing fake booking messages.",
+   "status_note": "Breach confirmed by the company; the number of affected customers varies between reports.",
+   "data_types": [
+    "names",
+    "contact details",
+    "booking details"
+   ],
+   "advice": [
+    "If you booked with Pierre & Vacances, Center Parcs or Maeva, be suspicious of emails, SMS or calls about your booking that ask for payment or card details.",
+    "Check any payment request directly in your customer account or by calling the company on a number you look up yourself."
+   ],
+   "sources": [
+    {
+     "name": "Option Finance (company announcement)",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-05-18-pierre-vacances-center-parcs-touche-par-une-fuite-de-donnees.html",
+     "kind": "news"
+    },
+    {
+     "name": "IT-Connect",
+     "url": "https://www.it-connect.fr/piratage-pierre-vacances-center-parcs-1-6-million-de-dossiers-de-reservations-concernes/",
+     "kind": "news"
+    },
+    {
+     "name": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/05/19/pierre-vacances-center-parcs-45-millions-de-clients-pirates-que-vont-devenir-vos-donnees/",
+     "kind": "news"
+    },
+    {
+     "name": "L'Echo touristique",
+     "url": "https://www.lechotouristique.com/article/cyberattaques-le-tourisme-massivement-cible-par-un-hacker-ce-week-end",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-05-18-pierre-vacances-center-parcs-touche-par-une-fuite-de-donnees.html"
+    }
+   ]
+  },
+  {
+   "id": "bouygues-telecom-2026-05",
+   "date": "2026-05-11",
+   "org": "Bouygues Telecom",
+   "title": "Bouygues Telecom confirms new data theft and warns customers by email",
+   "country": "FR",
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 4500000,
+   "records_basis": "estimated by Univers Freebox",
+   "summary": "In May 2026 the French mobile and internet provider Bouygues Telecom confirmed that it had again been hit by an attack in which customer data were stolen, and it emailed affected subscribers. French media reported that up to about 4.5 million people could be affected; reports linked the leak to data from after-sales service for fibre and Bbox customers. It is the second large data theft at Bouygues Telecom after the 2025 breach involving 6.4 million customers. Stolen telecom customer data are often used for phishing and fake support calls.",
+   "status_note": "New breach confirmed by Bouygues Telecom in emails to customers; the number of people affected is an estimate by French media.",
+   "data_types": [
+    "names",
+    "contact details",
+    "customer service records"
+   ],
+   "advice": [
+    "Be careful with calls, SMS or emails that claim to come from Bouygues Telecom support and ask for passwords, codes or bank details.",
+    "Never give out a one-time code you receive by SMS, even to someone who says they are from your provider."
+   ],
+   "sources": [
+    {
+     "name": "Univers Freebox (Bouygues confirms)",
+     "url": "https://www.universfreebox.com/?p=594108",
+     "kind": "news"
+    },
+    {
+     "name": "Univers Freebox (4.5 million)",
+     "url": "https://www.universfreebox.com/?p=594009",
+     "kind": "news"
+    },
+    {
+     "name": "Selectra",
+     "url": "https://selectra.info/telecom/actualites/marche/vol-de-donnees-bouygues-telecom-11-mai-2026",
+     "kind": "news"
+    },
+    {
+     "name": "Bbox Mag",
+     "url": "https://www.bbox-mag.fr/box/fixe/fuite-donnees-bouygues-telecom-sav-fibre-bbox-2026/44304834",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.universfreebox.com/?p=594108"
+    }
+   ]
+  },
+  {
+   "id": "zara-2026-04",
+   "date": "2026-04-16",
+   "org": "Zara (Inditex)",
+   "title": "Zara owner Inditex confirms data breach via service provider; about 197,000 customers exposed",
+   "country": "ES",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "ShinyHunters",
+   "records": 197000,
+   "records_basis": "estimated by BleepingComputer",
+   "summary": "Inditex, the Spanish owner of Zara, Massimo Dutti and other fashion brands, said in April 2026 that attackers had accessed data through a third-party service provider and that no passwords or payment card data were involved. Later reports linked the incident to the breach of the analytics provider Anodot and to the ShinyHunters group, and put the number of exposed Zara customers at about 197,000. The data include names, email addresses and order or transaction details. The breach is listed on Have I Been Pwned, where you can check whether your email address is included.",
+   "status_note": "Breach confirmed by Inditex; the figure of 197,000 comes from reporting on the leaked data.",
+   "data_types": [
+    "names",
+    "email addresses",
+    "order details"
+   ],
+   "advice": [
+    "Check on Have I Been Pwned whether your email address is part of the Zara breach.",
+    "Be careful with emails about Zara orders, refunds or vouchers; open your account directly on the official Zara website or app instead of clicking links."
+   ],
+   "hibp": "Zara",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-04-16/inditex-flags-contractor-data-leak-says-client-records-safe",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11267878",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zara-data-breach-exposed-personal-information-of-197-000-people/amp",
+     "kind": "news"
+    },
+    {
+     "name": "INCIBE-CERT",
+     "url": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/inditex-strengthening-its-security-measures-following-data-breach-involving",
+     "kind": "official"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Zara",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.bloomberg.com/news/articles/2026-04-16/inditex-flags-contractor-data-leak-says-client-records-safe"
+    }
+   ]
   }
  ]
 }
