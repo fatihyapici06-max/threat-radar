@@ -1584,6 +1584,46 @@
     "Dates of eichstaett-2026-10, cham-district-2026-10 and osl-district-2026-10 are taken from the first dated report found (Kommunal-EDV / kommunaler-notbetrieb.de); the attacks may have started a day or two earlier.",
     "revolut-2026-09: number of affected customers (about 680) is from media reports; Revolut's own statement was not found in search results."
    ]
+  },
+  {
+   "at": "2026-12-22T20:14",
+   "by": "scheduled run (search-results only, no page fetches)",
+   "searches": 62,
+   "coverage": {
+    "checked": 9,
+    "missing_found": 1
+   },
+   "new": [
+    "uni-tuebingen-2026-11"
+   ],
+   "updated": [
+    "novo-nordisk-2026-06",
+    "fbi-surveillance-2026-04",
+    "maersk-2026-11",
+    "ledger-2026-10",
+    "tower-records-jp-2026-11",
+    "ec-nov-2026-11",
+    "fugaku-2026-11"
+   ],
+   "backfilled": [],
+   "second_sources": 7,
+   "followups": [
+    "ledger-2026-10",
+    "fugaku-2026-11"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "bank-quishing-letters-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "Fourth regular run today: update pass rechecked roche, nius, deutz-serdia, be-municipalities and fbi-hr – no new facts beyond what the earlier runs added.",
+    "xbox-outage-2026-12: no search result clearly reported the end or cause of the 22 December outage (results found were about earlier Xbox outages). Duration/cause still to be filled in.",
+    "bank-quishing-letters-2026-12: date (12 Dec) estimated from press coverage order; the Verbraucherzentrale page date was not visible in search results. apoBank not added to brands.json (official domains not confirmed).",
+    "Not added, details or date missing from search results: Neuwoges (Neubrandenburg housing company) ransomware attack – Nordkurier reports operations disrupted and possible data theft (INC Ransom listing), but the date could not be determined; Delius Klasing publishing house data-protection incident (Bielefeld, ~6 May 2026, heise) – no details on data or number affected; HMRC 8.5 million breach (2023 incident, UK, below the 10 million scope threshold).",
+    "Condé Nast (conde-nast-2026-09) still single-source: search results mix the December 2025 WIRED leak with later sale offers of 32.8 million records – needs a human look at which event the September entry covers.",
+    "Steps 9 (history backfill, March at 18) and 11 (summaries) not done this run beyond three March searches without new finds; weekly intro not due (Tuesday). DE translations backlog: 0."
+   ]
   }
  ]
 }

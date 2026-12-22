@@ -601,6 +601,35 @@
      "url": "https://www.mimikama.org/warnradar/hanseatic-bank-sicherheitsupdate-falle/"
     }
    ]
+  },
+  {
+   "id": "bank-quishing-letters-2026-12",
+   "date": "2026-12-12",
+   "title": "Fake bank letters sent by registered mail lure customers with QR codes",
+   "channel": "Letter (registered mail) with QR code",
+   "impersonates": "apoBank and Volksbanken Raiffeisenbanken",
+   "related": null,
+   "countries": [
+    "DE"
+   ],
+   "looks_like": "A letter that arrives as registered mail (Einschreiben) and carries the logo of apoBank or a Volksbank Raiffeisenbank asks you to scan a QR code to update your details or confirm a security procedure. The code leads to a fake banking page that collects your login details.",
+   "do": [
+    "Do not scan QR codes in unexpected bank letters, even if they came by registered mail.",
+    "Log in to online banking only by typing the address yourself or through the bank's official app.",
+    "If unsure, call your bank using the number on your card or statement.",
+    "If you entered details, call your bank's blocking line right away."
+   ],
+   "basis": "Official warning from Verbraucherzentrale (Phishing-Radar). Date estimated from press coverage.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale",
+     "url": "https://www.verbraucherzentrale.de/warnungen/quishing-gefaelschte-briefe-mit-logos-von-apobank-volks-und-raiffeisenbank-kommen-als-einschreiben-127561"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/panorama/quishing-per-einschreiben-verbraucherzentrale-warnt-vor-bankbriefen-mit-qr-code-79792941.html"
+    }
+   ]
   }
  ]
 }
