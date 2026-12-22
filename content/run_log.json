@@ -1396,6 +1396,48 @@
     "Scam checker missed the new Hanseatic Bank example (rated low) – suggestion added to checker_suggestions.md. Hanseatic Bank not added to brands.json (official domains not confirmed).",
     "Weekly scam-alert count W52: 4 (target met). Steps 9 (backfill March, 15 incidents) not done this run – third run today; steps 8 (link_report empty), 11, 12 not needed."
    ]
+  },
+  {
+   "at": "2026-12-22T17:45",
+   "by": "scheduled run: second history backfill March/April 2026 (search-results only, no page fetches)",
+   "searches": 205,
+   "new": [],
+   "updated": [
+    "de-signal-phishing-2026-02"
+   ],
+   "backfilled": [
+    "speyer-schools-2026-03",
+    "x-outage-2026-03",
+    "psn-outage-2026-03",
+    "bundestag-signal-2026-04",
+    "austria-police-data-2026-04",
+    "4sellers-2026-04",
+    "youtube-outage-2026-04",
+    "chatgpt-outage-2026-04",
+    "x-outages-2026-04"
+   ],
+   "backfill_stats": {
+    "2026-03": {
+     "before": 15,
+     "after": 18,
+     "searches": 150
+    },
+    "2026-04": {
+     "before": 22,
+     "after": 28,
+     "searches": 55
+    }
+   },
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Backfill target (35 per month) not reached: with search-result titles only (no snippets, no page fetches) most March/April 2026 hits could not be dated or verified. A run allowed to open netzwoche.ch, watson.ch ticker, borncity.com and computerweekly KW10-KW18 roundups would likely find many more.",
+    "Not added, date unconfirmed: Langenzersdorf (AT) municipality cyberattack (meinbezirk.at, probably early March 2026); In4MD Service GmbH, Magdeburg, SAP service provider security incident (borncity 22 March 2026, single source); Starbucks employee-portal breach (889 staff, exact date unknown); Steam outage 13 March 2026 (duration unknown); Instagram outage 11 March 2026 (one dated source).",
+    "Bundestag Signal case (bundestag-signal-2026-04) added as its own entry; the February BfV/BSI warning entry got a history link. Decide whether to merge."
+   ]
   }
  ]
 }

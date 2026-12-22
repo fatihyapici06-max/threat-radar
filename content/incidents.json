@@ -12057,6 +12057,11 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.verfassungsschutz.de/SharedDocs/kurzmeldungen/DE/2026/2026-02-06-gemeinsamer-sicherheitshinweis-phishing.html"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Follow-up: in April 2026 Signal accounts of senior politicians were reported taken over; the government suspects Russia (see separate entry)",
+     "source": "https://www.zdfheute.de/politik/deutschland/signal-hack-bundesregierung-russland-100.html"
     }
    ]
   },
@@ -17124,6 +17129,286 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.techradar.com/news/live/psn-down-21-march-2026"
+    }
+   ]
+  },
+  {
+   "id": "bundestag-signal-2026-04",
+   "date": "2026-04-25",
+   "org": "Deutscher Bundestag",
+   "title": "Deutscher Bundestag: Signal accounts of top politicians taken over – government suspects Russia",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Politics",
+   "type": "state_sponsored",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Suspected Russian state hackers (according to the German government)",
+   "summary": "In late April 2026 it became known that attackers had taken over Signal messenger accounts of senior German politicians through phishing messages; reports named Bundestag President Julia Klöckner and members of the SPD parliamentary group among those affected. The Federal Prosecutor opened an espionage investigation, and on 27 April the federal government said it suspects Russia is behind the campaign. Security agencies had warned of exactly this kind of Signal phishing in February.",
+   "status_note": "Investigation and attribution to Russia confirmed by German authorities; the full list of affected accounts is not public.",
+   "advice": [
+    "Never scan a QR code or enter a code that someone sends you in a chat to 'verify' your Signal account.",
+    "Check the list of linked devices in Signal and remove any you do not recognise."
+   ],
+   "sources": [
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/signal-hack-bundesregierung-russland-100.html",
+     "kind": "news"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/signal-hack-spionage-verdacht-ermittlungen-bundesanwaltschaft-100.html",
+     "kind": "news"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/04/26/germany-suspects-russia-of-signal-phishing-attacks-targeting-politicians",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek (AP)",
+     "url": "https://www.securityweek.com/germany-suspects-russia-is-behind-signal-phishing-that-targeted-top-officials/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.zdfheute.de/politik/deutschland/signal-hack-bundesregierung-russland-100.html"
+    }
+   ]
+  },
+  {
+   "id": "austria-police-data-2026-04",
+   "date": "2026-04-16",
+   "org": "Austrian Ministry of the Interior (Bundesministerium für Inneres)",
+   "title": "Austrian Ministry of the Interior: data of about 36,000 police officers allegedly passed to spies",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "actor": "Suspected insiders working for Russian intelligence (alleged)",
+   "records": 36368,
+   "records_basis": "estimated by ORF",
+   "summary": "Investigative weekly Falter reported in April 2026 that personal data of 36,368 Austrian police officers had been taken from Interior Ministry systems and passed on to people working for a foreign, reportedly Russian, intelligence service. ORF reported that prosecutors opened new investigations with probably that many people affected, and the ministry filed a criminal complaint against a former employee. The case is part of a long-running espionage affair around a former intelligence official.",
+   "status_note": "Reported by Falter and ORF; prosecutors are investigating. The ministry has not published the full scope.",
+   "data_types": [
+    "personal data of police officers"
+   ],
+   "advice": [
+    "Police staff: follow the guidance of your employer and union on protecting your private address and family details.",
+    "Be careful with unexpected contacts that already know details about your job or private life."
+   ],
+   "sources": [
+    {
+     "name": "Falter",
+     "url": "https://www.falter.at/zeitung/20260416/so-wurden-36368-polizisten-an-spione-verraten",
+     "kind": "news"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3427114/",
+     "kind": "news"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3428099/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.falter.at/zeitung/20260416/so-wurden-36368-polizisten-an-spione-verraten"
+    }
+   ]
+  },
+  {
+   "id": "4sellers-2026-04",
+   "date": "2026-04-30",
+   "org": "4SELLERS",
+   "title": "4SELLERS: e-commerce software provider hit by cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Rain",
+    "lat": 48.6906,
+    "lon": 10.9157
+   },
+   "sector": "Software",
+   "type": "ransomware",
+   "status": "reported",
+   "confidence": 65,
+   "summary": "Bavarian e-commerce software provider 4SELLERS, whose ERP and shop software is used by many online retailers, was hit by a cyberattack around 30 April 2026 that was described as ransomware. A follow-up report said customer systems were apparently not affected. Whether data was stolen was not known.",
+   "status_note": "Reported by Borns IT-Blog and a security news site; no public statement from 4SELLERS seen.",
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/?p=324580",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog (part 2)",
+     "url": "https://borncity.com/blog/?p=324966",
+     "kind": "news"
+    },
+    {
+     "name": "Hendry Adrian",
+     "url": "https://www.hendryadrian.com/?p=100793",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/?p=324580"
+    }
+   ]
+  },
+  {
+   "id": "youtube-outage-2026-04",
+   "date": "2026-04-08",
+   "org": "YouTube (Google)",
+   "title": "YouTube (Google) outage hits users worldwide",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 75,
+   "summary": "YouTube failed for many users worldwide on the night of 7 to 8 April 2026 (Central European Time); videos and the app would not load. More than a quarter of a million problem reports were logged on Downdetector before YouTube said the issue was resolved.",
+   "status_note": "No sign of an attack reported.",
+   "sources": [
+    {
+     "name": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/social-media/articles/youtube-outage-thousands-users-claim-013307061.html",
+     "kind": "news"
+    },
+    {
+     "name": "International Business Times",
+     "url": "https://www.ibtimes.com.au/youtube-down-millions-global-outage-chaos-hits-video-giant-april-8-2026-1865765",
+     "kind": "news"
+    },
+    {
+     "name": "AOL",
+     "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://tech.yahoo.com/social-media/articles/youtube-outage-thousands-users-claim-013307061.html"
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-outage-2026-04",
+   "date": "2026-04-20",
+   "org": "ChatGPT (OpenAI)",
+   "title": "ChatGPT (OpenAI) outage leaves users unable to load the service",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "ChatGPT and OpenAI's Codex could not be loaded for many users worldwide on 20 April 2026. OpenAI confirmed the incident on its status page and later published a write-up. Thousands of users reported problems.",
+   "status_note": "Technical outage confirmed by OpenAI; no sign of an attack.",
+   "sources": [
+    {
+     "name": "OpenAI status (write-up)",
+     "url": "https://status.openai.com/incidents/01KPNN2V2SMP3TAN3MCJK87W50/write-up",
+     "kind": "official"
+    },
+    {
+     "name": "Tom's Guide",
+     "url": "https://www.tomsguide.com/news/live/chatgpt-down-live-updates-outage-4-20-2026",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/news/live/chatgpt-down-april-2026",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://status.openai.com/incidents/01KPNN2V2SMP3TAN3MCJK87W50/write-up"
+    }
+   ]
+  },
+  {
+   "id": "x-outages-2026-04",
+   "date": "2026-04-07",
+   "org": "X (Twitter)",
+   "title": "X (Twitter) disrupted repeatedly in April",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 65,
+   "summary": "Social network X had several disruptions in April 2026: thousands of users reported problems with the app and feed on 1, 7, 16, 20 and 29 April, according to Downdetector-based reports. Most outages were short. X gave no cause.",
+   "status_note": "No sign of an attack reported; X gave no statement.",
+   "sources": [
+    {
+     "name": "International Business Times",
+     "url": "https://ibtimes.com.au/x-twitter-down-right-now-users-report-app-feed-issues-april-7-outages-continue-plague-1865651",
+     "kind": "news"
+    },
+    {
+     "name": "GV Wire",
+     "url": "https://gvwire.com/2026/04/16/x-down-for-thousands-of-users-thursday-downdetector-reports/",
+     "kind": "news"
+    },
+    {
+     "name": "GV Wire",
+     "url": "https://gvwire.com/2026/04/20/x-down-for-thousands-of-users-monday-downdetector-reports/",
+     "kind": "news"
+    },
+    {
+     "name": "International Business Times",
+     "url": "https://ibtimes.com.au/x-twitter-down-now-x-experiences-intermittent-outages-april-29-users-report-login-feed-issues-1867777",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://ibtimes.com.au/x-twitter-down-right-now-users-report-app-feed-issues-april-7-outages-continue-plague-1865651"
     }
    ]
   }
