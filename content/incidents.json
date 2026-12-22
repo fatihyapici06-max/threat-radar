@@ -19300,6 +19300,453 @@
      "source": "https://threema.com/en/blog/outage-august-2026"
     }
    ]
+  },
+  {
+   "id": "eichstaett-2026-10",
+   "date": "2026-10-13",
+   "org": "Stadt Eichstätt",
+   "title": "Eichstätt: cyberattack shuts town hall, hackers probably took personal data",
+   "country": "DE",
+   "place": {
+    "name": "Eichstätt",
+    "lat": 48.8919,
+    "lon": 11.1839
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "The Gentlemen",
+   "data_types": [
+    "personal data of residents"
+   ],
+   "summary": "The Bavarian town of Eichstätt closed its town hall in October 2026 after a cyberattack and switched off its IT systems; it then ran in emergency mode while servers were restored step by step. The town later said the attack had not been aimed specifically at Eichstätt, but that the hackers had probably also taken personal data. The ransomware group The Gentlemen claimed the attack.",
+   "status_note": "Attack and probable data theft confirmed by the town's own updates; the attribution to The Gentlemen comes from the group's claim reported by threat-intelligence sites.",
+   "advice": [
+    "If you live in Eichstätt or deal with the town administration, be suspicious of unexpected letters, emails or calls that use your personal details.",
+    "Check any payment request from the town by calling the town hall on the number from its official website."
+   ],
+   "sources": [
+    {
+     "name": "Stadt Eichstätt (update: hackers probably took personal data)",
+     "url": "https://www.eichstaett.de/aktuelles/cyber-attacke_hacker-innen_erb-2883/",
+     "kind": "official"
+    },
+    {
+     "name": "Stadt Eichstätt (town hall closed)",
+     "url": "https://www.eichstaett.de/aktuelles/cyber-attacke_stadtverwaltung-2841/",
+     "kind": "official"
+    },
+    {
+     "name": "Kommunal-EDV (13 Oct 2026)",
+     "url": "https://www.kommunal-edv.de/2026/10/13/cyberangriff-auf-stadt-eichstaett-rathaus-geschlossen-it-systeme-abgeschaltet/",
+     "kind": "news"
+    },
+    {
+     "name": "nordbayern.de (dpa)",
+     "url": "https://www.nordbayern.de/bayern/hacker-erbeuteten-in-eichstatt-wohl-personliche-daten-1.15340670",
+     "kind": "news"
+    },
+    {
+     "name": "DeXpose (group claim)",
+     "url": "https://www.dexpose.io/the-gentlemen-hit-historic-town-eichstatt-with-ransomware/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.eichstaett.de/aktuelles/cyber-attacke_hacker-innen_erb-2883/"
+    }
+   ]
+  },
+  {
+   "id": "cham-district-2026-10",
+   "date": "2026-10-13",
+   "org": "Landratsamt Cham",
+   "title": "Landratsamt Cham: district office fends off cyberattack, services temporarily restricted",
+   "country": "DE",
+   "place": {
+    "name": "Cham",
+    "lat": 49.2256,
+    "lon": 12.6606
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "The district office (Landratsamt) of Cham in eastern Bavaria reported a cyberattack in October 2026, around the same time as the attack on the town of Eichstätt. According to the district's own statement, the attack was successfully repelled, although the incident was recorded as a municipal emergency-operation case. The district has not reported any data theft.",
+   "status_note": "Attack and its defence confirmed by the district office; no data theft reported.",
+   "sources": [
+    {
+     "name": "Landkreis Cham (statement)",
+     "url": "https://www.landkreis-cham.de/aktuelles-nachrichten/alle-meldungen/cyberangriff-auf-landratsamt-cham-erfolgreich-abgewehrt",
+     "kind": "official"
+    },
+    {
+     "name": "nordbayern.de (dpa)",
+     "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunaler Notbetrieb (13 Oct 2026)",
+     "url": "https://kommunaler-notbetrieb.de/2026/10/13/kreisverwaltung-cham/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.landkreis-cham.de/aktuelles-nachrichten/alle-meldungen/cyberangriff-auf-landratsamt-cham-erfolgreich-abgewehrt"
+    }
+   ]
+  },
+  {
+   "id": "uni-halle-2026-10",
+   "date": "2026-10-16",
+   "org": "Martin-Luther-Universität Halle-Wittenberg",
+   "title": "University of Halle: cyberattack takes central systems offline, data of about 51,000 applicants may be stolen",
+   "country": "DE",
+   "place": {
+    "name": "Halle (Saale)",
+    "lat": 51.4969,
+    "lon": 11.9688
+   },
+   "sector": "Education",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 51000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "application documents"
+   ],
+   "summary": "Martin Luther University Halle-Wittenberg reported an attack on its IT systems on 16 October 2026 and took central systems offline. The university said data from around 51,000 applications for study places may have been taken, and it set up an information page for those affected. The incident was one of several attacks on German universities in autumn 2026.",
+   "status_note": "Confirmed by the university's own press release and FAQ page.",
+   "advice": [
+    "If you applied to study in Halle, be careful with emails or messages about your application, enrolment or fees and check them via the university's official website.",
+    "Watch out for phishing that uses your name and application details."
+   ],
+   "sources": [
+    {
+     "name": "MLU Halle (press release)",
+     "url": "https://pressemitteilungen.pr.uni-halle.de/index.php?modus=pmanzeige&pm_id=6144",
+     "kind": "official"
+    },
+    {
+     "name": "MLU Halle (FAQ: data breach)",
+     "url": "https://www.uni-halle.de/datenschutzvorfall/",
+     "kind": "official"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/uni-halle-cyberangriff-studienbewerber-daten-10503084",
+     "kind": "news"
+    },
+    {
+     "name": "Forschung & Lehre",
+     "url": "https://www.forschung-und-lehre.de/management/51000-bewerberdaten-koennten-geklaut-sein-zentrale-systeme-offline-7961",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://pressemitteilungen.pr.uni-halle.de/index.php?modus=pmanzeige&pm_id=6144"
+    }
+   ]
+  },
+  {
+   "id": "loxone-2026-10",
+   "date": "2026-10-18",
+   "org": "Loxone",
+   "title": "Loxone: smart-home maker confirms cyberattack; CRM and applicant data copied, customer installations not affected",
+   "country": "AT",
+   "place": {
+    "name": "Kollerschlag",
+    "lat": 48.6067,
+    "lon": 13.8411
+   },
+   "sector": "Manufacturing",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Samurai",
+   "data_types": [
+    "partner and customer contact data",
+    "applicant data"
+   ],
+   "summary": "The Upper Austrian smart-home and building-automation company Loxone confirmed a security incident on 18 October 2026 that affected its internal systems. According to reports, data from its customer-relationship system and from job applicants were copied, while the company stressed that customers' Miniserver installations kept working and were not affected. A group calling itself Samurai claimed to have stolen about 200 GB and set Loxone a deadline.",
+   "status_note": "Incident confirmed by Loxone; the 200 GB figure and the extortion deadline come from the attackers' claim reported by media.",
+   "advice": [
+    "If you are a Loxone installer, partner or applicant, expect targeted phishing that uses your contact details or project information.",
+    "Do not install updates or open files sent by email – get Loxone software only from the official website or app.",
+    "Check unexpected payment or bank-detail changes by phone with Loxone."
+   ],
+   "sources": [
+    {
+     "name": "ORF Oberösterreich",
+     "url": "https://ooe.orf.at/stories/3375871/",
+     "kind": "news"
+    },
+    {
+     "name": "OÖ Nachrichten",
+     "url": "https://www.nachrichten.at/wirtschaft/cyberattacke-auf-loxone-in-kollerschlag;art15,4223475",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog (19 Oct 2026)",
+     "url": "https://borncity.com/blog/2026/10/19/sicherheitsvorfall-bei-loxone/",
+     "kind": "news"
+    },
+    {
+     "name": "meinbezirk.at",
+     "url": "https://www.meinbezirk.at/rohrbach/c-wirtschaft/cyberangriff-auf-loxone-interne-systeme-betroffen-kunden-sicher_a8964363",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://ooe.orf.at/stories/3375871/"
+    }
+   ]
+  },
+  {
+   "id": "osl-district-2026-10",
+   "date": "2026-10-21",
+   "org": "Landkreis Oberspreewald-Lausitz",
+   "title": "Oberspreewald-Lausitz: suspected cyberattack paralyses district administration for days",
+   "country": "DE",
+   "place": {
+    "name": "Senftenberg",
+    "lat": 51.5253,
+    "lon": 14.0016
+   },
+   "sector": "Government",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "The district administration of Oberspreewald-Lausitz in southern Brandenburg reported an IT security incident in October 2026 and was largely paralysed; its offices in Senftenberg were closed to the public. The district suspected a cyberattack, and dpa reported days later that the administration was still offline. Whether data were stolen was not known at the time.",
+   "status_note": "IT security incident confirmed by the district; a cyberattack was suspected but its nature and any data theft were not confirmed in the reports.",
+   "sources": [
+    {
+     "name": "Landkreis Oberspreewald-Lausitz (notice)",
+     "url": "https://www.osl-online.de/news/1/1300878/nachrichten/it-sicherheitsvorfall-im-landkreis-osl.html",
+     "kind": "official"
+    },
+    {
+     "name": "Kommunal-EDV (21 Oct 2026)",
+     "url": "https://www.kommunal-edv.de/2026/10/21/verdacht-auf-cyberangriff-kreisverwaltung-oberspreewald-lausitz-weitgehend-lahmgelegt/",
+     "kind": "news"
+    },
+    {
+     "name": "Tagesspiegel (dpa)",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-oberspreewald-lausitz-kreisverwaltung-nach-it-sicherheitsvorfall-weiter-offline-16223742.html",
+     "kind": "news"
+    },
+    {
+     "name": "Niederlausitz aktuell",
+     "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/oberspreewald-lausitz/329620/verdacht-auf-cyberangriff-kreisverwaltung-osl-weitgehend-lahmgelegt.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.osl-online.de/news/1/1300878/nachrichten/it-sicherheitsvorfall-im-landkreis-osl.html"
+    }
+   ]
+  },
+  {
+   "id": "reichenau-rax-2026-10",
+   "date": "2026-10-22",
+   "org": "Gemeinde Reichenau an der Rax",
+   "title": "Reichenau an der Rax: hackers publish large amounts of municipal data on the darknet",
+   "country": "AT",
+   "place": {
+    "name": "Reichenau an der Rax",
+    "lat": 47.6956,
+    "lon": 15.8433
+   },
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 80,
+   "actor": "SafePay",
+   "data_types": [
+    "personal data of residents",
+    "internal documents"
+   ],
+   "summary": "Data stolen in a cyberattack on the Lower Austrian municipality of Reichenau an der Rax appeared on the darknet in October 2026, as ORF Niederösterreich reported. Further reports said the leak was much larger than first known and that residents had not been informed beforehand, prompting political criticism and calls for more support for municipalities. The ransomware group SafePay listed the municipality as a victim.",
+   "status_note": "Attack and published data reported by ORF and several other outlets; the SafePay attribution comes from threat-intelligence listings.",
+   "advice": [
+    "If you live in Reichenau an der Rax, be very careful with letters, emails or calls that use your personal details or refer to municipal matters.",
+    "Never pay invoices or give out bank details because of an unexpected request – check with the municipal office by phone first."
+   ],
+   "sources": [
+    {
+     "name": "ORF Niederösterreich",
+     "url": "https://noe.orf.at/stories/3376400/",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunal-EDV (23 Oct 2026)",
+     "url": "https://www.kommunal-edv.de/2026/10/23/cyberangriff-auf-gemeinde-reichenau-datenleck-offenbar-deutlich-groesser-als-zunaechst-bekannt/",
+     "kind": "news"
+    },
+    {
+     "name": "Die Grünen NÖ via OTS (22 Oct 2026)",
+     "url": "https://www.ots.at/presseaussendung/OTS_20261022_OTS0176/gruenezorba-zu-hackerangriff-auf-reichenau-cyberangriffe-und-datenklau-sind-alltag-geworden-gemeinden-brauchen-mehr-unterstuetzung",
+     "kind": "official"
+    },
+    {
+     "name": "Kommunal.at",
+     "url": "https://kommunal.at/cyberangriff-auf-reichenau-der-rax",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://noe.orf.at/stories/3376400/"
+    }
+   ]
+  },
+  {
+   "id": "php2shell-ch-2026-10",
+   "date": "2026-10-22",
+   "org": null,
+   "title": "PHP2Shell: critical PHP flaw exploited worldwide; first successful attacks also affect Swiss websites",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Software",
+   "type": "vulnerability_exploitation",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "In late October 2026 critical security holes in the PHP programming language, which runs a large share of all websites, were fixed in an update on 21 October and quickly attacked; the flaw became known as PHP2Shell. Swiss IT media first reported that Switzerland had been spared, but a few days later successful attacks were confirmed, while most servers worldwide were still unpatched. One of the known consequences in Switzerland was the attack on the camping booking provider used by TCS Camping, after which fraudsters targeted campers.",
+   "status_note": "Exploitation confirmed in specialist reports; this entry records the wave, individual victims have their own entries.",
+   "advice": [
+    "If you run a website or web shop, ask your provider or IT partner today whether PHP has been updated to the version from 21 October 2026 or later.",
+    "If you receive an unexpected email about a booking or payment from a site you use, check it directly on the company's website instead of clicking links."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch (22 Oct 2026)",
+     "url": "https://www.inside-it.ch/php-angriffe-schweiz-blieb-bis-anhin-verschont-20261022",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch (26 Oct 2026)",
+     "url": "https://www.inside-it.ch/erfolgreiche-angriffe-auf-php-luecken-bestaetigt-20261026",
+     "kind": "news"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000346126/erste-erfolgreiche-angriffe-auf-php-luecken-grossteil-aller-server-noch-immer-ungeschuetzt",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche (27 Oct 2026)",
+     "url": "https://www.netzwoche.ch/news/2026-10-27/nach-angriff-ueber-php-sicherheitsluecke-nehmen-betrueger-camper-ins-visier",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/php-angriffe-schweiz-blieb-bis-anhin-verschont-20261022"
+    }
+   ]
+  },
+  {
+   "id": "uni-leipzig-2026-10",
+   "date": "2026-10-28",
+   "org": "Universität Leipzig",
+   "title": "Leipzig University: hacker attack takes all servers offline, restrictions for weeks",
+   "country": "DE",
+   "place": {
+    "name": "Leipzig",
+    "lat": 51.3397,
+    "lon": 12.3731
+   },
+   "sector": "Education",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Leipzig University shut down its servers at the end of October 2026 after a hacker attack, leaving central IT services unavailable. The university warned that teaching and administration would be restricted for weeks and repeatedly extended deadlines for exams; systems were only brought back online step by step. It was one of several cyberattacks on German universities in autumn 2026, after Halle and before Tübingen.",
+   "status_note": "Attack and shutdown confirmed by the university as reported by several outlets; whether data were stolen was not confirmed in these reports.",
+   "sources": [
+    {
+     "name": "Sachsen Fernsehen (28 Oct 2026)",
+     "url": "https://www.sachsen-fernsehen.de/amp/hackerangriff-auf-universitaet-leipzig-server-offline-2316705/",
+     "kind": "news"
+    },
+    {
+     "name": "Volksstimme (dpa)",
+     "url": "https://www.volksstimme.de/panorama/uni-leipzig-nach-it-angriff-wohl-wochenlang-eingeschrankt-4349133",
+     "kind": "news"
+    },
+    {
+     "name": "Forschung & Lehre",
+     "url": "https://www.forschung-und-lehre.de/management/universitaet-leipzig-weiterhin-offline-7981",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/hackerangriff-legt-universitaet-leipzig-lahm",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.sachsen-fernsehen.de/amp/hackerangriff-auf-universitaet-leipzig-server-offline-2316705/"
+    }
+   ]
   }
  ]
 }

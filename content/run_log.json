@@ -1537,6 +1537,53 @@
     "Not added, date or details unclear from search snippets: TKMS/Atlas Elektronik attack in Bremen (The Gentlemen claim; reported by buten un binnen and ComputerBase, date not confirmed); IDOS Bonn security incident (July 2026, official statements 7/17/20 Aug, no details); Enseco metering provider breach (Stromnetz Berlin warned 135,000 customers, EVI Hildesheim checking – date unclear, possibly linked to netze-bw-2026-07); Hamburger Energienetze (117,000 customers, date unclear); inside-it.ch 23 July 2026 'Cyberangriff legt Westschweizer Behördendaten offen' (victim not identifiable from title); inside-it.ch 19 Aug 2026 Dübendorf real-estate trust firm (unnamed SME); Swiss law firm attack (inside-it 16 July, unnamed).",
     "Leads for the next August run: DGFiP (French tax administration) data leak around 20–27 Aug; Meta data leak mentioned by dcod.ch 13 Aug; Framework laptop maker breach (7 Aug); BIOSYNEX intrusion 31 Jul–2 Aug (cyberveille.ch, Swiss link unclear); Berlin–Russia ambassador summons over cyberattacks (date unclear)."
    ]
+  },
+  {
+   "at": "2026-12-22T17:30",
+   "by": "scheduled run: second history backfill September/October 2026 (search results only, no page fetches)",
+   "searches": 152,
+   "new": [],
+   "updated": [],
+   "backfilled": [
+    "swiss-bitcoin-pay-2026-09",
+    "manno-2026-09",
+    "revolut-2026-09",
+    "gutcert-2026-09",
+    "meta-outage-2026-09",
+    "rlp-municipal-it-2026-09",
+    "bio-strath-2026-09",
+    "eichstaett-2026-10",
+    "cham-district-2026-10",
+    "uni-halle-2026-10",
+    "loxone-2026-10",
+    "osl-district-2026-10",
+    "reichenau-rax-2026-10",
+    "php2shell-ch-2026-10",
+    "uni-leipzig-2026-10"
+   ],
+   "backfill_stats": {
+    "2026-09": {
+     "before": 17,
+     "after": 24,
+     "searches": 80
+    },
+    "2026-10": {
+     "before": 18,
+     "after": 26,
+     "searches": 72
+    }
+   },
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Backfill target of 35 per month not reached (Sep 24, Oct 26). Search results return titles and URLs only; most Swiss and German cases found are dated November/December, and roundup pages (privacyguides, kaseya, computerweekly KW lists, konbriefing, kommunaler-notbetrieb.de, abraxas Security-Briefing Sep/Oct, cyberverantwortung.at) could not be read without opening pages.",
+    "Not added, date or victim unconfirmed: SoftwareOne (ransomware group The Gentlemen claim, inside-it.ch 28 Oct 2026 – only one news source, would need anonymising); Stadtwerke Waldbröl (Inc Ransom, own notice exists but date unknown); ARA Lyss (SafePay leak listing only); Commune de Liddes VS (4,566 people, date unknown); several ChatGPT/Microsoft 365 outages in Sep/Oct 2026 (duration not confirmable from titles).",
+    "Dates of eichstaett-2026-10, cham-district-2026-10 and osl-district-2026-10 are taken from the first dated report found (Kommunal-EDV / kommunaler-notbetrieb.de); the attacks may have started a day or two earlier.",
+    "revolut-2026-09: number of affected customers (about 680) is from media reports; Revolut's own statement was not found in search results."
+   ]
   }
  ]
 }
