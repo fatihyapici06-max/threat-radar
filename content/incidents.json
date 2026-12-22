@@ -16989,6 +16989,143 @@
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "speyer-schools-2026-03",
+   "date": "2026-03-18",
+   "org": "Stadt Speyer",
+   "title": "Stadt Speyer: data from hacker attack on schools published on the darknet",
+   "country": "DE",
+   "place": {
+    "name": "Speyer",
+    "lat": 49.3173,
+    "lon": 8.4412
+   },
+   "sector": "Education",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The city of Speyer in Rhineland-Palatinate wrote to parents on 18 March 2026 about data that criminals had published after a hacker attack on schools in the city. heise reported that school data had appeared on the darknet and that an affected person filed a criminal complaint. The exact amount and kind of data was not made public in the reports available.",
+   "status_note": "Confirmed by the city of Speyer in a letter to parents; the scope of the published data is not public.",
+   "data_types": [
+    "personal data of pupils, parents and staff"
+   ],
+   "advice": [
+    "Parents and staff in Speyer: read the city's letter and follow its instructions.",
+    "Be wary of emails, letters or calls that use school details to ask for money or personal information."
+   ],
+   "sources": [
+    {
+     "name": "Stadt Speyer (letter to parents, 18 March 2026)",
+     "url": "https://www.speyer.de/de/rathaus/medieninformationen/aktuelle-informationen/aktueller-sachstand-zu-datenveroeffentlichung-aus-hackerangriff/2026-03-18-elternbrief-cyberangriff.pdf?cid=4eos",
+     "kind": "official"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11212918",
+     "kind": "news"
+    },
+    {
+     "name": "Die Rheinpfalz",
+     "url": "https://www.rheinpfalz.de/lokal/speyer_artikel,-hackerangriff-auf-schulen-das-ist-bisher-bekannt-_arid,5735298.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.speyer.de/de/rathaus/medieninformationen/aktuelle-informationen/aktueller-sachstand-zu-datenveroeffentlichung-aus-hackerangriff/2026-03-18-elternbrief-cyberangriff.pdf?cid=4eos"
+    }
+   ]
+  },
+  {
+   "id": "x-outage-2026-03",
+   "date": "2026-03-18",
+   "org": "X (Twitter)",
+   "title": "X (Twitter) hit by outages on 18 and 26 March",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "Social network X failed for many users on Wednesday 18 March 2026; more than 26,000 problem reports were logged on Downdetector and feeds did not load. Another disruption with access problems in several countries followed on 26 March. X gave no cause.",
+   "status_note": "No sign of an attack reported; X gave no statement.",
+   "sources": [
+    {
+     "name": "Tom's Guide",
+     "url": "https://www.tomsguide.com/news/live/twitter-x-outage-march-18-2026",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/news/live/x-is-down-march-2026",
+     "kind": "news"
+    },
+    {
+     "name": "FOX 13 Seattle",
+     "url": "https://www.fox13seattle.com/news/is-x-twitter-down-over-26k-reports-outages-wednesday",
+     "kind": "news"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/technology/story/elon-musk-owned-x-faces-fresh-outage-users-flag-access-issues-globally-522471-2026-03-26",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.tomsguide.com/news/live/twitter-x-outage-march-18-2026"
+    }
+   ]
+  },
+  {
+   "id": "psn-outage-2026-03",
+   "date": "2026-03-21",
+   "org": "PlayStation Network (Sony)",
+   "title": "PlayStation Network (Sony) outage locks players out over a weekend",
+   "country": "JP",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "Sony's PlayStation Network failed worldwide on Saturday 21 March 2026. Thousands of players could not sign in or start some games, and some users still had problems after the main outage ended. Sony gave no cause.",
+   "status_note": "No sign of an attack reported; Sony gave no detailed explanation.",
+   "sources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/news/live/psn-down-21-march-2026",
+     "kind": "news"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/PlayStation-Network-suffers-massive-outage-with-down-servers-blocking-games-from-launching.1256388.0.html",
+     "kind": "news"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/03/24/a-major-gaming-service-went-dark-at-the-worst-time",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.techradar.com/news/live/psn-down-21-march-2026"
+    }
+   ]
   }
  ]
 }
