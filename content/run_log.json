@@ -1276,6 +1276,43 @@
     "Outside this run's months but missing from the tracker: Deutsche Bank supplier breach claimed by the UnSafe group (July 2026, Deutsche Bank later confirmed customer data exposed at a provider); Spotify outage on 29 Sept 2026 was left out because duration/scale could not be confirmed from snippets.",
     "deutsche-bank-leak-2026-11 is a leak of internal files reported by media; it is unclear whether a cyberattack was involved – status 'reported'."
    ]
+  },
+  {
+   "at": "2026-12-22T08:05",
+   "by": "scheduled run (search-results only, no page fetches)",
+   "searches": 68,
+   "coverage": {
+    "checked": 14,
+    "missing_found": 2
+   },
+   "new": [
+    "kambly-2026-12",
+    "chu-bordeaux-2026-12"
+   ],
+   "updated": [
+    "ringcentral-2026-08",
+    "asos-2026-10",
+    "kodak-2026-06"
+   ],
+   "backfilled": [],
+   "second_sources": 2,
+   "followups": [
+    "ringcentral-2026-08",
+    "asos-2026-10",
+    "kodak-2026-06"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "No new scam alert this run (W52 so far: 1 of 3). A Verbraucherzentrale warning about fake Apobank / Volks- und Raiffeisenbank letters with QR codes sent as registered mail (verbraucherzentrale.de/warnungen/...-127561) was found, but its publication date could not be determined from search results – please check whether it is recent enough to add.",
+    "Kambly (kambly-2026-12): only the press-release title and headlines were visible; whether customer data were taken is unknown. Recheck next run.",
+    "chu-bordeaux-2026-12: dated 1 Dec (first reports); 4 million figure attributed to AFP. Attacker group not named in the snippets.",
+    "Not added, needs a decision: the international Akira takedown with Swiss participation (netzwoche 15 Dec) – a law-enforcement action, not an incident; Intersolve gift-card outage in the Netherlands (early Dec) – unclear whether it meets the 1-million threshold; CSC Telecom Latvia leak of 125 million SMS (Nov) – messages, not people, so scope unclear.",
+    "Coverage lists (watson/20min tickers, privacyguides 18 Dec roundup, konbriefing, BACS weekly review 51) could not be read through search results; their newest items may still be missing.",
+    "Second-source candidates without a usable news source: v-fraas-2026-02 (only ransomware trackers), rhb-vereina-2026-01.",
+    "Steps 8 (dead links – link_report empty), 11 (no material change to summary pages), 12 (weekly intro – Tuesday) not needed. DE translations backlog: 0 missing."
+   ]
   }
  ]
 }

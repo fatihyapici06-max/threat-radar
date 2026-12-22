@@ -3777,6 +3777,11 @@
      "name": "L'essentiel (AFP)",
      "url": "https://www.lessentiel.lu/de/story/schweiz-hacker-stehlen-tausende-daten-von-polizisten-und-richtern-103688865",
      "kind": "news"
+    },
+    {
+     "name": "20 Minuten",
+     "url": "https://www.20min.ch/story/cyberangriff-im-wallis-hacker-erbeuten-sensible-daten-von-polizisten-und-richtern-103688828",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-22",
@@ -6730,7 +6735,7 @@
    "id": "asos-2026-10",
    "date": "2026-10-06",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "ASOS",
    "title": "ASOS breach exposes customer data after 'HACKED' app alerts",
    "country": "GB",
@@ -6738,7 +6743,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Fashion retailer ASOS confirmed customer data was exposed after users received app notifications saying 'HACKED'.",
+   "summary": "Fashion retailer ASOS confirmed that customer data was exposed after users received app notifications saying 'HACKED'. ASOS linked the breach to a social-engineering attack in which an employee's login details were stolen. According to later updates, the attackers took customer details and shopping searches; ASOS says payment card data was not affected. The UK National Cyber Security Centre published guidance for affected customers.",
    "sources": [
     {
      "name": "Bright Defense",
@@ -6749,6 +6754,21 @@
      "name": "Cyber Management Alliance (Oct roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-data-breaches-ransomware-attacks-october-2026",
      "kind": "news"
+    },
+    {
+     "name": "UK NCSC",
+     "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/asos-links-data-breach-to-social-engineering-attack-credential-theft/",
+     "kind": "news"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://malwarebytes.com/blog/data-breaches/2026/10/asos-breach-update-hackers-stole-customer-details-and-shopping-searches",
+     "kind": "news"
     }
    ],
    "data_types": [
@@ -6757,7 +6777,15 @@
    "advice": [
     "Ignore messages asking you to 'verify' your ASOS account through a link.",
     "Change your ASOS password if you reuse it elsewhere."
-   ]
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "ASOS traced the breach to stolen employee credentials; UK NCSC published advice for affected customers",
+     "source": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "dk-cpr-2026-10",
@@ -7390,28 +7418,56 @@
    "id": "ringcentral-2026-08",
    "date": "2026-08-18",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "RingCentral",
    "title": "RingCentral breach exposes data of 1.6 million accounts",
    "country": "US",
    "sector": "Software",
    "type": "data_breach",
    "status": "reported",
-   "confidence": 75,
-   "summary": "A data breach at RingCentral exposed information of about 1.6 million accounts.",
+   "confidence": 80,
+   "summary": "A data breach at cloud phone and video provider RingCentral exposed information linked to about 1.6 million accounts. The extortion group ShinyHunters claimed responsibility. The breach service Have I Been Pwned has loaded the data and counts about 1.6 million email addresses, so users can check whether they are affected.",
    "sources": [
     {
      "name": "Privacy Guides",
      "url": "https://privacyguides.org/news/2026/08/21/data-breach-roundup-august-14-20-2026",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/ringcentral-data-breach-exposed-info-of-16-million-accounts",
+     "kind": "news"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/RingCentral",
+     "kind": "official"
+    },
+    {
+     "name": "SC World",
+     "url": "https://scworld.com/brief/shinyhunters-group-claims-responsibility-for-ringcentral-data-breach",
+     "kind": "news"
     }
    ],
    "records": 1600000,
-   "records_basis": "estimated by Privacy Guides",
+   "records_basis": "verified by HIBP",
    "data_types": [
     "account information"
    ],
-   "hibp": "RingCentral"
+   "hibp": "RingCentral",
+   "actor": "ShinyHunters",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Have I Been Pwned lists the breach with about 1.6 million email addresses; ShinyHunters claimed responsibility",
+     "source": "https://haveibeenpwned.com/Breach/RingCentral"
+    }
+   ],
+   "checked": "2026-12-22",
+   "advice": [
+    "Check on haveibeenpwned.com whether your email address is in the RingCentral breach.",
+    "Expect phishing emails that pretend to come from RingCentral and do not click links in them."
+   ]
   },
   {
    "id": "baxter-2026-08",
@@ -7688,7 +7744,7 @@
    "id": "kodak-2026-06",
    "date": "2026-06-20",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Kodak",
    "title": "Kodak confirms breach as ShinyHunters claims 2.2 million records",
    "country": "US",
@@ -7696,17 +7752,40 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Kodak confirmed a June data breach and says it was contained. ShinyHunters claims 2.2 million customer and corporate records.",
+   "summary": "Kodak confirmed a data breach in June 2026 after the extortion group ShinyHunters claimed the attack and set a deadline for leaking the data. Kodak says the incident was contained. ShinyHunters claims to hold 2.2 million customer and corporate records; Kodak has not confirmed that number. No later public update on the final number of affected people was found.",
    "sources": [
     {
      "name": "Bright Defense",
      "url": "https://www.brightdefense.com/news/ivanti-data-breach/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/kodak-admits-data-breach-after-shinyhunters-hack-claims/",
+     "kind": "news"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/blog/news/2026/06/kodak-confirms-breach-as-shinyhunters-leak-threat-reaches-deadline",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
    "records": 2200000,
-   "records_basis": "claimed"
+   "records_basis": "claimed",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Rechecked: Kodak's confirmation backed by further reports; no final number of affected people published",
+     "source": "https://bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "one-medical-2026-06",
@@ -10027,11 +10106,16 @@
      "name": "heise online",
      "url": "https://heise.de/-11156378",
      "kind": "news"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/lokales/rems-murr-kreis/forscherfabrik-in-schorndorf-cyber-angriff-hacker-koennten-bis-zu-20000-nutzerdaten-abgegriffen-haben-78869540.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Schorndorf",
     "lat": 48.8053,
@@ -12474,6 +12558,11 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/flickr-discloses-potential-data-breach-exposing-users-names-emails/",
+     "kind": "news"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/02/06/flickr_emails_users_about_data_breach/",
      "kind": "news"
     }
    ],
@@ -16208,6 +16297,114 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.lenouvelliste.ch/valais/haut-valais/victime-dune-cyberattaque-lentreprise-valaisanne-bringhen-tient-tete-aux-pirates-nous-ne-paierons-rien-1521878"
+    }
+   ]
+  },
+  {
+   "id": "kambly-2026-12",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "org": "Kambly",
+   "title": "Kambly: cyber incident takes biscuit maker's webshop offline before Christmas",
+   "country": "CH",
+   "place": {
+    "name": "Trubschachen",
+    "lat": 46.9222,
+    "lon": 7.8456
+   },
+   "sector": "Food & beverage",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "The Emmental biscuit maker Kambly announced a cyber incident in a press release dated 17 December 2026. Its online shop had to be taken offline shortly before Christmas, in the middle of the busiest selling season. The company has not publicly named the attackers, and the reports do not say whether customer data were taken.",
+   "status_note": "Incident confirmed by Kambly's own press release; extent and any data outflow not yet known.",
+   "advice": [
+    "If you ordered from the Kambly webshop, be careful with emails or calls about your order, refunds or payment, and check them with Kambly directly."
+   ],
+   "sources": [
+    {
+     "name": "Kambly (press release, 17 Dec 2026)",
+     "url": "https://kambly.com/app/uploads/2026/12/Medienmitteilung_Cybervorfall-Kambly-SA_20261217.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "Berner Zeitung",
+     "url": "https://www.bernerzeitung.ch/cyberangriff-auf-kambly-webshop-in-trubschachen-offline-128350344897",
+     "kind": "news"
+    },
+    {
+     "name": "Neo1",
+     "url": "https://www.neo1.ch/artikel/cyber-vorfall-bei-kambly",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://kambly.com/app/uploads/2026/12/Medienmitteilung_Cybervorfall-Kambly-SA_20261217.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chu-bordeaux-2026-12",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "org": "CHU de Bordeaux",
+   "title": "CHU de Bordeaux confirms theft of patient data; files on about 4 million people published",
+   "country": "FR",
+   "sector": "Healthcare",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 4000000,
+   "records_basis": "estimated by AFP",
+   "data_types": [
+    "names",
+    "contact details",
+    "administrative patient data",
+    "medical record extracts"
+   ],
+   "summary": "Bordeaux University Hospital (CHU de Bordeaux) confirmed that attackers stole data from its systems; French media report about 30 GB, including some 2 GB from the electronic patient record. On 4 December AFP reported that data on nearly four million people had been published on the dark web. It is one of the largest hospital data leaks in France this year. Patients should expect fraud attempts that use their real details.",
+   "status_note": "Theft confirmed by the hospital; the figure of about 4 million people comes from AFP reporting.",
+   "advice": [
+    "Be wary of calls, emails or text messages that mention your hospital stay, treatment or health insurance and ask for payment or bank details.",
+    "Never give out your bank details or the codes you receive by text message, even if the caller knows your medical data.",
+    "Keep an eye on your health-insurance (Ameli) and bank statements for unknown transactions."
+   ],
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/fr/info-en-continu/20261204-cyberattaque-au-chu-de-bordeaux-les-donn%C3%A9es-d-environ-quatre-millions-de-patients-sur-le-dark-web",
+     "kind": "news"
+    },
+    {
+     "name": "ICI (France Bleu)",
+     "url": "https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/cyberattaque-au-chu-de-bordeaux-les-donnees-de-pres-de-quatre-millions-de-personnes-concernees-4297138",
+     "kind": "news"
+    },
+    {
+     "name": "Clubic",
+     "url": "https://www.clubic.com/actualite-642019-le-chu-de-bordeaux-confirme-le-vol-de-donnees-de-patients.html",
+     "kind": "news"
+    },
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.france24.com/fr/info-en-continu/20261204-cyberattaque-au-chu-de-bordeaux-les-donn%C3%A9es-d-environ-quatre-millions-de-patients-sur-le-dark-web"
     }
    ]
   }
