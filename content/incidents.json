@@ -15420,6 +15420,747 @@
      "source": "https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html"
     }
    ]
+  },
+  {
+   "id": "pyur-2026-11",
+   "date": "2026-11-02",
+   "org": "Pÿur (Tele Columbus)",
+   "title": "Pÿur: cable provider Tele Columbus reports theft of customer data including bank details",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "bank account details"
+   ],
+   "summary": "Tele Columbus, which sells internet, TV and phone under the Pÿur brand, informed customers at the start of November 2026 that attackers had taken customer data. According to heise and other reports, bank details used for direct debit are among the data, and former customers may also be affected. The incident was reported in the same days as the attack on notebooksbilliger.de.",
+   "status_note": "Data theft confirmed by the company; number of affected customers not confirmed in the sources used.",
+   "advice": [
+    "Check your bank statements for direct debits you do not recognise and have unauthorised ones reversed by your bank.",
+    "Be careful with calls or emails about your Pÿur contract, unpaid bills or 'security checks' – Pÿur does not ask for passwords or full bank details by phone."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/11/02/cybervorfaelle-telekolumbus-netz-gmbh-pyur-bianance-und-mehr/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html"
+    }
+   ]
+  },
+  {
+   "id": "casinos-austria-2026-11",
+   "date": "2026-11-04",
+   "org": "Casinos Austria",
+   "title": "Casinos Austria: attackers take data of about 150,000 webshop customers",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 150000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "phone numbers"
+   ],
+   "summary": "Casinos Austria said in early November 2026 that attackers had taken customer data from its online shop. About 150,000 customers are affected, according to ORF and other Austrian media. The company says bank and card data were not taken.",
+   "status_note": "Confirmed by Casinos Austria; bank data not affected according to the company.",
+   "advice": [
+    "Be careful with emails, SMS or calls that refer to Casinos Austria vouchers, winnings or orders and ask for payment or card details.",
+    "If you used the same password for the Casinos Austria shop elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "wien.ORF.at",
+     "url": "https://wien.orf.at/stories/3378579/",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/cyberangriff-auf-casinos-austria-150000-kundendaten-abgegriffen-art-343848",
+     "kind": "news"
+    },
+    {
+     "name": "news.at",
+     "url": "https://www.news.at/wirtschaft/cyberangriff-auf-casinos-kundendaten-weg-bankdaten-nicht",
+     "kind": "news"
+    },
+    {
+     "name": "Heute",
+     "url": "https://www.heute.at/s/150000-betroffene-hacker-attacke-auf-casinos-austria-120278188",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://wien.orf.at/stories/3378579/"
+    }
+   ]
+  },
+  {
+   "id": "brenner-base-tunnel-2026-11",
+   "date": "2026-11-05",
+   "org": "Brenner Base Tunnel (BBT SE)",
+   "title": "Brenner Base Tunnel company confirms data access after Everest group demands ransom",
+   "country": "AT",
+   "place": {
+    "name": "Innsbruck",
+    "lat": 47.2692,
+    "lon": 11.4041
+   },
+   "sector": "Logistics",
+   "type": "extortion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "Everest",
+   "summary": "BBT SE, the Austrian-Italian company building the Brenner Base Tunnel railway link, confirmed in early November 2026 that attackers had accessed its data. The extortion group Everest claimed to have stolen 812 GB and demanded a ransom; BBT said it would not pay. Construction work was not reported to be affected.",
+   "status_note": "Data access confirmed by BBT; the 812 GB figure is the group's claim.",
+   "sources": [
+    {
+     "name": "Tiroler Tageszeitung",
+     "url": "https://www.tt.com/artikel/30946313/hackerangriff-auf-brenner-basistunnel-gesellschaft-bestaetigt-cyberattacke",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/cyberangriff-auf-brenner-basistunnel-hacker-fordern-loesegeld-fuer-812-gigabyte-an-daten-art-344015",
+     "kind": "news"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/sicherheit-cyberattacke-auf-brennerbasistunnel-firma/100268200.html",
+     "kind": "news"
+    },
+    {
+     "name": "UnserTirol24",
+     "url": "https://www.unsertirol24.com/2026/11/06/hackerangriff-auf-brennerbasistunnel-datenzugriff-bestaetigt-viele-fragen-offen/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.tt.com/artikel/30946313/hackerangriff-auf-brenner-basistunnel-gesellschaft-bestaetigt-cyberattacke"
+    }
+   ]
+  },
+  {
+   "id": "mindfactory-2026-11",
+   "date": "2026-11-06",
+   "org": "Mindfactory",
+   "title": "Mindfactory: computer hardware retailer resets customer passwords after cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Wilhelmshaven",
+    "lat": 53.53,
+    "lon": 8.11
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "passwords (encrypted)"
+   ],
+   "summary": "The German online hardware retailer Mindfactory reported a cyberattack on 6 November 2026 and reset all customer passwords as a precaution. According to reports, customers' address data and stored passwords may have been taken. It was the second attack on a German computer retailer within days, after notebooksbilliger.de.",
+   "status_note": "Attack confirmed by Mindfactory; which data was actually taken was not finally confirmed in the sources used.",
+   "advice": [
+    "Set a new password for your Mindfactory account using the reset link only from the official website.",
+    "If you used the same password elsewhere, change it there.",
+    "Be careful with emails about orders or payment problems that seem to come from Mindfactory."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/11/07/cybervorfall-bei-mindfactory-zum-6-11-2026-bekannt-geworden/",
+     "kind": "news"
+    },
+    {
+     "name": "GameStar",
+     "url": "https://www.gamestar.de/artikel/mindfactory-cyberangriff-kundendaten-passwoerter-zurueckgesetzt,3462625.html",
+     "kind": "news"
+    },
+    {
+     "name": "TECHBOOK",
+     "url": "https://www.techbook.de/news/mindfactory-hack-passwoerter",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/11/07/cybervorfall-bei-mindfactory-zum-6-11-2026-bekannt-geworden/"
+    }
+   ]
+  },
+  {
+   "id": "mittwald-2026-11",
+   "date": "2026-11-07",
+   "org": "Mittwald",
+   "title": "Mittwald: attack via AI interface (MCP server) compromises 56 customer projects at web host",
+   "country": "DE",
+   "place": {
+    "name": "Espelkamp",
+    "lat": 52.3833,
+    "lon": 8.6167
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The German web hosting company Mittwald said in November 2026 that attackers had abused its MCP server, an interface that lets AI assistants manage hosting accounts, and compromised 56 customer projects. The company took the interface offline, informed affected customers and later reported further disruptions. The Record described it as one of the first known attacks on a company through such an AI agent interface.",
+   "status_note": "Confirmed by Mittwald; 56 projects affected according to the company.",
+   "advice": [
+    "If you host websites at Mittwald, check the company's notices and change access data for your projects if asked to."
+   ],
+   "sources": [
+    {
+     "name": "webhosting.today",
+     "url": "https://webhosting.today/2026/11/09/mittwald-traces-a-breach-of-56-customer-projects-to-its-mcp-server/",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-germany-ai-mittwald",
+     "kind": "news"
+    },
+    {
+     "name": "ms-aktuell",
+     "url": "https://ms-aktuell.de/welt/cyberangriff-mittwald-08-11-2026/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://webhosting.today/2026/11/09/mittwald-traces-a-breach-of-56-customer-projects-to-its-mcp-server/"
+    }
+   ]
+  },
+  {
+   "id": "office-partner-2026-11",
+   "date": "2026-11-07",
+   "org": "Office Partner",
+   "title": "Office Partner: IT retailer reports theft of customer data and passwords from service provider",
+   "country": "DE",
+   "place": {
+    "name": "Gescher",
+    "lat": 51.9536,
+    "lon": 7.0058
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "passwords",
+    "invoices"
+   ],
+   "summary": "The German IT and office equipment retailer Office Partner informed customers in November 2026 about a security incident in which customer data was copied at a service provider. According to reports, names, addresses, email addresses, passwords and invoices are affected. It followed similar incidents at notebooksbilliger.de and Mindfactory a few days earlier.",
+   "status_note": "Confirmed by Office Partner in customer notifications; number of affected customers not published.",
+   "advice": [
+    "Change your Office Partner password and any other account where you used the same password.",
+    "Be careful with emails that refer to real Office Partner orders or invoices and ask you to pay or log in via a link."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/11/17/sicherheitsvorfall-bei-office-partner-7-11-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "PC Games Hardware",
+     "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/office-partner-datenleck-kundendaten-passwoerter-1560335/",
+     "kind": "news"
+    },
+    {
+     "name": "channelpartner.de",
+     "url": "https://www.channelpartner.de/article/4250099/cyberangriff-auf-office-partner.html",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/11/17/sicherheitsvorfall-bei-office-partner-7-11-2026/"
+    }
+   ]
+  },
+  {
+   "id": "erowa-2026-11",
+   "date": "2026-11-10",
+   "org": "Erowa",
+   "title": "Erowa: Swiss machine tool supplier confirms possible data outflow after Akira claim",
+   "country": "CH",
+   "place": {
+    "name": "Büron",
+    "lat": 47.2128,
+    "lon": 8.0923
+   },
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "Akira",
+   "summary": "Erowa, a Swiss maker of clamping and automation systems for machine tools, confirmed in November 2026 a possible outflow of data after the ransomware group Akira claimed an attack. According to reports, the group says it took 538 GB of company data. Erowa has not said publicly which data is affected.",
+   "status_note": "Possible data outflow confirmed by Erowa; the 538 GB figure is the group's claim.",
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/erowa-bestaetigt-moeglichen-datenabfluss-20261110",
+     "kind": "news"
+    },
+    {
+     "name": "Ayi NEDJIMI Consultants",
+     "url": "https://ayinedjimi-consultants.fr/news/akira-ransomware-erowa-538go-fabricant-suisse-2026",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/erowa-bestaetigt-moeglichen-datenabfluss-20261110"
+    }
+   ]
+  },
+  {
+   "id": "quantum-systems-2026-11",
+   "date": "2026-11-12",
+   "org": "Quantum Systems",
+   "title": "Quantum Systems: cyberattack on drone maker leads Bundeswehr to ground drones temporarily",
+   "country": "DE",
+   "place": {
+    "name": "Gilching",
+    "lat": 48.1086,
+    "lon": 11.2939
+   },
+   "sector": "Manufacturing",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The Bavarian drone manufacturer Quantum Systems reported a cyberattack in November 2026. According to several reports, a manipulated update for its QBase ground control software was involved, and the Bundeswehr grounded its Quantum drones as a precaution. The company said on 13 November that the drones were flying again; the Bavarian public prosecutor's office for cybercrime opened an investigation.",
+   "status_note": "Attack confirmed by Quantum Systems; the role of a manipulated software update is reported by media.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack",
+     "kind": "news"
+    },
+    {
+     "name": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/cyberangriff-quantum-systems-ruestungs-start-up-100.html",
+     "kind": "news"
+    },
+    {
+     "name": "euronews",
+     "url": "https://de.euronews.com/2026/11/13/bundeswehr-besorgt-nach-cyberangriff-auf-deutschen-drohnen-hersteller-quantum",
+     "kind": "news"
+    },
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/2026-11-13-quantum-systems-says-grounded-german-military-drones-flying-again-after-cyberattack/",
+     "kind": "news"
+    },
+    {
+     "name": "inFranken.de",
+     "url": "https://www.infranken.de/deutschland/generalstaatsanwalt-ermittelt-nach-cyberattacke-auf-quantum-art-6411085",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "deutsche-bank-leak-2026-11",
+   "date": "2026-11-17",
+   "org": "Deutsche Bank",
+   "title": "Deutsche Bank: leak of about 15 million internal files, Hesse data protection authority investigates",
+   "country": "DE",
+   "place": {
+    "name": "Frankfurt am Main",
+    "lat": 50.1109,
+    "lon": 8.6821
+   },
+   "sector": "Finance",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "data_types": [
+    "internal documents",
+    "client transaction records"
+   ],
+   "summary": "In November 2026 several media outlets reported on a leak of about 15 million internal Deutsche Bank files, including records on client transactions. The data protection authority of the state of Hesse opened an investigation into how the bank handled the data, according to Euronews and Bloomberg Government. How the files left the bank was not clear from the reports.",
+   "status_note": "Leak and regulator probe reported by several outlets; how the files were obtained is not established.",
+   "advice": [
+    "Deutsche Bank customers should be careful with calls or emails that refer to the leak and ask for account or login details – the bank does not ask for these by phone."
+   ],
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/18/data-watchdog-probes-massive-deutsche-bank-leak-of-15m-files",
+     "kind": "news"
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/banking-law/deutsche-bank-probed-by-regulator-over-data-handling-after-leak",
+     "kind": "news"
+    },
+    {
+     "name": "The Paypers",
+     "url": "https://thepaypers.com/fraud-and-fincrime/news/hesse-data-watchdog-opens-probe-into-deutsche-bank-over-data-leak",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.euronews.com/2026/11/18/data-watchdog-probes-massive-deutsche-bank-leak-of-15m-files"
+    }
+   ]
+  },
+  {
+   "id": "domainfactory-2026-11",
+   "date": "2026-11-19",
+   "org": "DomainFactory",
+   "title": "DomainFactory: attacker accessed reseller portal of web host, customers told to change passwords",
+   "country": "DE",
+   "place": {
+    "name": "Ismaning",
+    "lat": 48.2264,
+    "lon": 11.6725
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "access data",
+    "database passwords"
+   ],
+   "summary": "The web host DomainFactory informed customers in November 2026 that an attacker had got into its reseller hosting portal at the end of October. According to reports, access data and passwords, including database passwords, may have been seen, and customers were asked to change their passwords by 20 November. DomainFactory belongs to the GoDaddy group and hosts many small business websites in Germany and Austria.",
+   "status_note": "Confirmed by DomainFactory in customer notifications.",
+   "advice": [
+    "If you have a DomainFactory account, change your control panel, FTP, email and database passwords.",
+    "Check your websites for unknown files or changes."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/11/19/domainfactory-opfer-eines-cyberangriffs-ende-oktober-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "nbreview.de",
+     "url": "https://nbreview.de/security-briefing-19-11-2026-kritische-nginx-luecken-mit-angriffscode-erste-angriffe-auf-java4shell-einbruch-bei-domainfactory/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/11/19/domainfactory-opfer-eines-cyberangriffs-ende-oktober-2026/"
+    }
+   ]
+  },
+  {
+   "id": "austria-foreign-ministry-2026-11",
+   "date": "2026-11-20",
+   "org": "Austrian Foreign Ministry (BMEIA)",
+   "title": "Austrian Foreign Ministry: externally run website hacked, staff contact details viewed",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "staff contact details"
+   ],
+   "summary": "Austria's Foreign Ministry said in November 2026 that attackers had broken into one of its websites, which is run by an outside provider, the week before. According to the ministry, contact details of diplomatic staff were viewed. Critics noted that the ministry reported the attack about a week after it happened.",
+   "status_note": "Confirmed by the ministry.",
+   "sources": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3448812/",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/203680/hacking/cyberattack-on-austrian-foreign-ministry-exposes-diplomatic-staff-data.html",
+     "kind": "news"
+    },
+    {
+     "name": "UnserTirol24",
+     "url": "https://www.unsertirol24.com/2026/11/21/cyberangriff-auf-aussenministerium/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://orf.at/stories/3448812/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ai-agent-attacks-2026-11",
+   "date": "2026-11-25",
+   "title": "Federal cybersecurity office reports first AI-agent attacks on Swiss critical infrastructure",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Energy",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The Federal Office for Cybersecurity (BACS) said in late November 2026 that it had confirmed the first attacks in Switzerland carried out with autonomous AI agents, including against operators of critical infrastructure. At first five cases were confirmed; by early December the office had received twelve reports and counted about ten affected institutions, among them the university USI in Lugano. BACS urged organisations to install security updates within 24 hours because AI tools exploit new flaws very quickly.",
+   "status_note": "Confirmed by the federal cybersecurity office; most affected organisations were not named.",
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-11-25/cyberangriffe-mit-ki-agenten-erreichen-die-schweiz",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/various/federal-authorities-have-recorded-twelve-reports-of-attacks-involving-ai-agents/92495077",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-02/ki-agenten-greifen-zehn-schweizer-institutionen-an",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz"
+    }
+   ]
+  },
+  {
+   "id": "1password-2026-11",
+   "date": "2026-11-27",
+   "org": "1Password",
+   "title": "1Password: customer names, emails and source code taken after employee GitHub account breach",
+   "country": "CA",
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "data_types": [
+    "names",
+    "emails",
+    "account information"
+   ],
+   "summary": "The password manager 1Password confirmed in late November 2026 that attackers had used a compromised employee GitHub account to reach backend systems and copied some customer account data, such as names and email addresses, as well as internal source code. The company says password vaults are end-to-end encrypted and were not affected. 1Password is widely used by individuals and businesses in Switzerland, Germany and Austria.",
+   "status_note": "Confirmed by 1Password; vaults not affected according to the company.",
+   "advice": [
+    "Your stored passwords are not affected according to 1Password, but be very careful with emails asking you to 'verify' your 1Password account or enter your secret key.",
+    "Never enter your 1Password account password or secret key on a page you reached through a link in an email."
+   ],
+   "sources": [
+    {
+     "name": "1Password",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach",
+     "kind": "news"
+    },
+    {
+     "name": "CSO Online",
+     "url": "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-11-27/1password-meldet-datenabfluss",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    }
+   ]
+  },
+  {
+   "id": "pcloud-2026-11",
+   "date": "2026-11-30",
+   "org": "pCloud",
+   "title": "pCloud: attackers reach encrypted vaults of Swiss cloud provider's password manager",
+   "country": "CH",
+   "place": {
+    "name": "Baar",
+    "lat": 47.1963,
+    "lon": 8.5295
+   },
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "emails",
+    "encrypted password vaults"
+   ],
+   "summary": "The Swiss cloud storage provider pCloud confirmed at the end of November 2026 a cyberattack on its password manager pCloud Pass, after users had reported logins from unknown devices. The company first reported exposed email addresses and later said the attackers had also accessed encrypted password vaults. pCloud urged users to reset their security settings.",
+   "status_note": "Confirmed by pCloud; the vaults are encrypted, but their strength depends on each user's master password.",
+   "advice": [
+    "If you use pCloud Pass, change your master password and then change the most important passwords stored in it (email, banking).",
+    "Turn on two-factor authentication wherever possible.",
+    "Check the list of devices connected to your pCloud account and remove unknown ones."
+   ],
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-11-30/hacker-greifen-passwortmanager-von-pcloud-an",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.netzwoche.ch/news/2026-11-30/hacker-greifen-passwortmanager-von-pcloud-an"
+    }
+   ]
   }
  ]
 }
