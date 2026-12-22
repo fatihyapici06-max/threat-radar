@@ -986,6 +986,87 @@
     "Chat & Ask AI: country set to TR (developer Codeway, Istanbul) from memory – verify.",
     "Not checked due to search limit: outages of Steam/PSN, Spotify, Netflix, WhatsApp, Discord in Jan/Feb; Austrian regional media (ORF regional, NÖN, OÖN) and Watchlist Internet for Feb."
    ]
+  },
+  {
+   "at": "2026-12-22T05:23",
+   "by": "scheduled one-off history backfill (March and April 2026)",
+   "searches": 105,
+   "new": [
+    "sunrise-2026-03",
+    "matten-2026-03",
+    "ec-cloud-2026-03",
+    "westfield-de-2026-03",
+    "kirstein-2026-03",
+    "regio-it-2026-03",
+    "claude-outage-2026-03",
+    "ch-fake-job-sites-2026-03",
+    "ch-classifieds-phishing-2026-03",
+    "sunrise-outage-2026-04",
+    "lift-ag-2026-04",
+    "appenzell-innerrhoden-2026-04",
+    "sportradar-2026-04",
+    "ch-fake-bank-staff-2026-04",
+    "ch-hallo-mami-2026-04",
+    "intersport-austria-2026-04",
+    "autovista-2026-04",
+    "spree-neisse-2026-04",
+    "gambio-2026-04",
+    "rituals-2026-04",
+    "hasbro-2026-04"
+   ],
+   "updated": [
+    "eurail-2026-01",
+    "vetroz-2026-04"
+   ],
+   "backfilled": [
+    "sunrise-2026-03",
+    "matten-2026-03",
+    "ec-cloud-2026-03",
+    "westfield-de-2026-03",
+    "kirstein-2026-03",
+    "regio-it-2026-03",
+    "claude-outage-2026-03",
+    "ch-fake-job-sites-2026-03",
+    "ch-classifieds-phishing-2026-03",
+    "sunrise-outage-2026-04",
+    "lift-ag-2026-04",
+    "appenzell-innerrhoden-2026-04",
+    "sportradar-2026-04",
+    "ch-fake-bank-staff-2026-04",
+    "ch-hallo-mami-2026-04",
+    "intersport-austria-2026-04",
+    "autovista-2026-04",
+    "spree-neisse-2026-04",
+    "gambio-2026-04",
+    "rituals-2026-04",
+    "hasbro-2026-04",
+    "eurail-2026-01",
+    "vetroz-2026-04"
+   ],
+   "months": {
+    "2026-03": {
+     "before": 6,
+     "after": 15
+    },
+    "2026-04": {
+     "before": 10,
+     "after": 22
+    }
+   },
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Research used WebSearch result titles and URLs only (no page fetches, as instructed); summaries of the 21 new entries rest on headlines of several outlets and should be rechecked against the articles on a normal run.",
+    "lift-ag-2026-04: place set to Münchwilen TG but the company's head office could not be verified from search results – please check.",
+    "sunrise-2026-03: Sunrise's own reaction to the claimed sale of 6 million customer records was not found – status left as claimed.",
+    "sportradar-2026-04: claim by TeamPCP/Vect only; no statement by Sportradar found – status claimed.",
+    "Apfelkiste.ch (19,000 customers' data openly accessible, court ruling) was found but dates to May 2026 – not added in this run; add with the May backfill.",
+    "Eichstätt city administration cyberattack and the Steiermark school case (Bildungsdirektion called an early report false) could not be dated/verified from titles – not added.",
+    "March and April remain below the 40-incident target (15 and 22): Swiss sources show relatively few named incidents for these months (BACS/Check Point reported fewer attacks in March); German municipal and SME cases from kommunaler-notbetrieb.de and konbriefing need page access to list completely."
+   ]
   }
  ]
 }

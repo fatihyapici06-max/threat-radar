@@ -8513,7 +8513,7 @@
    "id": "vetroz-2026-04",
    "date": "2026-04-13",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Municipality of Vétroz",
    "title": "Valais municipality Vétroz paralysed by cyberattack",
    "country": "CH",
@@ -8521,7 +8521,7 @@
    "type": "disruption",
    "status": "confirmed",
    "confidence": 80,
-   "actor": null,
+   "actor": "Akira",
    "data_types": [],
    "summary": "A cyberattack paralysed the administration of the Valais municipality of Vétroz. Ten days after it became known, the municipality said most services were available again.",
    "status_note": "Confirmed by the municipality.",
@@ -8533,14 +8533,31 @@
      "name": "netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-04-27/walliser-gemeinde-vetroz-erholt-sich-von-einem-cyberangriff",
      "kind": "news"
+    },
+    {
+     "name": "ICTjournal",
+     "url": "https://www.ictjournal.ch/news/2026-04-24/cyberattaque-en-valais-la-commune-de-vetroz-retablit-ses-services-et-porte-plainte",
+     "kind": "news"
+    },
+    {
+     "name": "Inside IT",
+     "url": "https://www.inside-it.ch/folgenschwerer-cyberangriff-im-wallis-20260422",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Vétroz",
     "lat": 46.2219,
     "lon": 7.2797
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Vétroz restored its services and filed a criminal complaint against the Akira ransomware group",
+     "source": "https://www.ictjournal.ch/news/2026-04-24/cyberattaque-en-valais-la-commune-de-vetroz-retablit-ses-services-et-porte-plainte"
+    }
+   ]
   },
   {
    "id": "tedox-2026-04",
@@ -11117,6 +11134,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/eurail-says-stolen-traveler-data-now-up-for-sale-on-dark-web/",
      "kind": "news"
+    },
+    {
+     "name": "Inside IT",
+     "url": "https://www.inside-it.ch/attacke-auf-interrail-anbieter-legte-300000-passnummern-offen-20260413",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
@@ -11127,6 +11149,11 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/internet-kriminalitaet-hacker-klauen-daten-von-interrail-kunden"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "April 2026: around 300,000 passport numbers were exposed in the attack, Inside IT reported",
+     "source": "https://www.inside-it.ch/attacke-auf-interrail-anbieter-legte-300000-passnummern-offen-20260413"
     }
    ]
   },
@@ -13091,6 +13118,573 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.ncsc.admin.ch/ncsc/de/home/aktuell/im-fokus/2026/wochenrueckblick_13.html"
+    }
+   ]
+  },
+  {
+   "id": "sunrise-outage-2026-04",
+   "date": "2026-04-14",
+   "org": "Sunrise",
+   "title": "Sunrise: configuration error disrupts services and customer support – not a cyberattack",
+   "country": "CH",
+   "place": {
+    "name": "Opfikon",
+    "lat": 47.4319,
+    "lon": 8.5715
+   },
+   "sector": "Telecom",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "On 14 April 2026 many Sunrise customers reported technical problems, and the provider's customer service and sales platforms could not be reached for several hours. Sunrise said a faulty configuration during maintenance work caused the disruption and later reported that it had been fixed.",
+   "status_note": "Not a cyberattack: Sunrise named a configuration error during maintenance as the cause.",
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-04-15/konfigurationsfehler-sorgt-bei-sunrise-fuer-stoerungen",
+     "kind": "news"
+    },
+    {
+     "name": "20 Minuten",
+     "url": "https://www.20min.ch/story/panne-bei-wartung-sunrise-stoerung-auch-ausfall-beim-support-103546023",
+     "kind": "news"
+    },
+    {
+     "name": "watson",
+     "url": "https://www.watson.ch/schweiz/digital/219106252-sunrise-meldet-stoerung-ist-wieder-behoben",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.netzwoche.ch/news/2026-04-15/konfigurationsfehler-sorgt-bei-sunrise-fuer-stoerungen"
+    }
+   ]
+  },
+  {
+   "id": "lift-ag-2026-04",
+   "date": "2026-04-21",
+   "org": "Lift AG",
+   "title": "Lift AG: Swiss elevator maker confirms cyberattack, DragonForce claims it",
+   "country": "CH",
+   "place": {
+    "name": "Münchwilen",
+    "lat": 47.4744,
+    "lon": 8.9967
+   },
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "DragonForce (claimed)",
+   "summary": "Swiss elevator manufacturer Lift AG confirmed a cyberattack and published information about the incident on its website. The ransomware group DragonForce listed the company as a victim on its leak site and claims to have stolen data. Lift AG did not say in the sources used which data was affected.",
+   "status_note": "Attack confirmed by Lift AG; data theft claimed by DragonForce.",
+   "sources": [
+    {
+     "name": "Inside IT",
+     "url": "https://www.inside-it.ch/dragonforce-greift-schweizer-lifthersteller-an-20260421",
+     "kind": "news"
+    },
+    {
+     "name": "Lift AG (statement)",
+     "url": "https://liftag.ch/cyberangriff-information/",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/dragonforce-greift-schweizer-lifthersteller-an-20260421"
+    }
+   ]
+  },
+  {
+   "id": "appenzell-innerrhoden-2026-04",
+   "date": "2026-04-01",
+   "org": "Canton of Appenzell Innerrhoden",
+   "title": "Appenzell Innerrhoden: canton hands sensitive data to journalists on a USB stick by mistake",
+   "country": "CH",
+   "place": {
+    "name": "Appenzell",
+    "lat": 47.3308,
+    "lon": 9.4086
+   },
+   "sector": "Government",
+   "type": "other",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "At a media conference, the cantonal administration of Appenzell Innerrhoden gave journalists a USB stick that, by mistake, also contained highly sensitive data, according to Blick including salary information and lists of debtors. The canton confirmed the data breach.",
+   "status_note": "Not a cyberattack: a data handling error confirmed by the canton.",
+   "data_types": [
+    "salary data",
+    "lists of debtors"
+   ],
+   "advice": [
+    "People in Appenzell Innerrhoden: be wary of unexpected letters, calls or emails that mention your salary or debts and ask for payment."
+   ],
+   "sources": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/datenpanne-in-innerrhoden-kantonale-verwaltung-gibt-aus-versehen-sensible-daten-an-zeitung",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/politik/riesen-panne-in-appenzell-innerrhoden-mit-usb-stick-journalist-erhaelt-loehne-und-schuldnerlisten-von-kanton-id21835642.html",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-04-02/appenzell-innerrhoden-gibt-sensible-daten-an-medien-weiter",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.srf.ch/news/schweiz/datenpanne-in-innerrhoden-kantonale-verwaltung-gibt-aus-versehen-sensible-daten-an-zeitung"
+    }
+   ]
+  },
+  {
+   "id": "sportradar-2026-04",
+   "date": "2026-04-02",
+   "org": "Sportradar",
+   "title": "Sportradar: hackers claim supply-chain breach at St. Gallen sports data firm",
+   "country": "CH",
+   "place": {
+    "name": "St. Gallen",
+    "lat": 47.4245,
+    "lon": 9.3767
+   },
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "claimed",
+   "confidence": 40,
+   "actor": "TeamPCP and Vect (claimed)",
+   "records": 28829,
+   "records_basis": "claimed",
+   "summary": "The groups TeamPCP and Vect claim they broke into sports data company Sportradar, based in St. Gallen, through the compromised security tool Trivy, the same supply-chain campaign that hit the European Commission. They say they took about 28,800 records, including personal data, access keys and logins of business partners such as betting firms and sports federations. Security researchers reported the claim; Sportradar had not confirmed a breach in the sources used.",
+   "status_note": "Claim by the attackers, reported by several security researchers and blogs; not confirmed by Sportradar.",
+   "sources": [
+    {
+     "name": "SANS Internet Storm Center",
+     "url": "https://isc.sans.edu/diary/TeamPCP+Supply+Chain+Campaign+Update+006+CERTEU+Confirms+European+Commission+Cloud+Breach+Sportradar+Details+Emerge+and+Mandiant+Quantifies+Campaign+at+1000+SaaS+Environments/32864",
+     "kind": "researcher"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/04/03/cybervorfaelle-und-schwachstellen-april-2026-sportradar-ag-onlineshops-etc/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://isc.sans.edu/diary/TeamPCP+Supply+Chain+Campaign+Update+006+CERTEU+Confirms+European+Commission+Cloud+Breach+Sportradar+Details+Emerge+and+Mandiant+Quantifies+Campaign+at+1000+SaaS+Environments/32864"
+    }
+   ]
+  },
+  {
+   "id": "ch-fake-bank-staff-2026-04",
+   "date": "2026-04-14",
+   "title": "Switzerland: fake bank employees ask victims to install remote-access software",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Finance",
+   "type": "fraud",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "BACS warned about callers who pretend to work for a bank and persuade people to install remote-maintenance software on their computer or phone. Once connected, the fraudsters can see and control the device, including e-banking, and trigger payments in the victim's name.",
+   "status_note": "Official warning by BACS (weekly review, week 15); no victim numbers published.",
+   "advice": [
+    "Your bank will never ask you to install remote-access software such as AnyDesk or TeamViewer.",
+    "Hang up and call your bank yourself on the number on your card or in its app.",
+    "If you already gave access, disconnect the device from the internet and contact your bank immediately."
+   ],
+   "sources": [
+    {
+     "name": "BACS weekly review week 15",
+     "url": "https://www.bacs.admin.ch/de/26w15-de",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/de/26w15-de"
+    }
+   ]
+  },
+  {
+   "id": "ch-hallo-mami-2026-04",
+   "date": "2026-04-28",
+   "title": "Switzerland: 'Hello Mum, my phone is broken' messages target parents",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Other",
+   "type": "fraud",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "BACS warned again about messages from an unknown number in which scammers pose as a son or daughter whose phone is supposedly broken. After a short chat they ask for an urgent payment, for example for a bill that cannot be paid from the 'new' phone.",
+   "status_note": "Official warning by BACS (weekly review, week 17); no victim numbers published.",
+   "advice": [
+    "If a 'child' writes from a new number, call the old number or ask a question only your child can answer.",
+    "Never transfer money because of a chat message without speaking to the person first.",
+    "Report the number to the police and block it."
+   ],
+   "sources": [
+    {
+     "name": "BACS weekly review week 17",
+     "url": "https://www.bacs.admin.ch/de/26w17-de",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/de/26w17-de"
+    }
+   ]
+  },
+  {
+   "id": "intersport-austria-2026-04",
+   "date": "2026-04-23",
+   "org": "Intersport Austria",
+   "title": "Intersport Austria: hackers steal customer data from online shop",
+   "country": "AT",
+   "place": {
+    "name": "Wels",
+    "lat": 48.1575,
+    "lon": 14.0289
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Sports retailer Intersport Austria warned its customers that criminals had accessed customer data through an outside attack in mid-April 2026. According to Austrian media, names, addresses and phone numbers of online-shop customers were affected. The company informed customers and warned of follow-up scams.",
+   "status_note": "Confirmed by Intersport Austria; number of affected customers not published in the sources used.",
+   "data_types": [
+    "names",
+    "addresses",
+    "phone numbers"
+   ],
+   "advice": [
+    "Intersport customers in Austria: expect fake calls, SMS or parcel messages that use your name and address.",
+    "Never give codes or card details to a caller claiming to be from Intersport or a delivery service.",
+    "Report suspicious messages to Watchlist Internet (watchlist-internet.at)."
+   ],
+   "sources": [
+    {
+     "name": "futurezone",
+     "url": "https://futurezone.at/digital-life/intersport-hacker-angriff-kriminelle-daten-gestohlen-kunden-online-shop/403153415",
+     "kind": "news"
+    },
+    {
+     "name": "OÖ Nachrichten",
+     "url": "https://www.nachrichten.at/wirtschaft/warnung-hacker-stahlen-daten-von-intersport-kunden;art15,4163753",
+     "kind": "news"
+    },
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/oesterreich/5202604231004/hacker-angriff-intersport-warnt-jetzt-alle-kunden/",
+     "kind": "news"
+    },
+    {
+     "name": "Heute",
+     "url": "https://www.heute.at/s/hacker-stahlen-daten-von-beliebtem-sporthaendler-120186540",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://futurezone.at/digital-life/intersport-hacker-angriff-kriminelle-daten-gestohlen-kunden-online-shop/403153415"
+    }
+   ]
+  },
+  {
+   "id": "autovista-2026-04",
+   "date": "2026-04-15",
+   "org": "Autovista Group (Eurotax, Schwacke)",
+   "title": "Autovista: ransomware knocks out Eurotax and Schwacke vehicle data, slowing Austrian insurers",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Software",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Vehicle data provider Autovista, which runs the Eurotax, Schwacke and Glass's valuation services, confirmed a ransomware attack that disrupted its services across Europe. In Austria insurers and car dealers rely on Eurotax data to value vehicles, so claims and quotes were delayed for days. By the end of April the systems were gradually coming back.",
+   "status_note": "Ransomware attack confirmed by Autovista; no group publicly named in the sources used.",
+   "sources": [
+    {
+     "name": "ORF Oberösterreich",
+     "url": "https://ooe.orf.at/stories/3352061/",
+     "kind": "news"
+    },
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/oesterreich/5202604291519/cyberangriff-auf-eurotax-mutter-autovista-systeme-kehren-schrittweise-zurueck/",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/ransomware-angriff-autovista",
+     "kind": "news"
+    },
+    {
+     "name": "The Cyber Signal",
+     "url": "https://www.thecybersignal.com/autovista-group-confirms-ransomware-attack-sparking-european-automotive-data-blackout/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://ooe.orf.at/stories/3352061/"
+    }
+   ]
+  },
+  {
+   "id": "spree-neisse-2026-04",
+   "date": "2026-04-17",
+   "org": "Landkreis Spree-Neiße",
+   "title": "Landkreis Spree-Neiße: citizens' personal data stolen from district administration",
+   "country": "DE",
+   "place": {
+    "name": "Forst (Lausitz)",
+    "lat": 51.7356,
+    "lon": 14.6339
+   },
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The district administration of Spree-Neiße in Brandenburg reported a data protection incident in which personal data of citizens were affected. Regional media reported that hackers had stolen the data. The district called it a data protection incident rather than a hacker attack and informed the people concerned.",
+   "status_note": "Data protection incident confirmed by the district; how the data was taken was not fully explained.",
+   "data_types": [
+    "personal data of citizens"
+   ],
+   "advice": [
+    "Residents of Spree-Neiße: be wary of letters, calls or emails that refer to your dealings with the district office.",
+    "Never pay fees or give bank details after an unexpected request – call the district office yourself to check."
+   ],
+   "sources": [
+    {
+     "name": "Radio Cottbus",
+     "url": "https://www.radiocottbus.de/lausitz-news/2026/04/17/landkreis-spree-neisse-meldet-datenschutzvorfall-buergerdaten-betroffen/",
+     "kind": "news"
+    },
+    {
+     "name": "Radio Lausitz",
+     "url": "https://www.radiolausitz.de/beitrag/hackerangriff-auf-kreisverwaltung-spree-neisse-behoerde-spricht-von-datenschutzvorfall-889679/",
+     "kind": "news"
+    },
+    {
+     "name": "Spreewald-Nachrichten",
+     "url": "https://www.spreewald-nachrichten.de/2026/04/17/hacker-stehlen-personendaten-was-buerger-jetzt-wissen-muessen/",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunaler Notbetrieb",
+     "url": "https://kommunaler-notbetrieb.de/2026/04/17/kreisverwaltung-spree-neisse/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.radiocottbus.de/lausitz-news/2026/04/17/landkreis-spree-neisse-meldet-datenschutzvorfall-buergerdaten-betroffen/"
+    }
+   ]
+  },
+  {
+   "id": "gambio-2026-04",
+   "date": "2026-04-02",
+   "org": "Gambio",
+   "title": "Gambio: attack wave hijacks online shops and injects malicious code",
+   "country": "DE",
+   "place": {
+    "name": "Bremen",
+    "lat": 53.0793,
+    "lon": 8.8017
+   },
+   "sector": "Software",
+   "type": "vulnerability_exploitation",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "In early April 2026 attackers took over many German online shops running the Gambio shop software and planted malicious code in them. In some shops the code read credit card details as customers paid. Gambio reported a security incident to its users and worked with shop operators on cleaning up the affected installations.",
+   "status_note": "Security incident confirmed by Gambio; number of affected shops and customers unknown.",
+   "data_types": [
+    "payment card data (some shops)"
+   ],
+   "advice": [
+    "If you paid by card in a smaller German online shop in spring 2026, check your card statements and report unknown charges to your bank.",
+    "Use payment methods with extra protection, such as 3-D Secure or a virtual card, for small shops."
+   ],
+   "sources": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/verheerende-angriffswelle-hacker-kapern-onlineshops-und-schleusen-schadcode-ein-2604-207368.html",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11229889",
+     "kind": "news"
+    },
+    {
+     "name": "Gambio forum (official update)",
+     "url": "https://www.gambio.de/forum/threads/update-zum-sicherheitsvorfall-status-quo-gemeinsamer-weg-zurueck-zur-normalitaet.52782/page-3",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.golem.de/news/verheerende-angriffswelle-hacker-kapern-onlineshops-und-schleusen-schadcode-ein-2604-207368.html"
+    }
+   ]
+  },
+  {
+   "id": "rituals-2026-04",
+   "date": "2026-04-22",
+   "org": "Rituals",
+   "title": "Rituals confirms theft of My Rituals loyalty member data",
+   "country": "NL",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Dutch cosmetics chain Rituals, which has many shops in Germany, Austria and Switzerland, confirmed that hackers stole customer records from its My Rituals loyalty programme. Reports said millions of members could be affected. Rituals informed customers and warned them to watch for phishing.",
+   "status_note": "Breach confirmed by Rituals; exact number of affected members not confirmed.",
+   "data_types": [
+    "My Rituals membership data",
+    "names",
+    "contact details"
+   ],
+   "advice": [
+    "My Rituals members: expect phishing emails about gifts, points or vouchers – log in only through the Rituals app or website you open yourself.",
+    "Change your Rituals password and any other account where you used the same one."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/04/22/cosmetics-giant-rituals-confirms-data-breach-of-customer-membership-records/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cosmetics-giant-rituals-discloses-data-breach-affecting-customers/",
+     "kind": "news"
+    },
+    {
+     "name": "RetailDetail",
+     "url": "https://www.retaildetail.eu/news/beauty-care/hackers-steal-customer-data-from-rituals/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://techcrunch.com/2026/04/22/cosmetics-giant-rituals-confirms-data-breach-of-customer-membership-records/"
+    }
+   ]
+  },
+  {
+   "id": "hasbro-2026-04",
+   "date": "2026-04-01",
+   "org": "Hasbro",
+   "title": "Hasbro: cyberattack forces toy maker to take systems offline",
+   "country": "US",
+   "sector": "Manufacturing",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Toy maker Hasbro, known for Monopoly, Transformers and Peppa Pig, confirmed a cybersecurity incident and took parts of its IT systems offline to contain it. The company warned that full recovery could take several weeks and said it was investigating whether data had been taken.",
+   "status_note": "Incident confirmed by Hasbro; data theft not confirmed in the sources used.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/04/01/hasbro-hacked-may-take-several-weeks-to-recover/",
+     "kind": "news"
+    },
+    {
+     "name": "Hasbro (incident updates)",
+     "url": "https://newsroom.hasbro.com/node/36661",
+     "kind": "official"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11244979",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://techcrunch.com/2026/04/01/hasbro-hacked-may-take-several-weeks-to-recover/"
     }
    ]
   }
