@@ -7902,7 +7902,7 @@
    "id": "ifage-2026-05",
    "date": "2026-05-18",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Ifage (Geneva adult education foundation)",
    "title": "Ifage: staff, learner and client data stolen and partly published by DragonForce",
    "country": "CH",
@@ -7930,14 +7930,34 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-05-18/genfer-stiftung-fuer-erwachsenenbildung-verliert-personaldaten",
      "kind": "news"
+    },
+    {
+     "name": "ICTjournal",
+     "url": "https://www.ictjournal.ch/news/2026-07-17/cyberattaque-contre-lifage-les-pirates-de-dragonforce-menacent-de-publier-la-masse",
+     "kind": "news"
+    },
+    {
+     "name": "ICTjournal",
+     "url": "https://www.ictjournal.ch/news/2026-08-03/cyberattaque-contre-lifage-des-donnees-dapprenants-ont-ete-derobees-update",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-05-18/genfer-stiftung-fuer-erwachsenenbildung-verliert-personaldaten"
+    },
+    {
+     "date": "2026-07-17",
+     "change": "DragonForce threatened to publish the stolen data",
+     "source": "https://www.ictjournal.ch/news/2026-07-17/cyberattaque-contre-lifage-les-pirates-de-dragonforce-menacent-de-publier-la-masse"
+    },
+    {
+     "date": "2026-08-03",
+     "change": "Ifage confirmed that learner data was also stolen",
+     "source": "https://www.ictjournal.ch/news/2026-08-03/cyberattaque-contre-lifage-des-donnees-dapprenants-ont-ete-derobees-update"
     }
    ],
    "place": {
@@ -14277,6 +14297,359 @@
      "source": "https://techcrunch.com/2026/06/23/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach/"
     }
    ]
+  },
+  {
+   "id": "accenture-2026-07",
+   "date": "2026-07-08",
+   "org": "Accenture",
+   "title": "Accenture confirms security incident after hacker offers 35 GB of stolen data",
+   "country": "IE",
+   "sector": "IT services",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "source code",
+    "internal documents"
+   ],
+   "summary": "A hacker offered about 35 GB of data said to come from the consulting and IT group Accenture for sale, including source code and access keys for cloud systems. Accenture acknowledged a security incident and said it is investigating. How many clients are affected has not been made public.",
+   "status_note": "Incident acknowledged by Accenture; the content of the stolen data is described by the seller and by media reports.",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/07/08/accenture-data-breach-2026",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/accenture-confirms-breach-after-hacker-offers-stolen-data-for-sale",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://techradar.com/pro/security/accenture-confirms-breach-after-hacker-steals-35gb-of-source-code-and-other-data",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://helpnetsecurity.com/2026/07/08/accenture-data-breach-2026"
+    }
+   ]
+  },
+  {
+   "id": "gsw-kamen-2026-07",
+   "date": "2026-07-11",
+   "org": "GSW Gemeinschaftsstadtwerke Kamen, Bönen, Bergkamen",
+   "title": "GSW municipal utility (Kamen, Bönen, Bergkamen): customer data stolen in cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Kamen",
+    "lat": 51.5917,
+    "lon": 7.6653
+   },
+   "sector": "Energy",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "Qilin",
+   "records": 60000,
+   "records_basis": "estimated by it-daily.net",
+   "data_types": [
+    "names",
+    "addresses",
+    "customer numbers"
+   ],
+   "summary": "The municipal utility GSW, which supplies energy and water to Kamen, Bönen and Bergkamen in North Rhine-Westphalia, took internal systems offline after a cyberattack in July 2026. Customer data was later found on the dark web; media reports speak of around 60,000 affected customers. The ransomware group Qilin listed the utility as a victim. Energy and water supply continued, and the systems were later brought back online.",
+   "status_note": "Attack confirmed by GSW; the number of affected customers comes from media reports.",
+   "advice": [
+    "Expect fake letters, emails or doorstep visits that use your GSW customer number – check with GSW directly before paying anything.",
+    "Check your bank account for unexpected direct debits."
+   ],
+   "sources": [
+    {
+     "name": "ZfK",
+     "url": "https://www.zfk.de/unternehmen/nachrichten/gsw-nehmen-nach-cyberangriff-interne-systeme-offline",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/hackerangriff-60-000-gsw-kunden",
+     "kind": "news"
+    },
+    {
+     "name": "ZfK",
+     "url": "https://www.zfk.de/unternehmen/nachrichten/cyberangriff-kundendaten-darknet-gsw-stadtwerke-energie",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT-Blog",
+     "url": "https://borncity.com/blog/2026/07/11/cybervorfaelle-bei-accenture-eu-kommission-lidl-stadtwerke-kamen-und-sicherheitswarnungen/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.zfk.de/unternehmen/nachrichten/gsw-nehmen-nach-cyberangriff-interne-systeme-offline"
+    }
+   ]
+  },
+  {
+   "id": "zego-2026-07",
+   "date": "2026-07-13",
+   "org": "Zego (textile finishing, Aschaffenburg)",
+   "title": "Zego: textile company files for insolvency after cyberattack stopped production for six weeks",
+   "country": "DE",
+   "place": {
+    "name": "Aschaffenburg",
+    "lat": 49.9769,
+    "lon": 9.1484
+   },
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The Bavarian textile finishing company Zego in Aschaffenburg filed for insolvency in July 2026. The company says a cyberattack had brought its production to a standstill for about six weeks and that it could not recover from the losses. The case shows how one attack can threaten the survival of a medium-sized firm.",
+   "status_note": "Insolvency and its link to the cyberattack stated by the company, as reported by several outlets.",
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/07/13/german-firm-files-for-insolvency-blames-cybercrims-who-shut-down-production-for-6-weeks/5270524",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/cyberangriff-zego-insolvenz",
+     "kind": "news"
+    },
+    {
+     "name": "Tagesspiegel Background",
+     "url": "https://background.tagesspiegel.de/it-und-cybersicherheit/briefing/cyberangriff-treibt-textilfirma-in-die-insolvenz",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.theregister.com/2026/07/13/german-firm-files-for-insolvency-blames-cybercrims-who-shut-down-production-for-6-weeks/5270524"
+    }
+   ]
+  },
+  {
+   "id": "iwb-2026-07",
+   "date": "2026-07-15",
+   "org": "IWB (Industrielle Werke Basel)",
+   "title": "IWB (Industrielle Werke Basel): address data of 40,000 customers stolen at a service provider",
+   "country": "CH",
+   "place": {
+    "name": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886
+   },
+   "sector": "Energy",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 40000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "addresses"
+   ],
+   "summary": "Basel's energy and water utility IWB reported in July 2026 that attackers had broken into the systems of an external service provider and taken customer data. According to IWB, address data of about 40,000 customers is affected; IWB's own systems were not hacked. Customers were informed and warned about possible fraud attempts.",
+   "status_note": "Confirmed by IWB; the name of the service provider was not published.",
+   "advice": [
+    "Be careful with letters, emails or calls that claim to come from IWB and ask for payments or bank details – check them using the contact details on your IWB bill.",
+    "Never give out passwords or card details on the phone."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/kundendaten-der-industriellen-werke-basel-gestohlen-20260715",
+     "kind": "news"
+    },
+    {
+     "name": "Basler Zeitung",
+     "url": "https://www.bazonline.ch/cyberangriff-iwb-basel-hacker-stehlen-daten-von-40000-kunden-375350938952",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-07-15/cyberangriff-auf-dienstleister-trifft-industrielle-werke-basel",
+     "kind": "news"
+    },
+    {
+     "name": "OnlineReports",
+     "url": "https://onlinereports.ch/a/cyberangriff-auf-iwb-dienstleister-40000-kundendaten-entwendet",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/kundendaten-der-industriellen-werke-basel-gestohlen-20260715"
+    }
+   ]
+  },
+  {
+   "id": "meta-outage-2026-07",
+   "date": "2026-07-19",
+   "org": "Meta",
+   "title": "Meta outage: Instagram and Facebook down for hours worldwide – not a cyberattack",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "resolved",
+   "confidence": 85,
+   "summary": "On 19 July 2026 Instagram, Facebook and Messenger could not be used or loaded only partly for several hours in many countries, including Germany, Austria and Switzerland. Meta restored the services later the same day.",
+   "status_note": "No sign of a cyberattack in the sources used; reported as a technical outage.",
+   "sources": [
+    {
+     "name": "Borns IT-Blog",
+     "url": "https://borncity.com/news/meta-ausfall-19-juli-instagram-und-facebook-stundenlang-offline/",
+     "kind": "news"
+    },
+    {
+     "name": "Mothership",
+     "url": "https://mothership.sg/2026/07/facebook-instagram-messenger-down-desktop/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/news/meta-ausfall-19-juli-instagram-und-facebook-stundenlang-offline/"
+    }
+   ]
+  },
+  {
+   "id": "lecos-leipzig-2026-07",
+   "date": "2026-07-21",
+   "org": "Lecos (City of Leipzig IT provider)",
+   "title": "Lecos: cyberattack on Leipzig's municipal IT provider – data of city institutions stolen",
+   "country": "DE",
+   "place": {
+    "name": "Leipzig",
+    "lat": 51.3397,
+    "lon": 12.3731
+   },
+   "sector": "Public sector IT",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Lecos, the IT service provider of the City of Leipzig, was hit by a cyberattack in July 2026. The city said data was taken and named the municipal institutions affected, among them the city's cultural venues. The incident was reported to the police and the data protection authority.",
+   "status_note": "Confirmed by the City of Leipzig; the exact amount and type of stolen data was not clear from the sources used.",
+   "advice": [
+    "If you bought tickets or are registered with a Leipzig municipal institution, watch out for phishing emails that refer to it."
+   ],
+   "sources": [
+    {
+     "name": "Leipziger Internet Zeitung",
+     "url": "https://www.l-iz.de/melder/wortmelder/2026/07/cyberangriff-auf-leipziger-it-dienstleister-lecos-665009",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/leipzig-meldet-datenklau-diese-einrichtungen-sind-betroffen",
+     "kind": "news"
+    },
+    {
+     "name": "Volksstimme",
+     "url": "https://www.volksstimme.de/panorama/cyberangriff-trifft-stadtische-kulturbetriebe-in-leipzig-4288468",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.l-iz.de/melder/wortmelder/2026/07/cyberangriff-auf-leipziger-it-dienstleister-lecos-665009"
+    }
+   ]
+  },
+  {
+   "id": "stadler-2026-07",
+   "date": "2026-07-21",
+   "org": "Stadler Rail",
+   "title": "Stadler Rail: hackers take data from supplier exchange platform and demand CHF 10 million",
+   "country": "CH",
+   "place": {
+    "name": "Bussnang",
+    "lat": 47.5586,
+    "lon": 9.0819
+   },
+   "sector": "Manufacturing",
+   "type": "extortion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "Everest",
+   "data_types": [
+    "business documents"
+   ],
+   "summary": "The Thurgau train maker Stadler Rail said in July 2026 that criminals had accessed a data exchange platform it uses with suppliers and demanded a ransom of CHF 10 million. Stadler refused to pay and said its own IT systems were not compromised and no security-relevant data was stolen; operations continued normally. The Everest group, which claimed the attack, began publishing data at the end of July.",
+   "status_note": "Attack and ransom demand confirmed by Stadler; the extent of the published data is not confirmed.",
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/stadler-gibt-entwarnung-nach-cyberangriff-20260721",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/07/23/stadler-everest-ransom-demand/",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/various/stadler-hit-by-a-cyberattack-10-million-demanded-as-ransom/91777189",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/cyberkriminelle-veroeffentlichen-daten-von-stadler-rail-20260730",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/stadler-gibt-entwarnung-nach-cyberangriff-20260721"
+    },
+    {
+     "date": "2026-07-30",
+     "change": "Everest started publishing data from the attack",
+     "source": "https://www.inside-it.ch/cyberkriminelle-veroeffentlichen-daten-von-stadler-rail-20260730"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
   }
  ]
 }
