@@ -483,6 +483,36 @@
      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
     }
    ]
+  },
+  {
+   "id": "trivago-whatsapp-2026-12",
+   "date": "2026-12-22",
+   "title": "Fake WhatsApp messages quoting real trivago Deals hotel bookings",
+   "channel": "WhatsApp, SMS and email",
+   "impersonates": "trivago",
+   "related": "trivago-deals-2026-12",
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "looks_like": "A message that knows your real hotel, travel dates and name and says the booking must be confirmed or paid again through a link, otherwise it will be cancelled.",
+   "do": [
+    "Don't pay or click – check the booking yourself in your trivago account or directly with the hotel.",
+    "Real booking details in a message don't prove it's genuine.",
+    "If you entered card details, call your bank and block the card."
+   ],
+   "basis": "Precaution because trivago Deals confirmed that booking details were obtained by an outside party and reports describe WhatsApp phishing using them.",
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/21/reisebuchungen-sicherheitsvorfaelle-bei-amadeus-euro-star-voffice-trivago/"
+    }
+   ]
   }
  ]
 }

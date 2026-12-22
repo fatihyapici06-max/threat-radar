@@ -3449,7 +3449,7 @@
     "phone numbers",
     "order history"
    ],
-   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC and several French brands. Payment data was not included, according to Barnes & Noble.",
+   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
@@ -3480,6 +3480,16 @@
      "name": "ms-aktuell (dpa)",
      "url": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/",
      "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html",
+     "kind": "news"
+    },
+    {
+     "name": "PC Games Hardware",
+     "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/Caseking-Datenleck-Yotpo-Kundendaten-1563077/",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-22",
@@ -3493,6 +3503,11 @@
      "date": "2026-12-22",
      "change": "IKEA Deutschland is notifying affected German IKEA Family members by email (see ikea-de-yotpo-2026-12)",
      "source": "https://ms-aktuell.de/welt/ikea-datenleck-yotpo-21-12-2026/"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "German online shops Flaconi, Lampenwelt and Caseking are also notifying customers affected via Yotpo",
+     "source": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
     }
    ]
   },
@@ -16405,6 +16420,182 @@
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.france24.com/fr/info-en-continu/20261204-cyberattaque-au-chu-de-bordeaux-les-donn%C3%A9es-d-environ-quatre-millions-de-patients-sur-le-dark-web"
+    }
+   ]
+  },
+  {
+   "id": "rockhouse-salzburg-2026-12",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "org": "Rockhouse Salzburg",
+   "title": "Rockhouse Salzburg: hackers steal data of up to 29,000 customers",
+   "country": "AT",
+   "place": {
+    "name": "Salzburg",
+    "lat": 47.8095,
+    "lon": 13.055
+   },
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 29000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "customer contact details"
+   ],
+   "summary": "The Salzburg concert venue Rockhouse says hackers stole customer data. According to reports, up to 29,000 customers are affected and security gaps apparently went unnoticed for years. The venue informed affected customers; the exact data fields were not visible in the reports we found.",
+   "status_note": "Confirmed by the venue according to ORF Salzburg, Salzburger Nachrichten and Der Standard.",
+   "advice": [
+    "Be wary of emails about concert tickets, refunds or vouchers that seem to come from Rockhouse – buy and check tickets only on the official website.",
+    "Change your Rockhouse password, and any other account where you used the same password."
+   ],
+   "sources": [
+    {
+     "name": "salzburg.ORF.at",
+     "url": "https://salzburg.orf.at/stories/3382771/",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburger Nachrichten",
+     "url": "https://www.sn.at/salzburg/chronik/salzburger-rockhouse-hacker-stehlen-kundendaten-art-688146",
+     "kind": "news"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/salzburg/stadt/hacker-angriff-auf-salzburger-rockhouse-das-muesst-ihr-jetzt-wissen-art-347107",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://salzburg.orf.at/stories/3382771/"
+    }
+   ]
+  },
+  {
+   "id": "mydealz-2026-12",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "org": "mydealz",
+   "title": "mydealz: attackers copy user data and password hashes via third-party software",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "usernames",
+    "emails",
+    "password hashes"
+   ],
+   "summary": "The German deals community mydealz warned its users that unauthorised persons got into its systems through software from a third-party provider and copied user data, including email addresses and protected (hashed) passwords. According to reports the attackers went unnoticed for about twelve days; the Pepper Bonus programme is also mentioned. The number of affected users was not given.",
+   "status_note": "Confirmed by mydealz in a security notice to its users; number of affected accounts not disclosed.",
+   "advice": [
+    "Change your mydealz password, and change it anywhere else you used the same one.",
+    "Expect phishing emails that pretend to come from mydealz or a shop – don't click links, open the website yourself.",
+    "Switch on two-factor authentication where the service offers it."
+   ],
+   "sources": [
+    {
+     "name": "mydealz (security notice)",
+     "url": "https://www.mydealz.de/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-mydealz-nutzerdaten-2897843",
+     "kind": "official"
+    },
+    {
+     "name": "WinFuture",
+     "url": "https://winfuture.de/news,163464.html",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter.de",
+     "url": "https://wortfilter.de/mydealz-hack/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.mydealz.de/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-mydealz-nutzerdaten-2897843"
+    }
+   ]
+  },
+  {
+   "id": "trivago-deals-2026-12",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "org": "trivago",
+   "title": "trivago Deals: outside party obtained customers' booking details",
+   "country": "DE",
+   "place": {
+    "name": "Düsseldorf",
+    "lat": 51.2277,
+    "lon": 6.7735
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "booking details",
+    "contact details"
+   ],
+   "summary": "trivago's booking service trivago Deals told customers that an outside party obtained booking information. Reports say the stolen details are already being used for targeted phishing, for example WhatsApp messages that quote a real booking and ask for payment. trivago has not said how many customers are affected; payment card details were not mentioned as affected in the reports we found.",
+   "status_note": "Confirmed by trivago according to heise and Escudo Digital; number of affected customers not disclosed.",
+   "advice": [
+    "Never pay for a hotel booking through a link sent by WhatsApp, SMS or email – check the booking in your trivago or hotel account yourself.",
+    "A message that knows your real hotel and dates is not proof that it is genuine.",
+    "If you already paid through such a link, contact your bank immediately."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html",
+     "kind": "news"
+    },
+    {
+     "name": "Escudo Digital",
+     "url": "https://www.escudodigital.com/en/cybersecurity/trivago-confirms-cyberattack-exposing-customers-booking-data.html",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/21/reisebuchungen-sicherheitsvorfaelle-bei-amadeus-euro-star-voffice-trivago/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
     }
    ]
   }

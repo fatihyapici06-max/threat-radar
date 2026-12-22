@@ -1313,6 +1313,40 @@
     "Second-source candidates without a usable news source: v-fraas-2026-02 (only ransomware trackers), rhb-vereina-2026-01.",
     "Steps 8 (dead links – link_report empty), 11 (no material change to summary pages), 12 (weekly intro – Tuesday) not needed. DE translations backlog: 0 missing."
    ]
+  },
+  {
+   "at": "2026-12-22T12:10",
+   "by": "scheduled run (search-results only, no page fetches)",
+   "searches": 38,
+   "coverage": {
+    "checked": 12,
+    "missing_found": 3
+   },
+   "new": [
+    "rockhouse-salzburg-2026-12",
+    "mydealz-2026-12",
+    "trivago-deals-2026-12"
+   ],
+   "updated": [
+    "yotpo-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "trivago-whatsapp-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "Second run today (08:05 run already did update pass, second sources and follow-ups); this run focused on coverage/discovery. Steps 6, 7, 9 (backfill) not done this run.",
+    "rockhouse-salzburg-2026-12: exact data fields not visible in search snippets – entry says 'customer contact details'; please check ORF/SN article and refine.",
+    "mydealz-2026-12: report date set to 18 Dec as an estimate (security notice date not visible in snippets); number of affected users unknown.",
+    "trivago-deals-2026-12: confirmation rests on heise/Escudo Digital wording; affected count and data fields unclear. brands.json not updated for trivago – official domains could not be confirmed without opening the company's website.",
+    "Not added, date unclear from search results (possibly older or out of the 14-day window): Viato and Lighthouse hotel booking-data leaks (tageskarte.io), vOffice holiday-rental software incident (borncity 21 Dec roundup), Untereisesheim municipality data on darknet (kommunal.de), LUP-Kliniken data outflow (aerzteblatt).",
+    "Yotpo: German shops Flaconi, Lampenwelt and Caseking added to yotpo-2026-12 rather than as separate entries – decide whether separate DE pages are wanted.",
+    "Weekly scam-alert count W52: 2 of 3 so far."
+   ]
   }
  ]
 }
