@@ -173,6 +173,11 @@
      "name": "SALZBURG24",
      "url": "https://www.salzburg24.at/news/salzburg/datenleck-im-tourismus-97-salzburger-hotelbetriebe-von-hackerangriff-betroffen-art-343111",
      "kind": "news"
+    },
+    {
+     "name": "Tiroler Tageszeitung",
+     "url": "https://www.tt.com/artikel/30945740/softwarefirma-im-bezirk-schwaz-gehackt-betrueger-fragten-kreditkartendaten-ab",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
@@ -183,6 +188,11 @@
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.salzburg24.at/news/salzburg/datenleck-im-tourismus-97-salzburger-hotelbetriebe-von-hackerangriff-betroffen-art-343111"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Added report that a booking software firm in the Schwaz district of Tyrol was hacked at the same time and fraudsters then asked hotel guests for card details",
+     "source": "https://www.tt.com/artikel/30945740/softwarefirma-im-bezirk-schwaz-gehackt-betrueger-fragten-kreditkartendaten-ab"
     }
    ]
   },
@@ -15246,6 +15256,168 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.eweek.com/news/chatgpt-claude-grok-gemini-outages/"
+    }
+   ]
+  },
+  {
+   "id": "beyond-gravity-2026-10",
+   "date": "2026-10-06",
+   "org": "Beyond Gravity",
+   "title": "Beyond Gravity: Swiss space supplier hit by cyberattack, China suspected",
+   "country": "CH",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   },
+   "sector": "Aviation",
+   "type": "state_sponsored",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Beyond Gravity, the federally owned Swiss space and aerospace supplier that was split off from RUAG, said in early October 2026 that it had been the target of a cyberattack. According to SRF and swissinfo, investigators suspect a group linked to China. The company and the authorities have said little about what data or systems were affected.",
+   "status_note": "Attack confirmed by the company; the China link is a suspicion reported by media, not an official attribution.",
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-10-06/beyond-gravity-wird-opfer-eines-cyberangriffs",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/space-research/space-company-beyond-gravity-was-the-target-of-a-cyberattack/92160616",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/beyond-gravity-china-im-verdacht-nach-cyberattacke-auf-schweizer-weltraumkonzern",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/china-steckt-moeglicherweise-hinter-cyberattacke-auf-beyond-gravity-20261015",
+     "kind": "news"
+    },
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/suisse/2026/article/beyond-gravity-la-chine-soupconnee-apres-une-cyberattaque-29387289.html",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.netzwoche.ch/news/2026-10-06/beyond-gravity-wird-opfer-eines-cyberangriffs"
+    }
+   ]
+  },
+  {
+   "id": "medienwerkstatt-2026-10",
+   "date": "2026-10-23",
+   "org": "Medienwerkstatt",
+   "title": "Medienwerkstatt: Thurgau media and printing company reports cyber incident with data outflow",
+   "country": "CH",
+   "place": {
+    "name": "Sulgen",
+    "lat": 47.5397,
+    "lon": 9.1846
+   },
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Medienwerkstatt, a media production and printing company in the canton of Thurgau, reported a cyber incident in late October 2026. According to inside-it.ch and Netzwoche, the company says data was taken in the attack. It has not said publicly how many customers or which data are affected.",
+   "status_note": "Data outflow confirmed by the company; scope not published.",
+   "advice": [
+    "If you are a customer of Medienwerkstatt, be careful with invoices or payment requests that arrive with changed bank details – confirm them by phone."
+   ],
+   "sources": [
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/thurgauer-medienwerkstatt-meldet-cybervorfall-20261023",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-10-26/medienwerkstatt-meldet-datenabfluss",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/thurgauer-medienwerkstatt-meldet-cybervorfall-20261023"
+    }
+   ]
+  },
+  {
+   "id": "notebooksbilliger-2026-10",
+   "date": "2026-10-30",
+   "org": "notebooksbilliger.de",
+   "title": "notebooksbilliger.de: online electronics retailer warns customers of data theft, IBANs possibly affected",
+   "country": "DE",
+   "place": {
+    "name": "Sarstedt",
+    "lat": 52.2386,
+    "lon": 9.8606
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "emails",
+    "IBANs"
+   ],
+   "summary": "The German online electronics retailer notebooksbilliger.de told customers in late October 2026 that it had been hit by a cyberattack and that customer data may have been taken. According to several reports, bank account numbers (IBANs) used for direct debit may be among the data, and even former customers received warning emails. The retailer advised customers to check their bank statements for unauthorised direct debits.",
+   "status_note": "Attack and possible data outflow confirmed by the retailer; number of affected customers not confirmed.",
+   "advice": [
+    "Check your bank statements for direct debits you do not recognise; in Germany you can have an unauthorised SEPA direct debit reversed by your bank.",
+    "Be careful with emails or calls about orders, refunds or overdue payments that seem to come from notebooksbilliger.de.",
+    "If you used the same password elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html",
+     "kind": "news"
+    },
+    {
+     "name": "channelpartner.de",
+     "url": "https://www.channelpartner.de/article/4237091/hackerangriff-auf-notebooksbilliger-de.html",
+     "kind": "news"
+    },
+    {
+     "name": "PC Games Hardware",
+     "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/notebooksbilliger-gehackt-cyberangriff-kundendaten-iban-lastschrift-1556895/",
+     "kind": "news"
+    },
+    {
+     "name": "Mimikama",
+     "url": "https://www.mimikama.org/notebooksbilliger-cyberangriff-moeglicher-datenabfluss/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.heise.de/news/Cyberangriffe-auf-notebooksbilliger-de-und-Pyur-11508664.html"
     }
    ]
   }
