@@ -1624,6 +1624,47 @@
     "Condé Nast (conde-nast-2026-09) still single-source: search results mix the December 2025 WIRED leak with later sale offers of 32.8 million records – needs a human look at which event the September entry covers.",
     "Steps 9 (history backfill, March at 18) and 11 (summaries) not done this run beyond three March searches without new finds; weekly intro not due (Tuesday). DE translations backlog: 0."
    ]
+  },
+  {
+   "at": "2026-12-23T00:30",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 80,
+   "coverage": {
+    "checked": 8,
+    "missing_found": 1
+   },
+   "new": [
+    "leclerc-2026-12"
+   ],
+   "updated": [
+    "be-municipalities-2026-11",
+    "deutz-serdia-2026-12",
+    "carnival-2026-05",
+    "carhartt-2026-08",
+    "gyazo-2026-09",
+    "amadeus-airlines-2026-11"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [
+    "carnival-2026-05",
+    "carhartt-2026-08",
+    "gyazo-2026-09",
+    "amadeus-airlines-2026-11",
+    "conde-nast-2026-09"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Run started only about 4 hours after the previous one: discovery searches found no new DACH incidents beyond those already tracked.",
+    "leclerc-2026-12 added under the neighbouring-country rule (France, 1 million+): Leclerc has not published how many loyalty-card holders are affected; media describe a large leak. Owner may want to confirm scope once a number is out.",
+    "Not added (out of scope or numbers unknown): Cdiscount (FR, passwords possibly captured, about 500 accounts misused, no total), Mondo Convenienza (IT, order data and some IBANs, no total), Belgian tax authority SPF Finances (about 600,000 people, below the 1 million threshold).",
+    "xbox-outage-2026-12: still no search result that clearly gives the end time or cause of the 22 December outage (results describe Xbox CTO explanations of earlier outages).",
+    "Second-source step skipped: the oldest single-source entries were all rechecked on 21/22 December without finding a second source.",
+    "conde-nast-2026-09: follow-up search only returned the December 2025 WIRED leak, so it is unclear whether the September 2026 entry is a separate incident – needs a human check.",
+    "No new official scam warnings found that are not already covered (24 alerts in December)."
+   ]
   }
  ]
 }

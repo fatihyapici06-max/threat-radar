@@ -3366,7 +3366,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   {
    "id": "rhb-2026-12",
@@ -3726,7 +3726,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -4535,9 +4535,14 @@
      "name": "CSO Online",
      "url": "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
      "kind": "news"
+    },
+    {
+     "name": "Cloud Security Alliance research note",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-deutz-serdia-agentic-supply-chain-20261218/",
+     "kind": "researcher"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
@@ -4594,7 +4599,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
@@ -5221,15 +5226,15 @@
    "id": "be-municipalities-2026-11",
    "date": "2026-11-25",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Belgian municipalities",
-   "title": "Data of 1.2 million residents reportedly stolen from 82 Belgian municipalities",
+   "title": "Belgian municipalities: data of about 1.2 million residents stolen via recycling-centre provider",
    "country": "BE",
    "sector": "Government",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 60,
-   "summary": "Data on about 1.2 million residents and staff of 82 Flemish municipalities was reportedly stolen between 6 and 15 November from the central server of a service provider used by recycling centres. The data includes names, addresses, birth dates, national register and ID card numbers, bank account numbers and licence plates, and some has already been sold. A group called Ghost Hunters is blamed; security firms informed Belgium's Centre for Cybersecurity. No official statement from the municipalities was found yet.",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Data on about 1.2 million residents and staff of Flemish municipalities was stolen between 6 and 15 November from the central server of a service provider used by recycling centres. The data includes names, addresses, birth dates, national register and ID card numbers, bank account numbers and licence plates, and some has already been sold. The Flemish business agency VLAIO and Belgium's Centre for Cybersecurity have since warned residents about targeted phishing, and later reports put the number of affected municipalities at more than 100. A group called Ghost Hunters is blamed.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -5244,6 +5249,21 @@
     {
      "name": "Dutch IT Channel",
      "url": "https://www.dutchitchannel.nl/news/766893/megadatalek-treft-82-vlaamse-gemeenten-na-ai-aanval",
+     "kind": "news"
+    },
+    {
+     "name": "VLAIO (Flemish government agency)",
+     "url": "https://www.vlaio.be/nl/nieuws/datalek-bij-recyclageparken-wees-alert-voor-gerichte-phishing-en-oplichting",
+     "kind": "official"
+    },
+    {
+     "name": "VRT NWS (CCB)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/ccb-over-datalek-containerparken/",
+     "kind": "news"
+    },
+    {
+     "name": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/2427814/over-100-belgian-municipalities-now-exposed-to-cyberattack",
      "kind": "news"
     }
    ],
@@ -5268,9 +5288,15 @@
      "date": "2026-12-21",
      "change": "Details added: 65 municipalities directly and 17 via an inter-municipal association; data came from a recycling-centre provider's server",
      "source": "https://vrt.be/vrtnws/en/2026/11/25/data-of-1-2-million-flemings-from-82-municipalities-stolen"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "status reported → confirmed: the Flemish agency VLAIO and the Centre for Cybersecurity warn residents about the recycling-centre data leak; reports now speak of more than 100 municipalities",
+     "source": "https://www.vlaio.be/nl/nieuws/datalek-bij-recyclageparken-wees-alert-voor-gerichte-phishing-en-oplichting"
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23",
+   "status_note": "Initially 82 municipalities were named; later media reports speak of more than 100. The 1.2 million figure is an estimate by VRT."
   },
   {
    "id": "ochsner-dosenbach-2026-11",
@@ -6243,24 +6269,57 @@
    "id": "amadeus-airlines-2026-11",
    "date": "2026-11-02",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
-   "org": "Cathay Pacific, JAL, ANA, Korean Air (via Amadeus)",
-   "title": "Airline booking data exposed via Amadeus",
+   "updated": "2026-12-23",
+   "org": "Amadeus (Cathay Pacific, JAL, Finnair, Singapore Airlines and others)",
+   "title": "Amadeus: booking data of passengers at about a dozen airlines exposed",
    "country": "HK",
    "sector": "Aviation",
    "type": "supply_chain",
-   "status": "reported",
-   "confidence": 75,
-   "summary": "Unauthorized access to reservation data held by Amadeus affected about 53,000 Cathay Pacific bookings and about 92,000 Japan Airlines records; ANA, Korean Air and Condor were also affected.",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Unauthorised access through a vendor account to reservation data held by the travel technology company Amadeus exposed bookings at about a dozen airlines. Affected airlines include Cathay Pacific (about 53,000 bookings), Japan Airlines (about 92,000 records), Finnair (116,000 reservations), Singapore Airlines (46,000 records), ANA, Korean Air, Condor and Caribbean Airlines; Caribbean Airlines says payment cards appear not to be affected. Amadeus says it has fixed the weakness in its booking system.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
      "kind": "news"
+    },
+    {
+     "name": "Cybernews (Finnair)",
+     "url": "https://cybernews.com/security/finnair-customer-data-amadeus-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar (Singapore Airlines)",
+     "url": "https://techradar.com/pro/security/singapore-airlines-says-46-000-booking-records-hit-following-amadeus-breach",
+     "kind": "news"
+    },
+    {
+     "name": "New Straits Times (Amadeus fix)",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1569011/amadeus-fixes-booking-system-vulnerability-amid-airline-data",
+     "kind": "news"
+    },
+    {
+     "name": "Travelers Today (Caribbean Airlines)",
+     "url": "https://www.travelerstoday.com/articles/61278/20261116/caribbean-airlines-confirms-amadeus-breach-exposed-booking-data-says-payment-cards-appear.htm",
+     "kind": "news"
     }
    ],
    "data_types": [
     "booking data"
+   ],
+   "status_note": "Several airlines confirmed they were affected; the total number of passengers has not been published.",
+   "advice": [
+    "Be careful with emails, texts or calls about flight changes, refunds or booking checks – look up your booking in the airline's own app or website.",
+    "Never pay or enter card details via a link in such a message."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "status reported → confirmed: Finnair, Singapore Airlines and Caribbean Airlines confirmed affected bookings; Amadeus fixed the weakness",
+     "source": "https://cybernews.com/security/finnair-customer-data-amadeus-breach/"
+    }
    ]
   },
   {
@@ -7136,15 +7195,15 @@
    "id": "gyazo-2026-09",
    "date": "2026-09-16",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Gyazo",
-   "title": "Image-sharing service Gyazo discloses attack",
+   "title": "Gyazo: attackers exploit server flaw and steal 23.6 million user records",
    "country": "JP",
    "sector": "Software",
-   "type": "intrusion",
+   "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Gyazo disclosed an attack on 11 September and published updates as it restored the service.",
+   "summary": "Attackers exploited a flaw on a server of the screenshot-sharing service Gyazo, run by Japan's Helpfeel, and stole about 23.6 million user records plus about 490 million records of metadata about uploaded images. Gyazo disclosed the attack on 11 September and restored the service step by step. Users should expect phishing that refers to their Gyazo account.",
    "sources": [
     {
      "name": "Strobes",
@@ -7155,6 +7214,35 @@
      "name": "Bright Defense",
      "url": "https://www.brightdefense.com/resources/blog/recent-data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/gyazo-server-flaw-exploited-to-steal-236-million-user-records",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/09/21/helpfeel-gyazo-data-breach",
+     "kind": "news"
+    }
+   ],
+   "records": 23620000,
+   "records_basis": "estimated by BleepingComputer",
+   "data_types": [
+    "user account data",
+    "image metadata"
+   ],
+   "advice": [
+    "Change your Gyazo password and any other account that used the same one.",
+    "Check which screenshots you shared via Gyazo links and delete sensitive ones.",
+    "Be wary of emails about your Gyazo account that ask you to log in."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Scale published: about 23.6 million user records and 490 million image metadata records stolen via a server flaw",
+     "source": "https://helpnetsecurity.com/2026/09/21/helpfeel-gyazo-data-breach"
     }
    ]
   },
@@ -7319,7 +7407,8 @@
     "addresses",
     "dates of birth",
     "phone numbers"
-   ]
+   ],
+   "checked": "2026-12-23"
   },
   {
    "id": "idscan-2026-09",
@@ -7482,7 +7571,7 @@
    "id": "carhartt-2026-08",
    "date": "2026-08-27",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Carhartt",
    "title": "Clothing brand Carhartt hit by data breach",
    "country": "US",
@@ -7490,7 +7579,7 @@
    "type": "data_breach",
    "status": "reported",
    "confidence": 70,
-   "summary": "Workwear brand Carhartt suffered a data breach claimed by ShinyHunters; the count was verified in late August.",
+   "summary": "Data from about 12.9 million Carhartt user accounts was exposed in a breach claimed by the ShinyHunters group, according to BleepingComputer; the data set has been added to Have I Been Pwned. A later analysis suggested that part of the claimed data may have been padded with synthetic records. No detailed statement from Carhartt was found.",
    "sources": [
     {
      "name": "SOCRadar",
@@ -7501,13 +7590,39 @@
      "name": "Strobes",
      "url": "https://strobes.co/blog/biggest-data-breaches-august-2026",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/carhartt-data-breach-exposes-information-of-129-million-accounts",
+     "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/carhartt-data-breach-claims-inflated-by-synthetic-data-analysis-finds",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
    "data_types": [
     "customer data"
    ],
-   "hibp": "Carhartt"
+   "hibp": "Carhartt",
+   "records": 12900000,
+   "records_basis": "estimated by BleepingComputer",
+   "status_note": "Account count from media reports and Have I Been Pwned; Carhartt has not published its own figure.",
+   "advice": [
+    "Check your email address on Have I Been Pwned.",
+    "Change your Carhartt password and any other account that used the same one.",
+    "Be careful with emails about orders or refunds that seem to know your details."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "About 12.9 million accounts reported affected; analysis suggests part of the claimed data is synthetic",
+     "source": "https://www.scworld.com/brief/carhartt-data-breach-claims-inflated-by-synthetic-data-analysis-finds"
+    }
+   ]
   },
   {
    "id": "hwz-2026-08",
@@ -8199,7 +8314,7 @@
    "id": "carnival-2026-05",
    "date": "2026-05-28",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Carnival",
    "title": "Carnival confirms data breach",
    "country": "US",
@@ -8207,7 +8322,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Cruise operator Carnival confirmed a data breach that may include personal data of customers and employees.",
+   "summary": "Cruise operator Carnival confirmed a data breach and notified nearly 6 million people whose personal data may have been taken, including customers and employees. The Texas Attorney General opened an investigation, and several class-action lawsuits have been filed against the company.",
    "sources": [
     {
      "name": "Check Point Research",
@@ -8215,16 +8330,40 @@
      "kind": "news"
     },
     {
-     "name": "LinkedIn roundup post",
-     "url": "https://pk.linkedin.com/in/nathan-malik-489382142",
+     "name": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/blog/news/2026/05/carnival-confirms-data-breach-impacting-nearly-6-million",
      "kind": "news"
+    },
+    {
+     "name": "Maine Attorney General (breach notice)",
+     "url": "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/d6729ef2-7bb3-42d3-abdd-99a1dd8f2415.html",
+     "kind": "official"
+    },
+    {
+     "name": "Texas Attorney General",
+     "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-announces-ongoing-investigation-carnival-cruise-line-over-data-breach",
+     "kind": "official"
     }
    ],
    "data_types": [
     "customer personal data",
     "employee data"
    ],
-   "hibp": "Carnival"
+   "hibp": "Carnival",
+   "records": 6000000,
+   "records_basis": "confirmed",
+   "advice": [
+    "Watch for emails or calls about cruise bookings, refunds or \"compensation\" – contact Carnival only through its official website.",
+    "Never send passwords, card details or ID copies in reply to such messages."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Carnival notified nearly 6 million people; Texas Attorney General investigating; class actions filed",
+     "source": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-announces-ongoing-investigation-carnival-cruise-line-over-data-breach"
+    }
+   ]
   },
   {
    "id": "unimed-2026-05",
@@ -17157,7 +17296,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   {
    "id": "speyer-schools-2026-03",
@@ -19953,6 +20092,60 @@
      "date": "2026-12-22",
      "change": "Added (coverage check)",
      "source": "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/it-sicherheitsvorfall/"
+    }
+   ]
+  },
+  {
+   "id": "leclerc-2026-12",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "E.Leclerc",
+   "title": "E.Leclerc confirms attackers accessed loyalty card customer data",
+   "country": "FR",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "loyalty card data",
+    "personal details"
+   ],
+   "summary": "E.Leclerc, France's largest supermarket group, said on 19 December 2026 that attackers had gained access to personal data linked to its loyalty cards, and it began alerting cardholders. Leclerc has not said how many loyalty-card customers are affected; French media describe it as a large leak. Customers should expect phishing emails, texts and calls that use their real details.",
+   "status_note": "Confirmed by E.Leclerc (reported by AFP). The number of affected cardholders and the exact data fields have not been published.",
+   "advice": [
+    "Be suspicious of emails, texts or calls about your Leclerc card, vouchers or prizes – use only the official Leclerc app or website.",
+    "Never give passwords, bank details or one-time codes in reply to such a message.",
+    "If you used your Leclerc account password on other sites, change it there too."
+   ],
+   "sources": [
+    {
+     "name": "TPE Actu",
+     "url": "https://tpeactu.fr/2026/12/19/cyberattaque-leclerc-carte-fidelite-donnees-personnelles/",
+     "kind": "news"
+    },
+    {
+     "name": "Bourse Direct (AFP)",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-afp-0aede469e8356e4491d2411ea1c2babfc9038cf7",
+     "kind": "news"
+    },
+    {
+     "name": "Sud Radio",
+     "url": "https://www.sudradio.fr/societe/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises",
+     "kind": "news"
+    },
+    {
+     "name": "DH (Belga)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/20/france-le-principal-groupe-de-distribution-cible-par-une-cyberattaque-XH4HMMXPFVDLHJ24K2QNF3NRTY/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Added",
+     "source": "https://tpeactu.fr/2026/12/19/cyberattaque-leclerc-carte-fidelite-donnees-personnelles/"
     }
    ]
   }
