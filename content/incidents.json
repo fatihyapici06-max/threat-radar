@@ -12633,6 +12633,466 @@
      "source": "https://www.thestar.com.my/tech/tech-news/2026/02/26/hacker-used-anthropics-claude-to-steal-mexican-data-trove"
     }
    ]
+  },
+  {
+   "id": "sunrise-2026-03",
+   "date": "2026-03-11",
+   "org": "Sunrise",
+   "title": "Sunrise: attacker claims to sell data of six million customers",
+   "country": "CH",
+   "place": {
+    "name": "Opfikon",
+    "lat": 47.4319,
+    "lon": 8.5715
+   },
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "claimed",
+   "confidence": 35,
+   "records": 6000000,
+   "records_basis": "claimed",
+   "summary": "An attacker offered what he says is data on about six million customers of Swiss telecom provider Sunrise for sale on the internet, Swiss IT media reported. The reports describe the leak as alleged: neither the authenticity of the data nor its origin was confirmed in them. Sunrise has around three million mobile customers, so the claimed number may include old or duplicate records.",
+   "status_note": "Claim by an attacker, reported by several Swiss IT media; not confirmed by Sunrise in the sources used.",
+   "data_types": [
+    "customer data (types not confirmed)"
+   ],
+   "advice": [
+    "Sunrise customers: be wary of calls, SMS or emails that mention your contract or customer number.",
+    "Sunrise will never ask for your password or codes by phone or SMS – hang up and call the official hotline yourself.",
+    "Watch your bills for services you did not order."
+   ],
+   "sources": [
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-03-11/angreifer-will-daten-von-sechs-millionen-sunrise-kunden-verkaufen",
+     "kind": "news"
+    },
+    {
+     "name": "IT Reseller",
+     "url": "https://www.itreseller.ch/Artikel/105050/Angeblich_6_Millionen_Sunrise-Kundendatensaetze_gestohlen.html",
+     "kind": "news"
+    },
+    {
+     "name": "ICTjournal",
+     "url": "https://www.ictjournal.ch/news/2026-03-11/un-pirate-affirme-detenir-les-donnees-de-six-millions-de-clients-sunrise",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.netzwoche.ch/news/2026-03-11/angreifer-will-daten-von-sechs-millionen-sunrise-kunden-verkaufen"
+    }
+   ]
+  },
+  {
+   "id": "matten-2026-03",
+   "date": "2026-03-16",
+   "org": "Gemeinde Matten bei Interlaken",
+   "title": "Matten bei Interlaken: municipal administration hit by cyberattack",
+   "country": "CH",
+   "place": {
+    "name": "Matten bei Interlaken",
+    "lat": 46.6783,
+    "lon": 7.8686
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The municipality of Matten bei Interlaken in the Bernese Oberland reported a cyberattack on its IT systems over the weekend of 14 and 15 March 2026. The administration's systems were affected and the incident was reported to the authorities. According to later reports, no outflow of data was found.",
+   "status_note": "Confirmed by the municipality; specialist sites describe it as a ransomware attack.",
+   "advice": [
+    "Residents: be wary of unexpected emails or invoices that claim to come from the municipality and check by phone."
+   ],
+   "sources": [
+    {
+     "name": "Inside IT",
+     "url": "https://www.inside-it.ch/cyberangriff-auf-gemeindeverwaltung-matten-20260318",
+     "kind": "news"
+    },
+    {
+     "name": "Berner Zeitung",
+     "url": "https://www.bernerzeitung.ch/die-gemeinde-matten-wurde-opfer-von-cyberkriminellen-892441303180",
+     "kind": "news"
+    },
+    {
+     "name": "Nau.ch",
+     "url": "https://www.nau.ch/ort/interlaken/cyberangriff-auf-gemeindesysteme-in-matten-67107242",
+     "kind": "news"
+    },
+    {
+     "name": "cyberversicherung.ch",
+     "url": "https://www.cyberversicherung.ch/news/cyberangriff-gemeindeverwaltung-matten-2026/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/cyberangriff-auf-gemeindeverwaltung-matten-20260318"
+    }
+   ]
+  },
+  {
+   "id": "ec-cloud-2026-03",
+   "date": "2026-03-27",
+   "org": "European Commission",
+   "title": "European Commission confirms data theft from cloud hosting its websites",
+   "country": "BE",
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": "ShinyHunters (claimed); TeamPCP supply-chain campaign",
+   "summary": "The European Commission confirmed a cyberattack on part of the Amazon cloud infrastructure behind its Europa web platform and said data had been taken. The group ShinyHunters claimed to have stolen about 350 GB. According to security researchers, access was gained through the compromised security tool Trivy, part of a wider supply-chain campaign, and later leaks suggested around 30 EU bodies were affected.",
+   "status_note": "Attack and data theft confirmed by the Commission; the data volume and number of affected bodies come from the attackers and researchers.",
+   "data_types": [
+    "website and internal data of EU bodies"
+   ],
+   "advice": [
+    "Be wary of emails that claim to come from EU institutions and refer to this incident, especially if they ask you to log in or open attachments."
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/european-commission-reports-cyber-intrusion-and-data-theft/",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11228665",
+     "kind": "news"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/cyberangriff-hacker-attackieren-cloud-infrastruktur-der-eu-kommission-2603-207045.html",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-03-31/cyberkriminelle-greifen-cloud-infrastruktur-der-eu-kommission-an",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/?p=364851",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/eu-cyberattack-may-have-been-worse-than-we-thought-90gb-of-data-published-online-as-30-entities-hit",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.securityweek.com/european-commission-reports-cyber-intrusion-and-data-theft/"
+    }
+   ]
+  },
+  {
+   "id": "westfield-de-2026-03",
+   "date": "2026-03-13",
+   "org": "Westfield (Unibail-Rodamco-Westfield)",
+   "title": "Westfield shopping centres in Germany: customer data stolen in hack",
+   "country": "DE",
+   "place": {
+    "name": "Hamburg",
+    "lat": 53.5511,
+    "lon": 9.9937
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Hackers broke into IT systems of the Westfield Hamburg-Überseequartier shopping centre and copied customer data. The operator later confirmed that customers of its Ruhr Park in Bochum and Centro in Oberhausen were also affected, apparently through the centres' customer loyalty programme. Customers were informed and warned about possible phishing.",
+   "status_note": "Confirmed by the operator; number of affected customers not published.",
+   "data_types": [
+    "loyalty programme customer data",
+    "names",
+    "contact details"
+   ],
+   "advice": [
+    "If you signed up for a Westfield loyalty or bonus programme in Germany, expect phishing emails that use your name and mention the centre.",
+    "Do not click on links in messages about vouchers or prizes – open the centre's website yourself.",
+    "Change your password if you used the same one elsewhere."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/03/14/hack-des-westfield-center-hafencity-hamburg-mit-datenabfluss/",
+     "kind": "news"
+    },
+    {
+     "name": "Radio Hamburg",
+     "url": "https://www.radiohamburg.de/aktuelles/hamburg/Hackerangriff-auf-Westfield-Center-in-Hamburg-id1608052.html",
+     "kind": "news"
+    },
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/252070-hackerangriff-hamburg-diesen-westfield-einkaufszentren-wurden-kundendaten-gestohlen.html",
+     "kind": "news"
+    },
+    {
+     "name": "Security-Insider",
+     "url": "https://www.security-insider.de/centro-oberhausen-hackerangriff-kundendaten-treueprogramm-a-94c9533feaec87daef3fc7606936751c/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/03/14/hack-des-westfield-center-hafencity-hamburg-mit-datenabfluss/"
+    }
+   ]
+  },
+  {
+   "id": "kirstein-2026-03",
+   "date": "2026-03-05",
+   "org": "Kirstein",
+   "title": "Kirstein: music retailer forces password reset after security incident",
+   "country": "DE",
+   "place": {
+    "name": "Schongau",
+    "lat": 47.8117,
+    "lon": 10.8963
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Bavarian music instrument retailer Kirstein reported a security incident in its online shop and asked all customers to set a new password. heise linked the case to the breach at refurbished-electronics seller asgoodasnew a few days earlier and to a possible attack wave against shops running the Oxid eShop software. How much customer data was taken was not published.",
+   "status_note": "Security incident confirmed by Kirstein on its website; extent unknown.",
+   "data_types": [
+    "customer account data"
+   ],
+   "advice": [
+    "Kirstein customers: set a new password as asked, and change it anywhere else you used the same one.",
+    "Be wary of emails that mention recent orders and ask for payment or login details."
+   ],
+   "sources": [
+    {
+     "name": "Kirstein (security information)",
+     "url": "https://www.kirstein.de/en/security-info/",
+     "kind": "official"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/en/news/IT-breaches-at-asgoodasnew-and-Kirstein-Possible-attack-wave-on-Oxid-eShop-11200137.html",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/03/05/sicherheitsvorfaelle-bei-kirstein-de-und-asgoodasnew/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.kirstein.de/en/security-info/"
+    }
+   ]
+  },
+  {
+   "id": "regio-it-2026-03",
+   "date": "2026-03-03",
+   "org": "regio iT",
+   "title": "regio iT: data-centre power failure paralyses municipalities across North Rhine-Westphalia",
+   "country": "DE",
+   "place": {
+    "name": "Aachen",
+    "lat": 50.7753,
+    "lon": 6.0839
+   },
+   "sector": "Public sector IT",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "A power failure in the Aachen data centre of municipal IT provider regio iT on 3 March 2026 caused a major outage. Many town halls and district offices in North Rhine-Westphalia that rely on the provider could not offer their usual services, and citizen services were limited for some time.",
+   "status_note": "Not a cyberattack: a power failure in the data centre, according to the provider and reports.",
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/03/03/grossstoerung-im-rechenzentrum-der-regio-it-gmbh-aachen-am-3-maerz-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "junge Welt",
+     "url": "https://www.jungewelt.de/artikel/518545.nrw-it-ausfall-in-mehreren-kommunen.html",
+     "kind": "news"
+    },
+    {
+     "name": "IT-Journal",
+     "url": "https://www.it-journal.de/221486-grossstoerung-bei-it-dienstleister-legt-kommunen-in-nrw-lahm.html",
+     "kind": "news"
+    },
+    {
+     "name": "Kommunaler Notbetrieb",
+     "url": "https://kommunaler-notbetrieb.de/2026/03/03/it-dienstleister-regio-it/",
+     "kind": "researcher"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/2026/03/03/grossstoerung-im-rechenzentrum-der-regio-it-gmbh-aachen-am-3-maerz-2026/"
+    }
+   ]
+  },
+  {
+   "id": "claude-outage-2026-03",
+   "date": "2026-03-02",
+   "org": "Claude (Anthropic)",
+   "title": "Claude AI assistant hit by widespread outage – not a cyberattack",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Anthropic's AI assistant Claude suffered a widespread service disruption on 2 March 2026, and many users worldwide could not use the chatbot for several hours. Anthropic linked the problems to unprecedented demand and reported elevated error rates on its status page while it restored service.",
+   "status_note": "Outage confirmed by Anthropic; caused by load, with no sign of an attack.",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/03/02/anthropic-claude-service-disruptions-worldwide/",
+     "kind": "news"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropics-claude-chatbot-goes-down-for-thousands-of-users-1",
+     "kind": "news"
+    },
+    {
+     "name": "Claude status page",
+     "url": "https://status.claude.com/",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.helpnetsecurity.com/2026/03/02/anthropic-claude-service-disruptions-worldwide/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fake-job-sites-2026-03",
+   "date": "2026-03-24",
+   "title": "Switzerland: fake job offers on websites of supposed Swiss companies",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Other",
+   "type": "fraud",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The Federal Office for Cyber Security (BACS) warned about fraudulent job offers published on websites of companies that pose as Swiss firms but do not exist or have nothing to do with the real company. Such fake employers typically aim to collect copies of ID documents and bank details, or to use applicants to pass on money or goods.",
+   "status_note": "Official warning by BACS (weekly review, week 12); no victim numbers published.",
+   "advice": [
+    "Check a company in the commercial register (zefix.ch) and call it on a number you find yourself before sending documents.",
+    "Never send ID copies or bank details before you have met the employer or signed a contract.",
+    "Refuse any job that asks you to receive money or parcels and forward them – this can make you liable for money laundering."
+   ],
+   "sources": [
+    {
+     "name": "BACS weekly review week 12",
+     "url": "https://www.bacs.admin.ch/de/26w12-de",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.bacs.admin.ch/de/26w12-de"
+    }
+   ]
+  },
+  {
+   "id": "ch-classifieds-phishing-2026-03",
+   "date": "2026-03-31",
+   "title": "Switzerland: phishing in the name of classified-ad platforms such as tutti.ch",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Retail",
+   "type": "phishing_campaign",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "BACS reported phishing emails sent in the name of classified-ad platforms to people selling items online. In April police and cybercrime prevention sites warned that sellers on tutti.ch were receiving fake payment confirmations with a QR code; scanning it led to a fake page that asked for card or login details.",
+   "status_note": "Official warnings by BACS (weekly review, week 13) and Swiss police prevention.",
+   "advice": [
+    "Platforms like tutti.ch never send you a QR code or link to 'receive' a payment – ignore such messages.",
+    "Only communicate with buyers inside the platform, and check payments in your own bank app.",
+    "Never enter card details or codes to receive money."
+   ],
+   "sources": [
+    {
+     "name": "BACS weekly review week 13",
+     "url": "https://www.ncsc.admin.ch/ncsc/de/home/aktuell/im-fokus/2026/wochenrueckblick_13.html",
+     "kind": "official"
+    },
+    {
+     "name": "cybercrimepolice.ch",
+     "url": "https://cybercrimepolice.ch/de/faelle/gefaelschte-zahlungsbestaetigungen-bei-verkaeufen-ueber-tutti-ch",
+     "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-04-10/cyberkriminelle-treiben-ihr-unwesen-auf-tuttich",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.ncsc.admin.ch/ncsc/de/home/aktuell/im-fokus/2026/wochenrueckblick_13.html"
+    }
+   ]
   }
  ]
 }
