@@ -7326,9 +7326,9 @@
   },
   {
    "id": "martigny-combe-2026-08",
-   "date": "2026-08-24",
+   "date": "2026-08-21",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Municipality of Martigny-Combe",
    "title": "Martigny-Combe: municipal email system compromised",
    "country": "CH",
@@ -7350,14 +7350,31 @@
      "name": "netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-08-24/cyberangriff-kompromittiert-e-mail-system-der-gemeinde-martigny-combe",
      "kind": "news"
+    },
+    {
+     "name": "ICTjournal",
+     "url": "https://www.ictjournal.ch/news/2026-08-21/cyberattaque-en-valais-une-messagerie-de-la-commune-de-martigny-combe-compromise",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/erneuter-cyberangriff-auf-eine-walliser-gemeinde-20260821",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Martigny-Combe",
     "lat": 46.0794,
     "lon": 7.0331
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Date corrected to first report (21 August) and second source added",
+     "source": "https://www.ictjournal.ch/news/2026-08-21/cyberattaque-en-valais-une-messagerie-de-la-commune-de-martigny-combe-compromise"
+    }
+   ]
   },
   {
    "id": "ringcentral-2026-08",
@@ -14650,6 +14667,377 @@
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "liechtenstein-justice-2026-08",
+   "date": "2026-08-03",
+   "org": "Liechtenstein Office of Justice",
+   "title": "Liechtenstein: hackers copy data on about 31,000 legal entities from the Office of Justice",
+   "country": "LI",
+   "place": {
+    "name": "Vaduz",
+    "lat": 47.141,
+    "lon": 9.5209
+   },
+   "sector": "Government",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 31000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "company data",
+    "beneficial owner data"
+   ],
+   "summary": "Liechtenstein's government said in early August 2026 that attackers had broken into systems of the Office of Justice and copied data on about 31,000 legal entities, including entries from the register of beneficial owners used against money laundering. The government called the attack highly sophisticated and took further systems offline as a precaution. Who is behind it was still unclear; Switzerland offered technical help.",
+   "status_note": "Confirmed by the Liechtenstein government; the attackers have not been identified.",
+   "advice": [
+    "If you own or run a company or foundation in Liechtenstein, expect targeted phishing that uses company register details – confirm requests through known contacts."
+   ],
+   "sources": [
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/foreign-affairs/31000-copies-of-data-belonging-to-legal-entities-stolen-in-liechtenstein/91838585",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-08-03/hacker-kopieren-sensible-daten-von-liechtensteiner-justizbehoerde",
+     "kind": "news"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/my-europe/2026/08/03/cyberattack-hits-liechtensteins-anti-money-laundering-data-register-vaduz-says",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/liechtenstein-nimmt-nach-cyberangriff-weitere-systeme-vom-netz-20260804",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.swissinfo.ch/eng/foreign-affairs/31000-copies-of-data-belonging-to-legal-entities-stolen-in-liechtenstein/91838585"
+    }
+   ]
+  },
+  {
+   "id": "thurcom-2026-08",
+   "date": "2026-08-10",
+   "org": "Thurcom",
+   "title": "Thurcom: unknown attackers access website and webshop of the Wil telecom provider",
+   "country": "CH",
+   "place": {
+    "name": "Wil SG",
+    "lat": 47.4615,
+    "lon": 9.0455
+   },
+   "sector": "Telecom",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "Thurcom, the cable network and telecom provider of the town of Wil in eastern Switzerland, reported in August 2026 that unknown attackers had gained access to its website and webshop. The town of Wil and Thurcom informed the public; internet, TV and phone services were not reported as disrupted.",
+   "status_note": "Confirmed by Thurcom and the town of Wil; whether customer data was taken is not clear from the sources used.",
+   "advice": [
+    "If you ordered from the Thurcom webshop, change the password you used there and on other sites where you used the same one.",
+    "Be careful with emails or calls about your Thurcom subscription that ask for payments or passwords."
+   ],
+   "sources": [
+    {
+     "name": "Stadt Wil",
+     "url": "https://www.stadtwil.ch/news/cyberangriff-auf-die-website-der-thurcom",
+     "kind": "official"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/cyberangriff-auf-wiler-telco-thurcom-20260810",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/ger/unbekannte-ver%C3%BCben-cyberangriff-auf-die-wiler-thurcom/91873913",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-08-11/ostschweizer-telko-thurcom-erleidet-cyberangriff",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.stadtwil.ch/news/cyberangriff-auf-die-website-der-thurcom"
+    }
+   ]
+  },
+  {
+   "id": "ceva-2026-08",
+   "date": "2026-08-10",
+   "org": "CEVA Logistics",
+   "title": "CEVA Logistics: cyberattack disrupts eight European warehouses and exposes customer data of retailers and Steam",
+   "country": "FR",
+   "sector": "Logistics",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "addresses",
+    "emails",
+    "order data"
+   ],
+   "summary": "A cyberattack on the logistics group CEVA Logistics disrupted eight of its warehouses in Europe in August 2026 and delayed shipments for retailers. Because CEVA stores and ships goods for many brands, customer data of several of them was exposed: Valve warned buyers of Steam hardware in Europe, and Pokémon Center cancelled European orders. Banks and other retailers were also named among the affected firms.",
+   "status_note": "Confirmed by CEVA and by affected companies that notified their customers; the full list of affected brands is not public.",
+   "advice": [
+    "If you ordered Steam hardware or goods from an online shop that ships through CEVA, expect phishing emails about your order or delivery.",
+    "Do not pay 'customs' or 'delivery' fees via links in emails or text messages."
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/08/10/a-data-breach-at-shipping-giant-ceva-logistics-is-rippling-across-banks-retailers-steam-gamers-and-beyond/",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT-Blog",
+     "url": "https://borncity.com/news/cyberangriff-auf-ceva-acht-europaeische-lagerhaeuser-lahmgelegt/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/valve-notifies-steam-hardware-customers-of-a-data-breach",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/pokemon-center-data-breach-exposes-customer-info-cancels-some-orders",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://techcrunch.com/2026/08/10/a-data-breach-at-shipping-giant-ceva-logistics-is-rippling-across-banks-retailers-steam-gamers-and-beyond/"
+    }
+   ]
+  },
+  {
+   "id": "shell-clop-2026-08",
+   "date": "2026-08-13",
+   "org": "Shell",
+   "title": "Clop claims data theft at Shell via flaw in PTC engineering software – Shell investigating",
+   "country": "GB",
+   "sector": "Energy",
+   "type": "extortion",
+   "status": "claimed",
+   "confidence": 45,
+   "actor": "Clop",
+   "summary": "The Clop extortion group claims it stole data from the oil and energy company Shell, as part of a campaign against dozens of large companies that use PTC's engineering and product data software. Shell said it is investigating a potential incident. Reports say Shell refused to negotiate and the group published data; Shell has not confirmed what was taken.",
+   "status_note": "Claim by Clop; Shell confirmed only that it is investigating.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/shell-investigates-potential-incident-after-clop-data-theft-claims",
+     "kind": "news"
+    },
+    {
+     "name": "DutchNews.nl",
+     "url": "https://www.dutchnews.nl/2026/08/shell-and-philips-hit-by-russian-ransomware-attack/",
+     "kind": "news"
+    },
+    {
+     "name": "Realtid",
+     "url": "https://www.realtid.se/juridik/shell-vagrade-forhandla-hackare-la-ut-bolagets-data-pa-natet/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://bleepingcomputer.com/news/security/shell-investigates-potential-incident-after-clop-data-theft-claims"
+    }
+   ]
+  },
+  {
+   "id": "philips-clop-2026-08",
+   "date": "2026-08-13",
+   "org": "Philips",
+   "title": "Clop claims data theft at Philips and GE via PTC software flaw – companies investigating",
+   "country": "NL",
+   "sector": "Manufacturing",
+   "type": "extortion",
+   "status": "claimed",
+   "confidence": 45,
+   "actor": "Clop",
+   "summary": "The Clop group claims to have stolen data from Philips and General Electric (GE) by exploiting a vulnerability in PTC's product lifecycle software, as part of a wider campaign that also named Shell. Both companies said they are investigating the claims. Clop has a record of stealing files from business software used by many firms; customer data is not known to be affected.",
+   "status_note": "Claim by Clop; Philips and GE confirmed only that they are investigating.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/philips-and-ge-investigating-clop-ransomware-data-theft-claims",
+     "kind": "news"
+    },
+    {
+     "name": "DutchNews.nl",
+     "url": "https://www.dutchnews.nl/2026/08/shell-and-philips-hit-by-russian-ransomware-attack/",
+     "kind": "news"
+    },
+    {
+     "name": "IndustryWeek",
+     "url": "https://www.industryweek.com/cybersecurity/article/55398604/ge-philips-and-shell-suffer-cybersecurity-breaches",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://bleepingcomputer.com/news/security/philips-and-ge-investigating-clop-ransomware-data-theft-claims"
+    }
+   ]
+  },
+  {
+   "id": "ak-ooe-2026-08",
+   "date": "2026-08-16",
+   "org": "Arbeiterkammer Oberösterreich (AK OÖ)",
+   "title": "AK Oberösterreich: attackers access member data – also about 270,000 people in Salzburg affected",
+   "country": "AT",
+   "place": {
+    "name": "Linz",
+    "lat": 48.3069,
+    "lon": 14.2858
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 270000,
+   "records_basis": "estimated by Salzburg24 (Salzburg only)",
+   "data_types": [
+    "names",
+    "addresses",
+    "social security numbers"
+   ],
+   "summary": "The Upper Austrian Chamber of Labour (AK Oberösterreich) reported a cyberattack in mid-August 2026 in which the attackers gained access to data. The chamber informed its members on its website that their data may be affected. According to Salzburg24, data of about 270,000 people in Salzburg is also affected, including name, address and social security number.",
+   "status_note": "Attack and data access confirmed by AK Oberösterreich; the Salzburg figure comes from media reports.",
+   "advice": [
+    "Expect phishing emails, letters or calls that pretend to come from the Chamber of Labour or the social insurance and use your real details.",
+    "Never confirm your social security number or bank details to unsolicited callers.",
+    "Check your bank account for unusual payments."
+   ],
+   "sources": [
+    {
+     "name": "AK Oberösterreich",
+     "url": "https://ooe.arbeiterkammer.at/service/presse/Cyberangriff-auf-die-AK-Oberoesterreich.html",
+     "kind": "official"
+    },
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/oberoesterreich/5202608171727/ak-oberoesterreich-gehackt-taeter-erlangen-zugriff-auf-daten/",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/salzburg/name-adresse-sozialversicherungsnummer-rund-270000-salzburgerinnen-von-cyberangriff-auf-ak-betroffen-art-335293",
+     "kind": "news"
+    },
+    {
+     "name": "Tips",
+     "url": "https://www.tips.at/nachrichten/linz/land-leute/732097-arbeiterkammer-ooe-gehackt-warnung-an-mitglieder",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://ooe.arbeiterkammer.at/service/presse/Cyberangriff-auf-die-AK-Oberoesterreich.html"
+    }
+   ]
+  },
+  {
+   "id": "ch-vehicle-owner-data-2026-08",
+   "date": "2026-08-28",
+   "org": "Swiss cantonal road traffic offices (Autoindex)",
+   "title": "Swiss cantons: vehicle owner data harvested from online plate lookup in six cantons",
+   "country": "CH",
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   },
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "addresses",
+    "licence plate numbers"
+   ],
+   "summary": "Unknown people used automated queries in August 2026 to collect vehicle owner data from the online licence plate lookup of six Swiss cantons, among them Vaud, Valais, Lucerne and Aargau. The cantons said the data links names and addresses to licence plates and warned of fraud attempts, such as fake speeding fines or payment requests. Fribourg said it blocked a similar attempt.",
+   "status_note": "Confirmed by the cantons in official statements.",
+   "advice": [
+    "Do not pay fines or fees from emails or text messages with payment links – real fines come by post from the police or the canton.",
+    "Vehicle owners can ask their canton's road traffic office to block their data from public lookup."
+   ],
+   "sources": [
+    {
+     "name": "Canton of Vaud",
+     "url": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/fuite-de-donnees-relatives-aux-proprietaires-de-vehicules-les-cantons-mettent-en-garde-contre-deventuelles-tentatives-de-fraude",
+     "kind": "official"
+    },
+    {
+     "name": "Canton of Aargau",
+     "url": "https://www.ag.ch/media/kanton-aargau/portal/aktuell/medien/aktuelle-medienmitteilungen/2026/dokumente/260828-qa-datenabfluss.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "20 Minuten",
+     "url": "https://www.20min.ch/story/fahrzeughalterabfrage-autoindex-daten-abgegriffen-kantone-warnen-vor-betruegern-103624162",
+     "kind": "news"
+    },
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/regions/2026/article/fuite-de-donnees-automobiles-six-cantons-suisses-cibles-29340934.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/fuite-de-donnees-relatives-aux-proprietaires-de-vehicules-les-cantons-mettent-en-garde-contre-deventuelles-tentatives-de-fraude"
+    }
+   ]
   }
  ]
 }

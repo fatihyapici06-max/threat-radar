@@ -1127,6 +1127,71 @@
     "Not added (Germany): Wein- und Ferienregion Bernkastel-Kues GmbH cyberattack (25 June 2026, borncity only – needs a second source); Hochschule Emden/Leer attack around 1 May 2026 (year of the local report could not be confirmed); 4SELLERS (attack 30 April 2026 – belongs to April).",
     "Found outside May/June but missing from the tracker: City of Vienna data theft (5,824 people, vienna.at 10504202), AK Oberösterreich cyberattack (August 2026, ~270,000 Salzburg members affected per salzburg24), Stiftung Brandenburgische Gedenkstätten IT attack (around August 2026) – please add on a normal run."
    ]
+  },
+  {
+   "at": "2026-12-22T07:40",
+   "by": "scheduled one-off history backfill (July and August 2026)",
+   "searches": 96,
+   "new": [
+    "accenture-2026-07",
+    "gsw-kamen-2026-07",
+    "zego-2026-07",
+    "iwb-2026-07",
+    "meta-outage-2026-07",
+    "lecos-leipzig-2026-07",
+    "stadler-2026-07",
+    "liechtenstein-justice-2026-08",
+    "thurcom-2026-08",
+    "ceva-2026-08",
+    "shell-clop-2026-08",
+    "philips-clop-2026-08",
+    "ak-ooe-2026-08",
+    "ch-vehicle-owner-data-2026-08"
+   ],
+   "updated": [
+    "ifage-2026-05",
+    "martigny-combe-2026-08"
+   ],
+   "backfilled": [
+    "accenture-2026-07",
+    "gsw-kamen-2026-07",
+    "zego-2026-07",
+    "iwb-2026-07",
+    "meta-outage-2026-07",
+    "lecos-leipzig-2026-07",
+    "stadler-2026-07",
+    "liechtenstein-justice-2026-08",
+    "thurcom-2026-08",
+    "ceva-2026-08",
+    "shell-clop-2026-08",
+    "philips-clop-2026-08",
+    "ak-ooe-2026-08",
+    "ch-vehicle-owner-data-2026-08"
+   ],
+   "months": {
+    "2026-07": {
+     "before": 5,
+     "after": 12
+    },
+    "2026-08": {
+     "before": 8,
+     "after": 15
+    }
+   },
+   "second_sources": 1,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Research used WebSearch result titles and URLs only (no page fetches, as instructed); summaries of the 14 new entries rest on headlines/snippets of several outlets and should be rechecked against the articles on a normal run (especially Thurcom, Lecos and AK Oberösterreich details).",
+    "Dates set from article URLs/dates, please check: gsw-kamen-2026-07 (11 July, borncity post date), lecos-leipzig-2026-07 (21 July, from l-iz.de day page), ceva-2026-08 (10 August, TechCrunch article date; attack may have started earlier), ch-vehicle-owner-data-2026-08 (28 August, Aargau Q&A file name).",
+    "Not added – date could not be pinned down from search results: Stiftung Brandenburgische Gedenkstätten IT attack (probably mid-August 2026, volksstimme.de 4299999 / juedische-allgemeine.de); City of Mülheim an der Ruhr hack (listed in ComputerWeekly KW30/2026, radiomuelheim.de 2705900); Eichstätt city administration attack (security-insider.de); City of Vienna data theft (5,824 people, vienna.at 10504202); Reichenau an der Rax municipality (hack 'in July', year unclear, noen.at a8498830).",
+    "Not added: inside-it.ch headline 'Cyberangriff legt Westschweizer Behördendaten offen' (23 July 2026) – victim not identifiable from search results; please check the article. European Commission incident around 10 July 2026 (borncity headline) – could not be separated from the Feb/Mar/Nov EC entries.",
+    "berlin-senate-2026-09 is dated 5 Sept (data publication) although the attack on the Berlin state network began in August 2026 – consider moving the date to the first report.",
+    "Clop/PTC campaign: separate entries for Shell and Philips (GE named in the Philips entry); other DACH victims of the same campaign were not checked.",
+    "Swiss coverage still relies on inside-it/netzwoche/ictjournal headlines; BACS weekly reviews and the watson/20min tickers could not be read through search results."
+   ]
   }
  ]
 }
