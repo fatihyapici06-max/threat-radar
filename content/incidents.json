@@ -1,6 +1,584 @@
 {
  "items": [
   {
+   "id": "schweizerhof-lenzerheide-2026-09",
+   "date": "2026-09-05",
+   "org": "Hotel Schweizerhof Lenzerheide",
+   "title": "Hotel Schweizerhof Lenzerheide warns 10,000 guests of fake WhatsApp messages after suspected booking-system leak",
+   "country": "CH",
+   "place": {
+    "name": "Lenzerheide",
+    "lat": 46.7272,
+    "lon": 9.5583
+   },
+   "sector": "Travel",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "booking data",
+    "phone numbers"
+   ],
+   "summary": "Hotel Schweizerhof in Lenzerheide sent a security warning to about 10,000 guests in early September 2026 after scammers wrote to them via WhatsApp, offering a supposed 250-franc credit in exchange for personal data and card numbers. Owner Andreas Züllig believes a reservation system used by the hotel was hacked, but says the leak is hard to locate because several third-party systems are involved in each booking. The messages match those seen at other hotels.",
+   "status_note": "Warning and suspected leak confirmed by the owner to SonntagsBlick and Keystone-SDA; the source of the leak has not been identified.",
+   "advice": [
+    "Do not reply to WhatsApp messages offering hotel credits or refunds and do not click their links.",
+    "Never send card numbers by message; call the hotel on its official number if unsure."
+   ],
+   "sources": [
+    {
+     "name": "Tageskarte",
+     "url": "https://www.tageskarte.io/hotellerie/detail/schweizerhof-lenzerheide-warnt-10000-gaeste-vor-betruegerischen-nachrichten.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.tageskarte.io/hotellerie/detail/schweizerhof-lenzerheide-warnt-10000-gaeste-vor-betruegerischen-nachrichten.html"
+    }
+   ]
+  },
+  {
+   "id": "falkensteiner-2026-11",
+   "date": "2026-11-21",
+   "org": "Falkensteiner Hotels",
+   "title": "Falkensteiner hotel guests' booking data stolen at service provider; scammers write via WhatsApp",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Travel",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "phone numbers",
+    "emails",
+    "booked hotel",
+    "arrival and departure dates"
+   ],
+   "summary": "The Falkensteiner hotel group told guests by email that an external service provider had been hacked and that guest data was exposed: names, booked hotel, phone numbers, email addresses and arrival and departure dates. Scammers were already writing to guests via WhatsApp to obtain bank or card details. Falkensteiner says payment data was not affected and that it never asks for card or bank details by message.",
+   "status_note": "Confirmed by Falkensteiner in an email to guests, reported by ORF Burgenland. The service provider was not named.",
+   "advice": [
+    "Do not reply to WhatsApp or SMS messages about your Falkensteiner booking and do not click their links.",
+    "Never give card or bank details by message; contact Falkensteiner through its official website if in doubt."
+   ],
+   "sources": [
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/burgenland/5202611211457/hackerangriff-auf-hotelgruppe-betrueger-schreiben-gaesten-per-whatsapp/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.5min.at/burgenland/5202611211457/hackerangriff-auf-hotelgruppe-betrueger-schreiben-gaesten-per-whatsapp/"
+    }
+   ]
+  },
+  {
+   "id": "seekda-2026-08",
+   "date": "2026-08-28",
+   "org": "Seekda",
+   "title": "Seekda booking-software incident hits Austrian hotels; guests targeted with fake payment requests",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Travel",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "booking data"
+   ],
+   "summary": "Vienna hotel-software provider Seekda, which supplies booking engines and channel managers, confirmed a security incident in its systems that it detected on 11 August 2026. Hotels in Salzburg and elsewhere in Austria were affected; the Austrian Hotel Association (ÖHV) said about a dozen had officially reported problems and expected many more. Guests then received fake emails and WhatsApp messages asking for card details or a second deposit. Seekda has not said how many hotels or which data were affected and left it to each hotel to inform guests.",
+   "status_note": "Incident confirmed by Seekda; scope and data types not disclosed. The link to the guest scams was reported by ORF and the ÖHV.",
+   "advice": [
+    "If a hotel asks you by email or WhatsApp to pay again or enter card details, call the hotel on its official number first.",
+    "Do not click payment links in booking messages you did not expect."
+   ],
+   "sources": [
+    {
+     "name": "SALZBURG24",
+     "url": "https://www.salzburg24.at/news/salzburg/hacker-angriff-auf-it-buchungsfirma-trifft-salzburger-hotels-art-336308",
+     "kind": "news"
+    },
+    {
+     "name": "Tageskarte",
+     "url": "https://www.tageskarte.io/hotellerie/detail/sicherheitsvorfall-bei-seekda-beschaeftigt-hotels-und-hotelvereinigung.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.salzburg24.at/news/salzburg/hacker-angriff-auf-it-buchungsfirma-trifft-salzburger-hotels-art-336308"
+    }
+   ]
+  },
+  {
+   "id": "feratel-2026-10",
+   "date": "2026-10-31",
+   "org": "Feratel",
+   "title": "Feratel: guest data of 97 Salzburg accommodation businesses taken via interface partner's stolen login",
+   "country": "AT",
+   "place": {
+    "name": "Innsbruck",
+    "lat": 47.2692,
+    "lon": 11.4041
+   },
+   "sector": "Travel",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "home addresses",
+    "emails",
+    "travel dates"
+   ],
+   "summary": "Attackers used the stolen login of an external interface partner of Innsbruck booking-software provider Feratel to take guest data. According to ORF, 97 accommodation businesses in twelve Salzburg tourism associations are affected; similar attacks hit interfaces in Tyrol and Styria, where about 3,000 guests were affected. Names, home addresses, email addresses and travel details were taken; Feratel says its core system was not compromised and that registration and card data were not taken. Guests then received fake booking confirmations and refund messages asking for card details.",
+   "status_note": "Feratel statements reported by SALZBURG24 citing ORF; the list of affected businesses has not been published.",
+   "advice": [
+    "A real hotel will not ask for your card details by WhatsApp or email with a 24-hour deadline.",
+    "Do not click links in booking messages; call the hotel on the number from its official website.",
+    "Ignore refund offers for supposedly double-charged fees after your stay."
+   ],
+   "sources": [
+    {
+     "name": "SALZBURG24",
+     "url": "https://www.salzburg24.at/news/salzburg/datenleck-im-tourismus-97-salzburger-hotelbetriebe-von-hackerangriff-betroffen-art-343111",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.salzburg24.at/news/salzburg/datenleck-im-tourismus-97-salzburger-hotelbetriebe-von-hackerangriff-betroffen-art-343111"
+    }
+   ]
+  },
+  {
+   "id": "paritaetischer-nrw-2026-10",
+   "date": "2026-10-28",
+   "org": "Der Paritätische NRW",
+   "title": "Der Paritätische NRW confirms cyberattack with theft of partly sensitive data including bank details",
+   "country": "DE",
+   "place": {
+    "name": "Wuppertal",
+    "lat": 51.2562,
+    "lon": 7.1508
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "personal data",
+    "bank details"
+   ],
+   "summary": "The North Rhine-Westphalia branch of the Paritätischer Wohlfahrtsverband, an umbrella body for around 3,100 social organisations, confirmed in October 2026 that attackers had got into its systems and taken partly sensitive data, including bank details. The association says it stopped the access immediately, filed a criminal complaint, informed the data protection authority and brought in external IT experts. It did not say whether staff of member organisations are affected.",
+   "status_note": "Confirmed by the association to dpa. Number of affected people not disclosed.",
+   "advice": [
+    "If you work for or receive payments from the Paritätische NRW, watch your bank account for unknown direct debits.",
+    "Be cautious with emails or calls that refer to the association and ask for data or payments."
+   ],
+   "sources": [
+    {
+     "name": "Deutsches Ärzteblatt (dpa)",
+     "url": "https://www.aerzteblatt.de/news/cyberangriff-beim-paritatischen-798e789c-511f-43c2-88dc-584ea3548f64",
+     "kind": "news"
+    },
+    {
+     "name": "pflege-helfer24",
+     "url": "https://pflege-helfer24.de/nachrichten/cyberangriff-auf-paritatischen-sensible-bankdaten-entwendet",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.aerzteblatt.de/news/cyberangriff-beim-paritatischen-798e789c-511f-43c2-88dc-584ea3548f64"
+    }
+   ]
+  },
+  {
+   "id": "ekd-bene-2026-07",
+   "date": "2026-07-23",
+   "org": "EKD (BeNe platform)",
+   "title": "EKD takes BeNe platform for abuse survivors offline after data was most likely stolen",
+   "country": "DE",
+   "place": {
+    "name": "Hannover",
+    "lat": 52.3759,
+    "lon": 9.732
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "encrypted passwords",
+    "encrypted private forum posts and messages"
+   ],
+   "summary": "The Protestant Church in Germany (EKD) took its BeNe network for survivors of sexual abuse offline in July 2026 after attackers, apparently an automated bot, exploited a WordPress vulnerability. The EKD said data had most likely been taken, including encrypted passwords and encrypted posts from private forums and chats. Germany's BSI had warned about the risk earlier that week and said the data had presumably been copied. The vulnerability has been closed.",
+   "status_note": "The EKD said data had most likely leaked; its review was still ongoing at the time.",
+   "advice": [
+    "If you used BeNe, change the password there and anywhere you used the same one.",
+    "Be cautious with unexpected messages that refer to your use of the platform."
+   ],
+   "sources": [
+    {
+     "name": "evangelisch.de (epd)",
+     "url": "https://www.evangelisch.de/inhalte/257524/24-07-2026/datendiebstahl-netzwerk-verunsichert-missbrauchs-betroffene",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/news/ekd-plattform-bene-cyberangriff-legt-portal-fuer-missbrauchs-betroffene-lahm/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.evangelisch.de/inhalte/257524/24-07-2026/datendiebstahl-netzwerk-verunsichert-missbrauchs-betroffene"
+    }
+   ]
+  },
+  {
+   "id": "berlin-senate-2026-09",
+   "date": "2026-09-05",
+   "org": "Berlin Senate administration",
+   "title": "Berlin state administration: Rhysida publishes about 1.4 million stolen files after ransom refused",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": "Rhysida",
+   "data_types": [
+    "payslips",
+    "job applications",
+    "employment references",
+    "civil servants' addresses and phone numbers",
+    "internal planning documents"
+   ],
+   "summary": "The ransomware group Rhysida stole almost 6 TB – about 1.4 million files – from Berlin's state administration in an attack in August 2026 and demanded 30 bitcoin. The Senate refused to pay, and the group published the data in early September. It includes payslips, job applications, references and personal details of civil servants, as well as internal planning documents, among them papers on emergency and disaster planning. The Berlin government confirmed the data is being analysed; the state criminal police are investigating.",
+   "status_note": "Attack and publication confirmed by the Berlin government; the contents are described by media that viewed the data.",
+   "advice": [
+    "If you work or applied for a job in Berlin's administration, expect targeted phishing that uses your real details.",
+    "Be careful with letters or calls asking you to confirm personal or bank details, and check them through official channels."
+   ],
+   "sources": [
+    {
+     "name": "GameStar",
+     "url": "https://www.gamestar.de/artikel/hackerangriff-berlin-daten-darknet,3459180.html",
+     "kind": "news"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://de.euronews.com/2026/09/05/mega-datenleck-berlin-hochsensible-staatsdaten-darknet",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.gamestar.de/artikel/hackerangriff-berlin-daten-darknet,3459180.html"
+    }
+   ]
+  },
+  {
+   "id": "alsbach-haehnlein-2026-12",
+   "date": "2026-12-02",
+   "org": "Gemeinde Alsbach-Hähnlein",
+   "title": "Alsbach-Hähnlein: attackers encrypt municipal systems and publish some stolen data",
+   "country": "DE",
+   "place": {
+    "name": "Alsbach-Hähnlein",
+    "lat": 49.7412,
+    "lon": 8.6116
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "data_types": [
+    "personal data of residents",
+    "sensitive personal data"
+   ],
+   "summary": "The administration of Alsbach-Hähnlein (Darmstadt-Dieburg district, Hesse) has been largely paralysed since 2 December 2026, when attackers encrypted its systems. The mayor confirmed that several hundred gigabytes were stolen, including sensitive personal data that he says carries a high risk for those affected. The attackers demanded a ransom and have published at least part of the data. The Hesse state criminal police are investigating.",
+   "status_note": "Confirmed by the mayor; Hesse's interior ministry and state criminal police informed the municipality that data was published. No attacker group named.",
+   "advice": [
+    "If you live in Alsbach-Hähnlein or have dealt with its administration, expect letters, emails or calls that use your real details – check them with the municipality by phone.",
+    "Watch your bank account and be careful with any request to pay fees or confirm data."
+   ],
+   "sources": [
+    {
+     "name": "hessenschau",
+     "url": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-hacker-fordern-loesegeld---daten-im-darknet-v1,cyberangriff-alsbach-haehnlein-106.html",
+     "kind": "news"
+    },
+    {
+     "name": "hessenschau (first report)",
+     "url": "https://www.hessenschau.de/panorama/cyberangriff-auf-verwaltung-von-alsbach-haehnlein,cyberangriff-alsbach-haehnlein-104.html",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-hacker-fordern-loesegeld---daten-im-darknet-v1,cyberangriff-alsbach-haehnlein-106.html"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "Mayor confirmed ransom demand and that part of the data was published",
+     "source": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-hacker-fordern-loesegeld---daten-im-darknet-v1,cyberangriff-alsbach-haehnlein-106.html"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "greiz-hospital-2026-11",
+   "date": "2026-11-15",
+   "org": "Kreiskrankenhaus Greiz-Ronneburg",
+   "title": "Kreiskrankenhaus Greiz hit by extortion attack; emergency department closed for two days",
+   "country": "DE",
+   "place": {
+    "name": "Greiz",
+    "lat": 50.6547,
+    "lon": 12.1997
+   },
+   "sector": "Healthcare",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "The district hospital in Greiz (Thuringia) was hit by a cyberattack on the weekend of 14–15 November 2026, and the attackers sent an extortion demand. The emergency department could not take new patients and only began to reopen step by step on the evening of 16 November; ambulances were redirected. Planned treatments continued. The district says it is not yet public whether patient data left the hospital; the state criminal police and prosecutors are investigating.",
+   "status_note": "Attack and extortion demand confirmed by the district of Greiz and the hospital. No attacker group named; data theft not confirmed.",
+   "sources": [
+    {
+     "name": "KOMMUNAL",
+     "url": "https://kommunal.de/hackerangriff-krankenhaus-greiz",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/203279/cyber-crime/germany-greiz-hospital-reopens-emergency-room-after-ransom-attack.html",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://kommunal.de/hackerangriff-krankenhaus-greiz"
+    }
+   ]
+  },
+  {
+   "id": "kreisklinik-roth-2026-01",
+   "date": "2026-01-07",
+   "org": "Kreisklinik Roth",
+   "title": "Kreisklinik Roth cuts internet connection after cyberattack; emergency department briefly closed",
+   "country": "DE",
+   "place": {
+    "name": "Roth",
+    "lat": 49.2459,
+    "lon": 11.0911
+   },
+   "sector": "Healthcare",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Unknown attackers broke into the IT network of the district hospital in Roth (Bavaria) on 7 January 2026. The hospital and the district office cut its internet connection as a precaution; the emergency department closed for a short time and ambulances were sent to nearby hospitals. Care on the wards continued, and prescriptions and sick notes were issued on paper. The state criminal police, the data protection authority and Bavaria's IT security office were investigating.",
+   "status_note": "Confirmed by the hospital and the district office. Whether data was taken was not stated.",
+   "sources": [
+    {
+     "name": "Deutsches Ärzteblatt (dpa)",
+     "url": "https://www.aerzteblatt.de/news/hackerangriff-auf-kreisklinik-roth-21730f6b-6c34-4532-ae0a-6714448fb5ea",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/?p=319967",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.aerzteblatt.de/news/hackerangriff-auf-kreisklinik-roth-21730f6b-6c34-4532-ae0a-6714448fb5ea"
+    }
+   ]
+  },
+  {
+   "id": "peakwork-2026-12",
+   "date": "2026-12-16",
+   "org": "Peakwork",
+   "title": "Peakwork attack takes Sabre Vacations booking tool offline for travel agencies for almost five days",
+   "country": "DE",
+   "place": {
+    "name": "Düsseldorf",
+    "lat": 51.2277,
+    "lon": 6.7735
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "contact details of travel agencies",
+    "basic traveller contact details"
+   ],
+   "summary": "Düsseldorf travel-technology firm Peakwork confirmed that unauthorised persons got into a platform it runs for Sabre Vacations, a booking and price-comparison tool used by many German travel agencies. The tool was down for almost five days from about 11 December, so agencies could not handle existing or new bookings. Peakwork says data of a limited group of business partners was accessed and that traveller and booking details may be affected in individual cases; it sees no sign that payment or passport data was taken. The tool was running again from 17 December, with some agencies still having problems.",
+   "status_note": "Confirmed by Peakwork in a press release; Sabre confirmed the outage. Number of affected people not disclosed.",
+   "advice": [
+    "If you booked a package holiday through a travel agency in December, be wary of emails or calls about your booking that ask for payment or card details.",
+    "Check any request with your travel agency using the phone number you already know."
+   ],
+   "sources": [
+    {
+     "name": "touristik aktuell",
+     "url": "https://www.touristik-aktuell.de/reisevertrieb/sabre-vacations-hackerangriff-ausfall/",
+     "kind": "news"
+    },
+    {
+     "name": "touristik aktuell (restart)",
+     "url": "https://www.touristik-aktuell.de/reisevertrieb/sabre-vacations-neustart-nach-ausfall-hat-tuecken/",
+     "kind": "news"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.touristik-aktuell.de/reisevertrieb/sabre-vacations-hackerangriff-ausfall/"
+    },
+    {
+     "date": "2026-12-17",
+     "change": "Sabre Vacations running again for most travel agencies",
+     "source": "https://www.touristik-aktuell.de/reisevertrieb/sabre-vacations-neustart-nach-ausfall-hat-tuecken/"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "shelly-2026-12",
+   "date": "2026-12-18",
+   "org": "Shelly",
+   "title": "Shelly confirms attackers copied backups of its cloud account database",
+   "country": "BG",
+   "sector": "Manufacturing",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "emails",
+    "device IP addresses",
+    "encrypted passwords"
+   ],
+   "summary": "Smart-home maker Shelly, whose relays and plugs are widely used in Switzerland, Germany and Austria, says an unauthorised person reached parts of the infrastructure behind Shelly Cloud on 17 December and copied backups of the account database. Shelly says it stopped the access the same day, revoked exposed credentials and paused firmware updates through the cloud while it rebuilds that system. Account email addresses and device IP addresses were exposed; passwords were stored in encrypted form. The number of affected accounts was not disclosed, and the app now forces a password change at login.",
+   "status_note": "Confirmed in Shelly's security notice; number of accounts not disclosed. Shelly says no malware was found in the firmware update system.",
+   "advice": [
+    "Change your Shelly password in the app itself, not via a link in an email.",
+    "If you used the same password anywhere else, change it there too.",
+    "Check your Shelly account for unknown devices, scenes, shared users or integrations.",
+    "Only install firmware through the Shelly app or the device's own web page."
+   ],
+   "sources": [
+    {
+     "name": "simon42",
+     "url": "https://www.simon42.com/shelly-cloud-sicherheitsvorfall-passwort/",
+     "kind": "news"
+    },
+    {
+     "name": "blogspan",
+     "url": "https://www.blogspan.net/shelly-cloud-angriff-passwort-aendern/",
+     "kind": "news"
+    },
+    {
+     "name": "smarthomeassistent.de",
+     "url": "https://www.smarthomeassistent.de/shelly-cloud-datenleck-passwort/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added",
+     "source": "https://www.simon42.com/shelly-cloud-sicherheitsvorfall-passwort/"
+    }
+   ]
+  },
+  {
    "id": "ionos-2026-12",
    "date": "2026-12-02",
    "org": "IONOS",
@@ -1001,7 +1579,7 @@
    "id": "galaxus-2026-12",
    "date": "2026-12-17",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "title": "Digitec Galaxus customer data offered by extortion group",
    "country": "CH",
    "sector": "Retail",
@@ -1020,8 +1598,8 @@
     "IBANs",
     "insurance claims"
    ],
-   "summary": "An extortion group calling itself Syntax says it holds data on about 450,000 Digitec Galaxus customers and threatened to publish it. Galaxus says its own shop and ERP were not breached and traces the data to a former device-insurance partner it stopped working with in 2024. Samples include contact details, dates of birth, IBANs and insurance-claim details, mostly from around 2019. Galaxus has informed the FDPIC.",
-   "status_note": "Theft confirmed at a former service partner; Galaxus puts the number at about 36,000 records, the attackers claimed 450,000.",
+   "summary": "An extortion group calling itself Syntax stole and threatened to publish data on Digitec Galaxus customers who had bought device insurance. Galaxus says its own shop and ERP were not breached; the data comes from the former device-insurance partner Bolttech (formerly I-Surance), which it stopped working with in 2024. The group first claimed 450,000 records but has since cut the figure for Galaxus and Digitec customers to about 36,000; the larger number is now attributed to Bolttech and its other partner companies. The data includes contact details, dates of birth and in part IBANs and insurance-claim details.",
+   "status_note": "Theft confirmed at former partner Bolttech; about 36,000 records concern Galaxus and Digitec customers according to the group's corrected claim and Galaxus.",
    "advice": [
     "Expect convincing phishing that uses your real name and address.",
     "Galaxus never asks for payment details by SMS, phone or email for deliveries.",
@@ -1042,6 +1620,11 @@
      "name": "Blick",
      "url": "https://www.blick.ch/schweiz/hacker-angriffe-grosse-uebersicht-fuer-die-schweiz/nw1g1c7",
      "kind": "news"
+    },
+    {
+     "name": "Radio Central (sda/AWP)",
+     "url": "https://www.radiocentral.ch/news/schweiz/galaxus-hacker-erbeuten-weniger-daten-als-urspruenglich-angenommen-166320913",
+     "kind": "news"
     }
    ],
    "org": "Digitec Galaxus",
@@ -1050,9 +1633,14 @@
      "date": "2026-12-21",
      "change": "Galaxus later put the number of stolen records at about 36,000",
      "source": "https://www.blick.ch/schweiz/hacker-angriffe-grosse-uebersicht-fuer-die-schweiz/nw1g1c7"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Galaxus named the former partner as Bolttech; the group's 450,000 figure now refers to Bolttech, about 36,000 records to Galaxus/Digitec customers",
+     "source": "https://www.radiocentral.ch/news/schweiz/galaxus-hacker-erbeuten-weniger-daten-als-urspruenglich-angenommen-166320913"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "place": {
     "name": "Zürich",
     "lat": 47.3769,
@@ -3138,7 +3726,7 @@
    "id": "valais-zmlp-2026-12",
    "date": "2026-12-09",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "Valais state staff association (ZMLP)",
    "title": "Valais: data of state employees, Liddes and the Great St Bernard tunnel stolen via IT provider",
    "country": "CH",
@@ -3146,10 +3734,12 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "actor": null,
+   "actor": "Ven0m",
    "data_types": [
     "names",
-    "emails"
+    "emails",
+    "dates of birth",
+    "private addresses"
    ],
    "summary": "An attack on an IT service provider on 9 December exposed data of the association of Valais magistrates, teachers and state staff (ZMLP), the municipality of Liddes and the operators of the Great St Bernard road tunnel. The association and Liddes confirmed the theft and filed criminal complaints; police are investigating. The association says bank data and passwords were not taken. A post on a leak site claims almost 20,000 email addresses and around 600 police records – these numbers come from the attackers and are unverified.",
    "status_note": "Theft confirmed by the association and the municipality; the 20,000 figure is the attackers' claim.",
@@ -3172,6 +3762,11 @@
      "name": "GMX / AFP",
      "url": "https://www.gmx.ch/magazine/politik/hackerangriff-schweiz-tausende-polizei-justizdaten-erbeutet-43072594",
      "kind": "news"
+    },
+    {
+     "name": "L'essentiel (AFP)",
+     "url": "https://www.lessentiel.lu/de/story/schweiz-hacker-stehlen-tausende-daten-von-polizisten-und-richtern-103688865",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-22",
@@ -3180,6 +3775,11 @@
      "date": "2026-12-21",
      "change": "Group Ven0m published the data; it claims about 20,000 email addresses incl. work addresses of Valais public bodies and some 500–600 police and justice staff",
      "source": "https://www.gmx.ch/magazine/politik/hackerangriff-schweiz-tausende-polizei-justizdaten-erbeutet-43072594"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Association confirmed names, dates of birth, private addresses and emails were exposed; claim attributed to group Ven0m",
+     "source": "https://www.lessentiel.lu/de/story/schweiz-hacker-stehlen-tausende-daten-von-polizisten-und-richtern-103688865"
     }
    ],
    "place": {
@@ -7576,7 +8176,7 @@
    "id": "medtronic-2026-04",
    "date": "2026-04-28",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Medtronic",
    "title": "Medtronic confirms data access after ShinyHunters listing",
    "country": "IE",
@@ -7584,21 +8184,57 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Medtronic confirmed an unauthorized party accessed data in certain corporate IT systems after ShinyHunters listed the company on its leak site.",
+   "summary": "Medical device maker Medtronic confirmed in April 2026 that an unauthorised party accessed data in some of its corporate IT systems, after the ShinyHunters group listed the company on its leak site. Medtronic later told the Indiana attorney general that 3,834,294 people were affected; exposed data includes names, contact details, dates of birth, US Social Security numbers and health-related information. Medtronic says its products, patient safety and manufacturing were not affected. In a final update on 18 December it said the investigation was complete, a last wave of notices was going out and it had no evidence the data had been published.",
    "sources": [
     {
      "name": "SOCRadar",
      "url": "https://socradar.io/blog/april-2026-major-cyber-attacks/",
      "kind": "news"
+    },
+    {
+     "name": "Medtronic statement",
+     "url": "https://news.medtronic.com/Medtronic-statement-on-unauthorized-system-access",
+     "kind": "official"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/medtronic-data-breach-impacts-3-8-million-people/",
+     "kind": "news"
     }
    ],
-   "actor": "ShinyHunters"
+   "actor": "ShinyHunters",
+   "records": 3834294,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "dates of birth",
+    "Social Security numbers",
+    "health information"
+   ],
+   "advice": [
+    "If you received a Medtronic notification letter, enrol in the free credit and identity monitoring it offers.",
+    "Be wary of calls or emails about your medical devices or treatment that ask for personal details."
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Medtronic reported 3,834,294 affected people to the Indiana attorney general; letters sent from early July",
+     "source": "https://www.securityweek.com/medtronic-data-breach-impacts-3-8-million-people/"
+    },
+    {
+     "date": "2026-12-22",
+     "change": "Final update: investigation complete, last wave of notifications, no evidence the data was published",
+     "source": "https://news.medtronic.com/Medtronic-statement-on-unauthorized-system-access"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "mcgraw-hill-2026-04",
    "date": "2026-04-22",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "org": "McGraw Hill",
    "title": "McGraw Hill confirms data breach",
    "country": "US",
@@ -7606,16 +8242,46 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Educational publisher McGraw Hill confirmed a data breach after ShinyHunters listed it on its leak site.",
+   "summary": "Educational publisher McGraw Hill confirmed in April 2026 that a limited set of data was taken from a web page hosted on Salesforce, which it blamed on a misconfiguration on Salesforce's side; its courseware, customer databases and internal systems were not affected. The ShinyHunters group, which claimed 45 million records, then published more than 100 GB of files. Have I Been Pwned found 13.5 million unique email addresses in them, together with names, phone numbers and postal addresses.",
    "sources": [
     {
      "name": "SOCRadar",
      "url": "https://socradar.io/blog/april-2026-major-cyber-attacks/",
      "kind": "news"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/breach/McGrawHill",
+     "kind": "researcher"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/data-breach-at-edtech-giant-mcgraw-hill-affects-135-million-accounts/",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
-   "hibp": "McGrawHill"
+   "hibp": "McGrawHill",
+   "records": 13500000,
+   "records_basis": "verified by HIBP",
+   "data_types": [
+    "emails",
+    "names",
+    "phone numbers",
+    "addresses"
+   ],
+   "advice": [
+    "Check on Have I Been Pwned whether your email address is in this breach.",
+    "Be careful with emails about textbooks, courses or school accounts that ask you to log in or pay."
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Have I Been Pwned verified 13.5 million unique email addresses in the published files",
+     "source": "https://haveibeenpwned.com/breach/McGrawHill"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "adt-2026-04",
@@ -7747,55 +8413,101 @@
    "id": "basic-fit-2026-04",
    "date": "2026-04-13",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Basic-Fit",
    "title": "Basic-Fit breach affects 1 million gym members",
    "country": "NL",
    "sector": "Fitness",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 75,
-   "summary": "A data breach at European gym chain Basic-Fit affects about 1 million members.",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Europe's largest gym chain Basic-Fit said in April 2026 that attackers briefly got into its systems and downloaded data of active members in several countries before the access was blocked within minutes. The company put the number at about 1 million members, around 200,000 of them in the Netherlands, with others in Germany, France, Belgium, Luxembourg and Spain. Names, postal and email addresses, phone numbers, dates of birth and bank account details were taken; Basic-Fit says passwords and ID documents were not. Affected members were informed by email.",
    "sources": [
     {
      "name": "Passbolt monthly roundup",
      "url": "https://community.passbolt.com/t/this-month-in-cybersecurity-april-2026-edition/14323",
      "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/europes-largest-gym-chain-says-data-breach-impacts-1-million-members/",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/04/14/basic-fit-data-breach/",
+     "kind": "news"
     }
    ],
    "records": 1000000,
-   "records_basis": "estimated by Passbolt monthly roundup",
+   "records_basis": "confirmed",
    "data_types": [
-    "member data"
-   ]
+    "names",
+    "addresses",
+    "emails",
+    "phone numbers",
+    "dates of birth",
+    "bank account details"
+   ],
+   "advice": [
+    "Check your bank account for direct debits you don't recognise and have them reversed by your bank.",
+    "Expect phishing emails and calls that use your name and gym membership; Basic-Fit does not ask for passwords or bank details by email.",
+    "Log in through the Basic-Fit app or website yourself rather than via links."
+   ],
+   "status_note": "Confirmed by Basic-Fit in a press release; the 1 million figure was given by the company to SecurityWeek.",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "status reported → confirmed after company statement; data types and advice added",
+     "source": "https://www.securityweek.com/europes-largest-gym-chain-says-data-breach-impacts-1-million-members/"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "booking-2026-04",
    "date": "2026-04-13",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-22",
    "org": "Booking.com",
    "title": "New Booking.com breach forces reservation PIN resets",
    "country": "NL",
    "sector": "Travel",
    "type": "data_breach",
-   "status": "reported",
-   "confidence": 75,
-   "summary": "A new data breach at Booking.com forced resets of reservation PINs.",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Booking.com said on 13 April 2026 that unauthorised third parties had accessed personal information of some customers, including names, email addresses, phone numbers and reservation details. The company reset the security PINs of affected reservations and warned customers about scams; it says credit card details were not compromised. It did not say how many customers were affected. Spain's national cybersecurity institute INCIBE warned of follow-up phishing and 'reservation hijacking' scams.",
    "sources": [
     {
      "name": "Passbolt monthly roundup",
      "url": "https://community.passbolt.com/t/this-month-in-cybersecurity-april-2026-edition/14323",
      "kind": "news"
+    },
+    {
+     "name": "INCIBE-CERT",
+     "url": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/detection-unauthorized-access-booking-user-data",
+     "kind": "official"
     }
    ],
    "data_types": [
-    "reservation data"
+    "names",
+    "emails",
+    "phone numbers",
+    "booking details"
    ],
    "advice": [
-    "Be wary of messages about your booking that ask for payment – check in the official app.",
-    "Never pay through a link sent by a 'hotel' in chat or email."
-   ]
+    "Don't pay or enter card details via links in messages about your booking, even if they quote real booking data.",
+    "Check messages only in the Booking.com app or website and confirm payment requests with the hotel by phone."
+   ],
+   "status_note": "Confirmed by Booking.com; number of affected customers not disclosed.",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "status reported → confirmed; company statement and data types added",
+     "source": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/detection-unauthorized-access-booking-user-data"
+    }
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "vetroz-2026-04",

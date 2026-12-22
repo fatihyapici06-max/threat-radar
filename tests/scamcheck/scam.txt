@@ -131,3 +131,5 @@ country=DE|Ihre dm Bestellung 4471293: Wegen eines Sicherheitsvorfalls erhalten 
 country=DE|Hallo Anna, zu Ihrer Bewertung des IKEA Regals BILLY steht eine Rückerstattung von 24,90 € bereit. Bitte bestätigen Sie Ihre Kartendaten innerhalb von 48 Stunden: ikea-family-erstattung.com
 country=DE|OBI Zahlungserinnerung: Ihre Rechnung zur Bestellung 7730215 ist überfällig. Bitte überweisen Sie 189,00 € bis morgen auf unser neues Konto, sonst entstehen Mahngebühren. Details: obi-rechnung-service.net
 country=CH|Teams: Hallo, hier ist der CEO. Ich brauche heute noch dringend eine vertrauliche Überweisung von CHF 48'500 an einen neuen Lieferanten. Bitte niemandem davon erzählen, ich schicke Ihnen gleich die Kontodaten.
+country=DE|PayPal: Ihre Kontodaten sind veraltet. Bitte führen Sie innerhalb von 24 Stunden den Sicherheitscheck durch, sonst wird Ihr Konto vorübergehend eingeschränkt. Zum Sicherheitscheck: paypal-sicherheitscheck-konto.com
+country=DE|Sehr geehrter Kunde, aus Sicherheitsgründen müssen Sie Ihr PayPal-Konto bestätigen. Ohne Bestätigung wird Ihr Konto innerhalb von 24 Stunden gesperrt: paypal-kontopruefung.net/login

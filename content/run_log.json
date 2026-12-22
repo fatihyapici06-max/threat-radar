@@ -765,6 +765,71 @@
     "Steps 6 (second sources for the 64 single-source entries), 7 (follow-ups), 8 (dead links – link_report empty), 10 (HIBP) and German backfill for older entries were not done this run.",
     "Weekly intro: today is Tuesday; 2026-W51 intro already exists, nothing written."
    ]
+  },
+  {
+   "at": "2026-12-22T04:40",
+   "by": "scheduled run (focus: Kopexa leads from previous run, Austria hotel-software leaks, German backfill, thin April entries)",
+   "searches": 28,
+   "coverage": {
+    "checked": 22,
+    "missing_found": 12
+   },
+   "new": [
+    "shelly-2026-12",
+    "peakwork-2026-12",
+    "kreisklinik-roth-2026-01",
+    "greiz-hospital-2026-11",
+    "alsbach-haehnlein-2026-12",
+    "berlin-senate-2026-09",
+    "ekd-bene-2026-07",
+    "paritaetischer-nrw-2026-10",
+    "feratel-2026-10",
+    "seekda-2026-08",
+    "falkensteiner-2026-11",
+    "schweizerhof-lenzerheide-2026-09"
+   ],
+   "updated": [
+    "galaxus-2026-12",
+    "valais-zmlp-2026-12",
+    "basic-fit-2026-04",
+    "booking-2026-04",
+    "medtronic-2026-04",
+    "mcgraw-hill-2026-04"
+   ],
+   "backfilled": [
+    "kreisklinik-roth-2026-01",
+    "ekd-bene-2026-07",
+    "seekda-2026-08",
+    "berlin-senate-2026-09",
+    "schweizerhof-lenzerheide-2026-09",
+    "feratel-2026-10",
+    "paritaetischer-nrw-2026-10",
+    "greiz-hospital-2026-11",
+    "falkensteiner-2026-11"
+   ],
+   "second_sources": 4,
+   "followups": [
+    "medtronic-2026-04",
+    "mcgraw-hill-2026-04"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "paypal-sicherheitscheck-2026-12"
+   ],
+   "summaries": [
+    "country:at",
+    "country:de"
+   ],
+   "problems": [
+    "Austria now has 6 incidents and gets a country page; country:at summary written. feratel-2026-10 and falkensteiner-2026-11 rest on one regional outlet each (SALZBURG24, 5 Minuten, both citing ORF) – ORF pages not found; add ORF or company statements next run.",
+    "Kopexa leads still NOT added (no readable source found this run): Uni Würzburg, Mayer Hoch- und Tiefbau, Neukirchener Erziehungsverein, Stadtbau Amberg, ZeBuS, Matrix42, Meet5, HAIX, whic, System AG, Mimikama, Fritz Berger. Katholisches Krankenhaus Hagen (St.-Josefs-Hospital) only via a mydrg.de summary of Westfalenpost (10 Dec) – not added, needs a second source.",
+    "Stuttgart city: Rhysida claimed a data theft, the city says it has no indication of an incident (heise). Not added – article date unclear; could be added as 'denied' if a dated source is found.",
+    "Not added: Untereisesheim municipality (attack Oct 2025, outside the tracker's 2026 range; data surfaced on the darknet, reported Jan 2026); woom (Vienna, Nov 2025, outside range); Hotel Schweizerhof Lenzerheide added although the leak source is unidentified – owner may want to review.",
+    "Paritätischer NRW: a threat-intel site attributes the attack to SafePay – not added to the entry (single non-news source).",
+    "Possible law-enforcement action 'Operation Dystopia' against Akira infrastructure (20 Dec, >200 Swiss firms said to be affected) seen only as a Zerberos sidebar teaser – check next run.",
+    "berlin-senate-2026-09: dated by first publication (5 Sep); the attack itself was in August. Berlin's official statement page (berlin.de) was seen in search results but not opened.",
+    "Steps 8 (dead links – link_report empty), 10 (HIBP – no new email-exposing breach with a known HIBP Name besides McGraw Hill, already set) and 12 (weekly intro – Tuesday) not needed this run. Brands.json unchanged (PayPal already listed)."
+   ]
   }
  ]
 }

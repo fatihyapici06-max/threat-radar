@@ -457,6 +457,32 @@
      "url": "https://www.pharmazeutische-zeitung.de/cyberangriff-trifft-dm-und-rossmann-172321/"
     }
    ]
+  },
+  {
+   "id": "paypal-sicherheitscheck-2026-12",
+   "date": "2026-12-21",
+   "title": "Fake PayPal 'security check' emails threaten to restrict your account",
+   "channel": "Email",
+   "impersonates": "PayPal",
+   "related": null,
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "looks_like": "An email claims your PayPal details are out of date and asks you to click 'Zum Sicherheitscheck' within 24 hours, otherwise your account will be restricted or blocked. The link leads to a fake login page.",
+   "do": [
+    "Don't click the button; move the email unanswered to your spam folder.",
+    "Check for security notices only in the PayPal app or by typing paypal.com yourself.",
+    "If you entered your login, change your PayPal password at once and contact PayPal."
+   ],
+   "basis": "Official warning in the Verbraucherzentrale Phishing-Radar of 21 December 2026.",
+   "sources": [
+    {
+     "name": "Verbraucherzentrale Phishing-Radar",
+     "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/phishingradar/phishingradar-aktuelle-warnungen-6059"
+    }
+   ]
   }
  ]
 }
