@@ -15038,6 +15038,216 @@
      "source": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/fuite-de-donnees-relatives-aux-proprietaires-de-vehicules-les-cantons-mettent-en-garde-contre-deventuelles-tentatives-de-fraude"
     }
    ]
+  },
+  {
+   "id": "stadtwerke-landsberg-2026-09",
+   "date": "2026-09-23",
+   "org": "Stadtwerke Landsberg",
+   "title": "Stadtwerke Landsberg: ransomware encrypts central IT of Bavarian municipal utility",
+   "country": "DE",
+   "place": {
+    "name": "Landsberg am Lech",
+    "lat": 48.0476,
+    "lon": 10.877
+   },
+   "sector": "Energy",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The municipal utility of Landsberg am Lech in Bavaria was hit by a ransomware attack in September 2026 that encrypted its central IT systems. According to reports, the supply of electricity and water to customers continued while the IT was rebuilt. It was one of several attacks on German municipal utilities in 2026.",
+   "status_note": "Attack confirmed by the utility; whether customer data was taken was not clear from the sources used.",
+   "advice": [
+    "Be careful with emails or calls about your electricity or water bill that ask for payment details; check with Stadtwerke Landsberg directly."
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-bavaria-germany-utility",
+     "kind": "news"
+    },
+    {
+     "name": "Security Magazine",
+     "url": "https://www.securitymagazine.com/articles/102581-critical-infrastructure-cyberattack-encrypts-central-it-structures",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/09/23/cybervorfaelle-fresenius-stadtwerke-landsberg/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://therecord.media/cyberattack-bavaria-germany-utility"
+    }
+   ]
+  },
+  {
+   "id": "fresenius-medical-care-2026-09",
+   "date": "2026-09-22",
+   "org": "Fresenius Medical Care",
+   "title": "Fresenius Medical Care: attackers break into internal systems of dialysis group",
+   "country": "DE",
+   "place": {
+    "name": "Bad Homburg vor der Höhe",
+    "lat": 50.2268,
+    "lon": 8.6182
+   },
+   "sector": "Healthcare",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "ShinyHunters (claimed)",
+   "summary": "Fresenius Medical Care, the dialysis group based in Bad Homburg, said in September 2026 that attackers had got into several of its internal IT systems and that it was investigating with outside experts. The company said patient care and dialysis treatment were not affected. The extortion group ShinyHunters later claimed to have taken data, including patient data; the company had not confirmed what data was taken in the sources used.",
+   "status_note": "Intrusion confirmed by the company; the data theft claimed by ShinyHunters is not confirmed in the sources used.",
+   "advice": [
+    "If you are a dialysis patient, be careful with calls, letters or emails that refer to your treatment and ask for personal or payment details.",
+    "Do not open attachments in unexpected messages that claim to come from Fresenius."
+   ],
+   "sources": [
+    {
+     "name": "hessenschau",
+     "url": "https://www.hessenschau.de/wirtschaft/hacker-greifen-fresenius-medical-care-an-mehrere-systeme-betroffen-v2,fresenius-hackerangriff-100.html",
+     "kind": "news"
+    },
+    {
+     "name": "Deutsches Ärzteblatt",
+     "url": "https://www.aerzteblatt.de/news/hacker-attackieren-dialysekonzern-fresenius-medical-care-cd62df6a-aa48-4e56-9857-b3e3bad1b69e",
+     "kind": "news"
+    },
+    {
+     "name": "Becker's Hospital Review",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/fresenius-medical-care-says-cyber-incident-hit-internal-systems/",
+     "kind": "news"
+    },
+    {
+     "name": "MarketScreener (company statement)",
+     "url": "https://uk.marketscreener.com/news/fresenius-medical-care-statement-regarding-cybersecurity-incident-ce785ad9d88bf227",
+     "kind": "official"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.hessenschau.de/wirtschaft/hacker-greifen-fresenius-medical-care-an-mehrere-systeme-betroffen-v2,fresenius-hackerangriff-100.html"
+    }
+   ]
+  },
+  {
+   "id": "stadt-wien-2026-09",
+   "date": "2026-09-29",
+   "org": "City of Vienna",
+   "title": "City of Vienna: attackers copy about 26,000 internal documents with data of 5,824 people",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Government",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "records": 5824,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "personal data in internal documents"
+   ],
+   "summary": "The City of Vienna said at the end of September 2026 that attackers had got into one of its IT systems and copied about 26,000 internal documents. According to the city, the documents contain personal data of 5,824 people, who are being informed directly. The city reported the incident to the police and the data protection authority.",
+   "advice": [
+    "If the City of Vienna wrote to you about this incident, follow its instructions and keep the letter.",
+    "Be careful with emails, letters or calls that refer to your dealings with the city administration and ask for money or passwords."
+   ],
+   "sources": [
+    {
+     "name": "wien.ORF.at",
+     "url": "https://wien.orf.at/stories/3373234/",
+     "kind": "news"
+    },
+    {
+     "name": "news.at",
+     "url": "https://www.news.at/politik/angriff-auf-it-system-der-stadt-wien",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/news/cyberangriff-auf-wien-26-000-dokumente-und-daten-von-5-824-menschen-kopiert/",
+     "kind": "news"
+    },
+    {
+     "name": "kommunal-edv.de",
+     "url": "https://www.kommunal-edv.de/2026/09/30/cyberangriff-auf-stadt-wien-26-000-interne-dokumente-kopiert/",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://wien.orf.at/stories/3373234/"
+    }
+   ]
+  },
+  {
+   "id": "ai-chatbots-outage-2026-09",
+   "date": "2026-09-03",
+   "org": "ChatGPT, Claude, Grok and Gemini",
+   "title": "ChatGPT, Claude, Grok and Gemini hit by overlapping outages",
+   "country": "US",
+   "sector": "Software",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "On 3 September 2026 several of the most used AI chatbots – OpenAI's ChatGPT, Anthropic's Claude, xAI's Grok and, according to some reports, Google's Gemini – failed for users worldwide at roughly the same time. Users in Europe also reported error messages for several hours. Computing reported that a failure in Microsoft's Azure cloud was the likely common cause.",
+   "status_note": "Outage, not a reported attack. The common cause (an Azure failure) is reported by the media, not confirmed by all providers.",
+   "sources": [
+    {
+     "name": "eWeek",
+     "url": "https://www.eweek.com/news/chatgpt-claude-grok-gemini-outages/",
+     "kind": "news"
+    },
+    {
+     "name": "Computing",
+     "url": "https://www.computing.co.uk/news/2026/azure-failure-likely-brought-down-chatgpt-claude-and-grok",
+     "kind": "news"
+    },
+    {
+     "name": "DatacenterDynamics",
+     "url": "https://datacenterdynamics.com/en/news/chatgpt-claude-and-grok-hit-by-simultaneous-outages",
+     "kind": "news"
+    },
+    {
+     "name": "OECD AI Incidents Monitor",
+     "url": "https://oecd.ai/en/incidents/2026-09-03-cf8a",
+     "kind": "news"
+    }
+   ],
+   "actor": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "checked": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "change": "Added (history backfill)",
+     "source": "https://www.eweek.com/news/chatgpt-claude-grok-gemini-outages/"
+    }
+   ]
   }
  ]
 }
