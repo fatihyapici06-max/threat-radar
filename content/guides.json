@@ -1,15 +1,307 @@
 {
  "items": [
   {
+   "slug": "report-phishing-switzerland",
+   "title": "How to report phishing and online fraud in Switzerland",
+   "description": "Where to forward a fake email, how to report a scam website, and when to go to the police – the Swiss contacts in one place.",
+   "sections": [
+    {
+     "h": "A suspicious email or website – nothing happened yet",
+     "list": [
+      "Forward the email to reports@antiphishing.ch, ideally as an attachment so the technical details stay intact. The mailbox is processed automatically, so you won't get a reply.",
+      "Report a fake website at antiphishing.ch. The Federal Office for Cybersecurity (BACS) checks it and asks the hosting provider to take it down.",
+      "If you want an answer, use the BACS reporting form at report.ncsc.admin.ch instead.",
+      "Then delete the message. Don't reply, don't click, don't unsubscribe."
+     ]
+    },
+    {
+     "h": "You clicked, entered data or paid",
+     "list": [
+      "Card or e-banking details entered: call your bank or card issuer now and have the card or access blocked. The number is on the back of your card and on the bank's website.",
+      "Password entered: change it right away, and everywhere you used the same password. Turn on two-step login.",
+      "Money transferred: tell your bank immediately – sometimes a transfer can still be stopped.",
+      "Keep evidence: screenshots of messages, the website address, payment receipts."
+     ]
+    },
+    {
+     "h": "Filing a police report",
+     "p": [
+      "If you lost money or your data is being misused, file a report. You can go to any police station; in many cantons you can also report cybercrime online via Suisse ePolice (suisse-epolice.ch). Even if the criminals are abroad, every report helps the police see the bigger picture.",
+      "In an emergency – for example if someone is on the way to collect money from you – call 117."
+     ]
+    },
+    {
+     "h": "Warn the company that was impersonated",
+     "p": [
+      "Many companies collect phishing that uses their name, for example Swiss Post, PostFinance or your bank. Their websites list where to send it. This helps them warn other customers faster."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "check-if-you-were-hacked",
+   "title": "Was I hacked? How to check in 5 minutes",
+   "description": "Strange emails sent from your account, unknown logins, a company breach in the news: how to find out if your accounts are affected and what to do.",
+   "sections": [
+    {
+     "h": "Signs that an account was taken over",
+     "list": [
+      "You can no longer log in, or your password or phone number was changed without you.",
+      "Friends receive messages or emails from you that you didn't send.",
+      "You get login alerts, security codes or 'new device' emails you didn't request.",
+      "Orders, payments or posts appear that you didn't make.",
+      "Your email has forwarding rules or a reply address you didn't set up."
+     ]
+    },
+    {
+     "h": "Check if your email address is in a known leak",
+     "p": [
+      "Enter your email address at haveibeenpwned.com. The site lists the known data breaches that included your address and which data was exposed. It doesn't show your password. On Cyber Warning you can also search for the companies you use under 'Check a company'."
+     ]
+    },
+    {
+     "h": "Check your accounts yourself",
+     "list": [
+      "Open the security page of your email, Google, Apple, Microsoft or social media account and look at 'recent activity' or 'devices'. Sign out any device you don't know.",
+      "In your email settings, check forwarding rules and filters – attackers like to add hidden forwarding.",
+      "Look at your bank and card statements for small unknown payments; criminals often test a card with a tiny amount first."
+     ]
+    },
+    {
+     "h": "If something is wrong",
+     "list": [
+      "Change the password of the affected account and of your email first – whoever controls your email can reset everything else.",
+      "Turn on two-step login.",
+      "Tell your contacts not to react to messages from the hacked account.",
+      "If money or a bank account is involved, call your bank right away."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fake-parcel-sms",
+   "title": "Fake parcel texts from 'Swiss Post', DHL or DPD: how to spot them",
+   "description": "A parcel is 'waiting', a fee of 1.99 is 'due' or the address is 'incomplete'. Why these messages are almost always fake and what to do if you clicked.",
+   "sections": [
+    {
+     "h": "How the scam works",
+     "p": [
+      "You get an SMS, iMessage or email saying a parcel can't be delivered. To get it you should confirm your address or pay a small fee via a link. The page looks like Swiss Post, DHL, DPD or the customs office. In reality it collects your card details – and then the criminals use them for large payments or call you pretending to be your bank."
+     ]
+    },
+    {
+     "h": "The giveaways",
+     "list": [
+      "A link in the message. Swiss Post shows parcel information in its app or on post.ch; you never need a link from an SMS.",
+      "A small amount to pay, often between 1 and 3 francs, or 'customs fees'.",
+      "Time pressure: 'today', 'within 24 hours', 'otherwise the parcel will be returned'.",
+      "A web address that isn't the company's own domain, for example post-ch-delivery.com or a short link.",
+      "A foreign phone number or a sender name that doesn't fit."
+     ]
+    },
+    {
+     "h": "What to do",
+     "list": [
+      "Don't click. If you're expecting a parcel, open the shop's or carrier's app or type the address yourself.",
+      "Report the message: forward emails to reports@antiphishing.ch; you can paste the text of an SMS into our message checker.",
+      "If you entered card details: call your bank immediately and have the card blocked, even if you only paid 1.99.",
+      "Afterwards, be careful with calls from your 'bank' asking you to confirm payments or read out codes – that's often the second step of the same scam."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "card-fraud-what-to-do",
+   "title": "Credit card misused: what to do now",
+   "description": "An unknown payment on your statement or a card that was used without you: the steps in the right order, and how to get your money back.",
+   "sections": [
+    {
+     "h": "Right now",
+     "list": [
+      "Block the card. Most Swiss banks let you do it in the app; otherwise call the number on the back of the card or on your bank's website. Don't use a number from an email or SMS.",
+      "Write down the payments you don't recognise: date, amount, merchant.",
+      "If you gave card details on a website or by phone, say so to the bank – it helps them decide quickly."
+     ]
+    },
+    {
+     "h": "Getting the money back",
+     "p": [
+      "Dispute each unknown payment with your card issuer, usually through a form in the app or online banking. Card issuers generally refund misuse you didn't cause through gross negligence, but there are deadlines – often a few weeks after the statement. Read your statement promptly, not only at the end of the month.",
+      "Payments you approved yourself, for example in your banking app or with a code you read out to a caller, are much harder to get back. That's why criminals try to make you confirm them."
+     ]
+    },
+    {
+     "h": "Report it",
+     "list": [
+      "File a police report if your bank asks for one or the amount is large – at any police station or, in many cantons, online via Suisse ePolice.",
+      "If the card data came from a phishing message, report the message to antiphishing.ch."
+     ]
+    },
+    {
+     "h": "Prevent the next time",
+     "list": [
+      "Turn on payment alerts in your banking app so you see every charge immediately.",
+      "Never read out or forward a confirmation code – your bank will never ask for it.",
+      "Use the card's online-payment security (3-D Secure) and set limits for online and foreign payments if your bank offers it."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "whatsapp-new-number-scam",
+   "title": "'Hi Mum, this is my new number': the WhatsApp scam explained",
+   "description": "Your 'child' writes from an unknown number and soon needs money urgently. How the scam works, how to check in 30 seconds, and what to do if you already paid.",
+   "sections": [
+    {
+     "h": "How it works",
+     "p": [
+      "A message arrives from an unknown number: 'Hi Mum, my phone broke, this is my new number. Save it and delete the old one.' After some friendly chat comes the request: a bill has to be paid today, but the new phone can't do e-banking yet – could you transfer the money? Variants pretend to be a son, daughter or grandchild, and some start with an email that looks like a WhatsApp notification."
+     ]
+    },
+    {
+     "h": "Check in 30 seconds",
+     "list": [
+      "Call your child on the old number you know. In almost every case it still works – and the scam is over.",
+      "Ask something only your child would know, and don't accept 'I can't talk right now'.",
+      "Be suspicious of any request for money from a new number, however familiar the tone."
+     ]
+    },
+    {
+     "h": "What to do",
+     "list": [
+      "Don't transfer anything and don't send photos of cards or codes.",
+      "Block the number in WhatsApp and report it there.",
+      "Report it to your local police; in an urgent situation call 117.",
+      "If you already paid: call your bank immediately – a transfer can sometimes still be stopped – and file a police report."
+     ]
+    },
+    {
+     "h": "Protect your family",
+     "p": [
+      "Talk to parents and grandparents about this scam. Agree on a simple rule: money requests by message are always checked by phone on the known number first."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fake-police-and-support-calls",
+   "title": "Fake police, bank and Microsoft calls: how phone scams work",
+   "description": "The display shows 117 or your bank's number, and the caller sounds official. Why you can't trust the number on the screen and how to end these calls safely.",
+   "sections": [
+    {
+     "h": "The common scripts",
+     "list": [
+      "Fake police: 'A gang was arrested near you, your savings are at risk – hand them to our officer for safekeeping.'",
+      "Fake bank: 'There's a suspicious payment on your account. Please confirm in your app / read out the code so we can stop it.'",
+      "Fake support: 'Your computer is infected. Install this program so we can help.' (often claiming to be Microsoft)",
+      "Shock call: 'Your daughter caused an accident and needs bail money now.'"
+     ]
+    },
+    {
+     "h": "Why the number on the screen means nothing",
+     "p": [
+      "Criminals can make any number appear on your display, including 117 or your bank's real number. This is called spoofing. Swiss cantonal police forces warn about it repeatedly. A familiar number is therefore no proof of who is calling."
+     ]
+    },
+    {
+     "h": "The rules that protect you",
+     "list": [
+      "The police never ask for cash, gold or valuables for 'safekeeping', and never by phone.",
+      "Your bank never asks you to read out a code or to confirm a payment you didn't start.",
+      "Microsoft and other tech companies don't call you about viruses.",
+      "Hang up. Then call the police (117) or your bank yourself, using a number you looked up – not the one that called you."
+     ]
+    },
+    {
+     "h": "If you already gave something",
+     "list": [
+      "Money, codes or bank access given: call your bank at once to block cards and e-banking.",
+      "Someone is coming to collect money or valuables: call 117 immediately.",
+      "Remote-access program installed: disconnect the computer from the internet and have it checked; change your passwords from another device.",
+      "File a police report and tell relatives – these gangs often call several people in the same area."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hacked-account-recovery",
+   "title": "Email or social media account hacked: how to get it back",
+   "description": "You're locked out, or someone is posting in your name. The recovery steps for email, Instagram, Facebook and Co. – and how to make sure it doesn't happen again.",
+   "sections": [
+    {
+     "h": "First: the email account",
+     "p": [
+      "Your email is the key to everything else, because password resets go there. If it was hacked, recover it first – ideally from a device you trust. Use the provider's official recovery page (for example 'Forgot password' on the login page) and never a 'recovery service' that contacts you."
+     ]
+    },
+    {
+     "h": "Recovering the account",
+     "list": [
+      "Try the normal 'Forgot password' route. If the attacker changed your phone number or email, look for the option 'I no longer have access' – the big providers have special recovery forms.",
+      "Instagram and Facebook: use the official help pages; for Instagram there's a video-selfie check if the account has photos of you.",
+      "Have proof ready: old passwords, when you created the account, devices you used.",
+      "Ignore people who write to you offering to recover the account for money – that's a follow-up scam."
+     ]
+    },
+    {
+     "h": "Once you're back in",
+     "list": [
+      "Set a new, unique password and turn on two-step login, preferably with an app or passkey instead of SMS.",
+      "Sign out all other sessions and devices.",
+      "Check email forwarding, filters, linked apps and the recovery phone number and email.",
+      "Tell your contacts what happened and ask them to ignore messages sent in your name, especially requests for money or codes."
+     ]
+    },
+    {
+     "h": "If money or a bank account is involved",
+     "p": [
+      "If the attacker had access to payment details or used your account to scam others, inform your bank and file a police report – in many cantons online via Suisse ePolice."
+     ]
+    }
+   ]
+  },
+  {
    "slug": "what-to-do-after-a-data-breach",
    "title": "What to do after a data breach: a step-by-step checklist",
    "description": "A company you use was hacked. Here is exactly what to do in the first hour, the first week and the months after.",
    "sections": [
-    {"h": "First: find out what was taken", "p": ["Read the company's own statement, not just headlines. It usually says which data was involved: email, password, address, birth date, payment details or ID documents. What you need to do depends on that list.", "Check your email address on Have I Been Pwned to see if it appears in known leaks."]},
-    {"h": "In the first hour", "list": ["If a password was involved: change it, and change it everywhere you reused it.", "Turn on two-step login for that account and for your email.", "If card details were involved: call your bank and ask for a new card.", "If an IBAN was involved: watch your account for direct debits you don't recognise."]},
-    {"h": "In the following weeks", "list": ["Expect phishing that uses your real name, address and past orders. Criminals use stolen data to sound convincing.", "Never click links in messages about the breach. Go to the company's website or app yourself.", "Never give one-time codes to anyone who calls you, even if they know a lot about you.", "Be careful with 'compensation' or 'refund' offers – they are a common follow-up scam."]},
-    {"h": "If ID documents or birth dates leaked", "p": ["These can be used for identity fraud, such as opening accounts or taking out loans in your name. Watch your bank and credit reports, and report anything you didn't do to the police and the institution right away."]},
-    {"h": "Should you delete your account?", "p": ["Deleting an account doesn't remove data that has already been stolen. It can still be worth it for services you no longer use, so the next breach can't include you."]}
+    {
+     "h": "First: find out what was taken",
+     "p": [
+      "Read the company's own statement, not just headlines. It usually says which data was involved: email, password, address, birth date, payment details or ID documents. What you need to do depends on that list.",
+      "Check your email address on Have I Been Pwned to see if it appears in known leaks."
+     ]
+    },
+    {
+     "h": "In the first hour",
+     "list": [
+      "If a password was involved: change it, and change it everywhere you reused it.",
+      "Turn on two-step login for that account and for your email.",
+      "If card details were involved: call your bank and ask for a new card.",
+      "If an IBAN was involved: watch your account for direct debits you don't recognise."
+     ]
+    },
+    {
+     "h": "In the following weeks",
+     "list": [
+      "Expect phishing that uses your real name, address and past orders. Criminals use stolen data to sound convincing.",
+      "Never click links in messages about the breach. Go to the company's website or app yourself.",
+      "Never give one-time codes to anyone who calls you, even if they know a lot about you.",
+      "Be careful with 'compensation' or 'refund' offers – they are a common follow-up scam."
+     ]
+    },
+    {
+     "h": "If ID documents or birth dates leaked",
+     "p": [
+      "These can be used for identity fraud, such as opening accounts or taking out loans in your name. Watch your bank and credit reports, and report anything you didn't do to the police and the institution right away."
+     ]
+    },
+    {
+     "h": "Should you delete your account?",
+     "p": [
+      "Deleting an account doesn't remove data that has already been stolen. It can still be worth it for services you no longer use, so the next breach can't include you."
+     ]
+    }
    ]
   },
   {
@@ -17,10 +309,37 @@
    "title": "How to spot a phishing message in 10 seconds",
    "description": "Fake parcel texts, bank warnings and 'account locked' emails: the signs that give them away.",
    "sections": [
-    {"h": "The five warning signs", "list": ["Urgency: 'today', 'within 24 hours', 'your account will be closed'.", "A link you are asked to click to fix, pay or confirm something.", "A request for a password, card details or a one-time code.", "A sender address or link that doesn't match the real company's website.", "A small payment for a parcel, customs or redelivery."]},
-    {"h": "Why phishing is getting harder to spot", "p": ["After data breaches, criminals know your name, address and what you bought. Messages can look completely real. That's why the safest habit is simple: never act through a link in a message. Open the app or type the website address yourself."]},
-    {"h": "What to do if you clicked", "list": ["If you entered a password: change it right away, plus anywhere you reused it.", "If you entered card details: call your bank and block the card.", "If you installed something: disconnect from the internet and get help.", "Report the message to the company being impersonated."]},
-    {"h": "Check a message", "p": ["Unsure? Paste it into our scam checker. It explains the warning signs it finds, and the text never leaves your device."]}
+    {
+     "h": "The five warning signs",
+     "list": [
+      "Urgency: 'today', 'within 24 hours', 'your account will be closed'.",
+      "A link you are asked to click to fix, pay or confirm something.",
+      "A request for a password, card details or a one-time code.",
+      "A sender address or link that doesn't match the real company's website.",
+      "A small payment for a parcel, customs or redelivery."
+     ]
+    },
+    {
+     "h": "Why phishing is getting harder to spot",
+     "p": [
+      "After data breaches, criminals know your name, address and what you bought. Messages can look completely real. That's why the safest habit is simple: never act through a link in a message. Open the app or type the website address yourself."
+     ]
+    },
+    {
+     "h": "What to do if you clicked",
+     "list": [
+      "If you entered a password: change it right away, plus anywhere you reused it.",
+      "If you entered card details: call your bank and block the card.",
+      "If you installed something: disconnect from the internet and get help.",
+      "Report the message to the company being impersonated."
+     ]
+    },
+    {
+     "h": "Check a message",
+     "p": [
+      "Unsure? Paste it into our scam checker. It explains the warning signs it finds, and the text never leaves your device."
+     ]
+    }
    ]
   },
   {
@@ -28,10 +347,35 @@
    "title": "Two-step login: the 5-minute setup that stops most account takeovers",
    "description": "What two-step login is, which method to choose and where to turn it on first.",
    "sections": [
-    {"h": "What it is", "p": ["With two-step login, a stolen password isn't enough. The login also needs something only you have, usually your phone. Even if your password leaks in a breach, the attacker can't get in."]},
-    {"h": "Which method to choose", "list": ["Best: a passkey or a security key.", "Very good: an authenticator app that shows a 6-digit code.", "OK: a code by SMS – far better than nothing."]},
-    {"h": "Turn it on here first", "list": ["Your email account – it can reset every other password.", "Online banking and payment apps.", "Shopping accounts with saved cards.", "Social media and messaging apps."]},
-    {"h": "The one rule", "p": ["Never tell anyone a login code. A real company will never call you and ask for it."]}
+    {
+     "h": "What it is",
+     "p": [
+      "With two-step login, a stolen password isn't enough. The login also needs something only you have, usually your phone. Even if your password leaks in a breach, the attacker can't get in."
+     ]
+    },
+    {
+     "h": "Which method to choose",
+     "list": [
+      "Best: a passkey or a security key.",
+      "Very good: an authenticator app that shows a 6-digit code.",
+      "OK: a code by SMS – far better than nothing."
+     ]
+    },
+    {
+     "h": "Turn it on here first",
+     "list": [
+      "Your email account – it can reset every other password.",
+      "Online banking and payment apps.",
+      "Shopping accounts with saved cards.",
+      "Social media and messaging apps."
+     ]
+    },
+    {
+     "h": "The one rule",
+     "p": [
+      "Never tell anyone a login code. A real company will never call you and ask for it."
+     ]
+    }
    ]
   },
   {
@@ -39,10 +383,32 @@
    "title": "What is ransomware, and what does it mean for customers?",
    "description": "Ransomware explained in plain words – and why it matters to you when a company you use is hit.",
    "sections": [
-    {"h": "In short", "p": ["Ransomware is malicious software that locks a company's computers and files. The criminals demand money to unlock them. Today they usually also steal data first and threaten to publish it."]},
-    {"h": "What it means for you as a customer", "list": ["Services can be down for days or weeks – shops, hospitals, councils or banks.", "Your data may be published on a leak site if the company doesn't pay.", "Criminals often use the stolen data for targeted scams afterwards."]},
-    {"h": "Claimed or confirmed?", "p": ["Ransomware groups often claim attacks on their websites before the company confirms anything. Some claims are exaggerated or false. That's why we label every incident as claimed, reported or confirmed."]},
-    {"h": "What to do", "p": ["Follow our checklist for what to do after a data breach, and be extra careful with messages that mention the affected company."]}
+    {
+     "h": "In short",
+     "p": [
+      "Ransomware is malicious software that locks a company's computers and files. The criminals demand money to unlock them. Today they usually also steal data first and threaten to publish it."
+     ]
+    },
+    {
+     "h": "What it means for you as a customer",
+     "list": [
+      "Services can be down for days or weeks – shops, hospitals, councils or banks.",
+      "Your data may be published on a leak site if the company doesn't pay.",
+      "Criminals often use the stolen data for targeted scams afterwards."
+     ]
+    },
+    {
+     "h": "Claimed or confirmed?",
+     "p": [
+      "Ransomware groups often claim attacks on their websites before the company confirms anything. Some claims are exaggerated or false. That's why we label every incident as claimed, reported or confirmed."
+     ]
+    },
+    {
+     "h": "What to do",
+     "p": [
+      "Follow our checklist for what to do after a data breach, and be extra careful with messages that mention the affected company."
+     ]
+    }
    ]
   },
   {
@@ -50,10 +416,34 @@
    "title": "Why a password manager is the single best protection after a breach",
    "description": "How password managers work, why they're safe and how to start in 15 minutes.",
    "sections": [
-    {"h": "The problem", "p": ["Most people reuse passwords. When one company is breached, criminals try the same email and password on hundreds of other sites. This is how many accounts are taken over."]},
-    {"h": "What a password manager does", "list": ["Creates a different, strong password for every site.", "Remembers them all – you only remember one master password.", "Fills them in automatically, and only on the real website, which also protects you from fake login pages."]},
-    {"h": "Is it safe to keep all passwords in one place?", "p": ["Reputable password managers encrypt your vault so that even the provider can't read it. Together with two-step login on the manager itself, it is far safer than reused passwords."]},
-    {"h": "How to start", "list": ["Install one on your phone and computer.", "Start with your email, bank and shopping accounts.", "Change each password to a new generated one as you go."]}
+    {
+     "h": "The problem",
+     "p": [
+      "Most people reuse passwords. When one company is breached, criminals try the same email and password on hundreds of other sites. This is how many accounts are taken over."
+     ]
+    },
+    {
+     "h": "What a password manager does",
+     "list": [
+      "Creates a different, strong password for every site.",
+      "Remembers them all – you only remember one master password.",
+      "Fills them in automatically, and only on the real website, which also protects you from fake login pages."
+     ]
+    },
+    {
+     "h": "Is it safe to keep all passwords in one place?",
+     "p": [
+      "Reputable password managers encrypt your vault so that even the provider can't read it. Together with two-step login on the manager itself, it is far safer than reused passwords."
+     ]
+    },
+    {
+     "h": "How to start",
+     "list": [
+      "Install one on your phone and computer.",
+      "Start with your email, bank and shopping accounts.",
+      "Change each password to a new generated one as you go."
+     ]
+    }
    ]
   },
   {
@@ -61,9 +451,31 @@
    "title": "Signs your identity is being misused – and what to do",
    "description": "After a breach of ID or birth-date data: the warning signs of identity fraud and the steps to stop it.",
    "sections": [
-    {"h": "Warning signs", "list": ["Letters or invoices for things you didn't order.", "Debt collection or credit reminders you don't recognise.", "Accounts, phone contracts or loans you didn't open.", "Password reset emails you didn't request.", "Friends receiving strange messages 'from you'."]},
-    {"h": "What to do right away", "list": ["Contact the company or bank involved and say clearly that it wasn't you.", "Report it to the police and keep the report number.", "Change passwords and turn on two-step login on your email.", "Check your credit report where your country offers one."]},
-    {"h": "Prevent it", "p": ["Share ID copies only when truly needed, and black out what isn't required. Be very cautious with anyone who contacts you and already knows personal details – that is exactly what leaked data makes possible."]}
+    {
+     "h": "Warning signs",
+     "list": [
+      "Letters or invoices for things you didn't order.",
+      "Debt collection or credit reminders you don't recognise.",
+      "Accounts, phone contracts or loans you didn't open.",
+      "Password reset emails you didn't request.",
+      "Friends receiving strange messages 'from you'."
+     ]
+    },
+    {
+     "h": "What to do right away",
+     "list": [
+      "Contact the company or bank involved and say clearly that it wasn't you.",
+      "Report it to the police and keep the report number.",
+      "Change passwords and turn on two-step login on your email.",
+      "Check your credit report where your country offers one."
+     ]
+    },
+    {
+     "h": "Prevent it",
+     "p": [
+      "Share ID copies only when truly needed, and black out what isn't required. Be very cautious with anyone who contacts you and already knows personal details – that is exactly what leaked data makes possible."
+     ]
+    }
    ]
   }
  ]
