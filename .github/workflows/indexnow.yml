@@ -1,0 +1,32 @@
+# Tells Bing, Yandex, Seznam, Naver (and through Bing: ChatGPT search, Copilot) about new and changed pages
+# right after each push, via IndexNow. No account needed; the key file lives at site/<key>.txt.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Wait for Cloudflare Pages to publish
+        run: sleep 120
+      - name: Send changed pages to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          KEY=d1a0f2cc96536b1ca5027d5e35a48cb1
+          git diff --name-only "$BEFORE" "$AFTER" -- 'site/*.html' 'site/**/*.html' 2>/dev/null \
+            | grep -v -E '^site/(fr|it)/|404\.html$' \
+            | sed -e 's#^site/##' -e 's#index\.html$##' -e 's#\.html$##' -e 's#^#https://cyber-warning.ch/#' \
+            | head -n 10000 > urls.txt || true
+          N=$(wc -l < urls.txt)
+          echo "changed pages: $N"
+          [ "$N" -gt 0 ] || exit 0
+          jq -R . urls.txt | jq -s --arg k "$KEY" '{host:"cyber-warning.ch", key:$k, keyLocation:("https://cyber-warning.ch/"+$k+".txt"), urlList:.}' > body.json
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json

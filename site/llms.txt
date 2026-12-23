@@ -18,6 +18,7 @@
 - [Outdoor-Händler Transa: Kundendaten und einige Gutscheincodes möglicherweise offengelegt](https://cyber-warning.ch/incident/transa-2026-12): 2026-12-18
 - [Universität Basel: 54'000 Personendatensätze aus Forschungsportal gestohlen](https://cyber-warning.ch/incident/unibasel-2026-12): 2026-12-17
 - [Digitec Galaxus: Erpressergruppe bietet Kundendaten an](https://cyber-warning.ch/incident/galaxus-2026-12): 2026-12-17
+- [Kambly: Cyber-Vorfall legt Webshop des Biscuit-Herstellers vor Weihnachten lahm](https://cyber-warning.ch/incident/kambly-2026-12): 2026-12-17
 - [Axpo, grösster Stromproduzent der Schweiz, von Cyberangriff getroffen](https://cyber-warning.ch/incident/axpo-2026-12): 2026-12-16
 - [Terre des hommes: Spenderdaten bei externem Dienstleister gestohlen](https://cyber-warning.ch/incident/terre-des-hommes-2026-12): 2026-12-16
 - [Genfer Werke SIG: Kundendaten über Online-Formular gestohlen](https://cyber-warning.ch/incident/sig-2026-12): 2026-12-16
@@ -27,7 +28,6 @@
 - [Titlis Bergbahnen nehmen Online-Ticketshop nach Cyberangriff vom Netz](https://cyber-warning.ch/incident/titlis-2026-12): 2026-12-16
 - [Laudinella-Hotels warnen Gäste nach Datenleck vor WhatsApp-Betrug](https://cyber-warning.ch/incident/laudinella-2026-12): 2026-12-16
 - [OMEGA: Namen, Kontaktangaben und Bestellbeträge von Online-Käuferinnen und -Käufern offengelegt](https://cyber-warning.ch/incident/omega-2026-12): 2026-12-15
-- [Sechs Kantone nehmen System für Fischerei- und Jagdpatente nach Cyberangriff vom Netz](https://cyber-warning.ch/incident/efj-cantons-2026-12): 2026-12-15
 
 ## More
 - [Sitemap](https://cyber-warning.ch/sitemap.xml)

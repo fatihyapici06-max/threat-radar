@@ -469,7 +469,9 @@ def build_incident(ed, x, items, alts):
     rel = [r for r in items if r["id"] != x["id"] and (r["sector"] == x["sector"] or r["country"] == x["country"])][:5]
     imp = [L["impact"][i] for i in impact_idx(x)]
     rec = (big(x["records"], ed) + (f" ({e(x.get('records_basis'))})" if x.get("records_basis") else "")) if x.get("records") else L["undisclosed"]
-    title = L["inc_title_outage" if x["type"] == "outage" else "inc_title"].format(org=x.get("org") or x["title"], month=ed.date(x["date"], "MMMM y"))
+    title = L["inc_title_outage" if x["type"] == "outage" else "inc_title_breach" if x["type"] in ("data_breach", "extortion") else "inc_title"].format(org=x.get("org") or x["title"], month=ed.date(x["date"], "MMMM y"))
+    if len(title) > 65 and ": " in title:  # keep the search words, drop the tail
+        title = title.split(": ")[0] + (" – " + L.get("what_to_do_short", "") if L.get("what_to_do_short") and len(title.split(": ")[0]) < 50 else "")
     desc = x["summary"][:155].rsplit(" ", 1)[0] + "…"
     page_url = pretty(ed.url(f"incident/{x['id']}.html"))
     org_name = x.get("org") or x["title"]
