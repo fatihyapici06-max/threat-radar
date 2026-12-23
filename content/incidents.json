@@ -2396,7 +2396,7 @@
    "id": "konami-2026-12",
    "date": "2026-12-16",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Konami",
    "title": "Konami online store breach: up to 2.24 million accounts affected",
    "country": "JP",
@@ -2410,9 +2410,19 @@
      "name": "Automaton Media",
      "url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "records": 2240000,
    "records_basis": "confirmed",
    "data_types": [
@@ -2426,28 +2436,68 @@
    "advice": [
     "Be wary of emails about Konami orders or game codes that ask you to log in.",
     "Change your password if you reused your Konami password elsewhere."
+   ],
+   "status_note": "Confirmed by Konami; 2.24 million accounts is the company's upper estimate of who may be affected.",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second and third news sources added, status note added"
+    }
    ]
   },
   {
    "id": "cucinelli-2026-12",
    "date": "2026-12-15",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Brunello Cucinelli investor-site server attacked; Emperador claims data",
    "country": "IT",
    "sector": "Retail",
    "type": "extortion",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Brunello Cucinelli confirmed an attack on the server hosting its investor website with no effect on operations. The Emperador group claims it took job applications, shipment details and subscriber data and demanded payment.",
+   "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 that the server hosting its investor-relations website had been attacked, and said its business operations were not affected. The ransomware group Emperador claims it took job applications, shipping details and newsletter subscriber data and demanded payment; the same group also named the luxury brand Loro Piana. Cucinelli has not confirmed which data, if any, was taken or how many people are concerned. The company's share price fell sharply on the day the attack became known.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
      "kind": "news"
+    },
+    {
+     "name": "Il Sole 24 Ore",
+     "url": "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC",
+     "kind": "news"
+    },
+    {
+     "name": "Punto Informatico",
+     "url": "https://www.punto-informatico.it/attacco-brunello-cucinelli-rivendicato-emperador/",
+     "kind": "news"
+    },
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/17/896318.htm",
+     "kind": "news"
     }
    ],
-   "org": "Brunello Cucinelli"
+   "org": "Brunello Cucinelli",
+   "actor": "Emperador",
+   "data_types": [
+    "job applications",
+    "shipping details",
+    "subscriber data"
+   ],
+   "status_note": "Attack on the investor-site server confirmed by Brunello Cucinelli; the list of stolen data comes from the Emperador group's claim and is not confirmed.",
+   "advice": [
+    "If you applied for a job at Brunello Cucinelli or subscribed to its newsletter, be wary of emails or calls that quote your application or order and ask for documents, payments or logins.",
+    "Check any unexpected 'delivery problem' message about a Cucinelli order directly in your account or with customer service."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded, Emperador claim and data types recorded as claimed, advice and three sources added"
+    }
+   ]
   },
   {
    "id": "omega-2026-12",
@@ -3419,14 +3469,14 @@
    "id": "changi-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Changi Airport: data of 1.7 million passengers stolen",
    "country": "SG",
    "sector": "Aviation",
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 95,
-   "summary": "Changi Airport Group is investigating the theft of personal data, including passport details, of 1.7 million passengers.",
+   "summary": "Changi Airport Group, which runs Singapore's main airport, said on 10 December 2026 that attackers had stolen personal data of about 1.7 million passengers. According to the company and media reports, the data includes passport details and booking information. The airport operator is investigating and has advised affected passengers to stay alert to identity fraud and phishing attempts. It has not said who was behind the attack.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -3437,6 +3487,16 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
      "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/changi-airport-group-reports-data-breach-affecting-1-7-million-passengers",
+     "kind": "news"
+    },
+    {
+     "name": "Hackread",
+     "url": "https://hackread.com/singapore-changi-airport-breach-passport-data-stolen/",
+     "kind": "news"
     }
    ],
    "org": "Changi Airport",
@@ -3445,10 +3505,19 @@
     "Consider whether your country offers a passport-misuse alert."
    ],
    "data_types": [
-    "passport data"
+    "passport data",
+    "booking data"
    ],
    "records": 1700000,
-   "records_basis": "confirmed"
+   "records_basis": "confirmed",
+   "status_note": "Confirmed by Changi Airport Group; the number of affected passengers is the company's figure.",
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded, booking data added, status note and sources added"
+    }
+   ]
   },
   {
    "id": "fbi-hr-2026-12",
@@ -8946,7 +9015,7 @@
    "id": "geforce-now-am-2026-05",
    "date": "2026-05-08",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "NVIDIA GeForce NOW (Armenia)",
    "title": "NVIDIA confirms GeForce NOW breach affecting Armenian users",
    "country": "AM",
@@ -8954,15 +9023,42 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "NVIDIA confirmed a data breach at its Armenian GeForce NOW partner affecting local users. ShinyHunters was linked to the attack; NVIDIA's own infrastructure was not affected.",
+   "summary": "In May 2026 the hacking group ShinyHunters claimed it had stolen the user database of the cloud gaming service GeForce NOW. NVIDIA confirmed a breach, but said it happened at its regional alliance partner that runs GeForce NOW servers in Armenia, and that only users of that partner were affected. NVIDIA said its own systems were not hit and rejected claims that the full GeForce NOW database had leaked. The number of affected users has not been published.",
    "sources": [
     {
      "name": "Cyber Management Alliance (May roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/biggest-cyber-attacks-data-breaches-ransomware-attacks-of-may-2026?hs_amp=true",
      "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/nvidia-confirms-geforce-now-user-data-exposed-in-armenian-partner-breach",
+     "kind": "news"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Nvidia-downplays-hacking-group-ShinyHunters-claims-of-GeForce-Now-s-full-database-leak.1289621.0.html",
+     "kind": "news"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/nvidia-geforce-now-data-breach-confirmed-but-luckily-most-of-us-will-be-safe-heres-why",
+     "kind": "news"
     }
    ],
-   "actor": "ShinyHunters"
+   "actor": "ShinyHunters",
+   "status_note": "Breach at the Armenian partner confirmed by NVIDIA; ShinyHunters' claim of a full database leak is disputed by NVIDIA.",
+   "advice": [
+    "If you use GeForce NOW through the Armenian partner, change your password and turn on two-step login.",
+    "Be wary of emails about your GeForce NOW subscription that ask you to log in or pay."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded with NVIDIA's position on the ShinyHunters claim, advice and three sources added"
+    }
+   ]
   },
   {
    "id": "groupe-3r-2026-05",
@@ -15416,7 +15512,7 @@
     "source code",
     "internal documents"
    ],
-   "summary": "A hacker offered about 35 GB of data said to come from the consulting and IT group Accenture for sale, including source code and access keys for cloud systems. Accenture acknowledged a security incident and said it is investigating. How many clients are affected has not been made public.",
+   "summary": "In July 2026 a hacker offered about 35 GB of data said to come from the consulting and IT group Accenture for sale on a hacker forum, including source code and access keys for cloud systems. Accenture acknowledged a security incident, described it as an isolated matter and said it was investigating. How many clients are affected, and whether any client systems were reached with the stolen keys, has not been made public.",
    "status_note": "Incident acknowledged by Accenture; the content of the stolen data is described by the seller and by media reports.",
    "sources": [
     {
@@ -15433,16 +15529,30 @@
      "name": "TechRadar",
      "url": "https://techradar.com/pro/security/accenture-confirms-breach-after-hacker-steals-35gb-of-source-code-and-other-data",
      "kind": "news"
+    },
+    {
+     "name": "The Register",
+     "url": "https://theregister.com/cyber-crime/2026/07/09/accenture-admits-to-isolated-matter-after-crook-tries-to-flog-alleged-35gb-haul/5269067",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/accenture-confirms-data-breach-after-hacker-claims-source-code-theft/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://helpnetsecurity.com/2026/07/08/accenture-data-breach-2026"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded ('isolated matter'), two news sources added"
     }
    ]
   },
