@@ -1699,6 +1699,36 @@
     "Not added, only one source or date unclear: Clark (insurance broker app, possible IBAN/application data leak at a service provider – blogspan only); Fernheizwerk Neukölln AG (ad-hoc notice about internal data published on the darknet after an earlier attack – attack date unclear, Jan vs April); ikp agency (AT, customer data stolen for phishing – futurezone, date not visible); Untereisesheim municipality (data on darknet incl. ID copies – date not visible).",
     "Steps 9 (history backfill, March at 18), 10 (HIBP), 11 (summaries) and scam alerts not done this run; no new official scam waves found in search results. Weekly intro not due (Wednesday)."
    ]
+  },
+  {
+   "at": "2026-12-23T08:30",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 63,
+   "coverage": {
+    "checked": 7,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "wizz-air-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Run started about 4 hours after the previous one; update pass (roche, nius, deutz-serdia, fbi-hr) had already been checked today – searches found no new statements from Roche, Nius or DEUTZ.",
+    "wizz-air-2026-12 added under the 'many DACH customers' rule (Wizz Air flies from Vienna, Basel, Geneva and German airports); number of affected accounts not published and no Have I Been Pwned listing found.",
+    "Not added, date or details still missing from search results: Untereisesheim municipality (data incl. ID copies on darknet – kommunal.de/it-daily, date not visible); plattformj.ch 'Erneuter Cyberangriff bei Partner' (18 Dec 2026) – the snippet does not name the organisation.",
+    "xbox-outage-2026-12: still no result giving the end time or cause of the 22 December outage.",
+    "Second sources, follow-ups, history backfill (March at 18), HIBP, summaries and scam alerts not done this run beyond the searches above; no new official scam waves found that are not already covered. Weekly intro not due (Wednesday)."
+   ]
   }
  ]
 }
