@@ -18326,7 +18326,7 @@
    "type": "outage",
    "status": "reported",
    "confidence": 70,
-   "summary": "Sony's PlayStation Network failed worldwide on Saturday 21 March 2026. Thousands of players could not sign in or start some games, and some users still had problems after the main outage ended. Sony gave no cause.",
+   "summary": "Sony's PlayStation Network failed worldwide on Saturday 21 March 2026. Thousands of players could not sign in or start some online games, and some users still had problems after the main outage ended. Sony gave no cause and there was no sign of an attack. It was one of several PSN outages in the first months of 2026; by May, reports noted that Sony had still not explained them publicly.",
    "status_note": "No sign of an attack reported; Sony gave no detailed explanation.",
    "sources": [
     {
@@ -18343,16 +18343,25 @@
      "name": "The Star",
      "url": "https://www.thestar.com.my/tech/tech-news/2026/03/24/a-major-gaming-service-went-dark-at-the-worst-time",
      "kind": "news"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/316965/20260521/psn-goes-down-four-times-in-90-days-sony-still-silent-plus-subscribers-absorb-cost.htm",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.techradar.com/news/live/psn-down-21-march-2026"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: context on repeated PSN outages in 2026 added; Tech Times source added"
     }
    ]
   },
