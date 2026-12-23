@@ -1284,7 +1284,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
@@ -1614,7 +1614,7 @@
    "id": "galaxus-2026-12",
    "date": "2026-12-17",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "title": "Digitec Galaxus customer data offered by extortion group",
    "country": "CH",
    "sector": "Retail",
@@ -1660,6 +1660,11 @@
      "name": "Radio Central (sda/AWP)",
      "url": "https://www.radiocentral.ch/news/schweiz/galaxus-hacker-erbeuten-weniger-daten-als-urspruenglich-angenommen-166320913",
      "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hackerangriff-bei-galaxus-betrifft-weniger-kundendaten",
+     "kind": "news"
     }
    ],
    "org": "Digitec Galaxus",
@@ -1675,7 +1680,7 @@
      "source": "https://www.radiocentral.ch/news/schweiz/galaxus-hacker-erbeuten-weniger-daten-als-urspruenglich-angenommen-166320913"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "place": {
     "name": "Zürich",
     "lat": 47.3769,
@@ -9559,26 +9564,57 @@
    "title": "BDH-Klinik Greifswald: cyberattack forces hospital to work on paper",
    "country": "DE",
    "sector": "Healthcare",
-   "type": "disruption",
+   "type": "extortion",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "The BDH-Klinik in Greifswald (Mecklenburg-Vorpommern) announced on its website in late February 2026 that it had been hit by a cyberattack over a weekend. Patient care continued, with wards switching to paper-based work, and the state criminal police office (LKA) is investigating. The state data protection office said it was still unclear whether and how much data left the clinic.",
-   "status_note": "Attack confirmed by the clinic; data theft neither confirmed nor ruled out.",
+   "summary": "The BDH-Klinik in Greifswald (Mecklenburg-Vorpommern) announced in late February 2026 that it had been hit by a cyberattack over a weekend; wards switched to paper and the state criminal police office (LKA) is investigating. Later reports say patient data was taken in the attack and that the extortioners contacted patients directly. The clinic called it a serious data breach and told patients what to watch out for.",
+   "status_note": "Attack and theft of patient data reported by the clinic and several outlets; the number of patients affected is not published.",
    "sources": [
     {
      "name": "Deutsches Ärzteblatt (dpa)",
      "url": "https://www.aerzteblatt.de/news/erneut-cyberangriff-auf-krankenhaus-in-mecklenburg-vorpommern-6327c4c1-4e1d-41f1-ac6c-0bc399661a81",
      "kind": "news"
+    },
+    {
+     "name": "Nordkurier",
+     "url": "https://www.nordkurier.de/regional/mecklenburg-vorpommern/cyberangriff-auf-klinik-in-mv-das-muessen-patienten-jetzt-beachten-4390256",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/news/bdh-klinik-greifswald-cyber-erpresser-kontaktieren-patienten/",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/patiente-bdh-klinik-hacker-erpresst",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "place": {
     "name": "Greifswald",
     "lat": 54.0865,
     "lon": 13.3923
-   }
+   },
+   "data_types": [
+    "patient data",
+    "contact details"
+   ],
+   "advice": [
+    "If someone contacts you claiming to have your hospital data, do not pay and do not reply – report it to the police.",
+    "Be wary of calls, emails or letters that mention your treatment and ask for money or details.",
+    "Contact the clinic directly via its official phone number if you are unsure whether a message is genuine."
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Reports say patient data was taken and the extortioners contacted patients directly; second sources added",
+     "source": "https://borncity.com/news/bdh-klinik-greifswald-cyber-erpresser-kontaktieren-patienten/"
+    }
+   ]
   },
   {
    "id": "cargurus-2026-02",
