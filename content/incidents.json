@@ -9881,16 +9881,28 @@
      "name": "heise online",
      "url": "https://heise.de/-11188753",
      "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/02/25/neuer-hack-bei-brillen-de-15-millionen-kundendaten-im-darknet-aufgetaucht/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
     "lon": 13.405
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Second source added",
+     "source": "https://borncity.com/blog/2026/02/25/neuer-hack-bei-brillen-de-15-millionen-kundendaten-im-darknet-aufgetaucht/"
+    }
+   ]
   },
   {
    "id": "jal-baggage-2026-02",
@@ -11268,16 +11280,26 @@
      "name": "Borns IT- und Windows-Blog",
      "url": "https://borncity.com/blog/2026/01/22/concept-net-gmbh-opfer-von-ransomware/",
      "kind": "news"
+    },
+    {
+     "name": "Comparitech ransomware roundup January 2026",
+     "url": "https://www.comparitech.com/news/ransomware-roundup-january-2026",
+     "kind": "researcher"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://borncity.com/blog/2026/01/22/concept-net-gmbh-opfer-von-ransomware/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "Second source added",
+     "source": "https://www.comparitech.com/news/ransomware-roundup-january-2026"
     }
    ]
   },
@@ -20417,6 +20439,56 @@
      "date": "2026-12-23",
      "change": "Added",
      "source": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html"
+    }
+   ]
+  },
+  {
+   "id": "fnac-darty-2026-12",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "Fnac Darty",
+   "title": "Fnac Darty confirms cyberattack may have exposed customer names, email and postal addresses",
+   "country": "FR",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "names",
+    "email addresses",
+    "postal addresses"
+   ],
+   "summary": "French electronics and books retailer Fnac Darty said on 21 December 2026 that a cyberattack may have exposed contact details of customers, such as names, email addresses and postal addresses, and it began informing them. The group has not said how many customers are affected or whether Fnac customers in Switzerland and Belgium are among them. It is the latest in a series of attacks on large French retailers in December, after Cdiscount and E.Leclerc.",
+   "status_note": "Confirmed by Fnac Darty (reported by AFP). Number of affected customers and countries not published.",
+   "advice": [
+    "Be suspicious of emails, texts or calls about Fnac or Darty orders, deliveries, refunds or prizes – open the official website or app yourself.",
+    "Never give passwords, card details or one-time codes in reply to such a message.",
+    "If you reused your Fnac or Darty password elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+     "kind": "news"
+    },
+    {
+     "name": "Bourse Direct (AFP)",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-afp-08fcfb2aff2feebd54de44b924b8ee35de6c5c21",
+     "kind": "news"
+    },
+    {
+     "name": "La Libre (Belga)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/cyberattaques-une-nouvelle-cyberattaque-cible-un-geant-francais-de-lelectromenager-4FQFYWGUCNH6JIUAN7CBH4KFMM/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Added",
+     "source": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
     }
    ]
   }

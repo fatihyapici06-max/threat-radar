@@ -630,6 +630,34 @@
      "url": "https://www.stuttgarter-zeitung.de/panorama/quishing-per-einschreiben-verbraucherzentrale-warnt-vor-bankbriefen-mit-qr-code-79792941.html"
     }
    ]
+  },
+  {
+   "id": "fribourg-fake-police-2026-12",
+   "date": "2026-12-23",
+   "title": "Fake police calls reach a new high in the canton of Fribourg",
+   "channel": "Phone calls, sometimes followed by a visit at the door",
+   "impersonates": "Police",
+   "related": null,
+   "countries": [
+    "CH"
+   ],
+   "looks_like": "A caller in French or German says they are a police officer: a gang has been arrested, your money is not safe at the bank or a relative needs help, and cash, gold or jewellery must be handed to a colleague who will come by.",
+   "do": [
+    "Hang up – the police never ask you to hand over money or valuables, or for bank details, on the phone.",
+    "Call 117 yourself to check, and warn older relatives and neighbours.",
+    "Never give cash or valuables to anyone who comes to your door."
+   ],
+   "basis": "Warnings from the Fribourg cantonal police, which recorded a new peak of fake-police cases in November 2026 and again called for vigilance.",
+   "sources": [
+    {
+     "name": "Kantonspolizei Freiburg",
+     "url": "https://www.fr.ch/de/sjsd/pol/news/betrug-durch-falsche-polizisten-neuer-hoechststand-im-kanton-freiburg-im-november"
+    },
+    {
+     "name": "Police cantonale Fribourg",
+     "url": "https://www.fr.ch/dsjs/pol/actualites/recrudescence-des-escroqueries-aux-faux-policiers-nouvel-appel-a-la-vigilance"
+    }
+   ]
   }
  ]
 }

@@ -1729,6 +1729,45 @@
     "xbox-outage-2026-12: still no result giving the end time or cause of the 22 December outage.",
     "Second sources, follow-ups, history backfill (March at 18), HIBP, summaries and scam alerts not done this run beyond the searches above; no new official scam waves found that are not already covered. Weekly intro not due (Wednesday)."
    ]
+  },
+  {
+   "at": "2026-12-23T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 7,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "fnac-darty-2026-12"
+   ],
+   "updated": [
+    "brillen-de-2026-02",
+    "conceptnet-2026-01"
+   ],
+   "backfilled": [],
+   "second_sources": 2,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "fribourg-fake-police-2026-12"
+   ],
+   "summaries": [
+    "month:2026-12"
+   ],
+   "problems": [
+    "Third run today; update pass for roche, nius, deutz-serdia and fbi-hr already done this morning – today's dated searches showed no new statements.",
+    "fnac-darty-2026-12 added under the 'many DACH customers' rule (Fnac has shops in Switzerland); number of affected customers and whether Swiss customers are included are not published.",
+    "Not added: Cdiscount (FR, 16 Dec, customer data and passwords stolen – number of affected customers not visible, little DACH presence); Mondo Convenienza (IT, 15 Dec, order data incl. some IBANs – number not visible, no DACH stores). Owner may decide whether either fits the scope.",
+    "Not added, date or confirmation not visible in search results: TKMS / Atlas Elektronik (DE, ransomware group 'The Gentlemen' claim, probably early July 2026 – no company statement found); Langenzersdorf municipality (AT, cyberattack, date unknown); data leak affecting 97 Salzburg hotels via a booking-software firm (salzburg24, date unknown); Untereisesheim (DE, still no date).",
+    "fribourg-fake-police-2026-12: the publication date of the Fribourg police warnings was not visible in search results; the alert is dated today.",
+    "Scam checker missed the new German fake-police example (rated low) – suggestion added to content/checker_suggestions.md.",
+    "History backfill (March at 18) not advanced: search snippets for March 2026 roundups did not show enough detail (dates, confirmation) to add entries without opening pages. HIBP and follow-ups not done this run. Weekly intro not due (Wednesday)."
+   ]
   }
  ]
 }
