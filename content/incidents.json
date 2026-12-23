@@ -6590,9 +6590,9 @@
   },
   {
    "id": "sihf-2026-10",
-   "date": "2026-10-28",
+   "date": "2026-10-27",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Swiss Ice Hockey Federation",
    "title": "Swiss Ice Hockey Federation: member data stolen via hijacked login and offered for sale",
    "country": "CH",
@@ -6610,25 +6610,41 @@
     "profile pictures",
     "club and team affiliations"
    ],
-   "summary": "The Swiss Ice Hockey Federation said someone used a user's stolen login to enter its MySIHF administration portal and take personal data, which was then offered for sale on an online forum. Names, dates of birth, addresses, contact details, profile photos and club affiliations may be affected; passwords were not. The federation blocked the access, informed the data protection commissioner and announced a criminal complaint.",
+   "summary": "The Swiss Ice Hockey Federation (SIHF) disclosed on 27 October 2026 that someone had used a user's stolen login to enter its MySIHF administration portal and copy personal data, which was then offered for sale on an online forum. According to Blick, players were among those affected. Names, dates of birth, addresses, contact details, profile photos and club and team affiliations may be affected; passwords were not. The federation blocked the access, informed the Federal Data Protection Commissioner and announced a criminal complaint; it has not said how many people are affected.",
    "status_note": "Confirmed by the federation; number of affected people not published.",
    "advice": [
     "Players, officials and parents should expect phishing by email, SMS or phone that uses club or team details.",
-    "Don't click links about licences or fees – check with your club or the federation directly."
+    "Don't click links about licences or fees – check with your club or the federation directly.",
+    "If you use MySIHF, turn on two-step login if offered and use a password you don't use anywhere else."
    ],
    "sources": [
     {
      "name": "Netzwoche (citing SRF)",
      "url": "https://www.netzwoche.ch/news/2026-10-28/tor-fuer-cyberkriminelle-hacker-klauen-daten-des-schweizer-eishockeyverbands",
      "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/diebstahl-persoenlicher-daten-schweizer-eishockeyverband-wird-opfer-eines-cyberangriffs",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/schweizer-eishockeyverband-erleidet-datenleck-20261027",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-28/tor-fuer-cyberkriminelle-hacker-klauen-daten-des-schweizer-eishockeyverbands"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: SRF and inside-it.ch added; date corrected to first report on 27 October; summary and advice expanded",
+     "source": "https://www.inside-it.ch/schweizer-eishockeyverband-erleidet-datenleck-20261027"
     }
    ],
    "place": {
@@ -6771,9 +6787,9 @@
   },
   {
    "id": "republik-2026-10",
-   "date": "2026-10-19",
+   "date": "2026-10-15",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Republik",
    "title": "Republik: data of all registered users taken through unpatched analytics tool",
    "country": "CH",
@@ -6790,8 +6806,8 @@
     "some postal addresses",
     "links between anonymous comments and authors (up to ~2,300 people)"
    ],
-   "summary": "Swiss online magazine Republik said attackers used a known flaw in its Metabase analytics tool to reach data on all registered users, including names, emails and subscription details. In some cases postal addresses, comments and votes were also accessed, and the authors of up to about 2,300 anonymous comments may be identifiable. Republik admitted it had missed the vendor's August security warning, shut the tool down and informed the data protection commissioner.",
-   "status_note": "Confirmed by Republik.",
+   "summary": "Swiss online magazine Republik disclosed on 15 October 2026 that attackers had used a known flaw in its Metabase analytics tool to reach data on all registered users, including names, email addresses and subscription details. In some cases postal addresses, dates of birth, comments and votes were also accessed, and the authors of up to about 2,300 anonymous comments may be identifiable. Republik admitted it had missed the vendor's August security warning, shut the tool down and informed the Federal Data Protection Commissioner.",
+   "status_note": "Confirmed by Republik in its own article.",
    "advice": [
     "Be wary of payment requests or renewal notices for a Republik subscription that arrive by email – check in your account instead.",
     "If you posted anonymous comments, be aware your identity could be linked to them."
@@ -6801,14 +6817,29 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-10-19/onlinemagazin-republik-meldet-datenabfluss",
      "kind": "news"
+    },
+    {
+     "name": "Republik (own statement)",
+     "url": "https://www.republik.ch/2026/10/15/hacker-erbeuten-republik-nutzerdaten",
+     "kind": "official"
+    },
+    {
+     "name": "Golem.de",
+     "url": "https://www.golem.de/news/hackerangriff-schweizer-onlinemagazin-republik-verliert-nutzerdaten-2610-214269.html",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-19/onlinemagazin-republik-meldet-datenabfluss"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Republik's own statement (15 October) and Golem added; date corrected from 19 to 15 October",
+     "source": "https://www.golem.de/news/hackerangriff-schweizer-onlinemagazin-republik-verliert-nutzerdaten-2610-214269.html"
     }
    ],
    "place": {
@@ -7004,7 +7035,7 @@
    "id": "vaud-security-installer-2026-10",
    "date": "2026-10-08",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "title": "Vaud security systems installer: plans of prisons, police sites and banks stolen by ransomware group",
    "country": "CH",
    "sector": "Other",
@@ -7019,21 +7050,35 @@
      "name": "Netzwoche (citing Le Temps)",
      "url": "https://www.netzwoche.ch/news/2026-10-08/cyberangriff-auf-waadtlaender-firma-legt-sensible-sicherheitsdaten-offen",
      "kind": "news"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/vaud/cyberattack-leaks-security-information-from-vaud-prisons-banks-and-dozens-of-companies",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-10-08/cyberangriff-auf-waadtlaender-firma-legt-sensible-sicherheitsdaten-offen"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Le Temps original report added as second source; advice for businesses added",
+     "source": "https://www.letemps.ch/en/switzerland/vaud/cyberattack-leaks-security-information-from-vaud-prisons-banks-and-dozens-of-companies"
     }
    ],
    "place": {
     "name": "Lausanne",
     "lat": 46.5197,
     "lon": 6.6323
-   }
+   },
+   "advice": [
+    "If your company used a Vaud security installer for cameras or alarms, ask it whether your site plans were in the stolen files.",
+    "Change alarm codes and camera passwords that were set up by an outside installer, and check who has remote access."
+   ]
   },
   {
    "id": "asos-2026-10",
