@@ -3651,12 +3651,12 @@
     "phone numbers",
     "booking details"
    ],
-   "summary": "Hostel booking platform Hostelworld told customers in December 2026 that attackers had exploited a vulnerability on 10 December and reached booking information. Exposed were full names, email addresses, phone numbers, booking dates and the hostels booked; Hostelworld has not said how many guests are affected. Some guests had already received WhatsApp messages that quoted their real bookings and pushed them to pay again or enter card details, and some reported losing money. Hostelworld confirmed the breach after these scam reports.",
+   "summary": "Hostel booking platform Hostelworld told customers in December 2026 that attackers had exploited a vulnerability on 10 December to access booking information. The exposed data includes full names, email addresses, phone numbers, booking dates and the properties booked. Hostelworld acknowledged the breach after guests received WhatsApp messages that quoted their real bookings and tried to get them to pay or hand over card details. The number of affected customers has not been published.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Do not pay or enter card details via WhatsApp or SMS links, even if the message quotes your real Hostelworld booking.",
-    "Check and pay for bookings only in the Hostelworld app or website, or contact the hostel directly using details from your booking confirmation.",
-    "If you already paid through such a message, contact your card issuer immediately to dispute the payment."
+    "Hostelworld and hostels will not ask you on WhatsApp to pay again or 'verify' your card – ignore such messages, even if they quote your real booking.",
+    "Check your booking and any payment only by logging in to the official Hostelworld app or website.",
+    "If you entered card details after such a message, call your bank and block the card."
    ],
    "sources": [
     {
@@ -3678,6 +3678,11 @@
      "name": "Bitdefender",
      "url": "https://bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
      "kind": "researcher"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://techradar.com/pro/security/hostelworld-warns-users-a-data-breach-may-have-exposed-guest-booking-details",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-23",
@@ -3685,6 +3690,10 @@
     {
      "date": "2026-12-23",
      "change": "enriched: WhatsApp scams using the stolen bookings added; summary and advice expanded; two sources added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Malwarebytes and TechRadar added; follow-up WhatsApp scams, summary and advice updated"
     }
    ]
   },
@@ -4758,7 +4767,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Australian supermarket chain Woolworths was hit by two cyberattacks within a week in early December 2026 and suspended its online shopping. The company said attackers accessed a customer database holding about 14 million records, including names, dates of birth, addresses and phone numbers. Woolworths later said online ordering would stay offline until 2027 while it rebuilds its systems. Who is behind the attacks has not been confirmed.",
+   "summary": "Australian supermarket group Woolworths disclosed in early December 2026 that criminals had accessed a customer database holding about 14 million records, including names, dates of birth, addresses and phone numbers. It came days after an earlier attack and led the company to suspend online shopping; its Everyday Rewards loyalty programme was also disrupted. Woolworths later confirmed that a sample of what appeared to be its customer data was offered online and warned customers about scams. Trade press reported that the company expects disruption into 2027 and costs of around AUD 180 million.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -4784,11 +4793,22 @@
      "name": "BleepingComputer",
      "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
      "kind": "news"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/woolworths-customer-data-dark-web-listing-1837201",
+     "kind": "news"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://beinsure.com/news/woolworths-cyberattacks-disrupt-operations-until-2027-costing-au180mn/",
+     "kind": "news"
     }
    ],
    "org": "Woolworths",
    "advice": [
     "Your name, birth date and address may be exposed: be alert to identity fraud and convincing scam calls.",
+    "Woolworths will not call or text you to ask for your password or card details – hang up and contact the company through its official app or website.",
     "Turn on two-factor login for your Woolworths account."
    ],
    "data_types": [
@@ -4799,12 +4819,16 @@
    ],
    "records": 14000000,
    "records_basis": "confirmed",
-   "status_note": "Confirmed by Woolworths; the number of people actually affected may be lower than 14 million records.",
+   "status_note": "Database access and the 14 million figure confirmed by Woolworths; cost and duration figures are as reported by trade press.",
    "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-23",
      "change": "enriched: three news sources added; online shopping outage until 2027 and status note added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: BleepingComputer, IBTimes and Beinsure added; data sample offered online, expected costs and advice added"
     }
    ]
   },
@@ -8393,7 +8417,7 @@
    "id": "baxter-2026-08",
    "date": "2026-08-13",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Baxter International",
    "title": "Baxter reports unauthorized activity in third-party applications",
    "country": "US",
@@ -8401,7 +8425,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Baxter said it identified unauthorized activity involving certain third-party applications. ShinyHunters claimed the attack.",
+   "summary": "US medical technology company Baxter International said in August 2026 that it had found unauthorised activity involving certain third-party business applications. The extortion group ShinyHunters claimed the attack and later published about 7.1 million records it says come from Baxter's Salesforce customer relationship system. Baxter has not confirmed that number or said which details were in the leaked records. The group has used the same method against many companies that use cloud CRM services.",
    "sources": [
     {
      "name": "Strobes",
@@ -8412,9 +8436,33 @@
      "name": "PKWARE",
      "url": "https://www.pkware.com/blog/monthly-breach-report-september-2020-edition",
      "kind": "news"
+    },
+    {
+     "name": "GovInfoSecurity",
+     "url": "https://www.govinfosecurity.com/shinyhunters-leaks-71-million-baxter-international-records-a-32630",
+     "kind": "news"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/shinyhunters-baxter-international-data-breach/",
+     "kind": "news"
     }
    ],
-   "actor": "ShinyHunters"
+   "actor": "ShinyHunters",
+   "records": 7100000,
+   "records_basis": "claimed",
+   "status_note": "Unauthorised activity confirmed by Baxter; the 7.1 million records and their origin are the attackers' claim.",
+   "advice": [
+    "If you are a Baxter customer or business contact, be wary of emails or calls that refer to Baxter orders or support cases and ask you to log in or pay.",
+    "Do not approve unexpected login or app-connection requests that claim to come from IT support."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: GovInfoSecurity and HIPAA Journal added; claimed 7.1 million leaked records, summary, status note and advice added"
+    }
+   ]
   },
   {
    "id": "bit-sharepoint-2026-08",
@@ -8754,7 +8802,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "One Medical Seniors, the senior-care unit of Amazon's One Medical (formerly Iora Health), said an unauthorised party accessed a third-party file storage platform holding archived patient records between 8 and 11 June 2026. The company described the number of affected patients as limited and sent notification letters. The extortion group ShinyHunters claimed it had stolen 8.8 terabytes of data and threatened to publish it; that figure has not been confirmed. A proposed class-action lawsuit has since been filed over the breach.",
+   "summary": "One Medical Seniors, the senior care unit of Amazon's One Medical (formerly Iora Health), reported that an unauthorised party accessed a third-party file storage platform holding archived records between 8 and 11 June 2026. The company published a security notice, filed a breach report with the Massachusetts attorney general and said a 'limited' number of patients were affected. The extortion group ShinyHunters claims to have stolen 8.8 TB of data and threatened to leak patient information. One Medical has not confirmed the group's claims or published an exact number of affected patients.",
    "sources": [
     {
      "name": "PKWARE",
@@ -8791,10 +8839,10 @@
     "patient records"
    ],
    "actor": "ShinyHunters",
-   "status_note": "Breach of archived records confirmed by One Medical Seniors; the 8.8 TB figure comes from ShinyHunters' claim.",
+   "status_note": "Breach confirmed by One Medical Seniors; the 8.8 TB figure and the threat to leak data come from ShinyHunters.",
    "advice": [
-    "If you received a One Medical Seniors or Iora Health notification letter, use any credit or identity monitoring it offers and check health insurance statements for treatments you didn't receive.",
-    "Be wary of calls or emails that quote your medical details and ask for payment or personal information."
+    "If you or a relative were a One Medical Seniors or Iora Health patient, read any notification letter carefully and use the credit or identity monitoring offered.",
+    "Be wary of calls or emails about your medical records or bills that ask for payment or personal details."
    ],
    "checked": "2026-12-23",
    "history": [
@@ -8802,6 +8850,10 @@
      "date": "2026-12-23",
      "change": "enriched: company notice added, ShinyHunters claim and class-action lawsuit recorded, summary and advice expanded",
      "source": "https://www.onemedical.com/security-event-notice/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: company notice, Fierce Healthcare and Healthcare Dive added; ShinyHunters claim, summary and advice added"
     }
    ]
   },
@@ -13657,7 +13709,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "GVV Kommunal, an insurer for German municipalities and public companies, told customers it detected unauthorised access around 2 February 2026. Contact data (name, address, possibly email) and bank details (IBAN and BIC) were taken from a database that it says was not its active customer database. Logins and ID documents were not affected; the prosecutor's office and the data protection authority were informed.",
+   "summary": "GVV Kommunal, an insurer for German municipalities and public companies, wrote to customers in late February 2026 that it had detected unauthorised access around 2 February. Contact data (name, address and possibly email) and bank details (IBAN and BIC) were taken from a database that, according to GVV, was not its active customer database. Logins and ID documents were not affected, and the prosecutor's office and the data protection authority were informed. GVV's chief executive later spoke publicly about the attack in the trade press; the number of affected people has not been published.",
    "status_note": "Confirmed in GVV's letter to customers; number of affected people not published.",
    "data_types": [
     "names",
@@ -13679,6 +13731,11 @@
      "name": "Versicherungsbote",
      "url": "https://www.versicherungsbote.de/id/4948704/GVV-Versicherungen-wurde-Opfer-eines-Hackerangriffs/",
      "kind": "news"
+    },
+    {
+     "name": "Versicherungsbote (interview with GVV's CEO)",
+     "url": "https://www.versicherungsbote.de/id/4949416/GVV-Vorstandschefin-spricht-ueber-Cyberangriff-auf-GVV/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
@@ -13693,6 +13750,10 @@
     {
      "date": "2026-12-23",
      "change": "enriched: Versicherungsbote added as second source"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Versicherungsbote reports added as second source; summary expanded"
     }
    ]
   },
