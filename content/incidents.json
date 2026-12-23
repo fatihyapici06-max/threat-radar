@@ -9987,7 +9987,7 @@
    "id": "die-linke-2026-04",
    "date": "2026-04-03",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Die Linke",
    "title": "German party Die Linke confirms data stolen by Qilin ransomware",
    "country": "DE",
@@ -9995,7 +9995,7 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "German political party Die Linke confirmed that data was stolen in an attack claimed by the Qilin ransomware group. The party says its membership database was not affected and it filed a criminal complaint.",
+   "summary": "In early April 2026 the ransomware group Qilin claimed an attack on the German left-wing party Die Linke and threatened to publish stolen data. The party confirmed that attackers had stolen data from its systems and described the attack as coming from a Russian ransomware group. Die Linke said its membership database was not affected, and it filed a criminal complaint. Which other data was taken has not been made public.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Apr roundup)",
@@ -10011,6 +10011,11 @@
      "name": "heise online",
      "url": "https://heise.de/-11227232",
      "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/190348/cyber-crime/qilin-ransomware-group-claims-the-hack-of-german-political-party-die-linke.html",
+     "kind": "news"
     }
    ],
    "actor": "Qilin",
@@ -10019,14 +10024,23 @@
      "date": "2026-12-21",
      "change": "Second sources added; the party first confirmed the attack in late March 2026",
      "source": "https://therecord.media/hackers-threaten-to-leak-german-political-party-data"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded, status note and specific advice added, Security Affairs added"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
     "lon": 13.405
-   }
+   },
+   "status_note": "Confirmed by Die Linke; the scope of the stolen data has not been disclosed.",
+   "advice": [
+    "Party members and supporters: be wary of emails or calls that refer to Die Linke and ask for money, passwords or personal details.",
+    "Check unexpected messages about donations or membership directly with the party, using contact details from its official website."
+   ]
   },
   {
    "id": "inp-schweiz-2026-03",
@@ -13725,8 +13739,8 @@
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "The city of Konstanz said its software for managing staff mobile devices was attacked, and the IT crisis team was convened. Only the names and work email addresses of some employees are affected; no data on citizens or partners. City operations continued normally.",
-   "status_note": "Confirmed by the city; the software product was not named.",
+   "summary": "The city of Konstanz on Lake Constance reported on 27 February 2026 that attackers had targeted the software it uses to manage staff mobile phones and tablets. The city convened its IT crisis team. According to the city, only the names and work email addresses of some employees were affected, and no data on residents or partners. City services kept running normally.",
+   "status_note": "Confirmed by the city of Konstanz; only some employees' data affected.",
    "sources": [
     {
      "name": "Stadt Konstanz",
@@ -13740,14 +13754,22 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.konstanz.de/service/presse/pressemitteilungen/it-sicherheitsvorfall+bei+der+stadtverwaltung+konstanz"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary clarified; data types and status note added"
     }
+   ],
+   "data_types": [
+    "names",
+    "work email addresses"
    ]
   },
   {
