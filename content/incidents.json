@@ -18844,7 +18844,7 @@
    "type": "outage",
    "status": "reported",
    "confidence": 75,
-   "summary": "YouTube failed for many users worldwide on the night of 7 to 8 April 2026 (Central European Time); videos and the app would not load. More than a quarter of a million problem reports were logged on Downdetector before YouTube said the issue was resolved.",
+   "summary": "YouTube failed for many users worldwide during the night of 7 to 8 April 2026 (Central European Time). Videos, the website and the app would not load, and users in Europe, including German-speaking countries, were also affected. More than a quarter of a million problem reports were logged on Downdetector before YouTube said the problem had been resolved. No cyberattack was reported as the cause.",
    "status_note": "No sign of an attack reported.",
    "sources": [
     {
@@ -18861,16 +18861,25 @@
      "name": "AOL",
      "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
      "kind": "news"
+    },
+    {
+     "name": "WinFuture",
+     "url": "https://winfuture.de/news,156919.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://tech.yahoo.com/social-media/articles/youtube-outage-thousands-users-claim-013307061.html"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: German report (WinFuture) added; summary expanded"
     }
    ]
   },
