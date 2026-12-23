@@ -2735,7 +2735,7 @@
    "id": "trezor-2026-12",
    "date": "2026-12-14",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Trezor",
    "title": "Trezor: 114,133 customers' shipping data leaked via logistics partner",
    "country": "CZ",
@@ -2750,27 +2750,39 @@
     "phone numbers",
     "emails"
    ],
-   "summary": "Hardware wallet maker Trezor said a leak at its logistics partner Skladon affects 114,133 customers, including people who ordered between 8 November and 4 December. Shipping and contact details are involved.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Czech hardware wallet maker Trezor said in December 2026 that a data leak at its shipping and logistics partner Skladon was larger than first reported and now covers 114,133 customers. Besides people who ordered between 8 November and 4 December 2026, it includes older orders that the partner had kept. Names, postal addresses, phone numbers and email addresses were exposed. Soon after, customers began receiving phishing text messages that tried to exploit the leak.",
+   "status_note": "Confirmed by Trezor; the number of affected customers is the company's figure.",
    "advice": [
-    "Never share your recovery phrase – Trezor will never ask for it, by email, letter or phone.",
+    "Never share your recovery phrase – Trezor will never ask for it, by email, SMS, letter or phone.",
+    "Ignore SMS or emails about 'security problems' with your Trezor order or device and do not click their links; open Trezor's website yourself.",
     "Be wary of 'replacement device' parcels or letters you didn't order."
    ],
    "sources": [
     {
-     "name": "cyberattacktracker.com (breach list)",
+     "name": "Cyber Attack Tracker",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
     },
     {
-     "name": "Cyberattaque.org",
-     "url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+     "kind": "news"
+    },
+    {
+     "name": "ForkLog",
+     "url": "https://forklog.com/en/data-breach-at-trezors-delivery-partner-affects-over-114000-customers/",
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "records": 114133,
-   "records_basis": "confirmed"
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded (older orders, phishing SMS), advice made specific; unrelated Ledger source replaced by two Trezor-specific sources"
+    }
+   ]
   },
   {
    "id": "credit-agricole-linxo-2026-12",
@@ -6127,7 +6139,7 @@
    "id": "metlife-2026-11",
    "date": "2026-11-18",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "MetLife",
    "title": "MetLife: data in US group benefits portals exposed",
    "country": "US",
@@ -6139,10 +6151,11 @@
    "data_types": [
     "customer data"
    ],
-   "summary": "MetLife told the SEC that a cyber incident identified on 18 November exposed 'certain data' in its US Group Benefits portals. The amount and type of data wasn't specified.",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "US insurer MetLife disclosed in a filing with the US Securities and Exchange Commission that it identified a cyber incident on 18 November 2026 and that 'certain data' in its US Group Benefits portals was exposed. These portals are used by employers and their staff to manage workplace insurance and benefits. MetLife confirmed in December that customer data was taken but has not said how many people are affected or exactly which data. The case is one of several attacks on large US life insurers in late 2026, after Athene and Principal.",
+   "status_note": "Confirmed by MetLife in an SEC filing; number of people and types of data not yet published.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "If you have insurance or benefits through MetLife via your employer, watch for a notification letter and be wary of emails or calls about your benefits that ask for your Social Security number, bank details or a login.",
+    "Log in to the benefits portal only through the address you normally use, not through links in messages."
    ],
    "sources": [
     {
@@ -6154,9 +6167,26 @@
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "MetLife Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: SEC filing added as official source, summary and advice expanded",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm"
+    }
+   ]
   },
   {
    "id": "fugaku-2026-11",
@@ -8574,7 +8604,7 @@
    "id": "one-medical-2026-06",
    "date": "2026-06-13",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "One Medical (Amazon)",
    "title": "Amazon's One Medical: archived patient records accessed",
    "country": "US",
@@ -8582,7 +8612,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "One Medical found that an unauthorized party accessed a third-party file storage platform holding archived records between 8 and 11 June.",
+   "summary": "One Medical Seniors, the senior-care unit of Amazon's One Medical (formerly Iora Health), said an unauthorised party accessed a third-party file storage platform holding archived patient records between 8 and 11 June 2026. The company described the number of affected patients as limited and sent notification letters. The extortion group ShinyHunters claimed it had stolen 8.8 terabytes of data and threatened to publish it; that figure has not been confirmed. A proposed class-action lawsuit has since been filed over the breach.",
    "sources": [
     {
      "name": "PKWARE",
@@ -8593,10 +8623,44 @@
      "name": "Bright Defense",
      "url": "https://www.brightdefense.com/blog/recent-data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "One Medical security event notice",
+     "url": "https://www.onemedical.com/security-event-notice/",
+     "kind": "official"
+    },
+    {
+     "name": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/health-tech/one-medical-seniors-reports-data-breach-third-party-file-storage-system",
+     "kind": "news"
+    },
+    {
+     "name": "Healthcare Dive",
+     "url": "https://www.healthcaredive.com/news/ShinyHunters-threatens-to-leak-One-Medical-Seniors-patient-data/883433/",
+     "kind": "news"
+    },
+    {
+     "name": "Becker's Hospital Review",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/amazons-one-medical-faces-proposed-class-action-lawsuit-over-senior-care-unit-data-breach/",
+     "kind": "news"
     }
    ],
    "data_types": [
     "patient records"
+   ],
+   "actor": "ShinyHunters",
+   "status_note": "Breach of archived records confirmed by One Medical Seniors; the 8.8 TB figure comes from ShinyHunters' claim.",
+   "advice": [
+    "If you received a One Medical Seniors or Iora Health notification letter, use any credit or identity monitoring it offers and check health insurance statements for treatments you didn't receive.",
+    "Be wary of calls or emails that quote your medical details and ask for payment or personal information."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: company notice added, ShinyHunters claim and class-action lawsuit recorded, summary and advice expanded",
+     "source": "https://www.onemedical.com/security-event-notice/"
+    }
    ]
   },
   {
