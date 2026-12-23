@@ -9381,7 +9381,7 @@
    "id": "groupe-3r-2026-05",
    "date": "2026-05-07",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Réseau Radiologique Romand (Groupe 3R)",
    "title": "Groupe 3R radiology network: Akira ransomware attack, company data stolen",
    "country": "CH",
@@ -9405,14 +9405,23 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-05-07/cyberangriff-legt-westschweizer-radiologie-netzwerk-erneut-lahm",
      "kind": "news"
+    },
+    {
+     "name": "blue News (FR)",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/radiologie-le-groupe-3r-victime-d-une-cyberattaque-2657614.html",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-05-07/cyberangriff-legt-westschweizer-radiologie-netzwerk-erneut-lahm"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: blue News report added as second source"
     }
    ],
    "place": {
@@ -11219,7 +11228,7 @@
    "id": "rhb-vereina-2026-01",
    "date": "2026-01-22",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Rhätische Bahn",
    "title": "Vereina car-train ticket shop offline after cyberattack",
    "country": "CH",
@@ -11229,7 +11238,7 @@
    "confidence": 80,
    "actor": null,
    "data_types": [],
-   "summary": "Attackers got into the online ticket shop for the Vereina car-transport train of the Rhaetian Railway, which was taken offline. RhB said it was the only affected system and card data was not affected, because cards are entered directly with the payment provider.",
+   "summary": "The Rhaetian Railway (RhB) announced in late January 2026 that attackers had broken into the online ticket shop for its Vereina car-transport train between Klosters and the Lower Engadine. The shop was taken offline. RhB said the shop was the only system affected and that card details were safe, because customers type them in directly on the payment provider's page. This is a separate case from the December 2026 break-in at RhB's main booking platform.",
    "status_note": "Confirmed by RhB.",
    "advice": [
     "Expect fake messages about Vereina tickets; buy only through rhb.ch."
@@ -11239,14 +11248,30 @@
      "name": "netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-01-23/rhaetische-bahn-meldet-cybervorfall",
      "kind": "news"
+    },
+    {
+     "name": "Nau.ch",
+     "url": "https://www.nau.ch/news/schweiz/cyber-attacke-auf-rhatische-bahn-67214106",
+     "kind": "news"
+    },
+    {
+     "name": "RSI",
+     "url": "https://www.rsi.ch/s/4307287",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
     "name": "Chur",
     "lat": 46.8508,
     "lon": 9.532
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Nau.ch and RSI added; summary expanded"
+    }
+   ]
   },
   {
    "id": "energy-schweiz-2026-01",
@@ -13080,7 +13105,7 @@
    "type": "fraud",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "The NCSC said calls from people posing as police or other authorities are among the most frequently reported cases, and scammers now also pretend to be NCSC staff. In one reported case the victim installed remote-access software, unauthorised bank payments followed, and accomplices then collected jewellery and cash from the victim's home.",
+   "summary": "In its weekly review for week 7 of 2026, Switzerland's National Cyber Security Centre (NCSC) said calls from people pretending to be police or other authorities are among the scams reported most often. The callers now also claim to work for the NCSC itself. In one case described by the centre, the victim was talked into installing remote-access software, money was then moved out of their bank account without permission, and accomplices later came to the victim's home to collect jewellery and cash. The NCSC did not publish how many people were affected.",
    "status_note": "Official warning by the NCSC (weekly review, week 7); no victim numbers published.",
    "advice": [
     "Hang up if a caller claiming to be police or the NCSC asks you to install software, move money or hand over valuables.",
@@ -13092,16 +13117,25 @@
      "name": "NCSC weekly review week 7",
      "url": "https://www.ncsc.admin.ch/ncsc/en/home/aktuell/im-fokus/2026/wochenrueckblick_7.html",
      "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-02-18/cyberkriminelle-kommen-sogar-bis-vor-die-haustuer",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.ncsc.admin.ch/ncsc/en/home/aktuell/im-fokus/2026/wochenrueckblick_7.html"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Netzwoche report added as second source; summary expanded"
     }
    ]
   },
