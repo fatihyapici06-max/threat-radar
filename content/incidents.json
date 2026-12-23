@@ -20148,6 +20148,58 @@
      "source": "https://tpeactu.fr/2026/12/19/cyberattaque-leclerc-carte-fidelite-donnees-personnelles/"
     }
    ]
+  },
+  {
+   "id": "vaudoise-2026-12",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "Vaudoise Assurances",
+   "title": "Vaudoise: customer and claimant data stolen through a connected application",
+   "country": "CH",
+   "sector": "Insurance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": null,
+   "records_basis": null,
+   "data_types": [
+    "names and contact details",
+    "policy data",
+    "claims data (limited)",
+    "bank account numbers (per Vaudoise FAQ, as reported)"
+   ],
+   "summary": "Lausanne-based insurer Vaudoise says criminals used AI agents to pull personal data out through an application connected to its systems. The theft was noticed on 10 December; Vaudoise secured the affected access and announced the incident on 22 December. Data of customers and of people who filed claims is affected, including a limited amount of claims data. Its systems are running normally again.",
+   "status_note": "Confirmed by Vaudoise in a press release on 22 December 2026. The number of people affected has not been published.",
+   "advice": [
+    "Watch for letters, emails or calls that quote your Vaudoise policy or a claim – Vaudoise warns of phishing and identity misuse.",
+    "Check your bank statements and be careful with invoices for orders you did not place.",
+    "Contact Vaudoise only through the phone numbers and website you already know."
+   ],
+   "sources": [
+    {
+     "name": "Vaudoise press release (EQS)",
+     "url": "https://www.finanzen.net/nachricht/aktien/vaudoise-versicherungen-von-datendiebstahl-betroffen-16129126",
+     "kind": "official"
+    },
+    {
+     "name": "Versicherungsmonitor",
+     "url": "https://versicherungsmonitor.de/2026/12/22/datendiebstahl-beim-schweizer-versicherer-vaudoise/",
+     "kind": "news"
+    },
+    {
+     "name": "CyberSIXT",
+     "url": "https://cybersixt.com/originals/vaudoise-assurances-data-breach",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   }
   }
  ]
 }
