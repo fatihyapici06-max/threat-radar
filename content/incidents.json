@@ -2776,7 +2776,7 @@
    "id": "trend-micro-2026-12",
    "date": "2026-12-14",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Trend Micro",
    "title": "Trend Micro partner portal data stolen via IIS flaw",
    "country": "JP",
@@ -2791,19 +2791,37 @@
     "usernames",
     "passwords"
    ],
-   "summary": "Attackers exploited a Microsoft IIS vulnerability to steal Trend Micro partner portal data: names, company names, emails, usernames and passwords.",
+   "summary": "Japanese security company Trend Micro disclosed in December 2026 that attackers had broken into a server of its partner portal in Japan by exploiting a critical flaw in Microsoft's IIS web server software, which researchers call NemesIIS. Data of business partners was taken: names, company names, email addresses, usernames and passwords. The flaw was being attacked widely at the time, including by a self-spreading worm.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Change your password for this service, and anywhere else you used the same one."
+    "Trend Micro partners: change your partner portal password, and anywhere else you used the same one.",
+    "Be careful with emails that appear to come from Trend Micro and ask you to log in or install something."
    ],
    "sources": [
     {
      "name": "Privacy Guides roundup (BleepingComputer)",
      "url": "https://www.privacyguides.org/news/2026/12/18/data-breach-roundup-dec-11-17-2026/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+     "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: BleepingComputer and Help Net Security added; flaw named (NemesIIS); summary and advice expanded",
+     "source": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+    }
+   ]
   },
   {
    "id": "yodobashi-2026-12",
@@ -2988,7 +3006,7 @@
    "id": "redis-2026-12",
    "date": "2026-12-13",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Redis",
    "title": "Redis: 26 customer database backups and credentials stolen",
    "country": "US",
@@ -3001,19 +3019,37 @@
     "database backups",
     "credentials"
    ],
-   "summary": "Redis found unauthorised access to its development and release infrastructure. 26 customer database backups were stolen and credentials exposed; no tampering with packages or container images has been found and client libraries are unaffected.",
+   "summary": "Redis, the company behind the widely used Redis database software, disclosed in December 2026 that attackers had gained access to its development and release systems. Backups of 26 customer databases were stolen and internal credentials were exposed. Redis says it found no tampering with its software packages or container images, and its client libraries are not affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Redis Cloud customers: rotate credentials as Redis advises."
+    "Redis Cloud customers: rotate credentials as Redis advises.",
+    "If your company uses Redis Cloud, check whether you received a notice from Redis and review who can access your database backups."
    ],
    "sources": [
     {
      "name": "Privacy Guides roundup (BleepingComputer)",
      "url": "https://www.privacyguides.org/news/2026/12/18/data-breach-roundup-dec-11-17-2026/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "kind": "news"
+    },
+    {
+     "name": "TechTarget",
+     "url": "https://www.techtarget.com/news/redis-breach-exposes-customer-database-backups/886364/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: BleepingComputer and TechTarget added directly; summary and advice expanded",
+     "source": "https://www.techtarget.com/news/redis-breach-exposes-customer-database-backups/886364/"
+    }
+   ]
   },
   {
    "id": "apexx-airlines-2026-12",
@@ -6164,7 +6200,7 @@
    "id": "nitori-2026-11",
    "date": "2026-11-10",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Nitori",
    "title": "Nitori: up to 37.6 million customer records potentially exposed",
    "country": "JP",
@@ -6172,7 +6208,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Japanese furniture retailer Nitori said up to 37.62 million customer records may have been exposed.",
+   "summary": "Japanese furniture and home goods retailer Nitori announced on 9 November 2026 that a cyberattack may have exposed up to 37.62 million customer records. The company published an apology and notice on its website and said the cause was still being investigated. Its Chinese business, Nitori China, says it was not affected. Nitori has not said which kinds of personal data were in the affected records.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -6183,6 +6219,11 @@
      "name": "Nitori notice",
      "url": "https://www.nitori-net.jp/ec/notices/info261109/",
      "kind": "official"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/cyberattack-puts-3762-million-nitori-customer-records-at-risk",
+     "kind": "news"
     }
    ],
    "records": 37620000,
@@ -6195,9 +6236,19 @@
      "date": "2026-12-21",
      "change": "Rechecked: official notice still says up to 37.62M; cause under investigation; Nitori China says it was not affected",
      "source": "https://www.nitori-net.jp/ec/notices/info261109/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: The Star added; summary, status note and advice added",
+     "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/cyberattack-puts-3762-million-nitori-customer-records-at-risk"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23",
+   "status_note": "Confirmed by Nitori; the figure is the maximum number of records that may be affected.",
+   "advice": [
+    "If you have shopped at Nitori in Japan or online, be wary of emails or SMS that mention your Nitori account or orders.",
+    "Change your Nitori password and anywhere else you used the same one."
+   ]
   },
   {
    "id": "gleis-d-chur-2026-11",
@@ -6994,7 +7045,7 @@
    "id": "jp-ai-attacks-2026-10",
    "date": "2026-10-09",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Daiwa, JR East, SoftBank",
    "title": "AI hacking tool used to breach Daiwa, JR East and SoftBank",
    "country": "JP",
@@ -7002,12 +7053,31 @@
    "type": "intrusion",
    "status": "reported",
    "confidence": 70,
-   "summary": "Hackers using an AI tool developed in China breached Daiwa Securities, East Japan Railway and SoftBank; Japan's government called for tighter standards.",
+   "summary": "In October 2026 several large Japanese companies – the broker Daiwa Securities, the railway operator East Japan Railway (JR East) and the telecom group SoftBank – were reported to have been broken into by hackers using an AI-powered attack tool developed in China. According to the Japanese security firm GMO, the same tool had earlier been used against banks in South Korea. Japan's government responded by calling for stricter security standards. The companies have not published how much data, if any, was taken.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
      "kind": "news"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/20/ai-tool-that-hacked-korean-banks-was-used-in-japan-gmo-says",
+     "kind": "news"
+    },
+    {
+     "name": "Silicon UK",
+     "url": "https://www.silicon.co.uk/cybersecurity/japan-artex-hack-631945",
+     "kind": "news"
+    }
+   ],
+   "status_note": "Based on news reports and a security firm's analysis; the companies have not published full details.",
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: The Star (GMO analysis) and Silicon UK added; summary expanded",
+     "source": "https://www.silicon.co.uk/cybersecurity/japan-artex-hack-631945"
     }
    ]
   },
@@ -17783,7 +17853,7 @@
    "type": "outage",
    "status": "reported",
    "confidence": 70,
-   "summary": "Social network X failed for many users on Wednesday 18 March 2026; more than 26,000 problem reports were logged on Downdetector and feeds did not load. Another disruption with access problems in several countries followed on 26 March. X gave no cause.",
+   "summary": "Social network X failed for many users on Wednesday 18 March 2026; more than 26,000 problem reports were logged on Downdetector and feeds did not load. According to Reuters, the service was back up after a short time. Another disruption with access problems in several countries followed on 26 March. X gave no cause for either outage.",
    "status_note": "No sign of an attack reported; X gave no statement.",
    "sources": [
     {
@@ -17805,16 +17875,26 @@
      "name": "Business Today",
      "url": "https://www.businesstoday.in/technology/story/elon-musk-owned-x-faces-fresh-outage-users-flag-access-issues-globally-522471-2026-03-26",
      "kind": "news"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/1983454/x-back-up-after-brief-outage-downdetector-shows",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.tomsguide.com/news/live/twitter-x-outage-march-18-2026"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Reuters report (via Dawn) added; summary notes the service recovered quickly",
+     "source": "https://www.dawn.com/news/1983454/x-back-up-after-brief-outage-downdetector-shows"
     }
    ]
   },
