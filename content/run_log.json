@@ -1841,6 +1841,44 @@
     "No second source found in search results for tim-2026-12 (Ti&m) or ms-outage-jul-2026-07; checked dates set.",
     "No new official scam alert this run: Lidl 'Gewinnspiel' WhatsApp wave visible only on borncity/mimikama, not on an official page; Kantonspolizei Zürich fake-email warning still without visible date. History backfill, summaries and social drafts not advanced; weekly intro not due (Wednesday)."
    ]
+  },
+  {
+   "at": "2026-12-24T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 58,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "deichmann-2026-11"
+   ],
+   "updated": [
+    "ms365-outage-nov-2026-11",
+    "roche-2026-12",
+    "nius-2026-12",
+    "deutz-serdia-2026-12",
+    "fbi-hr-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [
+    "ms365-outage-nov-2026-11"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Dated DACH searches for 23/24 December showed no new named incidents. Coverage gap closed: Deichmann's German online shop breach (25 Nov) had only been covered inside the Swiss Ochsner/Dosenbach entry; added as its own DE entry.",
+    "Update pass (roche, nius, deutz-serdia, fbi-hr): no new statements or numbers in search results; checked dates set.",
+    "Not added, date not visible in search results: Untereisesheim (Landkreis Heilbronn) town hall cyberattack with citizen data incl. ID copies on the darknet (stimme.de, kommunal.de); Neuwoges (Neubrandenburg housing company, INC Ransom, Nordkurier); Stadtwerke Achim (The Gentlemen); 'schwerwiegende Datenpanne' at a hospital in Mecklenburg-Vorpommern (Nordkurier); plattformj.ch 'Erneuter Cyberangriff bei Partner' (18 Dec) – partner name not visible. Good candidates for a run that may open pages.",
+    "Owner check: Stuttgarter Zeitung headline says 'Bankdaten von Deichmann-Kunden entwendet', while other outlets and the Swiss entry say card numbers were not affected – entry follows the company's wording.",
+    "History backfill (March 2026, 18 incidents) not advanced: search snippets for March gave no dated, named DACH cases not already in the tracker. No second sources found (oldest single-source entries were all rechecked on 21/22 Dec). No new official scam alert (ten added since 18 Dec). Summaries and HIBP not advanced; weekly intro not due (Thursday)."
+   ]
   }
  ]
 }
