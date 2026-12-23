@@ -4044,14 +4044,14 @@
    "id": "munichre-2026-12",
    "date": "2026-12-08",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Munich Re takes internet-facing systems offline worldwide",
    "country": "DE",
    "sector": "Insurance",
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 95,
-   "summary": "Munich Re took all internet-facing systems offline as a precaution after attacks across several business units; ERGO and DKV websites were down for days.",
+   "summary": "In early December 2026 the Munich-based reinsurer Munich Re said several companies in its group had been hit by cyberattacks. As a precaution it took all of its internet-facing systems offline worldwide, which also affected the primary insurer ERGO, its health insurer DKV and the asset manager MEAG. The ERGO and DKV websites and online services stayed down for several days, while the company said its business continued in principle. Munich Re then began bringing its online services back step by step. It has not said who was behind the attacks or whether customer data was taken; the rating agency Fitch said the incident was unlikely to affect Munich Re's rating.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -4062,6 +4062,26 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
      "kind": "news"
+    },
+    {
+     "name": "Munich Re statement",
+     "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html",
+     "kind": "official"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+     "kind": "news"
+    },
+    {
+     "name": "CIO.de",
+     "url": "https://www.cio.de/article/4257861/nach-hackerangriffen-munich-re-und-toechter-fahren-systeme-weiter-hoch.html",
+     "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/munich-re-cyberattack-ergo-dkv-systems-offline",
+     "kind": "news"
     }
    ],
    "org": "Munich Re",
@@ -4069,7 +4089,20 @@
     "name": "München",
     "lat": 48.1351,
     "lon": 11.582
-   }
+   },
+   "status_note": "Attacks and the shutdown confirmed by Munich Re. No attacker named; no statement on stolen data so far.",
+   "advice": [
+    "ERGO and DKV customers: expect fake emails, SMS or calls that use the outage as a pretext ('confirm your details', 'pending refund') – log in only via the official app or website you normally use.",
+    "If a claim or payment was due during the outage, check its status with ERGO or DKV directly rather than through links in messages."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded (ERGO, DKV, MEAG affected; gradual restart), company statement and news sources added, advice added",
+     "source": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html"
+    }
+   ]
   },
   {
    "id": "state-dept-2026-12",
