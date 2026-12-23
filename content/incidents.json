@@ -3636,7 +3636,7 @@
    "id": "hostelworld-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Hostelworld",
    "title": "Hostelworld: guest names, contacts and bookings exposed",
    "country": "IE",
@@ -3651,10 +3651,12 @@
     "phone numbers",
     "booking details"
    ],
-   "summary": "Hostel booking platform Hostelworld is notifying customers that attackers exploited a vulnerability on 10 December to access booking information: full names, email addresses, phone numbers, booking dates and the properties booked.",
+   "summary": "Hostel booking platform Hostelworld told customers in December 2026 that attackers had exploited a vulnerability on 10 December and reached booking information. Exposed were full names, email addresses, phone numbers, booking dates and the hostels booked; Hostelworld has not said how many guests are affected. Some guests had already received WhatsApp messages that quoted their real bookings and pushed them to pay again or enter card details, and some reported losing money. Hostelworld confirmed the breach after these scam reports.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Treat messages that quote your real booking or order with suspicion; check bookings only in your account."
+    "Do not pay or enter card details via WhatsApp or SMS links, even if the message quotes your real Hostelworld booking.",
+    "Check and pay for bookings only in the Hostelworld app or website, or contact the hostel directly using details from your booking confirmation.",
+    "If you already paid through such a message, contact your card issuer immediately to dispute the payment."
    ],
    "sources": [
     {
@@ -3666,9 +3668,25 @@
      "name": "Matrice Digitale",
      "url": "https://www.matricedigitale.it/2026/12/17/data-breach-omega-hostelworld-redsys-metlife-woolworths-barnes-noble/",
      "kind": "news"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+     "kind": "researcher"
+    },
+    {
+     "name": "Bitdefender",
+     "url": "https://bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+     "kind": "researcher"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: WhatsApp scams using the stolen bookings added; summary and advice expanded; two sources added"
+    }
+   ]
   },
   {
    "id": "yotpo-2026-12",
@@ -4733,14 +4751,14 @@
    "id": "woolworths-2026-12",
    "date": "2026-12-04",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Woolworths: database of 14 million customers accessed",
    "country": "AU",
    "sector": "Retail",
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Woolworths suspended online shopping after its second attack in under a week. A database with about 14 million customer records, including birth dates and addresses, was accessed.",
+   "summary": "Australian supermarket chain Woolworths was hit by two cyberattacks within a week in early December 2026 and suspended its online shopping. The company said attackers accessed a customer database holding about 14 million records, including names, dates of birth, addresses and phone numbers. Woolworths later said online ordering would stay offline until 2027 while it rebuilds its systems. Who is behind the attacks has not been confirmed.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -4750,6 +4768,21 @@
     {
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+     "kind": "news"
+    },
+    {
+     "name": "iTnews",
+     "url": "https://itnews.com.au/news/woolworths-group-customer-database-breached-630876",
+     "kind": "news"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians",
      "kind": "news"
     }
    ],
@@ -4765,7 +4798,15 @@
     "phone numbers"
    ],
    "records": 14000000,
-   "records_basis": "confirmed"
+   "records_basis": "confirmed",
+   "status_note": "Confirmed by Woolworths; the number of people actually affected may be lower than 14 million records.",
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: three news sources added; online shopping outage until 2027 and status note added"
+    }
+   ]
   },
   {
    "id": "deutz-serdia-2026-12",
@@ -6311,7 +6352,7 @@
    "id": "maersk-2026-11",
    "date": "2026-11-11",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "org": "Maersk",
    "title": "Maersk confirms access to legacy system; ransom claims unverified",
    "country": "DK",
@@ -6319,7 +6360,7 @@
    "type": "extortion",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Maersk confirmed unauthorized access to a legacy system. A group called WhiteArmor claims data theft and demands $5 million; those claims are unverified. According to reports, the old system came to Maersk through an earlier acquisition and is separate from its main shipping systems.",
+   "summary": "Shipping group Maersk confirmed in November 2026 that attackers had gained unauthorised access to a legacy IT system. A group calling itself WhiteArmor claims it stole about 100 GB of data and is demanding 5 million US dollars; Maersk has not confirmed what data was taken. According to reports, the old system came to Maersk through its earlier purchase of LF Logistics and is separate from its main shipping systems, which were not reported as disrupted. Maersk says it is investigating.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -6335,6 +6376,16 @@
      "name": "The Record",
      "url": "https://therecord.media/shipping-giant-maersk-says-recent-incident-affected-legacy-system",
      "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/202869/data-breach/whitearmor-demands-5-million-from-maersk-claims-theft-of-100gb-of-data.html",
+     "kind": "news"
+    },
+    {
+     "name": "SecureWorld",
+     "url": "https://www.secureworld.io/industry-news/maersk-breach-inherited-ma-risk",
+     "kind": "news"
     }
    ],
    "actor": "WhiteArmor",
@@ -6343,9 +6394,14 @@
      "date": "2026-12-22",
      "change": "Second source added and summary expanded",
      "source": "https://therecord.media/shipping-giant-maersk-says-recent-incident-affected-legacy-system"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: claimed data volume and LF Logistics origin of the legacy system added; status note added"
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23",
+   "status_note": "Unauthorised access confirmed by Maersk; the data theft and the 100 GB figure are only claimed by WhiteArmor."
   },
   {
    "id": "nitori-2026-11",
@@ -7772,7 +7828,7 @@
    "id": "deloitte-2026-12",
    "date": "2026-09-15",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Deloitte",
    "title": "Deloitte: payroll data of nearly 390,000 employees stolen",
    "country": "US",
@@ -7788,22 +7844,44 @@
     "salary",
     "bank details"
    ],
-   "summary": "Deloitte disclosed that payroll data of nearly 390,000 employees was stolen in a September hack: names, Social Security numbers, birth dates, pay, and bank or card details (without expiry or security code).",
-   "status_note": "Confirmed by the organisation.",
+   "summary": "Deloitte's US firm disclosed in December 2026 that hackers had stolen payroll records in a cyber incident it detected in September. A breach filing puts the number of people affected at 389,450 people, mostly US employees. The stolen records include names, Social Security numbers, dates of birth, pay details and bank account or card numbers (without expiry dates or security codes). The notification came almost three months after the break-in was detected; the sources do not name an attacker.",
+   "status_note": "Confirmed by Deloitte in notification letters and a state breach filing; the attacker has not been named.",
    "advice": [
-    "Your ID or passport details may be exposed: watch for accounts or loans opened in your name.",
-    "Watch your bank account for unexpected direct debits or transfers."
+    "If you worked for Deloitte in the US and received a letter, consider freezing your credit with the three US credit bureaus.",
+    "Check your bank account for unknown debits and tell your bank the account number may be exposed.",
+    "Be wary of emails or calls about your pay or tax forms that ask you to log in or confirm bank details."
    ],
    "sources": [
     {
      "name": "Privacy Guides roundup (BleepingComputer)",
      "url": "https://www.privacyguides.org/news/2026/12/18/data-breach-roundup-dec-11-17-2026/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+     "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
-   "records": 390000,
-   "records_basis": "confirmed"
+   "checked": "2026-12-23",
+   "records": 389450,
+   "records_basis": "confirmed",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: three news sources added; exact number from breach filing; summary, status note and advice expanded"
+    }
+   ]
   },
   {
    "id": "salt-2026-09",
@@ -8390,7 +8468,7 @@
    "id": "ms-outage-jul-2026-07",
    "date": "2026-07-23",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Microsoft",
    "title": "Microsoft 365 and Azure outage – not a cyberattack",
    "country": "US",
@@ -8398,15 +8476,32 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "A widespread outage disrupted Azure and Microsoft 365 for many users. It was caused by a maintenance error, not an attack.",
+   "summary": "On 23 July 2026 a widespread outage disrupted Azure cloud services and Microsoft 365 apps such as Outlook and Teams for many users. Microsoft traced it to a network failure in its West US region, triggered by a bug in an automated maintenance process, and said it was not a cyberattack. Services were restored, and Microsoft later published an explanation of what went wrong.",
    "sources": [
     {
      "name": "Kaseya Week in Breach",
      "url": "https://www.kaseya.com/blog/the-week-in-breach-news-07-29-2026/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-blames-massive-microsoft-365-outage-on-maintenance-bug/",
+     "kind": "news"
+    },
+    {
+     "name": "Computerworld",
+     "url": "https://www.computerworld.com/?p=4201166",
+     "kind": "news"
     }
    ],
-   "status_note": "Not a cyberattack: caused by a maintenance error."
+   "status_note": "Not a cyberattack: caused by a maintenance error.",
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: two news sources added; cause and affected region described"
+    }
+   ]
   },
   {
    "id": "hugging-face-2026-07",
@@ -9928,7 +10023,7 @@
    "id": "stryker-2026-03",
    "date": "2026-03-11",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Stryker",
    "title": "Wiper attack paralyses medical device maker Stryker",
    "country": "US",
@@ -9936,7 +10031,7 @@
    "type": "state_sponsored",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "A destructive wiper attack attributed to the Handala group knocked out Stryker devices across 79 countries. Stryker said it had a material impact on first-quarter earnings and full operations returned by late March.",
+   "summary": "US medical technology company Stryker was hit on 11 March 2026 by a destructive attack claimed by Handala, a pro-Iranian group that researchers link to Iran's intelligence ministry. The attackers got into Stryker's Microsoft environment and wiped tens of thousands of employee devices, reportedly without using classic malware, which knocked out its operations in 79 countries. Stryker restored its systems over the following weeks and was fully operational again by late March. It told investors the attack had a material impact on its first-quarter earnings.",
    "sources": [
     {
      "name": "SOCRadar",
@@ -9947,9 +10042,32 @@
      "name": "Strobes",
      "url": "https://strobes.co/blog/worst-data-breaches-of-march-2026",
      "kind": "news"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/03/17/stryker-says-its-restoring-systems-after-pro-iran-hackers-wiped-thousands-of-employee-devices/",
+     "kind": "news"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://cybersecuritydive.com/news/stryker-iran-cyberattack-material-impact-earnings/817211",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/medtech-giant-stryker-fully-operational-after-data-wiping-attack/amp/",
+     "kind": "news"
     }
    ],
-   "actor": "Handala"
+   "actor": "Handala",
+   "status_note": "Attack and business impact confirmed by Stryker; attribution to Handala is based on the group's claim and researchers' analysis.",
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: three news sources added; summary expanded with how devices were wiped, recovery and earnings impact"
+    }
+   ]
   },
   {
    "id": "asgoodasnew-2026-03",
