@@ -60,6 +60,7 @@
   }
 
   function list() {
+    if (!$("#map-list")) return; // small map on the home page has no list
     const b = map.getBounds();
     const inView = markers.filter((m) => b.contains(m.getLatLng())).map((m) => m._x).sort((a, b) => (a.date < b.date ? 1 : -1));
     $("#map-count").textContent = I.in_view.replace("{n}", inView.length).replace("{t}", markers.length);
@@ -73,7 +74,8 @@
 
   async function main() {
     if (!window.L) { $("#map").textContent = I.load_err; return; }
-    map = L.map("map", { scrollWheelZoom: true, worldCopyJump: true });
+    // On the home page the map is small: no wheel zoom (so the page keeps scrolling) and, on phones, no one-finger dragging
+    map = L.map("map", { scrollWheelZoom: !I.mini, dragging: !(I.mini && L.Browser.mobile), tap: !(I.mini && L.Browser.mobile), worldCopyJump: true });
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
     }).addTo(map);
@@ -86,8 +88,8 @@
     try {
       const r = await fetch(`${P}data/incidents.${lang}.json?v=${Math.floor(Date.now() / 300000)}`);
       ALL = (await r.json()).items;
-    } catch { $("#map-count").textContent = I.load_err; return; }
-    const on = (id, ev, fn) => $(id).addEventListener(ev, () => { fn(); draw(); });
+    } catch { ($("#map-count") || $("#map")).textContent = I.load_err; return; }
+    const on = (id, ev, fn) => $(id) && $(id).addEventListener(ev, () => { fn(); draw(); });
     on("#m-q", "input", () => (F.q = $("#m-q").value));
     on("#m-status", "change", () => (F.status = $("#m-status").value));
     on("#m-type", "change", () => (F.type = $("#m-type").value));

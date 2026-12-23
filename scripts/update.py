@@ -310,6 +310,22 @@ def mini(ed, x, p):
             f'<span class="badge {e(x["status"])}">{e(ed.L["status"][x["status"]])}</span></span></li>')
 
 
+def home_map(ed, p, home):
+    """Small map of all incidents on the home page. Leaflet is only loaded when the map scrolls into view."""
+    L = ed.L
+    cdn = "https://cdn.jsdelivr.net/npm/"
+    js = {"status": L["status"], "full": L["full"], "load_err": L["load_err"], "in_view": L["map_in_view"], "none": L["map_none"], "no_town": L["map_no_town"], "mini": True}
+    files = [cdn + "leaflet@1.9.4/dist/leaflet.css", cdn + "leaflet.markercluster@1.5.3/dist/MarkerCluster.css", cdn + "leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"]
+    scripts = [cdn + "leaflet@1.9.4/dist/leaflet.js", cdn + "leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js", f"{p}assets/map.js?v={_v('map.js')}"]
+    return f"""<section class="card home-map"><div class="card-head"><h2>{e(L['map_title'])}</h2><a href="{home}map.html">{e(L['map_open'])} →</a></div>
+<div id="map" class="map-home" role="region" aria-label="{e(L['map_title'])}"></div>
+<p class="hint">{e(L['map_legend'])} {''.join(f'<span class="lg"><i class="dot {k}"></i>{e(L["status"][k])}</span>' for k in ("confirmed", "reported", "claimed"))}</p></section>
+<script>window.MAPI={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};(function(){{var el=document.getElementById("map"),done=false;
+function load(){{if(done)return;done=true;{''.join(f'var c=document.createElement("link");c.rel="stylesheet";c.href="{u}";document.head.appendChild(c);' for u in files)}
+var s={json.dumps(scripts)};(function next(i){{if(i>=s.length)return;var t=document.createElement("script");t.src=s[i];t.onload=function(){{next(i+1)}};document.body.appendChild(t)}})(0)}}
+if("IntersectionObserver" in window){{new IntersectionObserver(function(en,o){{if(en.some(function(x){{return x.isIntersecting}})){{o.disconnect();load()}}}},{{rootMargin:"300px"}}).observe(el)}}else load()}})();</script>"""
+
+
 def build_home(ed, items, scams, alts, landing, guides=()):
     L, f = ed.L, ed.file("")
     p = depth_prefix(f)
@@ -334,6 +350,7 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 <section class="card what"><h2>{e(L['h_what_h'])}</h2><ol class="what-list">{what}</ol></section>
 <div class="two-col">{warn}
 <section class="card"><div class="card-head"><h2>{e(L['h_ch_h'])}</h2><a href="{home}incidents.html">{e(L['h_inc_all'])} →</a></div><ul class="mini-list">{''.join(mini(ed, x, p) for x in ch)}</ul></section></div>
+{home_map(ed, p, home)}
 <section class="stats">
 <div class="stat"><span class="num">{len({x.get('org') or x['id'] for x in d7})}</span><span class="lbl">{e(L['stat_7d'])}</span></div>
 <div class="stat"><span class="num">{big(rec, ed) if rec else '–'}</span><span class="lbl">{e(L['stat_rec'])}</span></div>
