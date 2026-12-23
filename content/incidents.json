@@ -5012,7 +5012,7 @@
     "customer names",
     "contact details"
    ],
-   "summary": "Japanese sports brand Mizuno announced that personal information of up to about 55,000 people, including customer names, may have leaked after unauthorised access. It is one of many Japanese companies that disclosed leaks in late 2026, often through attacks on shared service providers.",
+   "summary": "Japanese sports brand Mizuno announced in early December 2026 that attackers had gained unauthorised access to BIZ MANAGER, a booking and membership system used at sports facilities run by Mizuno and its subsidiary Mizuno Sports Service. Member data from about 80 facilities in Japan may have leaked, and the company later put the number of people possibly affected at up to about 55,000. The data includes names and contact details of facility users.",
    "advice": [
     "Be wary of emails or calls referring to Mizuno orders that ask for payment or login details."
    ],
@@ -5021,17 +5021,29 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
      "kind": "news"
+    },
+    {
+     "name": "ScanNetSecurity",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57065.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
+   "status_note": "Confirmed by Mizuno; the figure of about 55,000 is the company's upper estimate.",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: affected system (BIZ MANAGER at about 80 sports facilities) added; ScanNetSecurity added"
+    }
+   ]
   },
   {
    "id": "verivox-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Verivox",
    "title": "Comparison site Verivox: customer data stolen, site later offline",
    "country": "DE",
@@ -5043,27 +5055,45 @@
    "data_types": [
     "names",
     "contact details",
-    "contract data"
+    "contract data",
+    "IBANs (some)"
    ],
-   "summary": "German price-comparison portal Verivox confirmed a cyberattack with theft of personal customer data and began notifying those affected in early December. The site was then partly unreachable from 7 to 12 December; the cause of that outage wasn't stated.",
+   "summary": "The German price-comparison portal Verivox confirmed in early December 2026 that attackers had stolen personal data of customers, and it began writing to those affected. According to reports, Verivox said the stolen data included contact and contract details and, for some customers, bank account numbers (IBANs). From 7 to 12 December the website was partly unreachable; the company did not say whether this was linked to the attack. Verivox has not published how many customers are affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
-    "Be careful with calls offering 'cheaper tariffs' that quote your current contract."
+    "Be careful with calls offering 'cheaper tariffs' that quote your current contract.",
+    "If you gave Verivox your IBAN, check your bank statements for unknown direct debits; you can have them reversed by your bank within eight weeks."
    ],
    "sources": [
     {
      "name": "ms-aktuell",
      "url": "https://ms-aktuell.de/welt/verivox-datenleck-12-12-2026/",
      "kind": "news"
+    },
+    {
+     "name": "GameStar",
+     "url": "https://www.gamestar.de/artikel/,3464536.html",
+     "kind": "news"
+    },
+    {
+     "name": "Finanztip",
+     "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
     "name": "Heidelberg",
     "lat": 49.3988,
     "lon": 8.6724
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: IBANs added to data types after reports on Verivox's confirmation; GameStar and Finanztip added; bank advice added"
+    }
+   ]
   },
   {
    "id": "webgo-2026-12",
@@ -5874,7 +5904,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "South Korean brokerage Samsung Securities, part of the Samsung group, announced on 23 November 2026 that outsiders had broken into its customer feedback and complaints system. Personal information of 8,241 customers stored in files on that system was exposed. The reports do not say who was behind the intrusion.",
+   "summary": "South Korean brokerage Samsung Securities, part of the Samsung group, disclosed on 24 November 2026 that a cyberattack had exposed data of 8,241 customers. According to reports, the exposed files contained personal details and bank account information.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -5901,15 +5931,23 @@
    "records_basis": "confirmed",
    "status_note": "Confirmed by Samsung Securities; the number of affected customers is the company's figure.",
    "advice": [
-    "If you are a Samsung Securities customer, be wary of calls or messages that refer to your account or an earlier complaint and ask for passwords, codes or transfers.",
-    "Check your brokerage account for logins or orders you do not recognise and contact the company through its official app or phone number."
+    "Samsung Securities customers: be wary of calls or messages about your investment account and verify them using the number in the official app.",
+    "Watch your linked bank account for unexpected transfers and report them to your bank immediately."
    ],
    "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-23",
      "change": "enriched: Korean and international reports added; affected system (customer feedback platform), date corrected to 23 November, summary and advice added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary rewritten; data types, advice and two news sources added"
     }
+   ],
+   "data_types": [
+    "personal details",
+    "bank account details"
    ]
   },
   {
@@ -14728,7 +14766,7 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Anthropic's AI assistant Claude suffered a widespread service disruption on 2 March 2026, and many users worldwide could not use the chatbot for several hours. Anthropic linked the problems to unprecedented demand and reported elevated error rates on its status page while it restored service.",
+   "summary": "Anthropic's AI assistant Claude had a widespread outage on 2 March 2026: for several hours many users around the world could not use the chatbot or got error messages. Anthropic reported elevated error rates on its status page and linked the problems to unprecedented demand. A further disruption followed the next day. There was no sign of a cyberattack.",
    "status_note": "Outage confirmed by Anthropic; caused by load, with no sign of an attack.",
    "sources": [
     {
@@ -14745,16 +14783,25 @@
      "name": "Claude status page",
      "url": "https://status.claude.com/",
      "kind": "official"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/03/02/anthropics-claude-reports-widespread-outage",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.helpnetsecurity.com/2026/03/02/anthropic-claude-service-disruptions-worldwide/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second outage on 3 March noted; TechCrunch added"
     }
    ]
   },
@@ -15383,8 +15430,8 @@
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Toy maker Hasbro, known for Monopoly, Transformers and Peppa Pig, confirmed a cybersecurity incident and took parts of its IT systems offline to contain it. The company warned that full recovery could take several weeks and said it was investigating whether data had been taken.",
-   "status_note": "Incident confirmed by Hasbro; data theft not confirmed in the sources used.",
+   "summary": "Toy maker Hasbro, known for Monopoly, Transformers and Peppa Pig, disclosed a cybersecurity incident at the start of April 2026 in a filing with the US securities regulator. It took parts of its IT systems offline to contain the attack and warned that full recovery could take several weeks. Hasbro later disclosed that personal data of employees had been exposed, including addresses, ID numbers and financial information. No customer data theft has been reported.",
+   "status_note": "Confirmed by Hasbro; the data exposed concerns employees, not customers, according to the sources used.",
    "sources": [
     {
      "name": "TechCrunch",
@@ -15400,17 +15447,40 @@
      "name": "heise online",
      "url": "https://heise.de/-11244979",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/toy-making-giant-hasbro-disclose-data-breach-affecting-employees",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/hasbro-data-breach-exposed-employee-personal-information",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://techcrunch.com/2026/04/01/hasbro-hacked-may-take-several-weeks-to-recover/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: employee data breach disclosed later added; data types and advice added"
     }
+   ],
+   "data_types": [
+    "employee addresses",
+    "ID numbers",
+    "financial information"
+   ],
+   "advice": [
+    "Hasbro employees and former employees: read any notification letter carefully and use the credit monitoring offered, if any.",
+    "Watch for phishing that pretends to come from Hasbro HR or payroll and asks you to confirm bank or ID details."
    ]
   },
   {
