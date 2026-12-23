@@ -1437,7 +1437,8 @@
     "name": "Zürich",
     "lat": 47.3769,
     "lon": 8.5417
-   }
+   },
+   "checked": "2026-12-23"
   },
   {
    "id": "clubmed-2026-12",
@@ -3172,7 +3173,7 @@
    "id": "bedag-2026-12",
    "date": "2026-12-11",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Bedag Informatik attack disrupts Bern cantonal applications",
    "country": "CH",
    "sector": "Public sector IT",
@@ -3185,6 +3186,16 @@
      "name": "IT Reseller",
      "url": "https://www.itreseller.ch/Artikel/106811/Auch_Bedag_Informatik_von_Cyberangriff_betroffen.html",
      "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-greifen-it-infrastruktur-der-bedag-an",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/various/bern-based-bedag-informatik-falls-victim-to-a-cyber-attack/92529097",
+     "kind": "news"
     }
    ],
    "org": "Bedag Informatik",
@@ -3192,7 +3203,8 @@
     "name": "Bern",
     "lat": 46.948,
     "lon": 7.4474
-   }
+   },
+   "checked": "2026-12-23"
   },
   {
    "id": "aleno-2026-12",
@@ -5878,6 +5890,11 @@
      "name": "eSecurity Planet",
      "url": "https://www.esecurityplanet.com/threats/news-samsung-securities-breach-apac-south-korea/",
      "kind": "news"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://cybernews.com/security/samsung-securities-data-breach/",
+     "kind": "news"
     }
    ],
    "records": 8241,
@@ -6031,25 +6048,49 @@
    "id": "card-vendor-2026-11",
    "date": "2026-11-19",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "JPMorgan, Visa, Mastercard (vendor)",
    "title": "Card customers' data accessed via marketing vendor",
    "country": "US",
    "sector": "Finance",
    "type": "supply_chain",
-   "status": "reported",
-   "confidence": 70,
+   "status": "confirmed",
+   "confidence": 85,
    "summary": "Some customer information of JPMorgan Chase, Visa and Mastercard was accessed through an attack on a third-party marketing vendor; the firms say exposure was limited.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
      "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
      "kind": "news"
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/banking-law/jpmorgan-visa-warn-of-cyberattack-that-hit-outside-vendor-2",
+     "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/threats/news-jpmorgan-visa-mastercard-vendor-data-exposure/",
+     "kind": "news"
+    },
+    {
+     "name": "BankInfoSecurity",
+     "url": "https://www.bankinfosecurity.com/jpmorgans-elite-cardholders-exposed-in-vendor-hack-a-33456",
+     "kind": "news"
     }
    ],
    "data_types": [
     "customer contact information"
-   ]
+   ],
+   "status_note": "JPMorgan Chase, Visa and Mastercard themselves disclosed the vendor incident; the vendor has not been named in the sources.",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "status reported → confirmed: the card companies themselves warned customers about the vendor attack; second sources added",
+     "source": "https://news.bgov.com/banking-law/jpmorgan-visa-warn-of-cyberattack-that-hit-outside-vendor-2"
+    }
+   ],
+   "checked": "2026-12-23"
   },
   {
    "id": "usi-2026-11",
@@ -8189,7 +8230,7 @@
    "id": "mckesson-2026-08",
    "date": "2026-08-28",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "McKesson",
    "title": "McKesson discloses unauthorized access to third-party apps",
    "country": "US",
@@ -8197,7 +8238,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "McKesson discovered an incident on 25 August and told the SEC three days later about unauthorized access to third-party applications. ShinyHunters claimed the attack.",
+   "summary": "McKesson discovered an incident on 25 August and told the SEC three days later about unauthorized access to third-party applications and data theft. ShinyHunters claimed the attack and said it took 284 million records; McKesson has not confirmed that number. The breach is listed on Have I Been Pwned, where you can check your e-mail address.",
    "sources": [
     {
      "name": "PKWARE",
@@ -8208,10 +8249,35 @@
      "name": "Strobes",
      "url": "https://strobes.co/blog/biggest-data-breaches-august-2026",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft",
+     "kind": "news"
+    },
+    {
+     "name": "Healthcare Dive",
+     "url": "https://healthcaredive.com/news/mckesson-confirms-data-theft-cyberattack-involving-third-party-apps/829435",
+     "kind": "news"
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/McKesson",
+     "kind": "researcher"
     }
    ],
    "actor": "ShinyHunters",
-   "hibp": "McKesson"
+   "hibp": "McKesson",
+   "records": 284000000,
+   "records_basis": "claimed",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Follow-up: McKesson confirmed data theft; ShinyHunters claims 284 million records; breach listed on Have I Been Pwned",
+     "source": "https://healthcaredive.com/news/mckesson-confirms-data-theft-cyberattack-involving-third-party-apps/829435"
+    }
+   ],
+   "checked": "2026-12-23"
   },
   {
    "id": "carhartt-2026-08",
@@ -8468,6 +8534,11 @@
      "name": "HIPAA Journal",
      "url": "https://www.hipaajournal.com/shinyhunters-baxter-international-data-breach/",
      "kind": "news"
+    },
+    {
+     "name": "BankInfoSecurity",
+     "url": "https://www.bankinfosecurity.com/shinyhunters-leaks-71m-baxter-international-records-a-32630",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
@@ -8483,6 +8554,11 @@
     {
      "date": "2026-12-23",
      "change": "enriched: GovInfoSecurity and HIPAA Journal added; claimed 7.1 million leaked records, summary, status note and advice added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "Follow-up: ShinyHunters published about 7.1 million records it attributes to Baxter (claimed, not confirmed by Baxter)",
+     "source": "https://www.bankinfosecurity.com/shinyhunters-leaks-71m-baxter-international-records-a-32630"
     }
    ]
   },
@@ -10154,6 +10230,16 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/medtech-giant-stryker-fully-operational-after-data-wiping-attack/amp/",
      "kind": "news"
+    },
+    {
+     "name": "Stryker customer update",
+     "url": "https://www.stryker.com/us/en/about/news/2026/a-message-to-our-customers-03-2026.html",
+     "kind": "official"
+    },
+    {
+     "name": "MedTech Dive",
+     "url": "https://www.medtechdive.com/news/stryker-is-fully-operational-one-month-after-cyberattack/817218/",
+     "kind": "news"
     }
    ],
    "actor": "Handala",
@@ -10163,6 +10249,11 @@
     {
      "date": "2026-12-23",
      "change": "enriched: three news sources added; summary expanded with how devices were wiped, recovery and earnings impact"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "Follow-up: Stryker reported it was fully operational about one month after the attack",
+     "source": "https://www.medtechdive.com/news/stryker-is-fully-operational-one-month-after-cyberattack/817218/"
     }
    ]
   },

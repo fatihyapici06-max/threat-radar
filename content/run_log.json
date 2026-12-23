@@ -1802,6 +1802,45 @@
     "Xbox outage 22 Dec: cause and end time still not visible in search results.",
     "No new scam alert this run (six added since 20 December); Kantonspolizei Zürich warning about fake e-mails in its name found but its 2026 date is not visible. History backfill, HIBP and summaries not advanced. Weekly intro not due (Wednesday)."
    ]
+  },
+  {
+   "at": "2026-12-23T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [
+    "bedag-2026-12",
+    "samsung-sec-2026-11",
+    "card-vendor-2026-11",
+    "stryker-2026-03",
+    "baxter-2026-08",
+    "mckesson-2026-08"
+   ],
+   "backfilled": [],
+   "second_sources": 3,
+   "followups": [
+    "stryker-2026-03",
+    "baxter-2026-08",
+    "mckesson-2026-08"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Fifth run today: dated DACH searches for 22/23 December again showed no new named incidents; update pass (roche, nius, fbi-hr, deutz-serdia) found no new statements.",
+    "card-vendor-2026-11 raised from reported to confirmed: JPMorgan, Visa and Mastercard warned customers themselves (Bloomberg Government, eSecurity Planet). The vendor's name was not visible in search results.",
+    "Not added (out of scope, no DACH presence, number not visible): Electro Dépôt (FR, December 2026 cyberattack on its online shop and gift cards); Zendesk breach notices with US Social Security numbers (December 2026, only class-action sites visible – likely employee data, unclear scope).",
+    "No second source found in search results for tim-2026-12 (Ti&m) or ms-outage-jul-2026-07; checked dates set.",
+    "No new official scam alert this run: Lidl 'Gewinnspiel' WhatsApp wave visible only on borncity/mimikama, not on an official page; Kantonspolizei Zürich fake-email warning still without visible date. History backfill, summaries and social drafts not advanced; weekly intro not due (Wednesday)."
+   ]
   }
  ]
 }
