@@ -55,6 +55,20 @@ continue next run – except steps 1–3, which always run.
    **Before adding any incident, search `content/incidents.json` for the organisation's name (and its brand
    names) – if it is already there, update that entry instead of creating a new one.** The validator rejects two
    entries for the same organisation and type within 14 days.
+4a. **Mandatory searches, every run, before anything else in discovery** (WebSearch only – read titles, snippets and
+   URLs; never open pages). Use today's and yesterday's date in German form (e.g. "22. Dezember 2026"). Run ALL of these:
+   - Company press releases (listed Swiss firms announce breaches via EQS/ad-hoc news):
+     "EQS-News Cyberangriff", "EQS-News Datendiebstahl", "EQS Datenabfluss", "Medienmitteilung Cyberangriff <date>",
+     "Medienmitteilung Datendiebstahl <date>", "communiqué cyberattaque <date>", "comunicato attacco informatico".
+   - Dated Swiss searches: "Cyberangriff <date>", "Datendiebstahl <date>", "Hackerangriff Schweiz <date>",
+     "Datenleck Schweiz <date>", "cyberattaque <date> Suisse", "Versicherung Datendiebstahl", "Krankenkasse Cyberangriff",
+     "Bank Cyberangriff Schweiz", "Gemeinde Cyberangriff", "Spital Cyberangriff", "Kanton Cyberangriff".
+   - Running overviews: "Blick Hacker-Angriffe grosse Übersicht Schweiz" (blick.ch keeps a list of every Swiss case),
+     "watson Cyberangriffe auf die Schweiz Ticker", "20min Cyberangriffe Liveticker", "site:netzwoche.ch Cyberangriff",
+     "site:inside-it.ch Cyberangriff", "site:moneycab.com Datendiebstahl", "site:finews.ch Cyberangriff".
+   - Every organisation named in these results that is not yet in `content/incidents.json` must be added in this run
+     (or listed in the run log `problems` with the reason it was left out). Record
+     `"mandatory": {"searches": N, "new": M}` in the run log.
 4b. **Discovery pass** – incidents from the last 72 hours. Run many searches, at least 25 per run, covering:
    - **At least two thirds of your searches go to DACH**, in German (and French/Italian for Switzerland):
      "Cyberangriff", "Hackerangriff", "Datenleck", "Datenabfluss", "Ransomware", "Kundendaten gestohlen",
