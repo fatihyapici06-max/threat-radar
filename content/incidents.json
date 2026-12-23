@@ -4726,7 +4726,7 @@
    "id": "webgo-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "webgo",
    "title": "Hosting provider webgo: customer and bank data may be exposed",
    "country": "DE",
@@ -4752,9 +4752,14 @@
      "name": "netz-trends",
      "url": "https://www.netz-trends.de/webgo-cyberangriff-kundendaten-dezember-2026/",
      "kind": "news"
+    },
+    {
+     "name": "it-daily",
+     "url": "https://www.it-daily.net/shortnews/angriffswelle-kontist-clark-webgo",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
     "name": "Hamburg",
     "lat": 53.5511,
@@ -20200,6 +20205,166 @@
     "lat": 46.5197,
     "lon": 6.6323
    }
+  },
+  {
+   "id": "cz-interior-ministry-2026-12",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "Czech Interior Ministry",
+   "title": "Czech Interior Ministry: cyberattack halts ID, passport and driving licence services nationwide",
+   "country": "CZ",
+   "sector": "Government",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "The Czech Interior Ministry shut down large parts of its IT systems after a serious cyberattack in December. Citizen portals, the eDoklady digital ID app and the issuing of ID cards, passports and driving licences were unavailable across the country, so people had to carry their physical ID. Czech media report the attackers got in through an application used by a police trade union. Most services have since been restored; according to Czech reports, a data leak was not confirmed.",
+   "status_note": "Attack confirmed by the Czech government. Not yet attributed; no confirmed data theft.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+     "kind": "news"
+    },
+    {
+     "name": "Expats.cz",
+     "url": "https://www.expats.cz/czech-news/article/cyberattack-disrupts-czech-government-websites-and-edoklady-digital-ids",
+     "kind": "news"
+    },
+    {
+     "name": "ČTK / České noviny",
+     "url": "https://www.ceskenoviny.cz/index_view.php?id=2915624",
+     "kind": "news"
+    },
+    {
+     "name": "Forbes Česko",
+     "url": "https://forbes.cz/cesko-obnovuje-tri-statni-sluzby-po-kybernetickem-utoku-unik-dat-se-nepotvrdil/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Added"
+    }
+   ]
+  },
+  {
+   "id": "kontist-2026-12",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "Kontist",
+   "title": "Kontist takes banking app and online banking offline after security incident",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Finance",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "account details",
+    "bank details"
+   ],
+   "summary": "Berlin fintech Kontist, which offers business accounts for freelancers, switched off its app and online banking in early December after a security incident. According to heise, unknown attackers had gained access to customer accounts. Customers were locked out for several days; online banking first returned in a read-only mode.",
+   "status_note": "Incident and shutdown confirmed by Kontist; the scope of data accessed has not been published.",
+   "advice": [
+    "Check your Kontist account statements for transfers you did not make and report them to Kontist at once.",
+    "Be wary of calls, emails or SMS claiming to be from Kontist that ask for login codes or TANs."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/05/cybervorfall-bei-kontist-app-und-online-banking/",
+     "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html",
+     "kind": "news"
+    },
+    {
+     "name": "WinFuture",
+     "url": "https://winfuture.de/news,163136.html",
+     "kind": "news"
+    },
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/kontist-seit-tagen-offline-das-sind-die-bekannten-details-zum-vorfall/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Added"
+    }
+   ]
+  },
+  {
+   "id": "tum-2026-11",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "org": "Technical University of Munich (TUM)",
+   "title": "Technical University of Munich (TUM) switches off campus system after IT security incident",
+   "country": "DE",
+   "place": {
+    "name": "München",
+    "lat": 48.1351,
+    "lon": 11.582
+   },
+   "sector": "Education",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "login details"
+   ],
+   "summary": "TUM reported an IT security incident on 6 November 2026 and switched off its central campus management system as a precaution. Students and staff were asked to reset their passwords. The university has not said publicly who was behind it or how much data was affected.",
+   "status_note": "Confirmed by the university.",
+   "advice": [
+    "If you study or work at TUM, reset your password as instructed and do not reuse it elsewhere.",
+    "Be careful with emails that claim to come from TUM and ask you to log in."
+   ],
+   "sources": [
+    {
+     "name": "TUM press release",
+     "url": "https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/it-sicherheitsvorfall-an-der-tum",
+     "kind": "official"
+    },
+    {
+     "name": "TUM IT: password reset information",
+     "url": "https://www.it.tum.de/en/it/news-1",
+     "kind": "official"
+    },
+    {
+     "name": "Forschung & Lehre",
+     "url": "https://www.forschung-und-lehre.de/management/zentrales-campus-system-abgeschaltet-7998",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "Added"
+    }
+   ]
   }
  ]
 }

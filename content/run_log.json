@@ -1665,6 +1665,40 @@
     "conde-nast-2026-09: follow-up search only returned the December 2025 WIRED leak, so it is unclear whether the September 2026 entry is a separate incident – needs a human check.",
     "No new official scam warnings found that are not already covered (24 alerts in December)."
    ]
+  },
+  {
+   "at": "2026-12-23T04:30",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 3
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "cz-interior-ministry-2026-12",
+    "kontist-2026-12",
+    "tum-2026-11"
+   ],
+   "updated": [
+    "webgo-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 1,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Run started about 4 hours after the previous one; update pass (roche, nius, deutz-serdia, fbi-hr) already checked today – a Roche search found no new statement.",
+    "kontist-2026-12: date (5 Dec) taken from the Borncity post; number of affected customers and data types not published – data_types kept general.",
+    "cz-interior-ministry-2026-12 added under the neighbouring-country rule (national ID/passport/driving-licence services for all of Czechia were down). Owner may want to confirm scope.",
+    "Not added, only one source or date unclear: Clark (insurance broker app, possible IBAN/application data leak at a service provider – blogspan only); Fernheizwerk Neukölln AG (ad-hoc notice about internal data published on the darknet after an earlier attack – attack date unclear, Jan vs April); ikp agency (AT, customer data stolen for phishing – futurezone, date not visible); Untereisesheim municipality (data on darknet incl. ID copies – date not visible).",
+    "Steps 9 (history backfill, March at 18), 10 (HIBP), 11 (summaries) and scam alerts not done this run; no new official scam waves found in search results. Weekly intro not due (Wednesday)."
+   ]
   }
  ]
 }
