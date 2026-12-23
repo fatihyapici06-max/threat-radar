@@ -5852,9 +5852,9 @@
   },
   {
    "id": "samsung-sec-2026-11",
-   "date": "2026-11-24",
+   "date": "2026-11-23",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "org": "Samsung Securities",
    "title": "Samsung Securities: files of 8,241 customers exposed",
    "country": "KR",
@@ -5862,16 +5862,38 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Files belonging to 8,241 Samsung Securities customers were exposed.",
+   "summary": "South Korean brokerage Samsung Securities, part of the Samsung group, announced on 23 November 2026 that outsiders had broken into its customer feedback and complaints system. Personal information of 8,241 customers stored in files on that system was exposed. The reports do not say who was behind the intrusion.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026?hs_amp=true",
      "kind": "news"
+    },
+    {
+     "name": "Byline Network",
+     "url": "https://byline.network/2026/11/1123-2/",
+     "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/threats/news-samsung-securities-breach-apac-south-korea/",
+     "kind": "news"
     }
    ],
    "records": 8241,
-   "records_basis": "confirmed"
+   "records_basis": "confirmed",
+   "status_note": "Confirmed by Samsung Securities; the number of affected customers is the company's figure.",
+   "advice": [
+    "If you are a Samsung Securities customer, be wary of calls or messages that refer to your account or an earlier complaint and ask for passwords, codes or transfers.",
+    "Check your brokerage account for logins or orders you do not recognise and contact the company through its official app or phone number."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Korean and international reports added; affected system (customer feedback platform), date corrected to 23 November, summary and advice added"
+    }
+   ]
   },
   {
    "id": "tower-records-jp-2026-11",
@@ -16069,7 +16091,7 @@
    "type": "outage",
    "status": "resolved",
    "confidence": 85,
-   "summary": "On 19 July 2026 Instagram, Facebook and Messenger could not be used or loaded only partly for several hours in many countries, including Germany, Austria and Switzerland. Meta restored the services later the same day.",
+   "summary": "On the morning of Sunday 19 July 2026, many people around the world, including in Germany, Austria and Switzerland, could not use Instagram, Facebook and Messenger or saw them only partly load. Users reported login errors and 'site unavailable' messages, and outage trackers recorded a sharp spike in complaints. The disruption lasted about two hours before Meta restored the services the same day. There is no sign that it was caused by a cyberattack.",
    "status_note": "No sign of a cyberattack in the sources used; reported as a technical outage.",
    "sources": [
     {
@@ -16081,16 +16103,30 @@
      "name": "Mothership",
      "url": "https://mothership.sg/2026/07/facebook-instagram-messenger-down-desktop/",
      "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/facebook-instagram-sunday-outage",
+     "kind": "news"
+    },
+    {
+     "name": "Tom's Hardware Italia",
+     "url": "https://www.tomshw.it/hardware/meta-facebook-instagram-e-messenger-ko-per-due-ore-servizi-ripristinati",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://borncity.com/news/meta-ausfall-19-juli-instagram-und-facebook-stundenlang-offline/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: further reports added; duration (about two hours) and symptoms added to summary"
     }
    ]
   },
