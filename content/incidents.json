@@ -23,8 +23,9 @@
    "summary": "Hotel Schweizerhof in Lenzerheide sent a security warning to about 10,000 guests in early September 2026 after scammers wrote to them via WhatsApp, offering a supposed 250-franc credit in exchange for personal data and card numbers. Owner Andreas Züllig believes a reservation system used by the hotel was hacked, but says the leak is hard to locate because several third-party systems are involved in each booking. The messages match those seen at other hotels.",
    "status_note": "Warning and suspected leak confirmed by the owner to SonntagsBlick and Keystone-SDA; the source of the leak has not been identified.",
    "advice": [
-    "Do not reply to WhatsApp messages offering hotel credits or refunds and do not click their links.",
-    "Never send card numbers by message; call the hotel on its official number if unsure."
+    "Do not reply to WhatsApp messages offering a Schweizerhof credit, refund or voucher, and do not click their links.",
+    "Never send card numbers by message; if unsure, call the hotel on the number shown on its official website.",
+    "If you already entered card details, call your card issuer to block the card and check your statements."
    ],
    "sources": [
     {
@@ -55,6 +56,10 @@
     {
      "date": "2026-12-23",
      "change": "enriched: second and third news sources added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: advice made specific"
     }
    ]
   },
@@ -6006,7 +6011,7 @@
    "id": "basel-landschaft-2026-11",
    "date": "2026-11-19",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Canton of Basel-Landschaft",
    "title": "Canton of Basel-Landschaft: 97,000 cross-border commuter permit records stolen",
    "country": "CH",
@@ -6026,7 +6031,7 @@
     "ZEMIS ID numbers",
     "employer contact details"
    ],
-   "summary": "Attackers broke into IT systems of the canton of Basel-Landschaft, affecting about 20 online applications including the tax calculator. The canton later said about 97,000 records from cross-border commuter work permit applications filed since November 2016 were stolen, including names, addresses, dates of birth, marital status, job and ZEMIS number. The canton filed a criminal complaint and informed federal authorities and the German and French embassies.",
+   "summary": "Attackers broke into IT systems of the canton of Basel-Landschaft in November 2026, disrupting about 20 online services, among them the tax calculator; the canton reinstalled six servers as a result. It later said about 97,000 records from cross-border commuter (G permit) applications filed since November 2016 had been stolen, including names, addresses, dates of birth, marital status, job titles and ZEMIS numbers. The canton filed a criminal complaint and informed the federal authorities and the German and French embassies, as most of the people affected live in those countries. There are no reports that the stolen data has been published.",
    "status_note": "Confirmed by the canton.",
    "advice": [
     "If you have held a Basel-Landschaft cross-border commuter (G) permit since 2016, treat unexpected contacts about your permit, job or taxes with suspicion.",
@@ -6038,14 +6043,28 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an",
      "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/en/news/97-000-records-leaked-from-the-basel-landschaft-administration-li.3680881",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/audio/themen/cyberangriff-97-000-datensaetze-aus-baselbieter-verwaltung-abgeflossen",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: blue News and SRF added; summary expanded with server reinstallation and current status"
     }
    ],
    "place": {
@@ -7102,7 +7121,7 @@
     "order numbers",
     "payment method type"
    ],
-   "summary": "Swiss online retailer Offerz said attackers reached a file of January 2026 order data that had been left in cloud storage accessible from a test system. About 115,000 customers' names, addresses, emails, mobile numbers, IP addresses and order numbers were in it; passwords and card data were not. Offerz assumes the data was taken, notified customers and authorities, and brought in forensic specialists.",
+   "summary": "Swiss online retailer Offerz announced in mid-October 2026 that attackers had reached a file with order data from January 2026 that had been left in cloud storage reachable from a test system. The file held names, postal addresses, email addresses, mobile numbers, IP addresses and order numbers of about 115,000 customers; passwords and card details were not in it. Offerz assumes the data was taken, informed customers and the authorities, and called in forensic specialists. No publication of the data has been reported.",
    "status_note": "Confirmed by Offerz; theft assumed as a precaution rather than proven.",
    "advice": [
     "Reset your Offerz password as the company recommends.",
@@ -7135,6 +7154,10 @@
     {
      "date": "2026-12-23",
      "change": "enriched: second and third news sources added"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary reworded with timing and status"
     }
    ],
    "place": {
@@ -13408,16 +13431,25 @@
      "name": "Borns IT- und Windows-Blog",
      "url": "https://borncity.com/blog/2026/02/28/cybervorfall-bei-gvv-kommunal-versicherung-autohaus-nach-cybervorfall-pleite/",
      "kind": "news"
+    },
+    {
+     "name": "Versicherungsbote",
+     "url": "https://www.versicherungsbote.de/id/4948704/GVV-Versicherungen-wurde-Opfer-eines-Hackerangriffs/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://borncity.com/blog/2026/02/28/cybervorfall-bei-gvv-kommunal-versicherung-autohaus-nach-cybervorfall-pleite/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Versicherungsbote added as second source"
     }
    ]
   },
