@@ -1902,14 +1902,14 @@
    "id": "axpo-2026-12",
    "date": "2026-12-16",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "title": "Axpo, Switzerland's largest power producer, hit by cyberattack",
    "country": "CH",
    "sector": "Energy",
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 95,
-   "summary": "Axpo announced a cyberattack but says its grids and power plants were not affected and electricity supply continues normally. It has informed the authorities and has not disclosed which systems were hit or when the attack was found.",
+   "summary": "Axpo, Switzerland's largest electricity producer, announced on 16 December 2026 that it had been hit by a cyberattack. The company stressed that its power plants and grids were not affected and that electricity supply continued normally; it informed the authorities and started an investigation. A few days later Axpo said attackers had stolen data: personal data of employees across the Axpo group and data of customers in Poland. The company has not published how many people are affected.",
    "sources": [
     {
      "name": "Netzwoche",
@@ -1920,6 +1920,16 @@
      "name": "blue News",
      "url": "https://www.bluewin.ch/en/news/switzerland/another-cyberattack-in-switzerland-axpo-affected-li.3714044",
      "kind": "news"
+    },
+    {
+     "name": "cash.ch (AWP)",
+     "url": "https://www.cash.ch/news/axpo-cyberangriff-betrifft-daten-von-mitarbeitenden-und-von-polnischen-kunden-994578",
+     "kind": "news"
+    },
+    {
+     "name": "St. Galler Tagblatt",
+     "url": "https://www.tagblatt.ch/aargau/kanton-aargau/axpo-meldet-datendiebstahl-nach-cyberangriff-ld.4289509",
+     "kind": "news"
     }
    ],
    "org": "Axpo",
@@ -1927,7 +1937,25 @@
     "name": "Baden",
     "lat": 47.4733,
     "lon": 8.3059
-   }
+   },
+   "status_note": "Attack and data theft confirmed by Axpo; number of affected people not published.",
+   "data_types": [
+    "employee data",
+    "customer data (Poland)"
+   ],
+   "advice": [
+    "If you work or worked for Axpo, expect targeted phishing that uses your name and job details – check unexpected requests with HR by phone.",
+    "Axpo customers in Poland: don't react to emails or calls about your contract or bank details; contact Axpo through its official website.",
+    "Swiss household customers are not named as affected, but treat 'Axpo' messages asking for payments or passwords with caution."
+   ],
+   "checked": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Axpo confirmed theft of employee data and data of customers in Poland; summary, data types and advice updated",
+     "source": "https://www.tagblatt.ch/aargau/kanton-aargau/axpo-meldet-datendiebstahl-nach-cyberangriff-ld.4289509"
+    }
+   ]
   },
   {
    "id": "vodafoneziggo-2026-12",
@@ -4024,7 +4052,7 @@
    "id": "infomaniak-2026-12",
    "date": "2026-12-08",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Infomaniak",
    "title": "Swiss host Infomaniak: website database backups downloaded",
    "country": "CH",
@@ -4036,25 +4064,43 @@
    "data_types": [
     "website databases"
    ],
-   "summary": "Geneva hosting provider Infomaniak detected an unauthorised download of database backups of hosted customer websites. Encrypted backups were compromised together with their keys, so the company treats the data as exposed. Infomaniak blocked access, replaced the keys and informed affected customers by email; services were not interrupted.",
+   "summary": "Geneva hosting provider Infomaniak said on 8 December 2026 that attackers had downloaded database backups of websites hosted by its customers. The backups were encrypted, but the keys were taken as well, so the company treats the data in them as exposed. According to Le Temps, the attackers used advanced artificial intelligence tools in the attack. Infomaniak blocked the access, replaced the keys and informed affected customers by email; its services were not interrupted.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "If you run a website hosted at Infomaniak, change database and admin passwords and tell your own users if their data was in it.",
-    "Change your password for this service, and anywhere else you used the same one."
+    "Check the email Infomaniak sent you to see whether your sites were among the affected backups.",
+    "If you have an account on a small website hosted in Switzerland, change your password there and anywhere you reused it."
    ],
    "sources": [
     {
      "name": "inside-it.ch",
      "url": "https://www.inside-it.ch/infomaniak-meldet-datendiebstahl-20261208",
      "kind": "news"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/cyber/cybersecurity/advanced-artificial-intelligence-tools-used-to-attack-infomaniak",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-08/hacker-erbeuten-datenbank-backups-von-infomaniak-kunden",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
     "name": "Genf",
     "lat": 46.2044,
     "lon": 6.1432
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Le Temps (use of AI tools) and Netzwoche added; summary and advice updated",
+     "source": "https://www.netzwoche.ch/news/2026-12-08/hacker-erbeuten-datenbank-backups-von-infomaniak-kunden"
+    }
+   ]
   },
   {
    "id": "hyundai-card-2026-12",
@@ -6080,7 +6126,7 @@
    "id": "gleis-d-chur-2026-11",
    "date": "2026-11-09",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Medizinisches Zentrum Gleis D (Chur)",
    "title": "Medizinisches Zentrum Gleis D: patient and staff data stolen, Cloak group claims attack",
    "country": "CH",
@@ -6096,25 +6142,41 @@
     "X-ray images",
     "staff data"
    ],
-   "summary": "The Gleis D medical centre in Chur and its pharmacy Medi Porta confirmed that data was stolen in a cyberattack despite a quick response. Reported stolen data includes patient names, addresses, prescriptions and X-ray images, plus staff data; electronic patient records, kept in a separate system, were not affected. The ransomware group Cloak claims to have taken 87 GB. Care continued normally.",
+   "summary": "The medical centre Gleis D in Chur and its pharmacy Medi Porta reported a cyberattack in early November 2026 and later confirmed that data had been stolen despite a quick response. According to the reports, the stolen files include patient names, addresses, prescriptions and X-ray images, as well as staff data. Electronic patient records are kept in a separate system and were not affected, and patient care continued normally. The ransomware group Cloak claims to have taken 87 GB of data; the centre has not said how many patients are affected.",
    "status_note": "Data theft confirmed by the centre; the 87 GB figure comes from the attackers.",
    "advice": [
     "If you are a Gleis D or Medi Porta patient, be wary of calls or emails that mention your prescriptions or treatment.",
-    "Do not pay invoices that arrive unexpectedly – check them with the centre by phone first."
+    "Do not pay invoices that arrive unexpectedly – check them with the centre by phone first.",
+    "If someone threatens to publish your health data unless you pay, do not pay and report it to the police."
    ],
    "sources": [
     {
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-11-09/cyberkriminelle-erbeuten-patienten-und-mitarbeiterdaten-von-churer",
      "kind": "news"
+    },
+    {
+     "name": "Gleis D (media release)",
+     "url": "https://gleisd.ch/fileadmin/user_upload/gleisd.ch/web/news/Medienmitteilung.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/it-sicherheit-cyberangriff-auf-churer-gesundheitszentrum",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-09/cyberkriminelle-erbeuten-patienten-und-mitarbeiterdaten-von-churer"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: centre's media release and SRF added as sources; summary expanded",
+     "source": "https://www.srf.ch/news/schweiz/it-sicherheit-cyberangriff-auf-churer-gesundheitszentrum"
     }
    ],
    "place": {
@@ -6139,16 +6201,38 @@
      "name": "Netzwoche (live updates)",
      "url": "https://www.netzwoche.ch/news/2026-11-02/update-angriffe-auf-kuehlanlagen-treffen-weitere-supermaerkte-auch-coop-im-visier",
      "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/kuehlanlage-manipuliert-nun-auch-in-der-schweiz-metzgerei-opfer-von-hackerangriff",
+     "kind": "news"
+    },
+    {
+     "name": "Der Bund",
+     "url": "https://www.derbund.ch/cyberangriff-auf-kuehlanlage-metzgerei-in-koeniz-geschlossen-944194435336",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "place": {
     "name": "Köniz",
     "lat": 46.9244,
     "lon": 7.4146
-   }
+   },
+   "advice": [
+    "Shops and restaurants: make sure refrigeration controllers are not reachable from the internet and that default passwords have been changed.",
+    "Ask your refrigeration service company how remote access to your systems is protected.",
+    "If temperatures change unexpectedly, disconnect the system from the network and call your service company."
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second and third sources added (SRF, Der Bund); advice for businesses added",
+     "source": "https://www.derbund.ch/cyberangriff-auf-kuehlanlage-metzgerei-in-koeniz-geschlossen-944194435336"
+    }
+   ]
   },
   {
    "id": "holcim-2026-11",
@@ -10819,16 +10903,26 @@
      "name": "NCSC weekly review week 1",
      "url": "https://www.bacs.admin.ch/en/26w1-en",
      "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-01-07/update-phisher-nutzen-nachfrage-nach-e-vignette-aus",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.bacs.admin.ch/en/26w1-en"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second source added (Netzwoche); no new facts",
+     "source": "https://www.netzwoche.ch/news/2026-01-07/update-phisher-nutzen-nachfrage-nach-e-vignette-aus"
     }
    ]
   },
