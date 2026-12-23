@@ -1532,7 +1532,7 @@
    "id": "birkenstock-2026-12",
    "date": "2026-12-18",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Birkenstock",
    "title": "Birkenstock: online shop customer and order data stolen at service provider",
    "country": "DE",
@@ -1547,10 +1547,12 @@
     "addresses",
     "order history"
    ],
-   "summary": "Birkenstock emailed online shop customers on 18 December about an attack on an external service provider. Personal data and detailed order information were taken.",
+   "summary": "Shoe maker Birkenstock, based in Linz am Rhein, emailed customers of its online shop on 18 December 2026 about a cyberattack on an external service provider. According to the company's message, attackers downloaded personal data and detailed order information of online shop customers. Birkenstock has not said how many customers are affected or which provider was hit.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "Be suspicious of messages about a Birkenstock order, refund or delivery problem, especially if they ask you to pay or log in.",
+    "If you get a fake message, report it and delete it – Birkenstock will not ask for your password or card details by email."
    ],
    "sources": [
     {
@@ -1562,14 +1564,31 @@
      "name": "Cyberattaque.org",
      "url": "https://www.cyberattaque.org/",
      "kind": "news"
+    },
+    {
+     "name": "NR-Kurier",
+     "url": "https://www.nr-kurier.de/artikel/179705-datenleck-bei-birkenstock-dienstleister--bestelldaten-koennten-abgeflossen-sein",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter.de",
+     "url": "https://wortfilter.de/birkenstock-datenleck/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "place": {
-    "name": "Bonn",
-    "lat": 50.7374,
-    "lon": 7.0982
-   }
+    "name": "Linz am Rhein",
+    "lat": 50.5694,
+    "lon": 7.2836
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: NR-Kurier and wortfilter added; head office corrected to Linz am Rhein; summary and advice expanded",
+     "source": "https://wortfilter.de/birkenstock-datenleck/"
+    }
+   ]
   },
   {
    "id": "ibu-2026-12",
@@ -5208,16 +5227,33 @@
      "name": "GIGA",
      "url": "https://www.giga.de/tech/wer-kunde-von-lucky-bike-ist-sollte-jetzt-seine-e-mails-pruefen--01M8BPRZ195G7ZVZCEPN4GJYD4",
      "kind": "news"
+    },
+    {
+     "name": "wattmoves",
+     "url": "https://wattmoves.de/it-vorfall-bei-lucky-bike-fahrradhaendler-setzt-alle-kundenpasswoerter-zurueck/241369/",
+     "kind": "news"
+    },
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/lucky-bike-datenpanne-nach-angriff-auf-den-onlineshop/amp/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "place": {
     "name": "Essen",
     "lat": 51.4556,
     "lon": 7.0116
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second and third sources added (wattmoves, mobiFlip); no new facts",
+     "source": "https://www.mobiflip.de/lucky-bike-datenpanne-nach-angriff-auf-den-onlineshop/amp/"
+    }
+   ]
   },
   {
    "id": "init-deutschlandticket-2026-11",
@@ -11063,7 +11099,7 @@
    "type": "outage",
    "status": "reported",
    "confidence": 60,
-   "summary": "Massive IT problems at the municipal hospital in Dessau forced its emergency department to close for several hours at the start of January 2026. Ambulances were sent to other hospitals during that time. The cause was not made public.",
+   "summary": "Massive IT problems at the municipal hospital in Dessau (Städtisches Klinikum Dessau) forced its emergency department to sign off from emergency care for several hours at the start of January 2026. Ambulances were sent to other hospitals during that time. According to later reports, the disruption was fixed after a short time. The hospital did not say what caused the IT problems.",
    "status_note": "Not confirmed as a cyberattack – the hospital spoke only of IT problems.",
    "sources": [
     {
@@ -11075,16 +11111,31 @@
      "name": "MDR",
      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/dessau-rosslau/klinikum-hacker-angriff-notaufnahme-geschlossen-100.html",
      "kind": "news"
+    },
+    {
+     "name": "Pharmazeutische Zeitung",
+     "url": "https://www.pharmazeutische-zeitung.de/notaufnahme-von-klinik-in-dessau-abgemeldet-161594/",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/it-stoerung-klinik-dessau-behoben",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://borncity.com/blog/2026/01/03/stoerung-notfallaufnahme-am-klinikum-dessau/"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: Pharmazeutische Zeitung and it-daily added; summary notes the disruption was fixed",
+     "source": "https://www.it-daily.net/shortnews/it-stoerung-klinik-dessau-behoben"
     }
    ]
   },
