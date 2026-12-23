@@ -31,16 +31,30 @@
      "name": "Tageskarte",
      "url": "https://www.tageskarte.io/hotellerie/detail/schweizerhof-lenzerheide-warnt-10000-gaeste-vor-betruegerischen-nachrichten.html",
      "kind": "news"
+    },
+    {
+     "name": "netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-09-08/hotel-in-lenzerheide-warnt-gaeste-vor-phishing",
+     "kind": "news"
+    },
+    {
+     "name": "blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/de/digital/buendner-hotel-warnt-gaeste-nach-hackerangriff-li.3589800",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-23",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.tageskarte.io/hotellerie/detail/schweizerhof-lenzerheide-warnt-10000-gaeste-vor-betruegerischen-nachrichten.html"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second and third news sources added"
     }
    ]
   },
@@ -6915,7 +6929,7 @@
    "id": "offerz-2026-10",
    "date": "2026-10-15",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "org": "Offerz",
    "title": "Offerz: order data of 115,000 customers exposed from forgotten test file",
    "country": "CH",
@@ -6946,14 +6960,28 @@
      "name": "IT Reseller",
      "url": "https://www.itreseller.ch/Artikel/106410/Hackerangriff_auf_Offerz_betrifft_115000_Kunden.html",
      "kind": "news"
+    },
+    {
+     "name": "netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-10-16/offerz-wird-opfer-eines-hackerangriffs",
+     "kind": "news"
+    },
+    {
+     "name": "cash.ch",
+     "url": "https://www.cash.ch/news/hackerangriff-auf-onlinehandler-offerz-115000-kundendaten-betroffen-976767",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.itreseller.ch/Artikel/106410/Hackerangriff_auf_Offerz_betrifft_115000_Kunden.html"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: second and third news sources added"
     }
    ],
    "place": {
@@ -9330,7 +9358,7 @@
    "id": "vetroz-2026-04",
    "date": "2026-04-13",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "org": "Municipality of Vétroz",
    "title": "Valais municipality Vétroz paralysed by cyberattack",
    "country": "CH",
@@ -9340,10 +9368,11 @@
    "confidence": 80,
    "actor": "Akira",
    "data_types": [],
-   "summary": "A cyberattack paralysed the administration of the Valais municipality of Vétroz. Ten days after it became known, the municipality said most services were available again.",
-   "status_note": "Confirmed by the municipality.",
+   "summary": "In April 2026 a cyberattack paralysed the administration of the Valais municipality of Vétroz near Sion. Swiss media linked the attack to the ransomware group Akira, and the municipality filed a criminal complaint against the group. About ten days after the attack became known, Vétroz said most of its services were available again and the situation was returning to normal. The municipality has not said publicly whether residents' personal data was stolen.",
+   "status_note": "Attack and criminal complaint confirmed by the municipality; whether data was taken has not been published.",
    "advice": [
-    "Residents: be wary of messages claiming to be from the municipality that ask for payments."
+    "Residents: be wary of messages claiming to be from the municipality that ask for payments.",
+    "If you receive an email or letter quoting your municipal records (tax, residence, building permits), check with the municipality by phone before acting on it."
    ],
    "sources": [
     {
@@ -9360,9 +9389,19 @@
      "name": "Inside IT",
      "url": "https://www.inside-it.ch/folgenschwerer-cyberangriff-im-wallis-20260422",
      "kind": "news"
+    },
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/articles/cyberattaque-a-vetroz-plainte-penale-deposee-contre-le-groupe-akira",
+     "kind": "news"
+    },
+    {
+     "name": "La Télé",
+     "url": "https://latele.ch/articles/situation-en-cours-de-normalisation-a-vetroz-apres-une-cyberattaque",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "place": {
     "name": "Vétroz",
     "lat": 46.2219,
@@ -9373,6 +9412,10 @@
      "date": "2026-12-22",
      "change": "Vétroz restored its services and filed a criminal complaint against the Akira ransomware group",
      "source": "https://www.ictjournal.ch/news/2026-04-24/cyberattaque-en-valais-la-commune-de-vetroz-retablit-ses-services-et-porte-plainte"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "enriched: summary expanded with criminal complaint against Akira and recovery; La Télé sources added"
     }
    ]
   },
