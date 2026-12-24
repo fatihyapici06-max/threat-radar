@@ -6125,7 +6125,7 @@
    "id": "samsung-sec-2026-11",
    "date": "2026-11-23",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "org": "Samsung Securities",
    "title": "Samsung Securities: files of 8,241 customers exposed",
    "country": "KR",
@@ -6133,7 +6133,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "South Korean brokerage Samsung Securities, part of the Samsung group, disclosed on 24 November 2026 that a cyberattack had exposed data of 8,241 customers. According to reports, the exposed files contained personal details and bank account information.",
+   "summary": "Samsung Securities, a South Korean brokerage that belongs to the Samsung group, disclosed on 24 November 2026 that a cyberattack had exposed files of 8,241 customers. According to Cybernews and eSecurity Planet, the files contained personal details and bank account information. The number of affected customers is the company's own figure. The incident concerns customers of the brokerage, not users of Samsung phones or other Samsung devices.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -6154,6 +6154,11 @@
      "name": "Cybernews",
      "url": "https://cybernews.com/security/samsung-securities-data-breach/",
      "kind": "news"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/samsung-securities-data-breach-exposes-customer-information-1834481",
+     "kind": "news"
     }
    ],
    "records": 8241,
@@ -6163,7 +6168,7 @@
     "Samsung Securities customers: be wary of calls or messages about your investment account and verify them using the number in the official app.",
     "Watch your linked bank account for unexpected transfers and report them to your bank immediately."
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-23",
@@ -6172,6 +6177,10 @@
     {
      "date": "2026-12-23",
      "change": "enriched: summary rewritten; data types, advice and two news sources added"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, IBTimes UK added"
     }
    ],
    "data_types": [
@@ -12040,7 +12049,7 @@
    "id": "iberia-2026-01",
    "date": "2026-01-07",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Iberia",
    "title": "Iberia links data breach claims to a November incident",
    "country": "ES",
@@ -12048,7 +12057,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Spanish airline Iberia said recent claims of stolen data relate to an incident from November. A group called Zestix has been linked to the claims.",
+   "summary": "In November 2025 Spanish airline Iberia told customers that attackers had gained access to systems of one of its suppliers and taken customer data, including names, email addresses and Iberia Club loyalty numbers. In early January 2026 a hacker known as Zestix was linked to new claims of stolen Iberia data. Iberia said these claims relate to the November incident rather than a new attack. The airline has not published how many customers are affected.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Jan roundup)",
@@ -12058,6 +12067,11 @@
     {
      "name": "The Record",
      "url": "https://therecord.media/spanish-airline-attributes-recent-breach-allegation-to-nov-incident",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/spanish-airline-iberia-notifies-customers-of-data-breach/",
      "kind": "news"
     }
    ],
@@ -12079,9 +12093,14 @@
      "date": "2026-12-21",
      "change": "Added second source (Iberia statement to The Record): the November incident exposed names, emails, phone numbers, Iberia Club numbers and some booking references; Zestix claimed 77 GB of aircraft technical files",
      "source": "https://therecord.media/spanish-airline-attributes-recent-breach-allegation-to-nov-incident"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten with background of the November 2025 supplier breach, SecurityWeek added"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-24",
+   "status_note": "Supplier breach confirmed by Iberia in November 2025; Iberia links the January 2026 claims to that incident. Number of affected customers not published."
   },
   {
    "id": "ledger-2026-01",
@@ -12811,23 +12830,32 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Salzburg police reported a ransomware attack on a company in the Pinzgau region. The attack damaged 30 computers, four servers, the phone system and several backups. The financial damage was not yet known and the police are investigating.",
+   "summary": "On 26 January 2026 Salzburg police reported a ransomware attack on a company in the Pinzgau region. The attackers encrypted or damaged 30 computers, four servers, the phone system and several backups, which hit the company's day-to-day operations hard. The police did not name the company and said the financial damage could not yet be estimated. The investigation is ongoing.",
    "status_note": "Confirmed by the police; the company was not named.",
    "sources": [
     {
      "name": "5 Minuten",
      "url": "https://www.5min.at/oesterreich/5202601261709/30-computer-beschaedigt-salzburger-firma-opfer-eines-cyberangriffs/",
      "kind": "news"
+    },
+    {
+     "name": "tagesnews.at (police report)",
+     "url": "https://tagesnews.at/de/nachrichten-salzburg_49412.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.5min.at/oesterreich/5202601261709/30-computer-beschaedigt-salzburger-firma-opfer-eines-cyberangriffs/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, second source added"
     }
    ]
   },
@@ -13841,7 +13869,7 @@
    "type": "state_sponsored",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Germany's domestic intelligence service (BfV) and the federal cyber security agency (BSI) issued a joint warning about phishing via messengers such as Signal. A probably state-controlled actor targets senior politicians, military staff, diplomats and journalists in Germany and Europe to take over their accounts. The agencies did not name the country behind it.",
+   "summary": "On 6 February 2026 Germany's domestic intelligence service (BfV) and the federal cyber security agency (BSI) issued a joint warning about phishing via messengers such as Signal. A probably state-controlled actor was targeting senior politicians, military staff, diplomats and journalists in Germany and Europe in order to take over their accounts, for example by tricking them into linking a new device. The agencies did not name the country behind it or publish victim numbers. In spring 2026 accounts of senior German politicians were reported to have been taken over, and the Federal Prosecutor opened an espionage investigation.",
    "status_note": "Official joint warning; no number of victims published.",
    "advice": [
     "Never scan a QR code or enter a code that someone sends you in a chat to 'verify' your Signal account.",
@@ -13852,11 +13880,21 @@
      "name": "Bundesamt für Verfassungsschutz",
      "url": "https://www.verfassungsschutz.de/SharedDocs/kurzmeldungen/DE/2026/2026-02-06-gemeinsamer-sicherheitshinweis-phishing.html",
      "kind": "official"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/02/german-agencies-warn-of-signal-phishing.html",
+     "kind": "news"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/id_101228202/spionage-bundesanwaltschaft-ermittelt-zu-signal-angriff.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
@@ -13867,6 +13905,10 @@
      "date": "2026-12-22",
      "change": "Follow-up: in April 2026 Signal accounts of senior politicians were reported taken over; the government suspects Russia (see separate entry)",
      "source": "https://www.zdfheute.de/politik/deutschland/signal-hack-bundesregierung-russland-100.html"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded with later account takeovers and prosecutor investigation, two sources added"
     }
    ]
   },
@@ -16809,7 +16851,7 @@
    "type": "supply_chain",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Lecos, the IT service provider of the City of Leipzig, was hit by a cyberattack in July 2026. The city said data was taken and named the municipal institutions affected, among them the city's cultural venues. The incident was reported to the police and the data protection authority.",
+   "summary": "Lecos, the municipal IT service provider of the City of Leipzig, was hit by a cyberattack in the second half of July 2026. The city confirmed that data had been taken and published a list of the municipal institutions affected, among them several of the city's cultural venues. The incident was reported to the police and to the data protection authority. The sources do not say exactly which personal data were stolen or how many people are affected.",
    "status_note": "Confirmed by the City of Leipzig; the exact amount and type of stolen data was not clear from the sources used.",
    "advice": [
     "If you bought tickets or are registered with a Leipzig municipal institution, watch out for phishing emails that refer to it."
@@ -16829,16 +16871,30 @@
      "name": "Volksstimme",
      "url": "https://www.volksstimme.de/panorama/cyberangriff-trifft-stadtische-kulturbetriebe-in-leipzig-4288468",
      "kind": "news"
+    },
+    {
+     "name": "t-online Leipzig",
+     "url": "https://leipzig.t-online.de/region/leipzig/id_101351990/cyberangriff-trifft-staedtische-kulturbetriebe-in-leipzig.html",
+     "kind": "news"
+    },
+    {
+     "name": "Kommune21",
+     "url": "https://www.kommune21.de/k21-meldungen/cyber-angriff-auf-it-dienstleister-lecos/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.l-iz.de/melder/wortmelder/2026/07/cyberangriff-auf-leipziger-it-dienstleister-lecos-665009"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, t-online and Kommune21 added; no figures on affected people found"
     }
    ]
   },
@@ -19350,7 +19406,7 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "ChatGPT and OpenAI's Codex could not be loaded for many users worldwide on 20 April 2026. OpenAI confirmed the incident on its status page and later published a write-up. Thousands of users reported problems.",
+   "summary": "On 20 April 2026 many users worldwide could not load ChatGPT, and OpenAI's coding tool Codex was also affected. OpenAI confirmed the problem on its status page while it investigated, restored the service later that day and afterwards published a write-up of the incident. Outage trackers recorded thousands of user reports, according to Tom's Guide, TechRadar and eWeek. There was no sign of a cyberattack.",
    "status_note": "Technical outage confirmed by OpenAI; no sign of an attack.",
    "sources": [
     {
@@ -19367,17 +19423,30 @@
      "name": "TechRadar",
      "url": "https://www.techradar.com/news/live/chatgpt-down-april-2026",
      "kind": "news"
+    },
+    {
+     "name": "eWeek",
+     "url": "https://www.eweek.com/news/chatgpt-outage-thousands-users-openai-global-disruption/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://status.openai.com/incidents/01KPNN2V2SMP3TAN3MCJK87W50/write-up"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, eWeek added, advice added"
     }
+   ],
+   "advice": [
+    "If ChatGPT doesn't load, check status.openai.com first before changing your password or reinstalling the app.",
+    "Be wary of 'ChatGPT down – log in here' messages or ads during an outage; open ChatGPT only via chatgpt.com or the official app."
    ]
   },
   {
