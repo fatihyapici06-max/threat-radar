@@ -1977,6 +1977,37 @@
     "Second sources: no independent second source found for v-fraas-2026-02, inp-schweiz-2026-03, hwz-2026-08 (only a leak-tracker site, not usable); checked dates set. Yazio HIBP listing still not visible in search results.",
     "Update pass skipped re-searching claimed/reported entries rechecked 4–12 hours earlier. No new official scam alert found (Watchlist Internet, Verbraucherzentrale, cantonal police); 15 alerts already added this week. Weekly intro not due (Thursday)."
    ]
+  },
+  {
+   "at": "2026-12-24T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 41,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [
+    "nestle-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 1,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Nestlé (nestle-2026-12) updated: Have I Been Pwned loaded 1,048,287 email addresses (BleepingComputer, SecurityWeek); records set with basis 'verified by HIBP', advice extended, social draft added. The existing hibp name 'Nestle' matches the HIBP page title shown in the search results (smtpedia); please double-check the exact breach URL name.",
+    "Dated DACH searches for 23/24 December (CH DE/FR/IT, EQS, Austria, hospitals, municipalities, utilities, universities, online shops) showed no new named incidents beyond what is already tracked.",
+    "Out of scope by the rules, owner may decide: Cdiscount (FR) confirmed a cyberattack on 16 Dec 2026 in which customer passwords may have been captured and were reset – no number of affected customers published, so the FR threshold of 1 million is not shown to be met.",
+    "Not added, no date visible in snippets: solebox online shop attack (retail-news.de), 'Datenleck bei Kassendienstleister' (Tagesspiegel Background), digital signage hijacking article (mobiflip). Candidates for a run that may open pages.",
+    "No new official scam alert added: Watchlist Internet / Verbraucherzentrale / BACS searches returned only older or undated items; 12 alerts were already added in the past 7 days.",
+    "Update pass, follow-ups, dead links and history backfill not repeated: done in the 04:04, 08:04 and 12:04 runs today."
+   ]
   }
  ]
 }

@@ -3480,7 +3480,7 @@
    "id": "nestle-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "title": "Nestlé confirms data theft after two extortion groups claim breach",
    "country": "CH",
    "sector": "Food & beverage",
@@ -3491,12 +3491,15 @@
    "data_types": [
     "employee data",
     "consumer data",
-    "partner data"
+    "partner data",
+    "email addresses"
    ],
-   "summary": "Nestlé confirmed that attackers accessed information on employees, consumers and business partners and says the incident is contained. Two groups claimed it: Emperador says it took 51 GB and demands $80 million, and The CABAL says it has nearly a million Microsoft Entra ID records. Samples from both groups matched each other, according to BleepingComputer.",
-   "status_note": "Breach confirmed; attacker figures not confirmed.",
+   "summary": "Nestlé confirmed that attackers accessed information on employees, consumers and business partners and says the incident is contained. Two groups claimed it: Emperador says it took 51 GB and demands $80 million, and The CABAL says it has nearly a million Microsoft Entra ID records. Have I Been Pwned later loaded 1,048,287 unique email addresses from the leaked data, according to BleepingComputer and SecurityWeek, so the email addresses of about one million accounts are now known to be exposed.",
+   "status_note": "Breach confirmed by Nestlé; the number of email addresses was counted by Have I Been Pwned. Other attacker figures are not confirmed.",
    "advice": [
-    "Be wary of emails or calls referring to Nestlé that ask for logins or payments."
+    "Check on haveibeenpwned.com whether your email address is part of the Nestlé breach.",
+    "Be wary of emails or calls referring to Nestlé that ask for logins or payments.",
+    "If you used the same password for a Nestlé account elsewhere, change it there."
    ],
    "sources": [
     {
@@ -3508,6 +3511,16 @@
      "name": "Tech Insider timeline",
      "url": "https://tech-insider.org/nestle-confirms-data-breach-emperador-cabal-80-million-claims-vs-confirmed/",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+     "kind": "news"
     }
    ],
    "org": "Nestlé",
@@ -3516,7 +3529,17 @@
     "name": "Vevey",
     "lat": 46.4628,
     "lon": 6.8419
-   }
+   },
+   "records": 1048287,
+   "records_basis": "verified by HIBP",
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Have I Been Pwned added 1,048,287 email addresses from the leaked data",
+     "source": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach"
+    }
+   ]
   },
   {
    "id": "changi-2026-12",
