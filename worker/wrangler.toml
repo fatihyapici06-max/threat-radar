@@ -25,8 +25,8 @@ PACK_SIZE = "5"
 MODEL = "claude-sonnet-5-5"   # used for paid checks
 MAIL_FROM = "Cyber Warning <check@cyber-warning.ch>"
 # Private statistics page ai.cyber-warning.ch/admin (protected by Cloudflare Access; closed while these are empty)
-ACCESS_TEAM = ""          # e.g. "cyberwarning.cloudflareaccess.com"
-ACCESS_AUD = ""           # Access application "Application Audience (AUD) Tag"
+ACCESS_TEAM = "rapid-truth-ef79.cloudflareaccess.com"
+ACCESS_AUD = "f92b5792786dd3737066d833474d6031886b9737d3aacb4b1080f7a645db491d"
 ADMIN_EMAILS = "fatih.yapici06@gmail.com"
 CF_ACCOUNT_ID = "5b3dd1167aa4ec38b27044790520bf58"
 CF_WA_SITE_TAG = "ec284acd975c40cbbbda8c7a85814661,93535b6d9ac04c26a21d2b94964ccc56"   # Web Analytics site tags of cyber-warning.ch (Pages snippet + automatic setup)
