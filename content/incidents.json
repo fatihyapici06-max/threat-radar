@@ -8424,7 +8424,7 @@
    "id": "conde-nast-2026-09",
    "date": "2026-09-07",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-24",
    "org": "Condé Nast",
    "title": "Condé Nast confirms breach of subscriber details",
    "country": "US",
@@ -8432,11 +8432,16 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Condé Nast confirmed a breach exposing email addresses, names, postal addresses, dates of birth and phone numbers. No passwords or card data were taken.",
+   "summary": "Condé Nast, the publisher of magazines such as Vogue, The New Yorker, GQ and WIRED, confirmed a breach of subscriber details, according to a September 2026 roundup. The exposed information includes email addresses, names, postal addresses, dates of birth and phone numbers; according to the company, no passwords or card data were taken. Around the same time, security news sites reported that a dataset described as 32.8 million Condé Nast user records was being offered for sale for 15,000 US dollars, following an earlier leak of WIRED subscriber data. Condé Nast has not confirmed that number, and it is not clear how far the datasets overlap.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Sep roundup)",
      "url": "https://www.cm-alliance.com/cybersecurity-blog/major-cyber-attacks-data-breaches-ransomware-attacks-september-2026",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/198628/data-breach/conde-nast-data-of-32-8-million-users-offered-for-sale-after-wired-leak.html",
      "kind": "news"
     }
    ],
@@ -8447,7 +8452,20 @@
     "dates of birth",
     "phone numbers"
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24",
+   "status_note": "Breach confirmed by Condé Nast; the 32.8 million figure comes from the seller and is not confirmed.",
+   "advice": [
+    "If you subscribe to a Condé Nast magazine (for example Vogue, The New Yorker, GQ or WIRED), be wary of emails about renewals or payment problems – log in on the magazine's website yourself instead of clicking links.",
+    "Expect scam messages that use your name, address or date of birth to look genuine, and never send card details in reply.",
+    "Check your email address on haveibeenpwned.com."
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, status note, specific advice, added Security Affairs report on 32.8 million records offered for sale",
+     "source": "https://securityaffairs.com/198628/data-breach/conde-nast-data-of-32-8-million-users-offered-for-sale-after-wired-leak.html"
+    }
+   ]
   },
   {
    "id": "idscan-2026-09",
