@@ -47,8 +47,8 @@ export async function accessUser(req, env) {
 // ---------- Cloudflare Web Analytics (real visitors, no bots) ----------
 async function cloudflare(env, days) {
   if (!env.CF_ANALYTICS_TOKEN || !env.CF_ACCOUNT_ID || !env.CF_WA_SITE_TAG) return { off: true };
-  const f = `{ siteTag: $s, date_geq: $from, date_leq: $to, bot: 0 }`;
-  const query = `query($a: String!, $s: String!, $from: Date!, $to: Date!) { viewer { accounts(filter: { accountTag: $a }) {
+  const f = `{ siteTag_in: $s, date_geq: $from, date_leq: $to, bot: 0 }`;
+  const query = `query($a: String!, $s: [String!], $from: Date!, $to: Date!) { viewer { accounts(filter: { accountTag: $a }) {
     byDay: rumPageloadEventsAdaptiveGroups(limit: 100, orderBy: [date_ASC], filter: ${f}) { count sum { visits } dimensions { date } }
     pages: rumPageloadEventsAdaptiveGroups(limit: 15, orderBy: [count_DESC], filter: ${f}) { count dimensions { requestPath } }
     countries: rumPageloadEventsAdaptiveGroups(limit: 10, orderBy: [count_DESC], filter: ${f}) { count dimensions { countryName } }
@@ -58,7 +58,7 @@ async function cloudflare(env, days) {
   const r = await fetch("https://api.cloudflare.com/client/v4/graphql", {
     method: "POST",
     headers: { Authorization: "Bearer " + env.CF_ANALYTICS_TOKEN, "Content-Type": "application/json" },
-    body: JSON.stringify({ query, variables: { a: env.CF_ACCOUNT_ID, s: env.CF_WA_SITE_TAG, from: daysAgo(days - 1), to: daysAgo(0) } }),
+    body: JSON.stringify({ query, variables: { a: env.CF_ACCOUNT_ID, s: env.CF_WA_SITE_TAG.split(",").map((x) => x.trim()).filter(Boolean), from: daysAgo(days - 1), to: daysAgo(0) } }),
   });
   const j = await r.json().catch(() => ({}));
   const a = j?.data?.viewer?.accounts?.[0];

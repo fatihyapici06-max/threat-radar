@@ -29,7 +29,7 @@ ACCESS_TEAM = ""          # e.g. "cyberwarning.cloudflareaccess.com"
 ACCESS_AUD = ""           # Access application "Application Audience (AUD) Tag"
 ADMIN_EMAILS = "fatih.yapici06@gmail.com"
 CF_ACCOUNT_ID = "5b3dd1167aa4ec38b27044790520bf58"
-CF_WA_SITE_TAG = ""       # Web Analytics site tag of cyber-warning.ch
+CF_WA_SITE_TAG = "ec284acd975c40cbbbda8c7a85814661,93535b6d9ac04c26a21d2b94964ccc56"   # Web Analytics site tags of cyber-warning.ch (Pages snippet + automatic setup)
 GSC_SITE = "sc-domain:cyber-warning.ch"
 
 # Secrets – set with `npx wrangler secret put NAME`, never in this file:
