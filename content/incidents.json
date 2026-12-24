@@ -5441,12 +5441,14 @@
    "data_types": [
     "names",
     "emails",
-    "addresses"
+    "addresses",
+    "licence serial numbers"
    ],
-   "summary": "Music software maker Native Instruments found on 1 December that a technical access credential of a related party had been used in November to copy customer account information – names, email and postal addresses. The credential has been revoked.",
+   "summary": "Berlin music software maker Native Instruments found on 1 December 2026 that a technical access credential belonging to a related party, which had not been revoked, was used in November to copy customer account information. The copied data includes names, email and postal addresses and, according to several reports, product licence serial numbers. The company revoked the credential and informed customers in a notice on its website in December. It has not said how many customers are affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
+    "Be wary of emails saying your Native Instruments licence or serial number is blocked or must be re-activated – check your account only through Native Access or the official website."
    ],
    "sources": [
     {
@@ -5458,6 +5460,11 @@
      "name": "Native Instruments (statement)",
      "url": "https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident",
      "kind": "official"
+    },
+    {
+     "name": "Daily Security Review",
+     "url": "https://dailysecurityreview.com/cyber-security/native-instruments-unrevoked-credential-exposed-customer-data/",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-24",
@@ -5471,6 +5478,11 @@
      "date": "2026-12-24",
      "change": "Company statement added as source",
      "source": "https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, licence serial numbers added as reported data type, case-specific advice",
+     "source": "https://dailysecurityreview.com/cyber-security/native-instruments-unrevoked-credential-exposed-customer-data/"
     }
    ]
   },
@@ -13596,8 +13608,8 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Scarf and accessories maker V. Fraas in Helmbrechts (Upper Franconia) said ransomware got into parts of its IT despite extensive protective measures. Data was encrypted and, according to the company, some of it was also copied. It warned business partners and customers to be careful with unusual messages.",
-   "status_note": "Confirmed by the company in the local newspaper; no attacker group named.",
+   "summary": "Scarf and accessories maker V. Fraas in Helmbrechts (Upper Franconia) said in early February 2026 that ransomware had got into parts of its IT despite extensive protective measures. Data was encrypted and, according to the company, some of it was also copied. A ransomware group called PayoutsKing claims the attack, according to threat-intelligence services. The company warned business partners and customers to treat unusual messages with care.",
+   "status_note": "Attack confirmed by the company in the local newspaper. The PayoutsKing claim comes from threat-intelligence services and is not confirmed by the company.",
    "data_types": [
     "business data"
    ],
@@ -13609,18 +13621,29 @@
      "name": "Frankenpost",
      "url": "https://www.frankenpost.de/inhalt.helmbrechtser-schalhersteller-hackerangriff-auf-v-fraas.7ec87b43-ba01-48ca-a407-d38e425e3874.html",
      "kind": "news"
+    },
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/payoutsking-ransomware-strikes-german-textile-leader-v-fraas/",
+     "kind": "researcher"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.frankenpost.de/inhalt.helmbrechtser-schalhersteller-hackerangriff-auf-v-fraas.7ec87b43-ba01-48ca-a407-d38e425e3874.html"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: PayoutsKing claim added from threat-intelligence source, summary updated",
+     "source": "https://www.dexpose.io/payoutsking-ransomware-strikes-german-textile-leader-v-fraas/"
     }
-   ]
+   ],
+   "actor": "PayoutsKing (claimed)"
   },
   {
    "id": "werkstatt-bremen-2026-02",
@@ -20597,8 +20620,8 @@
    "type": "intrusion",
    "status": "reported",
    "confidence": 70,
-   "summary": "The administration of the Verbandsgemeinde Rhein-Nahe in Rhineland-Palatinate was hit by a cyberattack in mid-July 2026. Citizen services were restricted while IT systems were checked and restored. Whether data was taken is not stated in the sources used.",
-   "status_note": "Reported by local media and the municipal incident register Kommunaler Notbetrieb; details of the attack and any data theft are not public in the sources used.",
+   "summary": "The administration of the Verbandsgemeinde Rhein-Nahe near Bingen in Rhineland-Palatinate was hit by a cyberattack in mid-July 2026. Citizen services were restricted for a time while IT systems were checked and restored. The ransomware group LockBit 5.0 claims the attack, according to threat-intelligence services that track leak sites. The administration has not publicly confirmed the group or said whether personal data was stolen.",
+   "status_note": "The attack and the service disruption were reported by local media and the municipal incident register Kommunaler Notbetrieb. The LockBit 5.0 claim comes from threat-intelligence services and is not confirmed by the administration.",
    "sources": [
     {
      "name": "Wochenblatt Reporter",
@@ -20614,17 +20637,31 @@
      "name": "Kommunal-EDV",
      "url": "https://www.kommunal-edv.de/2026/08/07/cyberangriff-auf-verbandsgemeinde-rhein-nahe/",
      "kind": "news"
+    },
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/lockbit-5-0-breaches-verbandsgemeinde-rhein-nahe/",
+     "kind": "researcher"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.wochenblatt-reporter.de/c-ratgeber/cyberangriff-in-rhein-nahe-buergerdienste-eingeschraenkt_a846282"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: LockBit 5.0 claim added from threat-intelligence sources, summary and advice updated",
+     "source": "https://www.dexpose.io/lockbit-5-0-breaches-verbandsgemeinde-rhein-nahe/"
     }
+   ],
+   "actor": "LockBit 5.0 (claimed)",
+   "advice": [
+    "Residents: be careful with emails, letters or calls that claim to come from the Verbandsgemeinde and ask for payments or personal data – check by calling the administration on its known number."
    ]
   },
   {
