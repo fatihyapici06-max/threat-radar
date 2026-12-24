@@ -10166,6 +10166,11 @@
      "name": "TechRepublic",
      "url": "https://techrepublic.com/article/news-adt-data-breach-millions-customer-records",
      "kind": "news"
+    },
+    {
+     "name": "Massachusetts Attorney General (breach notice)",
+     "url": "https://www.mass.gov/doc/2026-1226-adt-inc/download",
+     "kind": "official"
     }
    ],
    "actor": "ShinyHunters",
@@ -10187,6 +10192,11 @@
      "date": "2026-12-24",
      "change": "enriched: longer summary, specific data types and advice, added BleepingComputer and TechRepublic",
      "source": "https://bleepingcomputer.com/news/security/home-security-giant-adt-data-breach-affects-55-million-people"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: official US state breach notice added as source",
+     "source": "https://www.mass.gov/doc/2026-1226-adt-inc/download"
     }
    ],
    "checked": "2026-12-24",
