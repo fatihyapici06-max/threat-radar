@@ -8769,7 +8769,7 @@
    "type": "supply_chain",
    "status": "confirmed",
    "confidence": 85,
-   "actor": null,
+   "actor": "Payload (claimed)",
    "data_types": [
     "names",
     "addresses",
@@ -8778,12 +8778,12 @@
     "sick-note data",
     "study administration data"
    ],
-   "summary": "In late August 2026 the Zurich business school HWZ said attackers had broken into an external IT service provider and taken HWZ data about students and alumni: names, addresses, phone numbers, bank details, information from sick notes and study records. HWZ said its own systems were not hacked, contacted the people affected directly and informed the police. At first there was no sign that the data had been published, but a few days later, on 31 August, inside-it.ch reported that HWZ data had appeared on the dark web. HWZ has not said how many people are affected.",
-   "status_note": "Confirmed by HWZ; inside-it.ch later reported the data on the dark web. Number of people not published.",
+   "summary": "In August 2026 the Zurich business school HWZ said attackers had broken into an external IT service provider and taken HWZ data, including students' and alumni's names, addresses, phone numbers, bank details, sick-note information and study records. HWZ says its own systems were not hacked; it contacted the people concerned directly and informed the police. At the end of August inside-it.ch reported that the stolen HWZ data had been published on the dark web. According to threat-intelligence trackers, the ransomware group Payload claimed the attack on the IT provider, which also served other Swiss customers.",
+   "status_note": "Confirmed by HWZ; publication of the data reported by inside-it.ch. The Payload claim comes from threat-intelligence trackers. Number of people not published.",
    "advice": [
-    "If you are an HWZ student or graduate, check your bank account for unexpected debits and tell your bank if you see one.",
-    "Expect convincing scam emails or calls that use your real study or bank details – verify any payment demand or data request through a known HWZ contact channel.",
-    "Never give out passwords or card codes, even if the caller or sender knows details about your studies."
+    "HWZ students and graduates: check your bank account for unexpected debits and tell your bank if you see any.",
+    "Because the stolen data is public, expect convincing phishing that quotes your study programme or address – verify any payment demand or data request through a known HWZ contact channel.",
+    "Be wary of anyone who mentions your sick notes or study records to pressure you into paying or acting quickly."
    ],
    "sources": [
     {
@@ -8805,6 +8805,11 @@
      "name": "ICTK",
      "url": "https://ictk.ch/inhalt/hwz-opfer-eines-schweren-cyberangriffs",
      "kind": "news"
+    },
+    {
+     "name": "CTI Pilot",
+     "url": "https://ctipilot.ch/entities/incident%3Ahwz-service-provider-breach-2026-08/",
+     "kind": "researcher"
     }
    ],
    "checked": "2026-12-24",
@@ -8818,6 +8823,10 @@
      "date": "2026-12-24",
      "change": "enriched: three sources added; data reported on the dark web on 31 August",
      "source": "https://www.inside-it.ch/hwz-daten-landen-im-darkweb-20260831"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: data reported published on the dark web (inside-it.ch), Payload claim added, three sources and advice updated"
     }
    ],
    "place": {
@@ -13915,7 +13924,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Toy retailer ROFU Kinderland said an attack on its online shop may have exposed customers' email addresses, encrypted passwords, names and addresses. Payment data was not affected, according to the company. It deactivated all shop passwords and informed the police and the data protection authority.",
+   "summary": "In early February 2026 toy retailer ROFU Kinderland, based in Hoppstädten-Weiersbach, said attackers had got into its online shop, which was temporarily taken offline. Customers' email addresses, encrypted passwords, names and addresses may have been exposed; payment data was not affected, according to the company. ROFU deactivated all shop passwords so customers must set new ones, and informed the police and the data protection authority. The company did not say how many customers are affected.",
    "status_note": "Confirmed by the company on its website.",
    "data_types": [
     "names",
@@ -13937,16 +13946,30 @@
      "name": "Borns IT- und Windows-Blog",
      "url": "https://borncity.com/blog/2026/02/06/security-hacks-und-datenlecks-bis-6-feb-2026/",
      "kind": "news"
+    },
+    {
+     "name": "ROFU Kinderland (press release)",
+     "url": "https://www.rofu.de/unternehmen/presse/cybrangriff-auf-rofu-kinderland/",
+     "kind": "official"
+    },
+    {
+     "name": "Nahe-Zeitung",
+     "url": "https://www.rhein-zeitung.de/lokales/nahe-zeitung/cyberangriff-auf-rofu-kinderland-taeter-erbeuten-daten_arid-4102545.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.rofu.de/unternehmen/ueber-uns/sanierungsverfahren/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, company press release and Nahe-Zeitung added"
     }
    ]
   },
@@ -14520,7 +14543,7 @@
    "type": "phishing_campaign",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "The official email account of the Styrian municipality of Krieglach was taken over on the evening of 18 February 2026 and used to send phishing links to many contacts. The IT provider blocked the account. The mayor said no data was taken and no other systems were affected.",
+   "summary": "On the evening of 18 February 2026 the official email account of the Styrian market town of Krieglach was taken over and used to send phishing links to many of its contacts. The municipality's IT provider blocked the account. The mayor said no data was taken and no other systems were affected. In March the Austrian Association of Municipalities (Gemeindebund) cited Krieglach, together with Langenzersdorf in Lower Austria, as an example that any municipality can be hit.",
    "status_note": "Confirmed by the mayor.",
    "advice": [
     "Do not open links in recent emails from the Krieglach municipality that you did not expect; ask the office by phone.",
@@ -14531,16 +14554,30 @@
      "name": "5 Minuten",
      "url": "https://www.5min.at/steiermark/5202602192114/cyberangriff-betrueger-schicken-mails-im-namen-von-steirischer-gemeinde/",
      "kind": "news"
+    },
+    {
+     "name": "Heute",
+     "url": "https://www.heute.at/s/gemeinde-krieglach-hackerangriff-auf-e-mail-adresse-120163643",
+     "kind": "news"
+    },
+    {
+     "name": "Österreichischer Gemeindebund",
+     "url": "https://gemeindebund.at/hackerangriff-auf-krieglach-und-langenzersdorf-niemand-ist-davor-gefeit/",
+     "kind": "official"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.5min.at/steiermark/5202602192114/cyberangriff-betrueger-schicken-mails-im-namen-von-steirischer-gemeinde/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, Heute and Gemeindebund added"
     }
    ]
   },
@@ -17137,7 +17174,7 @@
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Thurcom, the cable network and telecom provider of the town of Wil in eastern Switzerland, reported in August 2026 that unknown attackers had gained access to its website and webshop. The town of Wil and Thurcom informed the public; internet, TV and phone services were not reported as disrupted.",
+   "summary": "Thurcom, the cable network and telecom provider of the town of Wil in eastern Switzerland, reported on 10 August 2026 that unknown attackers had gained access to its website and webshop. The town of Wil and Thurcom informed the public, and regional media such as nau.ch and the Wiler Nachrichten reported on the case. Internet, TV and phone services were not reported as disrupted. The sources used do not say whether customer data from the webshop was taken or how many customers might be affected.",
    "status_note": "Confirmed by Thurcom and the town of Wil; whether customer data was taken is not clear from the sources used.",
    "advice": [
     "If you ordered from the Thurcom webshop, change the password you used there and on other sites where you used the same one.",
@@ -17163,16 +17200,30 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-08-11/ostschweizer-telko-thurcom-erleidet-cyberangriff",
      "kind": "news"
+    },
+    {
+     "name": "nau.ch",
+     "url": "https://www.nau.ch/ort/wil-sg/wil-sg-unbekannte-greifen-auf-web-shop-der-thurcom-zu-67158423",
+     "kind": "news"
+    },
+    {
+     "name": "Wiler Nachrichten",
+     "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.stadtwil.ch/news/cyberangriff-auf-die-website-der-thurcom"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, regional sources added; no information on customer data found"
     }
    ]
   },
@@ -17890,11 +17941,12 @@
     "emails",
     "phone numbers"
    ],
-   "summary": "Casinos Austria said in early November 2026 that attackers had taken customer data from its online shop. About 150,000 customers are affected, according to ORF and other Austrian media. The company says bank and card data were not taken.",
+   "summary": "Casinos Austria announced in early November 2026 that attackers had taken customer data from its online shop. About 150,000 customers are affected; the stolen information includes names, postal addresses, email addresses and phone numbers. The company says bank and card data were not taken. The case was widely reported by Austrian media including ORF, derStandard and Heute.",
    "status_note": "Confirmed by Casinos Austria; bank data not affected according to the company.",
    "advice": [
     "Be careful with emails, SMS or calls that refer to Casinos Austria vouchers, winnings or orders and ask for payment or card details.",
-    "If you used the same password for the Casinos Austria shop elsewhere, change it there."
+    "If you used the same password for the Casinos Austria shop elsewhere, change it there.",
+    "Casinos Austria will not ask you by phone or email for your card number or a 'fee' to release winnings – hang up and contact the company yourself."
    ],
    "sources": [
     {
@@ -17916,17 +17968,31 @@
      "name": "Heute",
      "url": "https://www.heute.at/s/150000-betroffene-hacker-attacke-auf-casinos-austria-120278188",
      "kind": "news"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000348017/cyberangriff-auf-casinos-austria-kundendaten-weg-bankdaten-nicht",
+     "kind": "news"
+    },
+    {
+     "name": "5 Minuten",
+     "url": "https://www.5min.at/oesterreich/5202611070859/datenleck-bei-casinos-austria-kundendaten-abgegriffen/",
+     "kind": "news"
     }
    ],
    "actor": null,
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://wien.orf.at/stories/3378579/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, derStandard and 5 Minuten added, extra advice"
     }
    ]
   },
@@ -20709,7 +20775,7 @@
    "type": "outage",
    "status": "resolved",
    "confidence": 85,
-   "summary": "Sony's PlayStation Network went down worldwide on 24 July 2026. Players could not sign in, use online services or, in some cases, start downloaded games for several hours before most services were restored. Sony gave no detailed cause; there were no reports of a cyberattack.",
+   "summary": "Sony's PlayStation Network went down worldwide on 24 July 2026. For several hours players could not sign in, use online services or, in some cases, start games they had bought digitally, before most services were restored later that day. Thousands of players reported problems, according to Kotaku, the Irish News and other outlets. Sony gave no detailed cause, and there were no reports of a cyberattack.",
    "status_note": "Outage; no indication of a cyberattack in the sources used.",
    "sources": [
     {
@@ -20726,17 +20792,35 @@
      "name": "Notebookcheck",
      "url": "https://www.notebookcheck.net/Sony-restores-PlayStation-Network-after-global-outage.1351613.0.html",
      "kind": "news"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/playstation-faces-an-unexpected-outage-amid-ongoing-fears-about-its-all-digital-future-2000719139",
+     "kind": "news"
+    },
+    {
+     "name": "The Irish News",
+     "url": "https://www.irishnews.com/news/uk/thousands-of-playstation-users-unable-to-access-games-as-outages-confirmed-O7CNBV32UZLBDMELPFT3HOS2KU/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://gameinformer.com/psa/2026/07/24/all-playstation-network-services-are-down"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, Kotaku and Irish News added, advice added"
     }
+   ],
+   "advice": [
+    "During a PSN outage, check the official PlayStation service status page before changing your password or resetting your console.",
+    "Ignore messages offering 'PSN compensation' or free credit after an outage that ask you to log in through a link – they are a common phishing trick."
    ]
   },
   {
