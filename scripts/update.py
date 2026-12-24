@@ -672,7 +672,7 @@ def build_tools(ed, alts_for):
 <p><a href="{P_}{ed.root}guides/">{e(L['nav_guides'])} →</a></p></main>"""
     keys = ["ck_none", "ck_found", "ck_high", "ck_mid", "ck_low", "ck_brand", "sig", "ck_marks", "ck_links_h", "ck_link_ok", "ck_link_unknown",
             "ck_alert_h", "ck_good_h", "lk", "si", "pos", "ck_img_loading", "ck_img_done", "ck_img_fail", "hp_police", "hp_none",
-            "ai_buy1", "ai_buy5", "ai_pack_note", "ai_need_text", "ai_need_email", "ai_need_consent", "ai_redirect", "ai_wait", "ai_wait_pay", "ai_err",
+            "ai_buy1", "ai_buy5", "ai_pack_note", "ai_need_text", "ai_need_email", "ai_need_consent", "ai_redirect", "ai_wait", "ai_wait_pay", "ai_err", "ai_bot", "ai_err_free",
             "ai_code_bad", "ai_res_h", "ai_free_p", "ai_free_btn", "ai_email_opt", "ai_limit", "ai_busy", "ai_left_today", "ai_consent_free", "ai_conf", "ai_flags", "ai_good", "ai_todo", "ai_disclaimer", "ai_code_issued", "ai_left", "ai_emailed", "ai_v", "lc_checking", "lc_threat", "lc_new", "lc_newish", "lc_ok", "lc_up", "lc_note", "fb_q", "fb_scam", "fb_legit", "fb_thanks", "t_threat"]
     page(ed, f, f"{L['ck_title']} | {BRAND}", L["ck_intro"], alts_for(f), body, tool="scam",
          scripts=i18n_js(ed, keys) + "<script>window.CNAMES=" + json.dumps({c: ed.country(c) for c in ["CH", "DE", "AT", "FR", "IT", "ES", "GB", "IE", "NL", "US", "CA", "AU", "NZ"]}, ensure_ascii=False) + ";</script>" + f'<script src="{P_}assets/scamcore.js?v={_v("scamcore.js")}"></script><script src="{P_}assets/tools.js?v={_v("tools.js")}"></script>')

@@ -276,7 +276,7 @@
     // invisible bot check (Cloudflare Turnstile), only when a site key is configured
     let tsToken = null;
     if (A.turnstileSiteKey) {
-      window.cwTurnstile = () => window.turnstile.render("#ai-ts", { sitekey: A.turnstileSiteKey, size: "flexible", appearance: "interaction-only", callback: (t) => (tsToken = t), "expired-callback": () => (tsToken = null) });
+      window.cwTurnstile = () => window.turnstile.render("#ai-ts", { sitekey: A.turnstileSiteKey, size: "flexible", appearance: "interaction-only", callback: (t) => (tsToken = t), "expired-callback": () => (tsToken = null), "error-callback": () => { tsToken = null; msg(I.ai_bot); return true; } });
       const sc = document.createElement("script");
       sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=cwTurnstile&render=explicit";
       sc.async = true;
@@ -286,19 +286,20 @@
       const b = payload();
       if (!b) return;
       b.turnstile = tsToken;
+      if (A.turnstileSiteKey && !tsToken) return msg(I.ai_bot);
       msg(I.ai_wait);
       $("#ai-free").disabled = true;
       try {
         const r = await post("/free", b);
         if (A.turnstileSiteKey && window.turnstile) { window.turnstile.reset("#ai-ts"); tsToken = null; }
         if (r.status === 429) return msg(I.ai_limit);
-        if (r.status === 403) return msg(I.ai_err);
+        if (r.status === 403) return msg(I.ai_bot);
         if (r.status === 503) return msg(I.ai_busy);
         if (!r.ok) throw new Error();
         msg("");
         $("#ai-left").textContent = fill(I.ai_left_today, { n: r.j.left_today });
         renderAI(r.j);
-      } catch { msg(I.ai_err); } finally { $("#ai-free").disabled = false; }
+      } catch { msg(I.ai_err_free); } finally { $("#ai-free").disabled = false; }
     };
     $("#ai-redeem").onclick = async () => {
       const b = payload();
