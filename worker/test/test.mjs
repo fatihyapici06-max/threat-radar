@@ -230,8 +230,11 @@ console.log("OK: free mode – daily limit, budget cap, payment off, Haiku, hash
   const ok = await ad("/admin", mk(good));
   assert.equal(ok.status, 200); assert.ok((await ok.text()).includes("Statistik"));
   const d = await (await ad("/admin/data?fresh=1", mk(good))).json();
-  assert.ok(d.cloudflare.off && d.google.off && d.bing.off);
-  assert.equal(d.own.site.total, 2); assert.equal(d.own.site.ch, 1); assert.equal(d.own.ai.length, 14);
+  assert.ok(d.data.off, "cloudflare not configured");
+  assert.ok((await (await ad("/admin/data?src=google", mk(good))).json()).data.off);
+  const o = (await (await ad("/admin/data?src=own&fresh=1", mk(good))).json()).data;
+  assert.equal(o.site.total, 2); assert.equal(o.site.ch, 1); assert.equal(o.ai.length, 30);
+  assert.equal((await ad("/admin/data?src=own")).status, 403, "data closed without token");
   await flush();
   globalThis.fetch = prev;
   console.log("OK: admin access check");

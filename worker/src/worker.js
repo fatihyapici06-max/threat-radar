@@ -20,7 +20,7 @@ export default {
         const who = await accessUser(req, env);
         const sec = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer" };
         if (!who) return new Response("Kein Zugriff", { status: 403, headers: sec });
-        if (url.pathname === "/admin/data") { const r = json(await adminData(env, ctx, url.searchParams.has("fresh"))); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r; }
+        if (url.pathname === "/admin/data") { const r = json(await adminData(env, ctx, url.searchParams)); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r; }
         return new Response(ADMIN_HTML, { headers: { ...sec, "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'" } });
       }
       let res;
