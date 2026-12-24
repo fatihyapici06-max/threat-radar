@@ -1614,7 +1614,7 @@
    "id": "ibu-2026-12",
    "date": "2026-12-18",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "International Biathlon Union",
    "title": "International Biathlon Union: sensitive athlete and staff data stolen",
    "country": "AT",
@@ -1628,9 +1628,14 @@
      "name": "Volksstimme / dpa",
      "url": "https://www.volksstimme.de/sport/cyberangriff-auf-biathlon-verband-sensible-daten-gefahrdet-4376615",
      "kind": "news"
+    },
+    {
+     "name": "Karlobag.eu",
+     "url": "https://karlobag.eu/en/sports/cyberattack-on-ibu-personal-financial-and-sporting-data-exposed-in-biathlon-fede-cnekz/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "data_types": [
     "contact details",
     "ID documents",
@@ -1647,7 +1652,14 @@
     "name": "Salzburg",
     "lat": 47.8095,
     "lon": 13.055
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Second independent news source added",
+     "source": "https://karlobag.eu/en/sports/cyberattack-on-ibu-personal-financial-and-sporting-data-exposed-in-biathlon-fede-cnekz/"
+    }
+   ]
   },
   {
    "id": "galaxus-2026-12",
@@ -3393,11 +3405,23 @@
      "name": "retail-news.de",
      "url": "https://retail-news.de/vestiaire-collective-cyberangriff-kundendaten/",
      "kind": "news"
+    },
+    {
+     "name": "FashionUnited",
+     "url": "https://fashionunited.de/nachrichten/business/vestiaire-collective-meldet-datenschutzvorfall/2026121469791",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-21"
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Second independent news source added",
+     "source": "https://fashionunited.de/nachrichten/business/vestiaire-collective-meldet-datenschutzvorfall/2026121469791"
+    }
+   ]
   },
   {
    "id": "abacus-2026-12",
@@ -5275,7 +5299,7 @@
    "id": "native-instruments-2026-12",
    "date": "2026-12-01",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Native Instruments",
    "title": "Native Instruments: customer names and addresses copied with an old credential",
    "country": "DE",
@@ -5299,14 +5323,26 @@
      "name": "Help Net Security",
      "url": "https://helpnetsecurity.com/2026/12/21/native-instruments-data-breach",
      "kind": "news"
+    },
+    {
+     "name": "Native Instruments (statement)",
+     "url": "https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
     "lon": 13.405
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Company statement added as source",
+     "source": "https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident"
+    }
+   ]
   },
   {
    "id": "maerki-baumann-2026-12",
@@ -21792,6 +21828,51 @@
      "date": "2026-12-24",
      "change": "Added",
      "source": "https://www.golem.de/news/cyberangriff-auf-schuhhaendler-hacker-erbeuten-kundendaten-von-deichmann-2611-215623.html"
+    }
+   ]
+  },
+  {
+   "id": "iihf-2026-11",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-24",
+   "updated": "2026-12-24",
+   "org": "IIHF (International Ice Hockey Federation)",
+   "title": "IIHF: website hacked with pro-Russian message after Russia's exclusion",
+   "country": "CH",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   },
+   "sector": "Other",
+   "type": "disruption",
+   "status": "reported",
+   "confidence": 70,
+   "summary": "The website of the International Ice Hockey Federation (IIHF), based in Zurich, was taken over in mid-November 2026 and showed a pro-Russian message, a few days after the federation kept Russia excluded from the 2027 junior world championship. The site was offline for some time afterwards. Several sports and news outlets reported the attack; there are no reports that personal data of players or fans was stolen.",
+   "status_note": "Reported by several outlets; attribution to pro-Russian hackers comes from media reports, not from an official investigation.",
+   "sources": [
+    {
+     "name": "TSN",
+     "url": "https://tsn.ca/world-juniors/article/iihf-website-hit-by-apparent-hack-after-russia-excluded-from-world-juniors/",
+     "kind": "news"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/international-hockey-federation-hit-by-cyberattack-after-russia-barred-from-world-juniors/",
+     "kind": "news"
+    },
+    {
+     "name": "ran.de",
+     "url": "https://ran.joyn.de/sports/eishockey/eishockey-hackerangriff-auf-eishockey-weltverband-218407",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Added",
+     "source": "https://tsn.ca/world-juniors/article/iihf-website-hit-by-apparent-hack-after-russia-excluded-from-world-juniors/"
     }
    ]
   }

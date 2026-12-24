@@ -1879,6 +1879,39 @@
     "Owner check: Stuttgarter Zeitung headline says 'Bankdaten von Deichmann-Kunden entwendet', while other outlets and the Swiss entry say card numbers were not affected – entry follows the company's wording.",
     "History backfill (March 2026, 18 incidents) not advanced: search snippets for March gave no dated, named DACH cases not already in the tracker. No second sources found (oldest single-source entries were all rechecked on 21/22 Dec). No new official scam alert (ten added since 18 Dec). Summaries and HIBP not advanced; weekly intro not due (Thursday)."
    ]
+  },
+  {
+   "at": "2026-12-24T04:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "iihf-2026-11"
+   ],
+   "updated": [
+    "ibu-2026-12",
+    "vestiaire-collective-2026-12",
+    "native-instruments-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 3,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Dated DACH searches for 23/24 December (DE/FR/IT, EQS, Gemeinde/Spital/Klinik, Austria) showed no new named incidents beyond what is already tracked. Coverage gap closed: IIHF (Zurich) website defacement from mid-November added as 'reported'.",
+    "Still not added because no date is visible in search snippets: Untereisesheim town hall data leak (kommunal.de, it-daily), Neuwoges Neubrandenburg (INC Ransom, likely June 2026 – Nordkurier), Tangerhütte town hall 'AI attack' (kommunal.de), Wittenberg IT attack on telephony/internet (Volksstimme), ÖAW former-staff data leak at an external provider (oeaw.ac.at). Good candidates for a run that may open pages.",
+    "Out of scope by the rules, owner may decide: Crédit Mutuel Arkéa (FR bank, about EUR 220 million fraudulent transfers after a cyberattack, Nov–Dec 2026) – no count of affected people; Luxembourg government administration cyberattack (CERC meeting 21 Dec) – small country, no numbers.",
+    "Update pass skipped re-searching: all claimed/reported entries (roche, nius, deutz-serdia, fbi-hr) were rechecked 4 hours earlier. No new official scam alert, summaries, HIBP or backfill this run; weekly intro not due (Thursday)."
+   ]
   }
  ]
 }
