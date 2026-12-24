@@ -1947,6 +1947,36 @@
     "Backfill: Fernheizwerk Neukölln AG (Berlin district heating, EQS ad-hoc 16 Apr 2026, data published on darknet, DragonForce) added for April. No second source found for tedox-2026-04.",
     "Update pass skipped re-searching: roche, nius, deutz-serdia, fbi-hr were rechecked 4 and 8 hours earlier. No new official scam alert (Watchlist Internet, Verbraucherzentrale, Swiss police searches showed nothing new and dated). Summaries not advanced; weekly intro not due (Thursday)."
    ]
+  },
+  {
+   "at": "2026-12-24T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 36,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 11,
+    "new": 0
+   },
+   "new": [
+    "die-linke-berlin-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "New: Die Linke Berlin state branch cyberattack (dpa, 23 Dec; party says data probably taken, LKA investigating) added as confirmed – it was flagged as a candidate in the previous run; snippets now gave enough detail.",
+    "Dated DACH searches for 23/24 December (CH DE/FR/IT, EQS, Austria, hospitals, municipalities) showed no other new named incidents.",
+    "Not added: Steam outage reports around the 2026 Winter Sale / Christmas Eve – search results mix 2024, 2025 and 2026 articles, so date and duration of a 2026 outage could not be confirmed from snippets. Basel-Stadt police warning about fraudulent calls in the Basel region (bs.ch, 2026) – date and content not visible in snippets; good candidate for a run that may open pages.",
+    "Second sources: no independent second source found for v-fraas-2026-02, inp-schweiz-2026-03, hwz-2026-08 (only a leak-tracker site, not usable); checked dates set. Yazio HIBP listing still not visible in search results.",
+    "Update pass skipped re-searching claimed/reported entries rechecked 4–12 hours earlier. No new official scam alert found (Watchlist Internet, Verbraucherzentrale, cantonal police); 15 alerts already added this week. Weekly intro not due (Thursday)."
+   ]
   }
  ]
 }
