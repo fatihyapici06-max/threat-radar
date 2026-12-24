@@ -246,6 +246,8 @@
       document.querySelector(".ai-buy").hidden = true;
       document.querySelector(".ai-code-box").hidden = true;
       $("#ai-pack-note").hidden = true;
+      // no e-mail service configured -> hide the optional e-mail field instead of promising a copy
+      health.then((h) => { if (!(h && h.mail)) { $("#ai-email-l").hidden = true; $("#ai-email").hidden = true; $("#ai-email").value = ""; } });
     }
     const payload = () => {
       const text = $("#ck-text").value.trim();

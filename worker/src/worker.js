@@ -34,7 +34,7 @@ export default {
       else if (url.pathname === "/redeem" && req.method === "POST") res = await redeem(req, env);
       else if (url.pathname === "/result" && req.method === "GET") res = await result(url, env, ctx);
       else if (url.pathname === "/stripe-webhook" && req.method === "POST") return await webhook(req, env, ctx);
-      else if (url.pathname === "/health") res = json({ ok: true, ai: !!env.ANTHROPIC_API_KEY, webrisk: !!env.WEBRISK_API_KEY });
+      else if (url.pathname === "/health") res = json({ ok: true, ai: !!env.ANTHROPIC_API_KEY, webrisk: !!env.WEBRISK_API_KEY, mail: !!(env.RESEND_API_KEY && env.MAIL_FROM) });
       else res = json({ error: "not_found" }, 404);
       cors.forEach((v, k) => res.headers.set(k, v));
       return res;
