@@ -12830,7 +12830,7 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "On 26 January 2026 Salzburg police reported a ransomware attack on a company in the Pinzgau region. The attackers encrypted or damaged 30 computers, four servers, the phone system and several backups, which hit the company's day-to-day operations hard. The police did not name the company and said the financial damage could not yet be estimated. The investigation is ongoing.",
+   "summary": "On 26 January 2026 Salzburg police reported a ransomware attack on a company in the Pinzgau region. The attackers encrypted or damaged 30 computers, four servers, the phone system and several backups. The police did not name the company and said the financial damage could not yet be estimated. The investigation is ongoing.",
    "status_note": "Confirmed by the police; the company was not named.",
    "sources": [
     {
@@ -19406,7 +19406,7 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "On 20 April 2026 many users worldwide could not load ChatGPT, and OpenAI's coding tool Codex was also affected. OpenAI confirmed the problem on its status page while it investigated, restored the service later that day and afterwards published a write-up of the incident. Outage trackers recorded thousands of user reports, according to Tom's Guide, TechRadar and eWeek. There was no sign of a cyberattack.",
+   "summary": "On 20 April 2026 many users worldwide could not load ChatGPT, and OpenAI's coding tool Codex was also affected. OpenAI confirmed the problem on its status page while it investigated and afterwards published a write-up of the incident. Outage trackers recorded thousands of user reports, according to Tom's Guide, TechRadar and eWeek. There was no sign of a cyberattack.",
    "status_note": "Technical outage confirmed by OpenAI; no sign of an attack.",
    "sources": [
     {
