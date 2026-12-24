@@ -79,6 +79,14 @@
         : `<p class="hit-line">${I.no_hit.replace("{q}", esc($("#hq").value))}</p>`;
     };
     $("#hq").addEventListener("input", show);
+    // anonymous statistics: was the company found? (search term only when nothing was found, to learn what is missing)
+    let st;
+    $("#hq").addEventListener("input", () => { clearTimeout(st); st = setTimeout(() => {
+      const q = $("#hq").value.trim().toLowerCase();
+      if (q.length < 3 || !window.cwTrack) return;
+      const hit = ALL.some((x) => [x.org, x.title].join(" ").toLowerCase().includes(q));
+      cwTrack("search", hit ? "found" : "missing:" + q.slice(0, 40));
+    }, 1500); });
     // put companies from the visitor's own country first
     const home = new Set(ALL.filter((x) => x.country === MY).map((x) => x.org));
     const wrap = $(".recent-chips");

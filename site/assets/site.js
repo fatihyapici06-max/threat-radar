@@ -75,9 +75,39 @@
     }
   } catch {}
 
+  // ---- own anonymous usage statistics: no cookies, no storage, no identifiers ----
+  // Sends per page view: path, active reading time, scroll depth, previous page on this site, a few tool events.
+  (() => {
+    const api = ((S.aiCheck || {}).endpoint || "").replace(/\/$/, "");
+    if (!api || navigator.doNotTrack === "1" || !navigator.sendBeacon || /^(localhost|127\.)/.test(location.hostname)) { window.cwTrack = () => {}; return; }
+    const path = location.pathname.replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
+    let ref = "";
+    try { const r = new URL(document.referrer); ref = r.host === location.host ? (r.pathname.replace(/\.html$/, "").replace(/\/index$/, "/") || "/") : r.hostname.replace(/^www\./, ""); } catch { /* direct */ }
+    let active = 0, since = document.visibilityState === "visible" ? Date.now() : 0, scroll = 0, sent = false, events = [];
+    const measure = () => { const h = document.documentElement.scrollHeight - innerHeight; scroll = Math.max(scroll, h <= 0 ? 100 : Math.min(100, Math.round((scrollY / h) * 100))); };
+    addEventListener("scroll", measure, { passive: true }); measure();
+    window.cwTrack = (name, value) => { if (events.length < 10) events.push([String(name).slice(0, 20), String(value ?? "").slice(0, 60)]); };
+    const flush = () => {
+      if (since) { active += Date.now() - since; since = 0; }
+      const t = Math.min(1800, Math.round(active / 1000)); active = 0;
+      if (sent && !t && !events.length) return;
+      const body = JSON.stringify({ p: path, r: sent ? "" : ref, t, s: sent ? 0 : scroll, f: sent ? 0 : 1, w: innerWidth < 760 ? "mobile" : "desktop", l: lang, e: events });
+      events = []; sent = true;
+      navigator.sendBeacon(api + "/m", new Blob([body], { type: "text/plain" }));
+    };
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); else since = Date.now(); });
+    addEventListener("pagehide", flush);
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a) return;
+      try { const u = new URL(a.href, location.href); if (u.host && u.host !== location.host && /^https?:$/.test(u.protocol)) cwTrack("out", u.hostname.replace(/^www\./, "")); } catch { /* ignore */ }
+    }, true);
+  })();
+
   // ---- newsletter + affiliates ----
   const form = $("#nl-form");
   if (form) {
+    form.addEventListener("submit", () => window.cwTrack && cwTrack("newsletter", "submit"));
     if (S.newsletterAction) form.action = S.newsletterAction;
     else form.onsubmit = (e) => { e.preventDefault(); $("#nl-note").textContent = $("#nl-note").dataset.soon; };
   }

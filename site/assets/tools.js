@@ -100,6 +100,7 @@
       r.links.forEach((L) => L.issues.forEach((i) => items.push({ ranges: [L.range], label: fill(I.lk[i.k], { x: i.brand, t: i.tld }) })));
       const sIssues = r.sender.issues.map((i) => fill(I.si[i.k], { x: i.brand, c: (window.CNAMES || {})[i.cc] || i.cc }));
       const cls = { high: "bad", mid: "warn", low: "low", none: "ok" }[r.level];
+      if (window.cwTrack) cwTrack("check", r.level);
       const msg = { high: I.ck_high, mid: I.ck_mid, low: I.ck_low, none: I.ck_none }[r.level];
       let html = `<div class="verdict ${cls}">${esc(msg)}</div>`;
       if (items.length || sIssues.length) {
@@ -317,6 +318,7 @@
     };
     function renderAI(j) {
       const x = j.result || {};
+      if (window.cwTrack) cwTrack("ai", x.verdict || "?");
       const cls = { scam: "bad", likely_scam: "bad", unclear: "warn", likely_legit: "ok" }[x.verdict] || "warn";
       const list = (h, a) => (a && a.length ? `<h3>${esc(h)}</h3><ul>${a.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : "");
       $("#ai-result").innerHTML = `<h3>${esc(I.ai_res_h)}</h3><div class="verdict ${cls}">${esc((I.ai_v || {})[x.verdict] || x.verdict || "")} <span class="hint">· ${esc(fill(I.ai_conf, { n: x.confidence ?? "–" }))}</span></div>
