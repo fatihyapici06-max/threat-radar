@@ -2008,6 +2008,38 @@
     "No new official scam alert added: Watchlist Internet / Verbraucherzentrale / BACS searches returned only older or undated items; 12 alerts were already added in the past 7 days.",
     "Update pass, follow-ups, dead links and history backfill not repeated: done in the 04:04, 08:04 and 12:04 runs today."
    ]
+  },
+  {
+   "at": "2026-12-24T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "intersolve-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "snb-security-account-2026-11"
+   ],
+   "summaries": [],
+   "problems": [
+    "Intersolve (intersolve-2026-12, NL) added under the neighbouring-country rule: Dutch media say about 80% of Dutch gift cards were unusable, but no number of people affected is published – owner may check that the 1 million threshold is acceptable.",
+    "nau.ch headline 'Hacker-Angriff: Geschenkkarten gehen wohl erst 2027 wieder' (https://www.nau.ch/news/schweiz/hacker-angriff-geschenkkarten-gehen-wohl-erst-2027-wieder-67218139) – snippet does not say which Swiss retailer or provider is meant; not added. Candidate for a run that may open pages (possibly Transa or an Intersolve-type provider).",
+    "Out of scope by the rules, owner may decide: Crédit Mutuel Arkéa (FR) – prosecutors now put the loss from the November 2026 attack at about EUR 220 million, nine people charged; bank fraud with no customer data count, not a DACH brand.",
+    "Scam alert snb-security-account-2026-11 rests on netzwoche/PCtipp reports and the SNB's general email disclaimer, not on a dated BACS page (basis marked 'Precaution'); one example message is rated low by the scam checker – suggestion added to checker_suggestions.md. snb.ch not added to brands.json because it could not be checked on the SNB website without opening pages.",
+    "Update pass: Roche (claimed) and other open entries were rechecked at 16:04; no new statements found. Follow-ups, second sources, dead links and history backfill not repeated (done in earlier runs today)."
+   ]
   }
  ]
 }

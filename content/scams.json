@@ -658,6 +658,38 @@
      "url": "https://www.fr.ch/dsjs/pol/actualites/recrudescence-des-escroqueries-aux-faux-policiers-nouvel-appel-a-la-vigilance"
     }
    ]
+  },
+  {
+   "id": "snb-security-account-2026-11",
+   "date": "2026-11-19",
+   "title": "Fake bank staff and forged SNB letters demand cash for a supposed 'security account'",
+   "channel": "Phone calls, followed by forged letters or emails",
+   "impersonates": "Swiss National Bank (SNB) and bank staff",
+   "related": null,
+   "countries": [
+    "CH"
+   ],
+   "looks_like": "A caller claiming to work for your bank says your savings are at risk and must be moved to a 'security account' at the Swiss National Bank. A forged SNB letter or email then seems to confirm this, and you are asked to withdraw cash and hand it over or pay it in.",
+   "do": [
+    "Hang up – the SNB does not run accounts for private individuals and never asks for cash.",
+    "Call your bank yourself on the number printed on your card or contract.",
+    "Never hand over cash or valuables; report the contact to the police (117)."
+   ],
+   "basis": "Precaution: Swiss IT outlets netzwoche and PCtipp reported the scheme in November and December 2026; the SNB states on its website that it does not send such emails.",
+   "sources": [
+    {
+     "name": "netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-11-19/betrueger-wollen-mit-gefaelschten-snb-schreiben-an-bargeld-gelangen"
+    },
+    {
+     "name": "PCtipp",
+     "url": "https://pctipp.ch/themen/news/falsches-bankpersonal-fordert-bargeld-fuer-angebliches-snb-sicherungskonto"
+    },
+    {
+     "name": "Swiss National Bank",
+     "url": "https://www.snb.ch/de/srv/disclaimer_e-mails"
+    }
+   ]
   }
  ]
 }

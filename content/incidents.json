@@ -22743,6 +22743,70 @@
      "source": "https://www.tagesspiegel.de/berlin/dpa-cyberangriff-auf-den-linken-landesverband-in-berlin-16446511.html"
     }
    ]
+  },
+  {
+   "id": "intersolve-2026-12",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-24",
+   "updated": "2026-12-24",
+   "org": "Intersolve",
+   "title": "Intersolve: cyberattack on gift card processor leaves bol, HEMA and VVV gift cards unusable in the Netherlands",
+   "country": "NL",
+   "sector": "Retail",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "gift card data"
+   ],
+   "summary": "Dutch company Intersolve, which runs gift card and loyalty programmes for many retailers, was hit by a cyberattack in early December 2026 and took its systems offline. Dutch media report that about 80% of gift cards in the Netherlands, including those of bol, HEMA and the VVV gift card, could not be used during the holiday season; Intersolve says card balances are safe. According to IO+, card data was copied during the attack. On 22 December Intersolve said the cards will probably work again only after the New Year.",
+   "status_note": "Attack and outage confirmed by Intersolve. The copying of card data is reported by IO+; the number of cards and people affected has not been published.",
+   "advice": [
+    "Keep your gift card and receipt – according to Intersolve the balance is not lost.",
+    "If your card expires during the outage, ask the shop that sold it for an extension.",
+    "Be careful with messages offering to refund or 'unlock' your gift card balance – do not enter card numbers or bank details via links."
+   ],
+   "sources": [
+    {
+     "name": "NL Times",
+     "url": "https://nltimes.nl/2026/12/03/gift-cars-bolcom-vvv-hema-unusable-cyberattack-processor",
+     "kind": "news"
+    },
+    {
+     "name": "NL Times",
+     "url": "https://nltimes.nl/2026/12/05/intersolve-gift-cards-remain-unavailable-cyberattack-customer-funds-safe",
+     "kind": "news"
+    },
+    {
+     "name": "NOS",
+     "url": "https://nos.nl/artikel/2644895-na-hack-intersolve-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar",
+     "kind": "news"
+    },
+    {
+     "name": "IO+",
+     "url": "https://ioplus.nl/en/posts/card-data-copied-from-intersolve",
+     "kind": "news"
+    },
+    {
+     "name": "Dutch IT Channel",
+     "url": "https://www.dutchitchannel.nl/news/768035/cadeaukaarten-intersolve-pas-na-de-jaarwisseling-weer-te-gebruiken",
+     "kind": "news"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+     "kind": "researcher"
+    }
+   ],
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Added",
+     "source": "https://nos.nl/artikel/2644895-na-hack-intersolve-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar"
+    }
+   ]
   }
  ]
 }
