@@ -3,6 +3,8 @@
 // result shown on the site and e-mailed via Resend. 5-check packs get a code by e-mail.
 // Message text and screenshot are deleted as soon as the analysis is done.
 
+import { accessUser, adminData, ADMIN_HTML } from "./admin.js";
+
 const MAX_TEXT = 3000;
 const MAX_IMAGE = 2_500_000; // characters of the base64 data URL (~1.8 MB image)
 const DAY = 86400;
@@ -14,6 +16,13 @@ export default {
     const cors = corsHeaders(origin, env);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     try {
+      if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
+        const who = await accessUser(req, env);
+        const sec = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer" };
+        if (!who) return new Response("Kein Zugriff", { status: 403, headers: sec });
+        if (url.pathname === "/admin/data") { const r = json(await adminData(env, ctx, url.searchParams.has("fresh"))); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r; }
+        return new Response(ADMIN_HTML, { headers: { ...sec, "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'" } });
+      }
       let res;
       const paidOn = (env.MODE || "free") !== "free";
       if (url.pathname === "/free" && req.method === "POST") res = await freeCheck(req, env, ctx);
@@ -260,7 +269,7 @@ async function freeCheck(req, env, ctx) {
   const all = parseInt((await env.STORE.get(kAll)) || "0", 10);
   if (all >= cap) return json({ error: "busy" }, 503);
   await env.STORE.put(kIp, String(used + 1), { expirationTtl: 2 * DAY });
-  await env.STORE.put(kAll, String(all + 1), { expirationTtl: 2 * DAY });
+  await env.STORE.put(kAll, String(all + 1), { expirationTtl: 120 * DAY });
   let r;
   try {
     r = await analyse(env, input, env.FREE_MODEL || "claude-haiku-5-5");

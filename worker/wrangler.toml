@@ -24,6 +24,13 @@ PRICE_PACK = "900"        # 900 = CHF 9.00
 PACK_SIZE = "5"
 MODEL = "claude-sonnet-5-5"   # used for paid checks
 MAIL_FROM = "Cyber Warning <check@cyber-warning.ch>"
+# Private statistics page ai.cyber-warning.ch/admin (protected by Cloudflare Access; closed while these are empty)
+ACCESS_TEAM = ""          # e.g. "cyberwarning.cloudflareaccess.com"
+ACCESS_AUD = ""           # Access application "Application Audience (AUD) Tag"
+ADMIN_EMAILS = "fatih.yapici06@gmail.com"
+CF_ACCOUNT_ID = "5b3dd1167aa4ec38b27044790520bf58"
+CF_WA_SITE_TAG = ""       # Web Analytics site tag of cyber-warning.ch
+GSC_SITE = "sc-domain:cyber-warning.ch"
 
 # Secrets – set with `npx wrangler secret put NAME`, never in this file:
-# ANTHROPIC_API_KEY, TURNSTILE_SECRET, WEBRISK_API_KEY (Google Web Risk, optional), IP_SALT, RESEND_API_KEY (optional, e-mail copies); STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET only for MODE = "both"
+# ANTHROPIC_API_KEY (enter it in the Cloudflare dashboard, not in GitHub), CF_ANALYTICS_TOKEN, GSC_SA_JSON, BING_API_KEY (optional), TURNSTILE_SECRET, WEBRISK_API_KEY (Google Web Risk, optional), IP_SALT, RESEND_API_KEY (optional, e-mail copies); STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET only for MODE = "both"

@@ -924,6 +924,7 @@ def main():
 - [Sitemap]({BASE}/sitemap.xml)
 - [About and methodology]({BASE}/about)
 """)
+    out("_redirects", "/admin https://ai.cyber-warning.ch/admin 302\n")
     out("_headers", """/*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff

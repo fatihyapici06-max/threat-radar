@@ -203,4 +203,37 @@ console.log("OK: free mode – daily limit, budget cap, payment off, Haiku, hash
   assert.deepEqual(st.by_rule.urgency, { scam: 1, legit: 1 });
   console.log("OK: feedback");
 }
+// 11. admin page: closed without a valid Cloudflare Access token
+{
+  const { generateKeyPairSync, createSign } = await import("node:crypto");
+  const { publicKey, privateKey } = generateKeyPairSync("rsa", { modulusLength: 2048 });
+  const jwk = { ...publicKey.export({ format: "jwk" }), kid: "k1", alg: "RS256" };
+  const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+  const mk = (claims) => { const h = b64({ alg: "RS256", kid: "k1" }), b = b64(claims); const s = createSign("RSA-SHA256").update(h + "." + b).sign(privateKey).toString("base64url"); return h + "." + b + "." + s; };
+  const prev = globalThis.fetch;
+  globalThis.fetch = async (url, opt) => {
+    if (url === "https://team.cloudflareaccess.com/cdn-cgi/access/certs") return Response.json({ keys: [jwk] });
+    if (url === "https://cyber-warning.ch/data/incidents.de.json") return Response.json({ items: [{ date: "2099-01-01", country: "CH" }, { date: "2020-01-01", country: "DE" }] });
+    if (url === "https://cyber-warning.ch/data/meta.json") return Response.json({ updated: "2026-12-24T08:00:00Z" });
+    return prev(url, opt);
+  };
+  const envA = { ...env, ACCESS_TEAM: "team.cloudflareaccess.com", ACCESS_AUD: "aud1", ADMIN_EMAILS: "boss@x.ch" };
+  const now = Math.floor(Date.now() / 1000);
+  const good = { iss: "https://team.cloudflareaccess.com", aud: ["aud1"], email: "boss@x.ch", exp: now + 600 };
+  const ad = (path, tok, e = envA) => worker.fetch(new Request("https://ai.site.test" + path, { headers: tok ? { "Cf-Access-Jwt-Assertion": tok } : {} }), e, ctx);
+  assert.equal((await ad("/admin")).status, 403, "no token");
+  assert.equal((await ad("/admin", mk({ ...good, email: "other@x.ch" }))).status, 403, "wrong e-mail");
+  assert.equal((await ad("/admin", mk({ ...good, aud: ["x"] }))).status, 403, "wrong audience");
+  assert.equal((await ad("/admin", mk({ ...good, exp: now - 5 }))).status, 403, "expired");
+  assert.equal((await ad("/admin", mk(good).slice(0, -4) + "AAAA")).status, 403, "bad signature");
+  assert.equal((await ad("/admin", mk(good), env)).status, 403, "closed when Access not configured");
+  const ok = await ad("/admin", mk(good));
+  assert.equal(ok.status, 200); assert.ok((await ok.text()).includes("Statistik"));
+  const d = await (await ad("/admin/data?fresh=1", mk(good))).json();
+  assert.ok(d.cloudflare.off && d.google.off && d.bing.off);
+  assert.equal(d.own.site.total, 2); assert.equal(d.own.site.ch, 1); assert.equal(d.own.ai.length, 14);
+  await flush();
+  globalThis.fetch = prev;
+  console.log("OK: admin access check");
+}
 console.log("OK: worker flow – checkout, webhook, polling fallback, codes, refund, escaping");
