@@ -4733,7 +4733,7 @@
    "id": "eve-online-2026-12",
    "date": "2026-12-05",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "EVE Online (Fenris Creations)",
    "title": "EVE Online: player emails and usernames harvested",
    "country": "IS",
@@ -4748,11 +4748,12 @@
     "names",
     "dates of birth"
    ],
-   "summary": "An attacker used an internal login-service credential obtained on 5 December to harvest EVE Online and EVE Vanguard players' emails, usernames, character names and in some cases names or birth dates. Passwords and payment data were not exposed; the issue was resolved on 9 December.",
+   "summary": "EVE Online's developer announced on 11 December 2026 that an attacker had misused an internal login-service credential obtained on 5 December. The attacker collected email addresses, usernames and character names of EVE Online and EVE Vanguard players, and in some cases real names or dates of birth. Because this can link in-game characters to real people, many players worried about their privacy. Passwords and payment data were not exposed, and the developer says the problem was fixed on 9 December.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
-    "Turn on two-step login for your game account."
+    "Turn on two-step login for your game account.",
+    "Be wary of messages from other players who suddenly know your real name or email – don't share more personal details."
    ],
    "sources": [
     {
@@ -4764,9 +4765,26 @@
      "name": "cyberattacktracker.com (breach list)",
      "url": "https://cyberattacktracker.com/data-breaches/",
      "kind": "news"
+    },
+    {
+     "name": "EVE Online (official security update)",
+     "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, company statement and BleepingComputer added as sources",
+     "source": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026"
+    }
+   ]
   },
   {
    "id": "manor-bazaarvoice-2026-12",
@@ -5297,7 +5315,7 @@
    "id": "tpg-webshop-2026-12",
    "date": "2026-12-01",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Transports publics genevois (TPG)",
    "title": "Geneva public transport webshop leak used for phishing",
    "country": "CH",
@@ -5310,24 +5328,38 @@
     "names",
     "emails"
    ],
-   "summary": "Geneva's public transport operator TPG found a data leak in its webshop. According to the company, unknown people used customer data from it for a phishing campaign.",
+   "summary": "Geneva's public transport operator TPG discovered a data leak in its online ticket shop, which became public at the start of December 2026. According to TPG, unknown people took customer data from the webshop, such as names and email addresses, and used it to send phishing messages. TPG has not published how many customers are affected.",
    "status_note": "Confirmed by TPG; scope not published.",
    "advice": [
-    "Don't follow links in messages about TPG tickets or refunds – go to tpg.ch yourself."
+    "Don't follow links in messages about TPG tickets or refunds – go to tpg.ch yourself.",
+    "Be suspicious of messages about TPG refunds, fines or prizes that ask you to pay or enter card details.",
+    "If you entered card details on such a page, block your card with your bank right away."
    ],
    "sources": [
     {
      "name": "netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-12-01/genfer-verkehrsbetriebe-kaempfen-mit-datenleck-im-webshop",
      "kind": "news"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/en/cyber/cybersecurity/in-geneva-the-sheer-speed-of-the-cyberattack-on-the-tpg-is-striking",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "place": {
     "name": "Genf",
     "lat": 46.2044,
     "lon": 6.1432
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, more specific advice, second source (Le Temps) added",
+     "source": "https://www.letemps.ch/en/cyber/cybersecurity/in-geneva-the-sheer-speed-of-the-cyberattack-on-the-tpg-is-striking"
+    }
+   ]
   },
   {
    "id": "native-instruments-2026-12",
@@ -6156,7 +6188,7 @@
    "id": "card-vendor-2026-11",
    "date": "2026-11-19",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "org": "JPMorgan, Visa, Mastercard (vendor)",
    "title": "Card customers' data accessed via marketing vendor",
    "country": "US",
@@ -6164,7 +6196,7 @@
    "type": "supply_chain",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Some customer information of JPMorgan Chase, Visa and Mastercard was accessed through an attack on a third-party marketing vendor; the firms say exposure was limited.",
+   "summary": "JPMorgan Chase, Visa and Mastercard disclosed in December 2026 that some customer information was accessed through an attack on an outside marketing vendor. A group calling itself n0n had claimed the theft and leaked data; according to reports, it included email addresses of thousands of cardholders, among them holders of JPMorgan's premium Reserve cards. The companies say the exposure was limited. The vendor has not been named.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -6185,20 +6217,41 @@
      "name": "BankInfoSecurity",
      "url": "https://www.bankinfosecurity.com/jpmorgans-elite-cardholders-exposed-in-vendor-hack-a-33456",
      "kind": "news"
+    },
+    {
+     "name": "American Banker",
+     "url": "https://www.americanbanker.com/news/vendor-attack-exposes-jpmorgan-reserve-cardholder-emails",
+     "kind": "news"
+    },
+    {
+     "name": "Hackread",
+     "url": "https://hackread.com/jpmorgan-chase-visa-mastercard-vendor-incidents-n0n-leak/",
+     "kind": "news"
     }
    ],
    "data_types": [
-    "customer contact information"
+    "customer contact information",
+    "emails"
    ],
-   "status_note": "JPMorgan Chase, Visa and Mastercard themselves disclosed the vendor incident; the vendor has not been named in the sources.",
+   "status_note": "JPMorgan Chase, Visa and Mastercard themselves disclosed the vendor incident; the data leak was claimed by the group n0n. The vendor has not been named in the sources.",
    "history": [
     {
      "date": "2026-12-23",
      "change": "status reported → confirmed: the card companies themselves warned customers about the vendor attack; second sources added",
      "source": "https://news.bgov.com/banking-law/jpmorgan-visa-warn-of-cyberattack-that-hit-outside-vendor-2"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, claiming group n0n and leaked email addresses added, case-specific advice, two sources added",
+     "source": "https://www.americanbanker.com/news/vendor-attack-exposes-jpmorgan-reserve-cardholder-emails"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24",
+   "actor": "n0n",
+   "advice": [
+    "Expect phishing emails pretending to be from Chase, Visa or Mastercard – log in only through the official app or a website address you type in yourself.",
+    "Your bank or card company will never ask for your full card number, PIN or one-time codes by email or phone."
+   ]
   },
   {
    "id": "usi-2026-11",
@@ -15026,7 +15079,7 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "On 14 April 2026 many Sunrise customers reported technical problems, and the provider's customer service and sales platforms could not be reached for several hours. Sunrise said a faulty configuration during maintenance work caused the disruption and later reported that it had been fixed.",
+   "summary": "On 14 April 2026 many Sunrise customers in Switzerland reported problems with the provider's services. For several hours, Sunrise's customer service and sales platforms could not be reached either, so affected customers had trouble getting help. Sunrise said a faulty configuration during maintenance work caused the disruption and later reported that it had been fixed. There was no sign of a cyberattack.",
    "status_note": "Not a cyberattack: Sunrise named a configuration error during maintenance as the cause.",
    "sources": [
     {
@@ -15043,16 +15096,26 @@
      "name": "watson",
      "url": "https://www.watson.ch/schweiz/digital/219106252-sunrise-meldet-stoerung-ist-wieder-behoben",
      "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/wirtschaft/kundendienst-nicht-erreichbar-sunrise-kunden-von-stoerungen-betroffen-id21868375.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.netzwoche.ch/news/2026-04-15/konfigurationsfehler-sorgt-bei-sunrise-fuer-stoerungen"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, source (Blick) added",
+     "source": "https://www.blick.ch/wirtschaft/kundendienst-nicht-erreichbar-sunrise-kunden-von-stoerungen-betroffen-id21868375.html"
     }
    ]
   },
@@ -15216,7 +15279,7 @@
    "type": "fraud",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "BACS warned about callers who pretend to work for a bank and persuade people to install remote-maintenance software on their computer or phone. Once connected, the fraudsters can see and control the device, including e-banking, and trigger payments in the victim's name.",
+   "summary": "In its weekly review for week 15 of 2026 (mid-April), the Federal Office for Cybersecurity (BACS) warned about callers who pretend to work for a bank. They talk people into installing remote-maintenance software on their computer or phone. Once connected, the fraudsters can see and control the device, including e-banking, and make payments in the victim's name. BACS did not publish how many people were affected; Swiss IT news site Netzwoche also reported on the warning.",
    "status_note": "Official warning by BACS (weekly review, week 15); no victim numbers published.",
    "advice": [
     "Your bank will never ask you to install remote-access software such as AnyDesk or TeamViewer.",
@@ -15228,16 +15291,26 @@
      "name": "BACS weekly review week 15",
      "url": "https://www.bacs.admin.ch/de/26w15-de",
      "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-04-17/falsche-bankmitarbeitende-verschaffen-sich-computerzugriff",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.bacs.admin.ch/de/26w15-de"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, second source (Netzwoche) added",
+     "source": "https://www.netzwoche.ch/news/2026-04-17/falsche-bankmitarbeitende-verschaffen-sich-computerzugriff"
     }
    ]
   },
@@ -15519,7 +15592,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Dutch cosmetics chain Rituals, which has many shops in Germany, Austria and Switzerland, confirmed that hackers stole customer records from its My Rituals loyalty programme. Reports said millions of members could be affected. Rituals informed customers and warned them to watch for phishing.",
+   "summary": "Dutch cosmetics chain Rituals, which has many shops in Germany, Austria and Switzerland, confirmed in April 2026 that attackers had stolen data from the customer database of its My Rituals loyalty programme. The stolen records include members' names and contact details. Reports said millions of members could be affected, but Rituals has not confirmed a number. The company informed customers, put information on its website and warned them about phishing messages in its name.",
    "status_note": "Breach confirmed by Rituals; exact number of affected members not confirmed.",
    "data_types": [
     "My Rituals membership data",
@@ -15545,16 +15618,31 @@
      "name": "RetailDetail",
      "url": "https://www.retaildetail.eu/news/beauty-care/hackers-steal-customer-data-from-rituals/",
      "kind": "news"
+    },
+    {
+     "name": "Rituals (customer information)",
+     "url": "https://www.rituals.com/en-us/faq/data/",
+     "kind": "official"
+    },
+    {
+     "name": "heise online",
+     "url": "https://heise.de/-11267988",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://techcrunch.com/2026/04/22/cosmetics-giant-rituals-confirms-data-breach-of-customer-membership-records/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, company information page and heise added as sources",
+     "source": "https://www.rituals.com/en-us/faq/data/"
     }
    ]
   },
