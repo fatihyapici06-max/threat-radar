@@ -3185,14 +3185,14 @@
    "id": "bedag-2026-12",
    "date": "2026-12-11",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "title": "Bedag Informatik attack disrupts Bern cantonal applications",
    "country": "CH",
    "sector": "Public sector IT",
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Bedag Informatik, the IT provider owned by the canton of Bern, reported an AI-assisted cyberattack. Systems of the cantonal administration were affected and some specialist applications were taken offline.",
+   "summary": "Bedag Informatik, the IT service provider owned by the canton of Bern, announced on 11 December 2026 that it had been hit by a cyberattack in which the attackers used AI tools. Systems that Bedag runs for the cantonal administration were affected, and some specialist applications used by Bern's authorities had to be taken offline. The attack came during a wave of incidents at Swiss companies and public bodies in December. The sources used do not say whether data was stolen or when all applications were back in service.",
    "sources": [
     {
      "name": "IT Reseller",
@@ -3208,6 +3208,11 @@
      "name": "swissinfo (Keystone-SDA)",
      "url": "https://www.swissinfo.ch/eng/various/bern-based-bedag-informatik-falls-victim-to-a-cyber-attack/92529097",
      "kind": "news"
+    },
+    {
+     "name": "Inside IT",
+     "url": "https://www.inside-it.ch/cyberangriff-auf-bedag-20261211",
+     "kind": "news"
     }
    ],
    "org": "Bedag Informatik",
@@ -3216,7 +3221,15 @@
     "lat": 46.948,
     "lon": 7.4474
    },
-   "checked": "2026-12-23"
+   "checked": "2026-12-24",
+   "status_note": "Attack confirmed by Bedag; the sources used do not say whether data was taken.",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, status note, added Inside IT report",
+     "source": "https://www.inside-it.ch/cyberangriff-auf-bedag-20261211"
+    }
+   ]
   },
   {
    "id": "aleno-2026-12",
@@ -5032,7 +5045,7 @@
    "id": "roche-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "title": "Extortion group claims theft of 2.9 million patient records from Roche",
    "country": "CH",
    "sector": "Pharma",
@@ -5046,7 +5059,7 @@
     "patient records",
     "healthcare professional data"
    ],
-   "summary": "A group called Inception claims it stole 169 GB including about 2.89 million patient records and data on 172,000 healthcare workers and partners. Roche says it is investigating a potential incident and that medicine supply is not affected. Roche has not confirmed a breach or the numbers.",
+   "summary": "A group calling itself Inception claimed in early December 2026 that it had stolen 169 GB of data from Roche, including about 2.89 million patient records and details of 172,000 healthcare workers and partners, and threatened to publish it. Roche said it was investigating a potential cyber incident with outside experts, had activated its incident-response procedures and that the supply of medicines was not affected. The company has not confirmed that data was stolen, nor the numbers given by the group. Inception is a new group that also claimed attacks on other large pharmaceutical companies at around the same time.",
    "status_note": "Some outlets headlined this as confirmed; Roche's own statement only confirms an investigation.",
    "sources": [
     {
@@ -5068,6 +5081,16 @@
      "name": "BioProcess International",
      "url": "https://www.bioprocessintl.com/bioprocess-insider/roche-held-for-ransom-as-large-cyberattack-sees-company-data-stolen",
      "kind": "news"
+    },
+    {
+     "name": "BankInfoSecurity",
+     "url": "https://bankinfosecurity.com/ransomware-newcomer-claims-hacks-on-3-pharma-giants-a-33615",
+     "kind": "news"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-12-04/hackergruppe-droht-roche-mit-datenveroeffentlichung",
+     "kind": "news"
     }
    ],
    "org": "Roche",
@@ -5077,19 +5100,28 @@
      "date": "2026-12-21",
      "change": "Rechecked: Roche still only confirms an investigation with external experts",
      "source": "https://www.swissinfo.ch/eng/pharma-health/the-roche-group-hit-by-a-cyberattack/92486092"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, specific advice, added reports on Inception's other pharma claims",
+     "source": "https://bankinfosecurity.com/ransomware-newcomer-claims-hacks-on-3-pharma-giants-a-33615"
     }
    ],
    "place": {
     "name": "Basel",
     "lat": 47.5596,
     "lon": 7.5886
-   }
+   },
+   "advice": [
+    "Be wary of emails, letters or calls that mention Roche, a medicine or a clinical study and ask for personal or health details.",
+    "If you receive a message from Roche about this incident, check that it is genuine via Roche's official website before acting on it."
+   ]
   },
   {
    "id": "doordash-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "title": "DoorDash breach: 274 million email addresses in stolen data",
    "country": "US",
    "sector": "Delivery",
@@ -5105,10 +5137,11 @@
     "phone numbers",
     "addresses"
    ],
-   "summary": "DoorDash disclosed that attackers using AI tools exploited a flaw and accessed names, emails, phone numbers and delivery addresses. Have I Been Pwned verified a set of 273.9 million unique emails. The CABAL group claimed the attack. DoorDash has not confirmed the number of affected users.",
+   "summary": "DoorDash disclosed on 3 December 2026 that attackers using AI tools had exploited a weakness in its systems and accessed user contact information. Names, email addresses, phone numbers and delivery addresses were affected, and according to the company and news reports users in four countries are concerned. Have I Been Pwned later verified 273.9 million unique email addresses in the stolen data, and the group The CABAL claimed the attack. DoorDash published a statement for customers but has not confirmed how many users are affected.",
    "advice": [
-    "Check your email on haveibeenpwned.com.",
-    "Expect delivery-themed phishing."
+    "Check your email address on haveibeenpwned.com.",
+    "Be careful with texts or emails about a DoorDash order, refund or account problem – open the DoorDash app yourself instead of clicking links.",
+    "Be suspicious of unexpected calls or messages that quote your delivery address to sound trustworthy."
    ],
    "sources": [
     {
@@ -5120,10 +5153,28 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
      "kind": "news"
+    },
+    {
+     "name": "DoorDash (statement)",
+     "url": "https://help.doordash.com/en-ca/consumers/article/our-response-to-a-recent-cybersecurity-incident",
+     "kind": "official"
+    },
+    {
+     "name": "BleepingComputer (disclosure)",
+     "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+     "kind": "news"
     }
    ],
    "org": "DoorDash",
-   "hibp": "DoorDash2026"
+   "hibp": "DoorDash2026",
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, specific advice, added DoorDash's own statement",
+     "source": "https://help.doordash.com/en-ca/consumers/article/our-response-to-a-recent-cybersecurity-incident"
+    }
+   ]
   },
   {
    "id": "mizuno-2026-12",
@@ -10009,7 +10060,7 @@
    "id": "adt-2026-04",
    "date": "2026-04-20",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "ADT",
    "title": "ADT breach: personal data of 5.5 million customers stolen",
    "country": "US",
@@ -10017,7 +10068,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "ADT disclosed in an SEC filing that attackers accessed cloud environments. ShinyHunters stole personal data of about 5.5 million customers.",
+   "summary": "US home security company ADT confirmed in April 2026 that attackers had broken into its cloud systems and taken customer data, and reported the incident in a filing with the US Securities and Exchange Commission. The ShinyHunters group claimed the theft. According to news reports, the stolen information includes names and partial Social Security numbers, and the attackers began leaking data online. Have I Been Pwned later listed about 5.5 million email addresses from the breach.",
    "sources": [
     {
      "name": "SOCRadar",
@@ -10033,13 +10084,25 @@
      "name": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/breach/ADT",
      "kind": "researcher"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/home-security-giant-adt-data-breach-affects-55-million-people",
+     "kind": "news"
+    },
+    {
+     "name": "TechRepublic",
+     "url": "https://techrepublic.com/article/news-adt-data-breach-millions-customer-records",
+     "kind": "news"
     }
    ],
    "actor": "ShinyHunters",
    "records": 5500000,
    "records_basis": "verified by HIBP",
    "data_types": [
-    "personal data"
+    "names",
+    "emails",
+    "partial Social Security numbers"
    ],
    "hibp": "ADT",
    "history": [
@@ -10047,9 +10110,19 @@
      "date": "2026-12-21",
      "change": "Listed on Have I Been Pwned (5.5M email addresses)",
      "source": "https://haveibeenpwned.com/breach/ADT"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: longer summary, specific data types and advice, added BleepingComputer and TechRepublic",
+     "source": "https://bleepingcomputer.com/news/security/home-security-giant-adt-data-breach-affects-55-million-people"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-24",
+   "advice": [
+    "Check your email address on haveibeenpwned.com.",
+    "Be wary of calls or emails claiming to be from ADT that ask for payment, account or Social Security details – contact ADT through its official number instead.",
+    "If you live in the US and were affected, consider freezing your credit with the three credit bureaus."
+   ]
   },
   {
    "id": "fbi-surveillance-2026-04",
