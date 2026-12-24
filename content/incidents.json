@@ -15091,7 +15091,7 @@
    "type": "other",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "At a media conference, the cantonal administration of Appenzell Innerrhoden gave journalists a USB stick that, by mistake, also contained highly sensitive data, according to Blick including salary information and lists of debtors. The canton confirmed the data breach.",
+   "summary": "At a media conference in spring 2026, the cantonal administration of Appenzell Innerrhoden handed journalists a USB stick that, by mistake, held highly sensitive internal files instead of only the press material. According to Blick, the files included salary information and lists of debtors. The mix-up became public in early April 2026 and the canton confirmed the data breach. It was not a cyberattack but a handling error inside the administration.",
    "status_note": "Not a cyberattack: a data handling error confirmed by the canton.",
    "data_types": [
     "salary data",
@@ -15115,16 +15115,26 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-04-02/appenzell-innerrhoden-gibt-sensible-daten-an-medien-weiter",
      "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/en/news/switzerland/canton-inadvertently-hands-over-highly-sensitive-data-to-journalists-3171460.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.srf.ch/news/schweiz/datenpanne-in-innerrhoden-kantonale-verwaltung-gibt-aus-versehen-sensible-daten-an-zeitung"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, blue News added as further source",
+     "source": "https://www.bluewin.ch/en/news/switzerland/canton-inadvertently-hands-over-highly-sensitive-data-to-journalists-3171460.html"
     }
    ]
   },
