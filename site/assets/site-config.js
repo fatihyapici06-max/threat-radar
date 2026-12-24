@@ -45,6 +45,6 @@ window.SITE = {
   // mode "paid": paid checks and packs – also set MODE = "both" in worker/wrangler.toml. Prices shown here only.
   // turnstileSiteKey: public site key of the Cloudflare Turnstile widget (bot check for the free AI check).
   // If the endpoint can't be reached, the site quietly stays fully local (no AI box, no online link check).
-  aiCheck: { endpoint: "https://ai.cyber-warning.ch", mode: "free", turnstileSiteKey: "", priceSingle: "CHF 2.50", pricePack: "CHF 9.00", packSize: 5 },
+  aiCheck: { endpoint: "https://ai.cyber-warning.ch", mode: "free", turnstileSiteKey: "0x4AAAAAAHAGp8d8vbJ-lt9Z", priceSingle: "CHF 2.50", pricePack: "CHF 9.00", packSize: 5 },
   affiliateLabel: "Advertisement"
 };
