@@ -7489,7 +7489,7 @@
    "id": "pizza-hut-jp-2026-10",
    "date": "2026-10-23",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Pizza Hut Japan",
    "title": "Pizza Hut Japan: 4 million records exposed via payment system flaw",
    "country": "JP",
@@ -7497,15 +7497,20 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Pizza Hut Japan says an attacker exploited a vulnerability in its online-ordering payment interface on 19 October. On 17 December it reported a much larger scope: 4,074,382 records including user IDs, emails, phone numbers and order records, plus the last four digits and expiry dates of 14,570 cards. It notified Japan's Personal Information Protection Commission.",
+   "summary": "Pizza Hut Japan says an attacker exploited a weakness in the payment interface of its online ordering system on 19 October 2026. In its first report the scope was unclear; on 17 December the company said 4,074,382 records were affected, including user IDs, email addresses, phone numbers and order records. For 14,570 payment cards, the last four digits and expiry dates were also exposed. The company reported the incident to Japan's Personal Information Protection Commission.",
    "sources": [
     {
      "name": "Keitai Watch (Impress)",
      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165706.html",
      "kind": "news"
+    },
+    {
+     "name": "CyberInsider",
+     "url": "https://cyberinsider.com/pizza-hut-japan-data-breach/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "records": 4074382,
    "records_basis": "confirmed",
    "data_types": [
@@ -7517,7 +7522,15 @@
    ],
    "advice": [
     "Check your card statement for unknown charges.",
-    "Change your Pizza Hut password and any password you reused."
+    "Change your Pizza Hut password and any password you reused.",
+    "Be wary of emails or SMS about Pizza Hut orders, refunds or vouchers – the attackers may know your order history and phone number."
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: second source added, summary and advice refined",
+     "source": "https://cyberinsider.com/pizza-hut-japan-data-breach/"
+    }
    ]
   },
   {
@@ -14613,7 +14626,7 @@
    "type": "outage",
    "status": "reported",
    "confidence": 75,
-   "summary": "Social network X failed in two waves on 16 February 2026: from about 2 pm Central European Time for more than an hour, and again from about 7:20 pm for around an hour. Tens of thousands of users in the US and UK reported problems on Downdetector. X gave no cause.",
+   "summary": "Social network X failed in two waves on 16 February 2026, a public holiday in the US (Presidents' Day): from about 2 pm Central European Time for more than an hour, and again from about 7:20 pm for around an hour. Most reports came from the US and the UK, with users in India also affected. At the peak, Downdetector logged more than 40,000 problem reports, according to IBTimes. X gave no cause, and no sign of an attack was reported.",
    "status_note": "No sign of an attack reported; X gave no statement.",
    "sources": [
     {
@@ -14625,16 +14638,26 @@
      "name": "Business Today",
      "url": "https://www.businesstoday.in/technology/story/x-outage-hits-users-in-us-and-india-thousands-report-access-issues-516360-2026-02-16",
      "kind": "news"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/x-outage-global-disruption-1779541",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.techradar.com/news/live/x-down-february-2026"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: peak number of outage reports added, summary expanded",
+     "source": "https://www.ibtimes.co.uk/x-outage-global-disruption-1779541"
     }
    ]
   },
