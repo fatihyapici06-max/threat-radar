@@ -4558,14 +4558,14 @@
    "id": "lges-2026-12",
    "date": "2026-12-07",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-24",
    "title": "LG Energy Solution halts battery production after attack",
    "country": "KR",
    "sector": "Manufacturing",
    "type": "disruption",
    "status": "confirmed",
    "confidence": 95,
-   "summary": "The Tesla and GM supplier shut down battery production in South Korea and abroad after an attack; seven US plants later restarted.",
+   "summary": "LG Energy Solution, a large South Korean battery maker that supplies Tesla and General Motors, said on 7 December 2026 that a cyberattack had forced it to stop production at its battery plants in South Korea and abroad. Reports say all 15 of its factories worldwide were halted. Seven US plants were the first to restart, and by about 10 December the company was reported to have restarted all 15 plants. The sources used do not name a confirmed attacker or say whether data was stolen.",
    "sources": [
     {
      "name": "Insurance Journal (Bloomberg list)",
@@ -4576,9 +4576,39 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
      "kind": "news"
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-after-cyberattack",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/lg-energy-cyberattack-factories",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "kind": "news"
+    },
+    {
+     "name": "Microgrid Media",
+     "url": "https://mgrid.org/2026/12/10/lg-energy-solution-restarts-all-15-battery-plants-after-cyberattack-with-u-s-storage-lines-first",
+     "kind": "news"
     }
    ],
-   "org": "LG Energy Solution"
+   "org": "LG Energy Solution",
+   "status_note": "Attack and production halt confirmed by the company; attacker and any data theft not confirmed in the sources used.",
+   "actor": null,
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: sources added, summary expanded with restart of all 15 plants",
+     "source": "https://mgrid.org/2026/12/10/lg-energy-solution-restarts-all-15-battery-plants-after-cyberattack-with-u-s-storage-lines-first"
+    }
+   ]
   },
   {
    "id": "mobiliar-2026-12",
@@ -6056,7 +6086,7 @@
    "id": "tower-records-jp-2026-11",
    "date": "2026-11-23",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "org": "Tower Records Japan",
    "title": "Tower Records Japan: 11 million customer records stolen",
    "country": "JP",
@@ -6064,7 +6094,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "About 11 million customer records were stolen from Tower Records Japan, the company disclosed in November 2026. Reports say about 10.2 million of them were login records of online shop members. The retailer paused online shipping while it investigated and later restarted it.",
+   "summary": "Tower Records Japan disclosed in November 2026 that about 11 million customer records had been stolen from its systems. According to reports, about 10.2 million of them were login records of members of its online shop. The music retailer paused shipping from the online shop while it investigated and restarted it later. The company has not said publicly who was behind the attack.",
    "sources": [
     {
      "name": "Cyber Management Alliance (Nov roundup)",
@@ -6080,21 +6110,36 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records",
      "kind": "news"
+    },
+    {
+     "name": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/threats/news-tower-records-japan-data-breach-10m-logins-apac/",
+     "kind": "news"
     }
    ],
    "records": 11000000,
    "records_basis": "confirmed",
    "data_types": [
-    "customer records"
+    "customer records",
+    "login details"
    ],
    "history": [
     {
      "date": "2026-12-22",
      "change": "Second source added and summary expanded",
      "source": "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: source added, summary, data types and advice expanded",
+     "source": "https://www.esecurityplanet.com/threats/news-tower-records-japan-data-breach-10m-logins-apac/"
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-24",
+   "advice": [
+    "If you have a Tower Records Japan online account, change its password and change it anywhere else you used the same one.",
+    "Be careful with emails or messages that mention your Tower Records order or account and ask you to log in or pay."
+   ]
   },
   {
    "id": "rakuten-sec-2026-11",
