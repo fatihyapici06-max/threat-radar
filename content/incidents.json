@@ -7506,7 +7506,7 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Pizza Hut Japan says an attacker exploited a weakness in the payment interface of its online ordering system on 19 October 2026. In its first report the scope was unclear; on 17 December the company said 4,074,382 records were affected, including user IDs, email addresses, phone numbers and order records. For 14,570 payment cards, the last four digits and expiry dates were also exposed. The company reported the incident to Japan's Personal Information Protection Commission.",
+   "summary": "Pizza Hut Japan says an attacker exploited a weakness in the payment interface of its online ordering system on 19 October 2026. On 17 December it reported a much larger scope than first known: 4,074,382 records were affected, including user IDs, email addresses, phone numbers and order records. For 14,570 payment cards, the last four digits and expiry dates were also exposed. The company reported the incident to Japan's Personal Information Protection Commission.",
    "sources": [
     {
      "name": "Keitai Watch (Impress)",
