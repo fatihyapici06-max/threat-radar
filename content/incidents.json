@@ -14829,7 +14829,7 @@
    "type": "outage",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "A power failure in the Aachen data centre of municipal IT provider regio iT on 3 March 2026 caused a major outage. Many town halls and district offices in North Rhine-Westphalia that rely on the provider could not offer their usual services, and citizen services were limited for some time.",
+   "summary": "On 3 March 2026 a power failure hit the Aachen data centre of regio iT, an IT service provider used by many municipalities, and caused a major outage. Town halls and district offices across North Rhine-Westphalia that rely on regio iT could not offer many of their usual services, and city websites, online portals and email were also affected. According to the provider and media reports, the cause was the power failure and not a cyberattack. Citizen services remained limited until the systems were running again.",
    "status_note": "Not a cyberattack: a power failure in the data centre, according to the provider and reports.",
    "sources": [
     {
@@ -14851,16 +14851,26 @@
      "name": "Kommunaler Notbetrieb",
      "url": "https://kommunaler-notbetrieb.de/2026/03/03/it-dienstleister-regio-it/",
      "kind": "researcher"
+    },
+    {
+     "name": "ZfK",
+     "url": "https://www.zfk.de/digitalisierung/it/stromausfall-in-aachen-legt-it-service-und-zahlreiche-verwaltungen-in-nrw-lahm",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://borncity.com/blog/2026/03/03/grossstoerung-im-rechenzentrum-der-regio-it-gmbh-aachen-am-3-maerz-2026/"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: source added, summary expanded",
+     "source": "https://www.zfk.de/digitalisierung/it/stromausfall-in-aachen-legt-it-service-und-zahlreiche-verwaltungen-in-nrw-lahm"
     }
    ]
   },
