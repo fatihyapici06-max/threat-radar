@@ -79,7 +79,16 @@
   // Sends per page view: path, active reading time, scroll depth, previous page on this site, a few tool events.
   (() => {
     const api = ((S.aiCheck || {}).endpoint || "").replace(/\/$/, "");
-    if (!api || navigator.doNotTrack === "1" || !navigator.sendBeacon || /^(localhost|127\.)/.test(location.hostname)) { window.cwTrack = () => {}; return; }
+    // owner opt-out for this browser: open any page with ?notrack=1 (undo with ?notrack=0)
+    let mine = false;
+    try {
+      const nt = new URLSearchParams(location.search).get("notrack");
+      if (nt === "1") localStorage.setItem("cw_notrack", "1");
+      if (nt === "0") localStorage.removeItem("cw_notrack");
+      mine = localStorage.getItem("cw_notrack") === "1";
+      if (nt === "1" || nt === "0") { const b = document.createElement("div"); b.textContent = mine ? "Statistik: Ihre Besuche in diesem Browser werden nicht mehr gezählt." : "Statistik: Ihre Besuche werden wieder gezählt."; b.style.cssText = "position:fixed;bottom:12px;left:12px;right:12px;z-index:99;background:#111827;color:#fff;padding:10px 14px;border-radius:10px;font:14px system-ui;text-align:center"; document.body.appendChild(b); setTimeout(() => b.remove(), 6000); }
+    } catch { /* storage blocked */ }
+    if (!api || mine || navigator.doNotTrack === "1" || !navigator.sendBeacon || /^(localhost|127\.)/.test(location.hostname)) { window.cwTrack = () => {}; return; }
     const path = location.pathname.replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
     let ref = "";
     try { const r = new URL(document.referrer); ref = r.host === location.host ? (r.pathname.replace(/\.html$/, "").replace(/\/index$/, "/") || "/") : r.hostname.replace(/^www\./, ""); } catch { /* direct */ }
