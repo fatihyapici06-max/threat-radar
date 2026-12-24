@@ -151,6 +151,76 @@ async function google(env, p) {
   } catch (e) { return { error: String(e.message || e) }; }
 }
 
+
+// ---------- anonymous usage statistics (no cookies, no IP, no identifiers) ----------
+const PATH_OK = /^\/[A-Za-z0-9/_.\-]{0,150}$/;
+const EV = { out: 1, search: 1, check: 1, ai: 1, newsletter: 1 };
+export async function metric(req, env) {
+  const ok = new Response(null, { status: 204 });
+  const allowed = (env.ALLOWED_ORIGINS || "").split(",").map((x) => x.trim());
+  if (!allowed.includes(req.headers.get("Origin") || "") || !env.METRICS) return ok;
+  const raw = await req.text();
+  if (raw.length > 4000) return ok;
+  let b; try { b = JSON.parse(raw); } catch { return ok; }
+  const p = String(b.p || ""); if (!PATH_OK.test(p)) return ok;
+  const r = String(b.r || "").slice(0, 100).replace(/[^A-Za-z0-9/_.\-]/g, "");
+  const dev = b.w === "mobile" ? "mobile" : "desktop";
+  const lang = /^[a-z]{2}$/.test(b.l || "") ? b.l : "";
+  const cc = (req.cf && req.cf.country) || "";
+  const t = Math.max(0, Math.min(1800, Number(b.t) || 0)), sc = Math.max(0, Math.min(100, Number(b.s) || 0)), first = b.f ? 1 : 0;
+  // blobs: kind, path, name, value, previous page/site, device, country, language
+  // doubles: views, active seconds, scroll %, read to the end
+  env.METRICS.writeDataPoint({ indexes: [first ? "view" : "more"], blobs: [first ? "view" : "more", p, "", "", first ? r : "", dev, cc, lang], doubles: [first, t, first ? sc : 0, first && sc >= 90 ? 1 : 0] });
+  for (const e of (Array.isArray(b.e) ? b.e : []).slice(0, 10)) {
+    if (!Array.isArray(e) || !EV[e[0]]) continue;
+    const v = String(e[1] || "").toLowerCase().replace(/[\u0000-\u001f<>"]/g, "").slice(0, 60);
+    env.METRICS.writeDataPoint({ indexes: ["ev"], blobs: ["ev", p, e[0], v, "", dev, cc, lang], doubles: [0, 0, 0, 0] });
+  }
+  return ok;
+}
+
+async function aeSql(env, sql) {
+  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/analytics_engine/sql`, {
+    method: "POST", headers: { Authorization: "Bearer " + env.CF_ANALYTICS_TOKEN }, body: sql + " FORMAT JSON",
+  });
+  const txt = await r.text();
+  if (!r.ok) throw new Error("Analytics Engine: " + txt.slice(0, 200));
+  return JSON.parse(txt).data || [];
+}
+async function behaviour(env, p) {
+  if (!env.CF_ANALYTICS_TOKEN || !env.CF_ACCOUNT_ID) return { off: true };
+  const days = RANGES[p.range];
+  const T = "cyber_warning_metrics";
+  const where = [`timestamp > NOW() - INTERVAL '${days}' DAY`];
+  const safe = (x) => String(x).replace(/[^A-Za-z0-9/_.\-]/g, "");
+  if (p.path) where.push(`blob2 LIKE '%${safe(p.path)}%'`);
+  if (p.country) where.push(`blob7 = '${safe(p.country)}'`);
+  if (p.device) where.push(`blob6 = '${safe(p.device)}'`);
+  const W = where.join(" AND ");
+  const si = "_sample_interval";
+  try {
+    const [pages, series, flows, events, entries] = await Promise.all([
+      aeSql(env, `SELECT blob2 AS k, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs, SUM(${si} * double3) AS scroll, SUM(${si} * double4) AS ends FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY k ORDER BY views DESC LIMIT 100`),
+      aeSql(env, `SELECT ${days === 1 ? "toStartOfHour" : "toStartOfDay"}(timestamp) AS d, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY d ORDER BY d`),
+      aeSql(env, `SELECT blob5 AS f, blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND blob5 LIKE '/%' GROUP BY f, k ORDER BY n DESC LIMIT 40`),
+      aeSql(env, `SELECT blob3 AS ev, blob4 AS v, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'ev' GROUP BY ev, v ORDER BY n DESC LIMIT 300`),
+      aeSql(env, `SELECT blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND NOT (blob5 LIKE '/%') GROUP BY k ORDER BY n DESC LIMIT 30`),
+    ]);
+    const num = (x) => Number(x) || 0;
+    const pg = pages.map((x) => ({ k: x.k, views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0, scroll: num(x.views) ? num(x.scroll) / num(x.views) : 0, ends: num(x.views) ? num(x.ends) / num(x.views) : 0 })).filter((x) => x.views > 0);
+    const ev = (name) => events.filter((x) => x.ev === name).map((x) => ({ k: x.v, n: num(x.n) }));
+    const search = ev("search");
+    return {
+      hourly: days === 1,
+      series: series.map((x) => ({ d: String(x.d).replace(" ", "T"), views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0 })),
+      pages: pg, flows: flows.map((x) => ({ k: x.f + " → " + x.k, n: num(x.n) })), entries: entries.map((x) => ({ k: x.k, n: num(x.n) })),
+      checks: ev("check"), ai: ev("ai"), out: ev("out"), newsletter: ev("newsletter").reduce((s, x) => s + x.n, 0),
+      searchFound: search.filter((x) => x.k === "found").reduce((s, x) => s + x.n, 0),
+      missing: search.filter((x) => x.k.startsWith("missing:")).map((x) => ({ k: x.k.slice(8), n: x.n })),
+    };
+  } catch (e) { return { error: String(e.message || e) }; }
+}
+
 // ---------- Bing (optional) ----------
 async function bing(env) {
   if (!env.BING_API_KEY) return { off: true };
@@ -190,10 +260,10 @@ async function own(env) {
 
 export async function adminData(env, ctx, sp) {
   const p = params(sp);
-  const src = ["cf", "google", "own", "bing"].includes(sp.get("src")) ? sp.get("src") : "cf";
+  const src = ["cf", "google", "own", "bing", "beh"].includes(sp.get("src")) ? sp.get("src") : "cf";
   const k = "admin:v2:" + src + ":" + JSON.stringify(p);
   if (!sp.has("fresh")) { const c = await env.STORE.get(k, "json"); if (c) return c; }
-  const data = src === "cf" ? await cloudflare(env, p) : src === "google" ? await google(env, p) : src === "bing" ? await bing(env) : await own(env);
+  const data = src === "beh" ? await behaviour(env, p) : src === "cf" ? await cloudflare(env, p) : src === "google" ? await google(env, p) : src === "bing" ? await bing(env) : await own(env);
   const out = { at: new Date().toISOString(), src, p, data };
   if (!data.error) ctx.waitUntil(env.STORE.put(k, JSON.stringify(out), { expirationTtl: 900 }));
   return out;
@@ -214,7 +284,7 @@ h2{font-size:15px;margin:0 0 8px;display:flex;justify-content:space-between;alig
 td.n,th.n{text-align:right;white-space:nowrap}tr.c{cursor:pointer}tr.c:hover{background:#f8fafc}.w{word-break:break-all}.meter{height:4px;background:#e0e7ff;border-radius:2px;margin-top:3px}.meter i{display:block;height:4px;background:var(--a);border-radius:2px}
 .note{color:var(--m);font-size:12px}.err{color:var(--r)}svg text{font-size:10px;fill:#6b7280}.tbl{max-height:420px;overflow:auto}
 </style></head><body>
-<header><h1>Cyber Warning · Statistik</h1><nav id="tabs"><button data-t="cf" class="on">Besucher</button><button data-t="google">Google-Suche</button><button data-t="own">Inhalte &amp; KI</button></nav><span class="note" id="at"></span></header>
+<header><h1>Cyber Warning · Statistik</h1><nav id="tabs"><button data-t="cf" class="on">Besucher</button><button data-t="beh">Verhalten</button><button data-t="google">Google-Suche</button><button data-t="own">Inhalte &amp; KI</button></nav><span class="note" id="at"></span></header>
 <main id="m"><p class="note">Lädt…</p></main>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -226,7 +296,7 @@ let tab=new URLSearchParams(location.hash.slice(1)).get("t")||"cf";
 let st=Object.fromEntries(new URLSearchParams(location.hash.slice(1)));delete st.t;st.range=st.range||"30";
 const save=()=>{const u=new URLSearchParams({t:tab,...st});for(const[k,v]of[...u])if(!v)u.delete(k);location.hash=u.toString()};
 const LAB={country:"Land",notcountry:"ohne Länder",path:"Seite enthält",ref:"Herkunft",device:"Gerät",browser:"Browser",os:"System",q:"Suchbegriff enthält",page:"Seite enthält",gcountry:"Land",gdevice:"Gerät"};
-const CF_KEYS=["country","notcountry","path","ref","device","browser","os"],G_KEYS=["q","page","gcountry","gdevice"];
+const CF_KEYS=["country","notcountry","path","ref","device","browser","os"],G_KEYS=["q","page","gcountry","gdevice"],B_KEYS=["path","country","device"];
 function chart(rows,key,lab,hourly){if(!rows.length)return'<p class="note">Keine Daten im Zeitraum.</p>';const W=1000,H=180,P=28,mx=Math.max(1,...rows.map(r=>r[key]));const bw=(W-P)/rows.length;
  let s='<svg viewBox="0 0 '+W+' '+(H+22)+'" width="100%" role="img">';for(let i=0;i<=4;i++){const y=H-(H-10)*i/4;s+='<line x1="'+P+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="#f0f0f0"/><text x="0" y="'+(y+3)+'">'+fmt(mx*i/4)+'</text>'}
  rows.forEach((r,i)=>{const h=(H-10)*r[key]/mx,x=P+i*bw;s+='<rect x="'+(x+1)+'" y="'+(H-h)+'" width="'+Math.max(1,bw-2)+'" height="'+h+'" fill="#2563eb" rx="2"><title>'+esc(r.d)+': '+fmt(r[key])+' '+lab+'</title></rect>';
@@ -237,7 +307,7 @@ const tables={};
 function csv(id){const t=tables[id];if(!t)return;const lines=[t.cols.map(c=>c[0]).join(";")].concat(t.rows.map(r=>t.cols.map(c=>String(r[c[1]]??"").replace(/;/g,",")).join(";")));const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\\ufeff"+lines.join("\\n")],{type:"text/csv"}));a.download=id+".csv";a.click()}
 function block(id,title,rows,cols,filterKey,note){tables[id]={rows,cols,filterKey};return'<div class="card"><h2>'+title+'<a data-csv="'+id+'">CSV</a></h2>'+(note?'<p class="note">'+note+"</p>":"")+table(id,rows,cols,!!filterKey)+"</div>"}
 function bar(keys){const r=st.range;let h='<div class="card"><div class="bar"><label>Zeitraum<select id="f-range">'+[["1","24 Stunden"],["7","7 Tage"],["30","30 Tage"],["90","90 Tage"]].map(o=>'<option value="'+o[0]+'"'+(r===o[0]?" selected":"")+">"+o[1]+"</option>").join("")+"</select></label>";
- if(tab==="cf")h+='<label>Seite enthält<input id="f-path" value="'+esc(st.path||"")+'" placeholder="/incident"></label><label>Land (2 Buchst.)<input id="f-country" value="'+esc(st.country||"")+'" placeholder="CH" size="4"></label><label>Länder ausblenden<input id="f-notcountry" value="'+esc(st.notcountry||"")+'" placeholder="US,IN"></label><label>Gerät<select id="f-device"><option value="">alle</option>'+["desktop","mobile","tablet"].map(d=>'<option'+(st.device===d?" selected":"")+">"+d+"</option>").join("")+"</select></label>";
+ if(tab==="cf"||tab==="beh")h+='<label>Seite enthält<input id="f-path" value="'+esc(st.path||"")+'" placeholder="/incident"></label><label>Land (2 Buchst.)<input id="f-country" value="'+esc(st.country||"")+'" placeholder="CH" size="4"></label>'+(tab==="cf"?'<label>Länder ausblenden<input id="f-notcountry" value="'+esc(st.notcountry||"")+'" placeholder="US,IN"></label>':'')+'<label>Gerät<select id="f-device"><option value="">alle</option>'+["desktop","mobile","tablet"].map(d=>'<option'+(st.device===d?" selected":"")+">"+d+"</option>").join("")+"</select></label>";
  if(tab==="google")h+='<label>Suchbegriff enthält<input id="f-q" value="'+esc(st.q||"")+'" placeholder="phishing"></label><label>Seite enthält<input id="f-page" value="'+esc(st.page||"")+'" placeholder="/incident/"></label><label>Gerät<select id="f-gdevice"><option value="">alle</option>'+["DESKTOP","MOBILE","TABLET"].map(d=>'<option'+(st.gdevice===d?" selected":"")+">"+d+"</option>").join("")+"</select></label>";
  h+='<button class="s p" id="f-go">Anwenden</button><button class="s" id="f-clear">Filter löschen</button><button class="s" id="f-fresh" title="Zwischenspeicher umgehen">Neu laden</button></div>';
  const act=keys.filter(k=>st[k]);if(act.length)h+='<div class="chips" style="margin-top:8px">'+act.map(k=>'<span class="chip" data-k="'+k+'">'+LAB[k]+": "+esc(k==="country"?cname(st[k]):k==="gcountry"?g3(st[k]):st[k])+"</span>").join("")+"</div>";
@@ -268,13 +338,23 @@ function renderG(d){const x=d.data;let h=bar(G_KEYS);if(x.off)return h+'<div cla
  if(x.chances.length)h+=block("chancen","Chancen: oft gesehen, selten geklickt",x.chances,C,"q","Position 4–20 und Klickrate unter 5 %. Hier lohnt sich ein besserer Titel oder ein eigener Ratgeber.");
  h+='<div class="grid">'+block("suchbegriffe","Suchbegriffe",x.queries,C,"q")+block("gseiten","Seiten in Google",x.pages,[["Seite","k",r=>esc(r.k.replace("https://cyber-warning.ch",""))]].concat(C.slice(1)),"page")+"</div>";
  h+='<div class="grid">'+block("glaender","Länder",x.countries,[["Land","k",r=>esc(g3(r.k))]].concat(C.slice(1)),"gcountry")+block("ggeraete","Geräte",x.devices,C,"gdevice")+"</div>";return h}
+
+const mmss=s=>{s=Math.round(s||0);return s<60?s+" s":Math.floor(s/60)+" min "+String(s%60).padStart(2,"0")+" s"};
+function renderBeh(d){const x=d.data;let h=bar(B_KEYS);if(x.off)return h+'<div class="card note">Nicht verbunden.</div>';if(x.error)return h+'<div class="card err">'+esc(x.error)+'</div>';
+ const v=sum(x.pages,"views"),avg=v?x.pages.reduce((s,r)=>s+r.avg*r.views,0)/v:0,ends=v?x.pages.reduce((s,r)=>s+r.ends*r.views,0)/v:0,chk=sum(x.checks,"n"),ai=sum(x.ai,"n"),miss=sum(x.missing,"n");
+ h+='<div class="kpis">'+[["Seitenaufrufe (gemessen)",fmt(v)],["Ø aktive Lesezeit",mmss(avg)],["bis zum Ende gelesen",pct(ends)],["Nachrichten geprüft",fmt(chk)],["KI-Prüfungen",fmt(ai)],["Firmen-Suchen gefunden / nicht",fmt(x.searchFound)+" / "+fmt(miss)],["Newsletter-Anmeldungen",fmt(x.newsletter)]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+"</span></div>").join("")+"</div>";
+ h+='<div class="card"><h2>Ø aktive Lesezeit '+(x.hourly?"pro Stunde":"pro Tag")+'</h2>'+chart(x.series.map(r=>({d:x.hourly?r.d:r.d.slice(0,10),avg:Math.round(r.avg)})),"avg","Sekunden",x.hourly)+'<p class="note">Eigene Messung ohne Cookies und ohne IP-Adressen: Es zählt nur die Zeit, in der der Tab sichtbar ist. Startet am Tag der Einführung – ältere Tage sind leer.</p></div>';
+ h+=block("bseiten","Seiten: Lesezeit und Scrolltiefe",x.pages,[["Seite","k"],["Aufrufe","views"],["Ø Zeit","avg",r=>mmss(r.avg)],["Ø gescrollt","scroll",r=>Math.round(r.scroll)+" %"],["bis Ende","ends",r=>pct(r.ends)]],"path","Kurze Zeit und wenig Scrollen = Leute finden nicht, was sie suchen. Klick auf eine Zeile filtert.");
+ h+='<div class="grid">'+block("flows","Wege: von Seite → zu Seite",x.flows,[["Weg","k"],["Anzahl","n"]])+block("einstieg","Einstiegsseiten (von aussen)",x.entries,[["Seite","k"],["Besuche","n"]],"path")+"</div>";
+ h+='<div class="grid">'+block("fehlt","Gesucht, aber nicht gefunden",x.missing,[["Suchbegriff (Firma prüfen)","k"],["Anzahl","n"]],null,"Firmen, nach denen gesucht wurde, zu denen es keinen Fall gibt – Kandidaten für den Agenten.")+block("check","Nachrichten-Check: Ergebnis",x.checks.map(r=>({k:{high:"Betrug sehr wahrscheinlich",mid:"verdächtig",low:"wenig verdächtig",none:"keine Warnzeichen"}[r.k]||r.k,n:r.n})),[["Ergebnis","k"],["Anzahl","n"]])+"</div>";
+ h+='<div class="grid">'+block("kiv","KI-Prüfung: Urteil",x.ai.map(r=>({k:{scam:"Betrug",likely_scam:"wahrscheinlich Betrug",unclear:"unklar",likely_legit:"wahrscheinlich echt"}[r.k]||r.k,n:r.n})),[["Urteil","k"],["Anzahl","n"]])+block("out","Klicks auf andere Websites",x.out,[["Ziel","k"],["Klicks","n"]],null,"z. B. Meldestellen, Quellen, Have I Been Pwned")+"</div>";return h}
 function renderOwn(d){const x=d.data,s=x.site||{};let h='<div class="kpis">'+[["Vorfälle total",fmt(s.total)],["davon Schweiz",fmt(s.ch)],["neu (7 Tage)",fmt(s.last7)],["neu (30 Tage)",fmt(s.last30)],["noch dünne Fälle",fmt(s.thin)],["KI-Prüfungen heute",fmt((x.ai.at(-1)||{}).n)],["KI-Prüfungen 30 Tage",fmt(sum(x.ai,"n"))],["Rückmeldungen (90 T.)",fmt(x.feedback)]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+"</span></div>").join("")+"</div>";
  h+='<div class="card"><h2>KI-Prüfungen pro Tag</h2>'+chart(x.ai,"n","Prüfungen")+'<p class="note">Limit: 5 pro Person und Tag, 1000 insgesamt. Agent-Daten zuletzt aktualisiert: '+(s.updated?new Date(s.updated).toLocaleString("de-CH"):"–")+"</p></div>";
  h+='<div class="card"><h2>Erfasste Vorfälle pro Monat</h2>'+chart((s.byMonth||[]).map(r=>({d:r.k+"-01",n:r.n})),"n","Vorfälle")+"</div>";
  h+='<div class="grid">'+block("vlaender","Vorfälle nach Land",(s.byCountry||[]).map(r=>({k:r.k,n:r.n})),[["Land","k",r=>esc(cname(r.k))],["Fälle","n"]])+block("vtyp","Vorfälle nach Art",s.byType||[],[["Art","k"],["Fälle","n"]])+"</div>";return h}
 async function load(fresh){save();document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===tab));$("#at").textContent="Lädt…";
- const keys=tab==="cf"?CF_KEYS:tab==="google"?G_KEYS:[];const q=new URLSearchParams({src:tab,range:st.range||"30"});for(const k of keys)if(st[k])q.set(k,st[k]);if(fresh)q.set("fresh","1");
+ const keys=tab==="cf"?CF_KEYS:tab==="beh"?B_KEYS:tab==="google"?G_KEYS:[];const q=new URLSearchParams({src:tab,range:st.range||"30"});for(const k of keys)if(st[k])q.set(k,st[k]);if(fresh)q.set("fresh","1");
  const r=await fetch("/admin/data?"+q,{credentials:"same-origin"});if(!r.ok){$("#m").innerHTML='<p class="err">Kein Zugriff ('+r.status+"). Seite neu laden, um dich neu anzumelden.</p>";return}
- const d=await r.json();$("#m").innerHTML=tab==="cf"?renderCF(d):tab==="google"?renderG(d):renderOwn(d);$("#at").textContent="Stand "+new Date(d.at).toLocaleTimeString("de-CH");if(keys.length)wire(keys);else document.querySelectorAll("[data-csv]").forEach(a=>a.onclick=()=>csv(a.dataset.csv))}
+ const d=await r.json();$("#m").innerHTML=tab==="cf"?renderCF(d):tab==="beh"?renderBeh(d):tab==="google"?renderG(d):renderOwn(d);$("#at").textContent="Stand "+new Date(d.at).toLocaleTimeString("de-CH");if(keys.length)wire(keys);else document.querySelectorAll("[data-csv]").forEach(a=>a.onclick=()=>csv(a.dataset.csv))}
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;load()});load();
 </script></body></html>`;

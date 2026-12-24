@@ -9,6 +9,11 @@ routes = [{ pattern = "ai.cyber-warning.ch", custom_domain = true }]
 binding = "STORE"
 id = "PASTE-YOUR-KV-NAMESPACE-ID"   # filled in automatically by .github/workflows/worker.yml
 
+# Anonymous usage statistics (no cookies, no IP, no identifiers) – Workers Analytics Engine
+[[analytics_engine_datasets]]
+binding = "METRICS"
+dataset = "cyber_warning_metrics"
+
 [vars]
 # MODE: "free" = only the free check (3 a day per visitor), payment switched off.
 #       "both" = free check plus paid checks and packs (needs Stripe, see README).

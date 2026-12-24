@@ -3,7 +3,7 @@
 // result shown on the site and e-mailed via Resend. 5-check packs get a code by e-mail.
 // Message text and screenshot are deleted as soon as the analysis is done.
 
-import { accessUser, adminData, ADMIN_HTML } from "./admin.js";
+import { accessUser, adminData, ADMIN_HTML, metric } from "./admin.js";
 
 const MAX_TEXT = 3000;
 const MAX_IMAGE = 2_500_000; // characters of the base64 data URL (~1.8 MB image)
@@ -23,6 +23,7 @@ export default {
         if (url.pathname === "/admin/data") { const r = json(await adminData(env, ctx, url.searchParams)); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r; }
         return new Response(ADMIN_HTML, { headers: { ...sec, "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'" } });
       }
+      if (url.pathname === "/m" && req.method === "POST") return await metric(req, env);
       let res;
       const paidOn = (env.MODE || "free") !== "free";
       if (url.pathname === "/free" && req.method === "POST") res = await freeCheck(req, env, ctx);
