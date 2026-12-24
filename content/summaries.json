@@ -3,8 +3,8 @@
  "items": [
   {
    "key": "month:2026-12",
-   "updated": "2026-12-23",
-   "text": "December 2026 is the busiest month in the tracker so far, with 116 incidents, and Switzerland stands out with 38: Axpo, Fenaco, Feldschlösschen, Mobiliar, Swica, Helsana, Vaudoise, Läderach, Rolex, Digitec Galaxus and the University of Basel all confirmed attacks or data theft. Roche is investigating a claim that patient data of about 2.9 million people was taken.\n\nShoppers were hit across the region in the run-up to Christmas: IKEA, Douglas, OBI and Hugendubel in Germany, the jö Bonus Club in Austria, and E.Leclerc and Fnac Darty in France confirmed that customer data was accessed. Many attacks went through suppliers, as with Eurostar, Booking.com, trivago Deals and the Yotpo marketing platform.\n\nWhat to do: expect fake messages that quote your real bookings, orders or loyalty cards. Never pay or log in through a link in such a message; open the official app or website yourself."
+   "updated": "2026-12-25",
+   "text": "December 2026 is the busiest month in the tracker so far, with 122 incidents, and Switzerland stands out with 39: Axpo, Fenaco, Feldschlösschen, Mobiliar, Swica, Helsana, Vaudoise, Läderach, Rolex, Digitec Galaxus and the University of Basel all confirmed attacks or data theft. Roche is investigating a claim that patient data of about 2.9 million people was taken.\n\nShoppers were hit across the region in the run-up to Christmas: IKEA (about 723,000 customers in Switzerland), Douglas, OBI and Hugendubel in Germany, the jö Bonus Club in Austria, and E.Leclerc and Fnac Darty in France confirmed that customer data was accessed. Many attacks went through suppliers, as with Eurostar, Booking.com, trivago Deals and the Yotpo marketing platform.\n\nWhat to do: expect fake messages that quote your real bookings, orders or loyalty cards. Never pay or log in through a link in such a message; open the official app or website yourself."
   },
   {
    "key": "month:2026-11",
@@ -13,8 +13,8 @@
   },
   {
    "key": "country:ch",
-   "updated": "2026-12-21",
-   "text": "Switzerland has 73 incidents in the tracker, 37 of them from December 2026 alone. In December, Axpo, Fenaco, Feldschlösschen, Mobiliar, Swica, Helsana, Läderach, Rolex, Digitec Galaxus, Terre des hommes and the University of Basel all confirmed attacks or data theft, and Rhätische Bahn informed about 22,000 travellers after its booking platform was breached. Hotels such as The Dolder Grand and the Laudinella group saw guest data stolen through booking software, followed by WhatsApp payment scams. Six cantons took their fishing and hunting licence system offline after an attack on IT provider Ti&m. Many of these attacks went through service providers rather than the companies themselves.\n\nWhat to do: expect phishing that quotes your real bookings, orders or donations. Never pay or confirm anything through a link in such a message – open the company's app or website yourself, and report suspicious messages to BACS."
+   "updated": "2026-12-25",
+   "text": "Switzerland has 113 incidents in the tracker, 39 of them from December 2026 alone. In December, Axpo, Fenaco, Feldschlösschen, Mobiliar, Swica, Helsana, Läderach, Rolex, Digitec Galaxus, Terre des hommes and the University of Basel all confirmed attacks or data theft, and Rhätische Bahn informed about 22,000 travellers after its booking platform was breached. The largest number of people affected so far is at IKEA Switzerland: about 723,000 customers' review data was taken at the provider Yotpo. Hotels such as The Dolder Grand and the Laudinella group saw guest data stolen through booking software, followed by WhatsApp payment scams. Many of these attacks went through service providers rather than the companies themselves.\n\nWhat to do: expect phishing that quotes your real bookings, orders or donations. Never pay or confirm anything through a link in such a message – open the company's app or website yourself, and report suspicious messages to BACS."
   },
   {
    "key": "month:2026-01",

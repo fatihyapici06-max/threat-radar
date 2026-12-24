@@ -33,15 +33,16 @@
    "impersonates": "IKEA",
    "related": "ikea-de-yotpo-2026-12",
    "countries": [
-    "DE"
+    "DE",
+    "CH"
    ],
    "looks_like": "An email in IKEA's style that greets you by your first name and mentions the exact product you once reviewed – for example a refund, a warranty case or a delivery problem – and asks you to click a link, pay a small amount or enter card details.",
    "do": [
-    "Don't click links in such emails – log in on ikea.de yourself to check.",
+    "Don't click links in such emails – log in on ikea.de or ikea.ch yourself to check.",
     "Never enter passwords or card details from an email link.",
     "Delete the email or report it to IKEA customer service via the official website."
    ],
-   "basis": "Precaution: IKEA Deutschland warns customers after the Yotpo data leak.",
+   "basis": "Precaution: IKEA Deutschland and IKEA Switzerland warn customers after the Yotpo data leak.",
    "sources": [
     {
      "name": "ms-aktuell (dpa)",
@@ -50,6 +51,10 @@
     {
      "name": "Mannheim24",
      "url": "https://www.mannheim24.de/politik-wirtschaft/ikea-datenleck-sicherheitsvorfall-betrifft-family-mitglieder-zr-94649997.html"
+    },
+    {
+     "name": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
     }
    ]
   },

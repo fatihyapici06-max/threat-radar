@@ -1079,7 +1079,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-22",
@@ -1731,7 +1731,7 @@
      "source": "https://www.radiocentral.ch/news/schweiz/galaxus-hacker-erbeuten-weniger-daten-als-urspruenglich-angenommen-166320913"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "place": {
     "name": "Zürich",
     "lat": 47.3769,
@@ -2641,7 +2641,8 @@
     "name": "Rheinfelden",
     "lat": 47.5541,
     "lon": 7.7951
-   }
+   },
+   "checked": "2026-12-25"
   },
   {
    "id": "atlascopco-2026-12",
@@ -3686,7 +3687,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "id": "rhb-2026-12",
@@ -3806,7 +3807,7 @@
    "id": "yotpo-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-22",
+   "updated": "2026-12-25",
    "org": "Yotpo",
    "title": "Yotpo breach exposes shoppers of IKEA, Barnes & Noble, Ledger and other retailers",
    "country": "US",
@@ -3821,7 +3822,7 @@
     "phone numbers",
     "order history"
    ],
-   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers.",
+   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers. IKEA Switzerland says about 723,000 of its customers are affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
@@ -3862,9 +3863,14 @@
      "name": "PC Games Hardware",
      "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/Caseking-Datenleck-Yotpo-Kundendaten-1563077/",
      "kind": "news"
+    },
+    {
+     "name": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -3880,6 +3886,11 @@
      "date": "2026-12-22",
      "change": "German online shops Flaconi, Lampenwelt and Caseking are also notifying customers affected via Yotpo",
      "source": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "IKEA Switzerland says about 723,000 Swiss customers are affected (see ikea-ch-yotpo-2026-12)",
+     "source": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
     }
    ]
   },
@@ -4078,7 +4089,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-24",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -5052,7 +5063,7 @@
      "kind": "researcher"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -5124,7 +5135,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -5140,6 +5151,10 @@
      "date": "2026-12-24",
      "change": "enriched: Swiss sources added, summary expanded; still claimed",
      "source": "https://www.netzwoche.ch/news/2026-12-04/hackergruppe-droht-roche-mit-datenveroeffentlichung"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "Rechecked: no new statement from Roche; still unconfirmed"
     }
    ],
    "place": {
@@ -22805,6 +22820,155 @@
      "date": "2026-12-24",
      "change": "Added",
      "source": "https://nos.nl/artikel/2644895-na-hack-intersolve-cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-bruikbaar"
+    }
+   ]
+  },
+  {
+   "id": "ikea-ch-yotpo-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "IKEA Switzerland",
+   "title": "IKEA Switzerland: data of 723,000 customers exposed at review provider Yotpo",
+   "country": "CH",
+   "place": {
+    "name": "Spreitenbach",
+    "lat": 47.4226,
+    "lon": 8.3653
+   },
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 90,
+   "actor": null,
+   "records": 723000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "first names or nicknames",
+    "emails",
+    "reviewed product"
+   ],
+   "summary": "IKEA Switzerland says about 723,000 of its customers are affected by the break-in at the US review and marketing provider Yotpo, Swiss news agency reports said on 22 December 2026. As in other countries, the stolen data relates to product reviews written by customers and includes first names or nicknames, email addresses and the reviewed product. According to IKEA, passwords and payment data were not affected. IKEA warns that fraudsters can use these details to make fake emails about refunds, deliveries or warranty cases look genuine.",
+   "status_note": "Confirmed by IKEA; the Swiss figure was reported by the news agency Keystone-SDA. Part of the wider Yotpo breach (see yotpo-2026-12).",
+   "advice": [
+    "Ignore emails about refunds, deliveries or warranty for a product you reviewed – log in on ikea.ch yourself instead.",
+    "Never give passwords or payment details by email.",
+    "Report suspicious emails to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/de/news/wirtschaft/datenleck-bei-ikea-betrifft-723-000-kunden-in-der-schweiz-li.3725528",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/wirtschaft/ikea-schweiz-cyberattacke-trifft-schweizer-kunden/7t401k3",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-ikea-betrifft-723-000-kunden-in-der-schweiz",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
+    }
+   ]
+  },
+  {
+   "id": "usps-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "USPS (US Postal Service)",
+   "title": "USPS confirms cyberattack after extortion group claims data theft",
+   "country": "US",
+   "sector": "Delivery",
+   "type": "extortion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "The Cabal",
+   "records": 5700,
+   "records_basis": "claimed",
+   "data_types": [
+    "passwords"
+   ],
+   "summary": "The US Postal Service confirmed a cybersecurity incident after an extortion group calling itself The Cabal claimed to have stolen data, including about 5,700 passwords from a database. USPS said it detected suspicious activity on some of its servers, contained it and is investigating with outside help. It has not confirmed what, if anything, was taken, and there is no indication so far that parcel or customer data of people outside the US is affected.",
+   "status_note": "USPS confirmed suspicious activity and an investigation; the group's claim of stolen passwords has not been verified.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+     "kind": "news"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+    }
+   ]
+  },
+  {
+   "id": "x-outage-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "X (Twitter)",
+   "title": "X (Twitter) outage on 22 December: feeds fail to load for many users",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 65,
+   "summary": "Social network X failed for many users worldwide on Tuesday 22 December 2026: feeds and images did not load and posting failed. Downdetector logged more than 15,000 problem reports in the US in a single hour, and users in other countries reported the same problems. X did not give a cause.",
+   "status_note": "No sign of an attack reported; X gave no statement. Exact duration not published.",
+   "sources": [
+    {
+     "name": "Tom's Guide",
+     "url": "https://www.tomsguide.com/news/live/x-outage-december-22-2026",
+     "kind": "news"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/science-technology/us-social-media-company-x-suffers-outage-tracker-reports/4167771",
+     "kind": "news"
+    },
+    {
+     "name": "GV Wire (Reuters)",
+     "url": "https://gvwire.com/2026/12/22/x-down-for-thousands-of-users-tuesday-downdetector-shows/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.tomsguide.com/news/live/x-outage-december-22-2026"
     }
    ]
   }

@@ -2040,6 +2040,44 @@
     "Scam alert snb-security-account-2026-11 rests on netzwoche/PCtipp reports and the SNB's general email disclaimer, not on a dated BACS page (basis marked 'Precaution'); one example message is rated low by the scam checker – suggestion added to checker_suggestions.md. snb.ch not added to brands.json because it could not be checked on the SNB website without opening pages.",
     "Update pass: Roche (claimed) and other open entries were rechecked at 16:04; no new statements found. Follow-ups, second sources, dead links and history backfill not repeated (done in earlier runs today)."
    ]
+  },
+  {
+   "at": "2026-12-25T00:10",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 46,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 1
+   },
+   "new": [
+    "ikea-ch-yotpo-2026-12",
+    "usps-2026-12",
+    "x-outage-2026-12"
+   ],
+   "updated": [
+    "yotpo-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "month:2026-12",
+    "country:ch"
+   ],
+   "problems": [
+    "IKEA Switzerland added as its own entry (org 'IKEA Switzerland') so the Swiss country page shows it; the German IKEA entry and the global Yotpo entry stay separate. Data types and the 'no passwords or payment data' statement are taken from IKEA's statements in other countries – search snippets of the Swiss reports did not list them; owner may verify on swissinfo/Blick.",
+    "Existing scam alert ikea-phishing-2026-12 extended to CH (no new alert, so no new scam-checker examples).",
+    "X outage of 22 December added as 'reported': duration not published; only news sources, X has no public status page.",
+    "Out of scope by the rules, not added (owner may decide): Cdiscount (FR, password-reset after data theft, mid-December, no number of people published); Mondo Convenienza (IT, customer order data copied, no number published).",
+    "plattformj.ch item 'Erneuter Cyberangriff bei Partner' (18 December) – snippet does not say which organisation; not added. Probably the already tracked Galaxus/Bolttech or Ti&m case.",
+    "Update pass: Roche (claimed), DEUTZ SerDia, FBI HR portal and Nius (reported) rechecked – no new statements found. Follow-ups, second sources, dead links (link report empty) and history backfill not repeated (done in earlier runs on 24 December). No HIBP listings found for recent December breaches (e.g. Yazio)."
+   ]
   }
  ]
 }
