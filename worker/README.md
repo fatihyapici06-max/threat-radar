@@ -57,5 +57,18 @@ Resend has a free tier (a few thousand e-mails per month).
 - Rate limits per visitor address; only your own domain may call the worker.
 - The AI is told the message is untrusted and must not follow instructions in it.
 
+## Admin page (ai.cyber-warning.ch/admin)
+
+Protected by Cloudflare Access (`ACCESS_TEAM`, `ACCESS_AUD`, `ADMIN_EMAILS` in `wrangler.toml`); the Worker checks the Access token itself as well.
+
+Tabs: Besucher (Cloudflare Web Analytics), Verhalten (own cookieless measurement), Google-Suche, Bing, Fälle (Google + own numbers per incident page), Qualität (single-source, stale claims, missing map place, overdue follow-ups, short summaries), Scam-Checker (visitor feedback per level and rule, agent rule suggestions), Agent (run log, open problems, link report, corrections), Inhalte & KI (case counts, AI checks, cost estimate, weekly e-mail).
+
+Optional secrets (Cloudflare dashboard → Workers → cyber-warning-ai → Settings → Variables and Secrets):
+- `GITHUB_TOKEN` – fine-grained GitHub token for **this repository only**, permission *Contents: Read and write* (read-only also works, then sending corrections and ticking suggestions is disabled). Needed for the tabs Agent and Scam-Checker suggestions; the repository is private.
+- `BING_API_KEY` – Bing Webmaster Tools → Settings → API access.
+- `RESEND_API_KEY` (+ a sender domain verified at Resend for `MAIL_FROM`) – weekly report every Monday 06:17 UTC to `REPORT_TO` or `ADMIN_EMAILS` (cron in `wrangler.toml`).
+
+Writes from the admin page only go to `content/corrections.md` (correction requests for the agent) and `content/checker_suggestions.md` (tick a suggestion as done). They need same-origin POST with the `X-Admin` header plus a valid Access token.
+
 ## Test
 `node test/test.mjs` runs the whole flow against fake Stripe/Anthropic/Resend servers.

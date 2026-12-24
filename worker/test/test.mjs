@@ -238,5 +238,87 @@ console.log("OK: free mode – daily limit, budget cap, payment off, Haiku, hash
   await flush();
   globalThis.fetch = prev;
   console.log("OK: admin access check");
+
+  // 12. admin extras: quality lists, cases, GitHub-backed agent tab, actions, weekly report
+  const A = await import("../src/admin.js");
+  const items = [
+    { id: "a-2026-12", title: "A", date: "2026-12-20", status: "unverified", country: "CH", n_src: 1, summary: "x".repeat(400) },
+    { id: "b-2026-10", title: "B", date: "2026-10-01", status: "confirmed", country: "DE", n_src: 3, place: { lat: 1, lon: 1 }, summary: "short", checked: "2026-10-02", org: "Bravo AG" },
+    { id: "c-2026-11", title: "C", date: "2026-11-01", status: "claimed", country: "US", n_src: 2, summary: "y".repeat(400), checked: "2026-12-24" },
+  ];
+  const q = A.quality(items, "2026-12-30");
+  assert.deepEqual(q.single.map((r) => r.k), ["a-2026-12"]);
+  assert.deepEqual(q.stale.map((r) => r.k).sort(), ["a-2026-12", "c-2026-11"]);
+  assert.deepEqual(q.noPlace.map((r) => r.k), ["a-2026-12"], "DACH without place");
+  assert.deepEqual(q.unchecked.map((r) => r.k), ["b-2026-10"]);
+  assert.deepEqual(q.thin.map((r) => r.k), ["b-2026-10"]);
+  assert.equal(A.matchCase(items, "bravo"), "b-2026-10"); assert.equal(A.matchCase(items, "zz"), "");
+  const jc = A.joinCases(items, [{ k: "https://cyber-warning.ch/incident/a-2026-12.html", clicks: 3, imp: 10, pos: 4 }, { k: "https://cyber-warning.ch/en/incident/a-2026-12.html", clicks: 1, imp: 10, pos: 8 }], [{ k: "/incident/b-2026-10.html", views: "4", secs: "40" }]);
+  const ra = jc.rows.find((r) => r.k === "a-2026-12");
+  assert.equal(ra.gc, 4); assert.equal(ra.gi, 20); assert.equal(ra.pos, 6);
+  assert.equal(jc.rows.find((r) => r.k === "b-2026-10").avg, 10);
+  assert.deepEqual(jc.silent.map((r) => r.k), ["c-2026-11"]);
+
+  A._clearSiteCache();
+  const gh = { "content/run_log.json": JSON.stringify({ runs: [{ at: new Date(Date.now() - 864e5).toISOString().slice(0, 16), searches: 30, new: ["x-1"], updated: [], problems: ["Needs owner"], coverage: { missing_found: 1 } }, { at: new Date().toISOString().slice(0, 16), searches: 20, new: [], updated: ["y"], problems: ["Needs owner", "Second"] }] }),
+    "content/link_report.json": JSON.stringify({ checked: "2026-12-20", total: 5, dead: [], errors: 0, blocked: 1 }),
+    "content/checker_suggestions.md": "# S\n\n- [ ] 2026-12-21 first\n- [x] 2026-12-20 old\n",
+    "content/corrections.md": "# Correction requests\n" };
+  const puts = [], mails = [];
+  globalThis.fetch = async (url, opt = {}) => {
+    if (url === "https://team.cloudflareaccess.com/cdn-cgi/access/certs") return Response.json({ keys: [jwk] });
+    if (url === "https://cyber-warning.ch/data/incidents.de.json") return Response.json({ items });
+    if (url === "https://cyber-warning.ch/data/meta.json") return Response.json({ updated: "2026-12-24T08:00:00Z" });
+    const m = /^https:\/\/api\.github\.com\/repos\/o\/r\/contents\/([^?]+)/.exec(url);
+    if (m) {
+      assert.equal(opt.headers.Authorization, "Bearer ghtok");
+      if (opt.method === "PUT") { const b = JSON.parse(opt.body); puts.push({ path: m[1], ...b, text: Buffer.from(b.content, "base64").toString("utf8") }); gh[m[1]] = puts.at(-1).text; return Response.json({ ok: true }); }
+      if (opt.headers.Accept.includes("raw")) return new Response(gh[m[1]]);
+      return Response.json({ sha: "s1", content: Buffer.from(gh[m[1]]).toString("base64").replace(/(.{60})/g, "$1\n") });
+    }
+    if (url === "https://api.resend.com/emails") { mails.push(JSON.parse(opt.body)); return Response.json({ id: "m1" }); }
+    return prev(url, opt);
+  };
+  const envG = { ...envA, GITHUB_TOKEN: "ghtok", GH_REPO: "o/r", RESEND_API_KEY: "re", MAIL_FROM: "a@b.ch" };
+  const get = async (path, e = envG) => (await (await ad(path, mk(good), e)).json()).data;
+  assert.ok((await get("/admin/data?src=agent&fresh=1", envA)).off, "agent tab closed without GitHub token");
+  const ag = await get("/admin/data?src=agent&fresh=1");
+  assert.equal(ag.runs.length, 2); assert.equal(ag.runs[0].s, 20, "newest first");
+  assert.deepEqual(ag.problems.map((x) => x.t), ["Needs owner", "Second"], "problems deduplicated");
+  assert.equal(ag.sugg.length, 2); assert.equal(ag.sugg[0].done, false); assert.equal(ag.links.total, 5);
+  const ow = await get("/admin/data?src=own&fresh=1");
+  assert.equal(ow.cap, 1000); assert.equal(ow.quality.single.length, 1); assert.ok("usd" in ow.ai[0]);
+  const fbd = await get("/admin/data?src=fb&fresh=1");
+  assert.ok(fbd.by_day && typeof fbd.total === "number");
+  const cs = await get("/admin/data?src=cases&fresh=1");
+  assert.equal(cs.total, 3); assert.equal(cs.google, false);
+
+  const post = (body, h = {}) => worker.fetch(new Request("https://ai.site.test/admin/action", { method: "POST", body: JSON.stringify(body), headers: { "Cf-Access-Jwt-Assertion": mk(good), "Content-Type": "application/json", Origin: "https://ai.site.test", "X-Admin": "1", ...h } }), envG, ctx);
+  assert.equal((await post({ kind: "correction", id: "a-2026-12", text: "wrong" }, { Origin: "https://evil.test" })).status, 403, "cross-site post blocked");
+  assert.equal((await post({ kind: "correction", id: "a-2026-12", text: "wrong" }, { "X-Admin": "" })).status, 403, "custom header required");
+  assert.equal((await worker.fetch(new Request("https://ai.site.test/admin/action", { method: "POST", body: "{}", headers: { "Content-Type": "application/json", Origin: "https://ai.site.test", "X-Admin": "1" } }), envG, ctx)).status, 403, "no Access token");
+  assert.ok((await (await post({ kind: "correction", id: "BAD ID!", text: "wrong" })).json()).error);
+  const okc = await (await post({ kind: "correction", id: "a-2026-12", text: "Status ist falsch – bitte prüfen" })).json();
+  assert.ok(okc.ok, JSON.stringify(okc));
+  assert.equal(puts.at(-1).path, "content/corrections.md"); assert.equal(puts.at(-1).sha, "s1");
+  assert.ok(puts.at(-1).text.startsWith("# Correction requests\n")); assert.ok(puts.at(-1).text.includes("– a-2026-12\nStatus ist falsch – bitte prüfen\n(Eingereicht über die Adminseite von boss@x.ch)"));
+  const sg = await (await post({ kind: "suggestion", line: 2, t: "2026-12-21 first", done: true })).json();
+  assert.ok(sg.ok, JSON.stringify(sg)); assert.ok(gh["content/checker_suggestions.md"].includes("- [x] 2026-12-21 first"));
+  assert.ok((await (await post({ kind: "suggestion", line: 2, t: "something else", done: true })).json()).error, "stale line rejected");
+  assert.ok((await (await post({ kind: "correction", text: "x x x" }, {})).json()).ok);
+  const nog = await (await worker.fetch(new Request("https://ai.site.test/admin/action", { method: "POST", body: JSON.stringify({ kind: "correction", text: "hello" }), headers: { "Cf-Access-Jwt-Assertion": mk(good), "Content-Type": "application/json", Origin: "https://ai.site.test", "X-Admin": "1" } }), envA, ctx)).json();
+  assert.ok(nog.error.includes("GITHUB_TOKEN"));
+
+  const wr = await get("/admin/data?src=weekly&fresh=1");
+  assert.ok(wr.html.includes("Wochenbericht") && wr.html.includes("Needs owner"));
+  const sw = await (await post({ kind: "weekly" })).json();
+  assert.ok(sw.ok && sw.result.ok); assert.deepEqual(mails.at(-1).to, ["boss@x.ch"]); assert.ok(mails.at(-1).subject.includes("Wochenbericht"));
+  const before = mails.length;
+  let wait; await worker.scheduled({}, envG, { waitUntil: (p) => (wait = p) }); await wait;
+  assert.equal(mails.length, before, "cron does not send twice on the same day");
+  assert.deepEqual(await A.sendWeekly({ ...envG, RESEND_API_KEY: "" }), { off: true });
+  await flush();
+  globalThis.fetch = prev;
+  console.log("OK: admin extras (quality, cases, agent, actions, weekly report)");
 }
 console.log("OK: worker flow – checkout, webhook, polling fallback, codes, refund, escaping");

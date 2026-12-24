@@ -3,13 +3,17 @@
 // result shown on the site and e-mailed via Resend. 5-check packs get a code by e-mail.
 // Message text and screenshot are deleted as soon as the analysis is done.
 
-import { accessUser, adminData, ADMIN_HTML, metric } from "./admin.js";
+import { accessUser, adminData, adminAction, ADMIN_HTML, metric, feedbackAgg, sendWeekly } from "./admin.js";
 
 const MAX_TEXT = 3000;
 const MAX_IMAGE = 2_500_000; // characters of the base64 data URL (~1.8 MB image)
 const DAY = 86400;
 
 export default {
+  // weekly e-mail report to the owner (cron in wrangler.toml; does nothing without RESEND_API_KEY)
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(sendWeekly(env, false).catch((e) => console.error("weekly report", e && e.message || e)));
+  },
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const origin = req.headers.get("Origin") || "";
@@ -20,6 +24,12 @@ export default {
         const who = await accessUser(req, env);
         const sec = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer" };
         if (!who) return new Response("Kein Zugriff", { status: 403, headers: sec });
+        if (url.pathname === "/admin/action") {
+          // writes only from this page itself: same origin, JSON, custom header (blocks cross-site form posts)
+          if (req.method !== "POST" || req.headers.get("Origin") !== url.origin || req.headers.get("X-Admin") !== "1" || !(req.headers.get("Content-Type") || "").startsWith("application/json"))
+            return new Response("Nicht erlaubt", { status: 403, headers: sec });
+          const r = json(await adminAction(req, env, who)); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r;
+        }
         if (url.pathname === "/admin/data") { const r = json(await adminData(env, ctx, url.searchParams)); for (const [k, v] of Object.entries(sec)) r.headers.set(k, v); return r; }
         return new Response(ADMIN_HTML, { headers: { ...sec, "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'" } });
       }
@@ -490,23 +500,6 @@ async function feedback(req, env) {
 }
 async function feedbackStats(env) {
   // aggregates only, last 30 days: how often each local level / rule was confirmed or contradicted
-  const since = new Date(Date.now() - 30 * DAY * 1000).toISOString().slice(0, 10);
-  const agg = { total: 0, by_level: {}, by_rule: {}, missed: 0, false_alarms: 0 };
-  let cursor;
-  do {
-    const l = await env.STORE.list({ prefix: "fb:", cursor, limit: 1000 });
-    for (const k of l.keys) {
-      if (k.name.slice(3, 13) < since) continue;
-      const v = await env.STORE.get(k.name, "json");
-      if (!v) continue;
-      agg.total++;
-      const L = (agg.by_level[v.l] ||= { scam: 0, legit: 0 });
-      L[v.a]++;
-      if (v.a === "scam" && (v.l === "none" || v.l === "low")) agg.missed++;
-      if (v.a === "legit" && (v.l === "high" || v.l === "mid")) agg.false_alarms++;
-      for (const r of v.k) { const R = (agg.by_rule[r] ||= { scam: 0, legit: 0 }); R[v.a]++; }
-    }
-    cursor = l.list_complete ? null : l.cursor;
-  } while (cursor && agg.total < 5000);
+  const { by_day, ...agg } = await feedbackAgg(env, 30);
   return json(agg);
 }

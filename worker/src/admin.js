@@ -213,13 +213,14 @@ async function behaviour(env, p) {
     const pg = pages.map((x) => ({ k: x.k, views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0, scroll: num(x.views) ? num(x.scroll) / num(x.views) : 0, ends: num(x.views) ? num(x.ends) / num(x.views) : 0 })).filter((x) => x.views > 0);
     const ev = (name) => events.filter((x) => x.ev === name).map((x) => ({ k: x.v, n: num(x.n) }));
     const search = ev("search");
+    let known = []; try { known = (await siteData()).items; } catch { /* ignore */ }
     return {
       hourly: days === 1,
       series: series.map((x) => ({ d: String(x.d).replace(" ", "T"), views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0 })),
       pages: pg, flows: flows.map((x) => ({ k: x.f + " → " + x.k, n: num(x.n) })), entries: entries.map((x) => ({ k: x.k, n: num(x.n) })),
       checks: ev("check"), ai: ev("ai"), out: ev("out"), newsletter: ev("newsletter").reduce((s, x) => s + x.n, 0),
       searchFound: search.filter((x) => x.k === "found").reduce((s, x) => s + x.n, 0),
-      missing: search.filter((x) => x.k.startsWith("missing:")).map((x) => ({ k: x.k.slice(8), n: x.n })),
+      missing: search.filter((x) => x.k.startsWith("missing:")).map((x) => ({ k: x.k.slice(8), n: x.n, now: matchCase(known, x.k.slice(8)) })),
       recent: recent.map((x) => ({ ts: String(x.ts).replace(" ", "T") + "Z", k: x.k, t: num(x.t), sc: num(x.sc), dev: x.dev, cc: x.cc, f: x.f, lang: x.lang })),
       recentEv: recentEv.map((x) => ({ ts: String(x.ts).replace(" ", "T") + "Z", k: x.k, ev: x.ev, v: x.v, dev: x.dev, cc: x.cc })),
       hours: hours.map((x) => ({ h: String(x.h).replace(" ", "T") + "Z", n: num(x.views) })),
@@ -227,49 +228,282 @@ async function behaviour(env, p) {
   } catch (e) { return { error: String(e.message || e) }; }
 }
 
+// ---------- public site data (cached briefly in memory) ----------
+let siteCache = { at: 0 };
+export const _clearSiteCache = () => { siteCache = { at: 0 }; };
+async function siteData() {
+  if (siteCache.items && Date.now() - siteCache.at < 300e3) return siteCache;
+  const [inc, meta] = await Promise.all([
+    fetch("https://cyber-warning.ch/data/incidents.de.json").then((r) => r.json()),
+    fetch("https://cyber-warning.ch/data/meta.json").then((r) => r.json()).catch(() => ({})),
+  ]);
+  siteCache = { at: Date.now(), items: Array.isArray(inc) ? inc : inc.items || [], updated: meta.updated };
+  return siteCache;
+}
+const cc1 = (x) => (Array.isArray(x.country) ? x.country[0] : x.country) || "";
+const nsrc = (x) => (x.n_src != null ? x.n_src : (x.sources || []).length);
+
+export function matchCase(items, term) {
+  const t = String(term || "").toLowerCase().trim();
+  if (t.length < 3) return "";
+  const x = items.find((i) => String(i.org || "").toLowerCase().includes(t) || String(i.title || "").toLowerCase().includes(t));
+  return x ? x.id : "";
+}
+
+// ---------- quality lists ----------
+const DACH = ["CH", "DE", "AT", "LI"];
+export function quality(items, today = iso(new Date())) {
+  const t0 = Date.parse(today);
+  const age = (d) => (t0 - Date.parse(d || today)) / 864e5;
+  const row = (x) => ({ k: x.id, t: x.title || "", d: x.date || "", s: x.status || "", c: cc1(x), src: nsrc(x), chk: x.checked || "", len: String(x.summary || "").length });
+  const pick = (f) => items.filter(f).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 300).map(row);
+  return {
+    single: pick((x) => nsrc(x) < 2),
+    stale: pick((x) => (x.status === "unverified" && age(x.date) > 7) || (["claimed", "reported"].includes(x.status) && age(x.date) > 30)),
+    noPlace: pick((x) => DACH.includes(cc1(x)) && !(x.place && x.place.lat)),
+    unchecked: pick((x) => age(x.date) > 30 && age(x.date) <= 365 && (!x.checked || age(x.checked) > 60)),
+    thin: pick((x) => String(x.summary || "").length < 300),
+  };
+}
+
+// ---------- scam-checker feedback (aggregates only, no message text exists) ----------
+export async function feedbackAgg(env, days = 30) {
+  const since = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+  const agg = { total: 0, by_level: {}, by_rule: {}, by_day: {}, missed: 0, false_alarms: 0 };
+  let cursor;
+  do {
+    const l = await env.STORE.list({ prefix: "fb:", cursor, limit: 1000 });
+    for (const k of l.keys) {
+      const day = k.name.slice(3, 13);
+      if (day < since) continue;
+      const v = await env.STORE.get(k.name, "json");
+      if (!v) continue;
+      agg.total++;
+      const L = (agg.by_level[v.l] ||= { scam: 0, legit: 0 }); L[v.a]++;
+      const D = (agg.by_day[day] ||= { scam: 0, legit: 0 }); D[v.a]++;
+      if (v.a === "scam" && (v.l === "none" || v.l === "low")) agg.missed++;
+      if (v.a === "legit" && (v.l === "high" || v.l === "mid")) agg.false_alarms++;
+      for (const r of v.k || []) { const R = (agg.by_rule[r] ||= { scam: 0, legit: 0 }); R[v.a]++; }
+    }
+    cursor = l.list_complete ? null : l.cursor;
+  } while (cursor && agg.total < 5000);
+  return agg;
+}
+
+// ---------- GitHub (private repository: needs the secret GITHUB_TOKEN) ----------
+const repo = (env) => (env.GH_REPO || "fatihyapici06-max/threat-radar").trim();
+const ghHead = (env, raw) => ({ Authorization: "Bearer " + env.GITHUB_TOKEN, Accept: raw ? "application/vnd.github.raw+json" : "application/vnd.github+json", "User-Agent": "cyber-warning-admin", "X-GitHub-Api-Version": "2022-11-28" });
+async function ghRaw(env, path) {
+  const r = await fetch(`https://api.github.com/repos/${repo(env)}/contents/${path}?ref=main`, { headers: ghHead(env, true) });
+  if (!r.ok) throw new Error("GitHub " + r.status + " (" + path + ")");
+  return r.text();
+}
+const utf8b64 = (s) => { const b = enc.encode(s); let o = ""; for (let i = 0; i < b.length; i += 0x8000) o += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(o); };
+const b64utf8 = (s) => new TextDecoder().decode(Uint8Array.from(atob(String(s).replace(/\s+/g, "")), (c) => c.charCodeAt(0)));
+async function ghEdit(env, path, change, message) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const g = await fetch(`https://api.github.com/repos/${repo(env)}/contents/${path}?ref=main`, { headers: ghHead(env) });
+    if (!g.ok) throw new Error("GitHub " + g.status + " beim Lesen von " + path);
+    const j = await g.json();
+    const next = change(b64utf8(j.content));
+    if (next == null) return { unchanged: true };
+    const p = await fetch(`https://api.github.com/repos/${repo(env)}/contents/${path}`, {
+      method: "PUT", headers: { ...ghHead(env), "Content-Type": "application/json" },
+      body: JSON.stringify({ message, content: utf8b64(next), sha: j.sha, branch: "main" }),
+    });
+    if (p.ok) return { ok: true };
+    if (p.status !== 409 && p.status !== 422) throw new Error("GitHub " + p.status + " beim Speichern (Token braucht Schreibrecht «Contents»)");
+  }
+  throw new Error("GitHub: Datei wurde gleichzeitig geändert – bitte nochmals versuchen");
+}
+
+async function agent(env) {
+  if (!env.GITHUB_TOKEN) return { off: true };
+  const [rl, lr, cs, co] = await Promise.allSettled([ghRaw(env, "content/run_log.json"), ghRaw(env, "content/link_report.json"), ghRaw(env, "content/checker_suggestions.md"), ghRaw(env, "content/corrections.md")]);
+  if (rl.status === "rejected") return { error: String(rl.reason && rl.reason.message || rl.reason) };
+  const runs = (JSON.parse(rl.value).runs || []).slice().reverse();
+  const n = (v) => (Array.isArray(v) ? v.length : Number(v) || 0);
+  const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 16);
+  const seen = new Set(), problems = [];
+  for (const r of runs) {
+    if ((r.at || "") < wk) break;
+    for (const p of r.problems || []) { const t = String(p); if (!seen.has(t)) { seen.add(t); problems.push({ at: r.at, t }); } }
+  }
+  const perDay = {};
+  for (const r of runs) { const d = String(r.at || "").slice(0, 10); const o = (perDay[d] ||= { d, runs: 0, new: 0, upd: 0, miss: 0 }); o.runs++; o.new += n(r.new); o.upd += n(r.updated); o.miss += (r.coverage && Number(r.coverage.missing_found)) || 0; }
+  let links = null; try { links = lr.status === "fulfilled" ? JSON.parse(lr.value) : null; } catch { /* ignore */ }
+  const sugg = cs.status === "fulfilled" ? cs.value.split("\n").map((l, i) => ({ i, l })).filter((x) => /^- \[[ xX]\]/.test(x.l)).map((x) => ({ i: x.i, done: !/^- \[ \]/.test(x.l), t: x.l.replace(/^- \[[ xX]\]\s*/, "") })) : null;
+  const corr = co.status === "fulfilled" ? co.value : null;
+  return {
+    runs: runs.slice(0, 80).map((r) => ({ at: r.at, by: r.by || "", s: Number(r.searches) || 0, nw: n(r.new), up: n(r.updated), bf: n(r.backfilled), sc: n(r.scam_alerts), pr: n(r.problems), cov: r.coverage ? r.coverage.missing_found : null, ids: [].concat(r.new || []).join(", ") })),
+    perDay: Object.values(perDay).sort((a, b) => (a.d < b.d ? -1 : 1)).slice(-30),
+    problems, links, sugg, corr,
+    last: runs[0] ? runs[0].at : null,
+  };
+}
+
+// ---------- per-incident performance (Google + own measurement) ----------
+const caseId = (path) => { const m = /\/incident\/([a-z0-9-]+)\.html/.exec(String(path)); return m ? m[1] : null; };
+export function joinCases(items, gRows, bRows) {
+  const by = {};
+  for (const x of items) by[x.id] = { k: x.id, t: x.title || "", d: x.date || "", s: x.status || "", c: cc1(x), gc: 0, gi: 0, gp: 0, v: 0, secs: 0 };
+  for (const r of gRows || []) { const o = by[caseId(r.k)]; if (!o) continue; o.gc += r.clicks || 0; o.gi += r.imp || 0; o.gp += (r.pos || 0) * (r.imp || 0); }
+  for (const r of bRows || []) { const o = by[caseId(r.k)]; if (!o) continue; o.v += Number(r.views) || 0; o.secs += Number(r.secs) || 0; }
+  const rows = Object.values(by).map((o) => ({ ...o, pos: o.gi ? o.gp / o.gi : 0, avg: o.v ? o.secs / o.v : 0 }));
+  const old = (d) => d && d < daysAgo(14);
+  return {
+    rows: rows.filter((o) => o.gi || o.v).sort((a, b) => b.gc + b.v - (a.gc + a.v)).slice(0, 400),
+    silent: rows.filter((o) => !o.gi && !o.v && old(o.d)).sort((a, b) => (a.d < b.d ? 1 : -1)).slice(0, 200),
+    total: rows.length,
+  };
+}
+async function cases(env, p) {
+  const days = RANGES[p.range];
+  const { items } = await siteData();
+  let g = null, b = null, gErr = null, bErr = null;
+  if (env.GSC_SA_JSON) {
+    try {
+      const tok = await googleToken(env);
+      const site = encodeURIComponent(env.GSC_SITE || "sc-domain:cyber-warning.ch");
+      const j = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
+        method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" },
+        body: JSON.stringify({ startDate: daysAgo(Math.max(7, days) + 2), endDate: daysAgo(0), dimensions: ["page"], rowLimit: 2000, dataState: "all", dimensionFilterGroups: [{ filters: [{ dimension: "page", operator: "contains", expression: "/incident/" }] }] }),
+      }).then((r) => r.json());
+      if (j.error) gErr = j.error.message; else g = (j.rows || []).map((x) => ({ k: x.keys[0], clicks: x.clicks, imp: x.impressions, pos: x.position }));
+    } catch (e) { gErr = String(e.message || e); }
+  }
+  if (env.CF_ANALYTICS_TOKEN && env.CF_ACCOUNT_ID) {
+    try {
+      const si = "_sample_interval";
+      b = await aeSql(env, `SELECT blob2 AS k, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs FROM cyber_warning_metrics WHERE timestamp > NOW() - INTERVAL '${days}' DAY AND blob1 IN ('view','more') AND blob2 LIKE '%/incident/%' GROUP BY k ORDER BY views DESC LIMIT 2000`);
+    } catch (e) { bErr = String(e.message || e); }
+  }
+  return { ...joinCases(items, g, b), google: !!g, own: !!b, gErr, bErr };
+}
+
 // ---------- Bing (optional) ----------
 async function bing(env) {
   if (!env.BING_API_KEY) return { off: true };
+  const u = (m) => `https://ssl.bing.com/webmaster/api.svc/json/${m}?siteUrl=${encodeURIComponent("https://cyber-warning.ch/")}&apikey=${encodeURIComponent(env.BING_API_KEY)}`;
+  const day = (x) => new Date(parseInt(String(x).replace(/\D/g, ""), 10)).toISOString().slice(0, 10);
+  const agg = (list, key) => { const o = {}; for (const x of list || []) { const k = x[key] || "?"; const r = (o[k] ||= { k, clicks: 0, imp: 0, pos: 0 }); r.clicks += x.Clicks || 0; r.imp += x.Impressions || 0; r.pos += (x.AvgImpressionPosition || 0) * (x.Impressions || 0); } return Object.values(o).map((r) => ({ ...r, pos: r.imp ? r.pos / r.imp : 0 })).sort((a, b) => b.imp - a.imp).slice(0, 100); };
   try {
-    const r = await fetch(`https://ssl.bing.com/webmaster/api.svc/json/GetRankAndTrafficStats?siteUrl=${encodeURIComponent("https://cyber-warning.ch/")}&apikey=${encodeURIComponent(env.BING_API_KEY)}`);
-    const j = await r.json();
-    return { series: (j.d || []).map((x) => ({ d: new Date(parseInt(String(x.Date).replace(/\D/g, ""), 10)).toISOString().slice(0, 10), clicks: x.Clicks, imp: x.Impressions })).slice(-30) };
+    const [t, q, pg] = await Promise.all([fetch(u("GetRankAndTrafficStats")).then((r) => r.json()), fetch(u("GetQueryStats")).then((r) => r.json()).catch(() => ({})), fetch(u("GetPageStats")).then((r) => r.json()).catch(() => ({}))]);
+    if (!t.d) return { error: t.Message || t.ErrorCode || "Bing antwortet nicht" };
+    return { series: t.d.map((x) => ({ d: day(x.Date), clicks: x.Clicks, imp: x.Impressions })).sort((a, b) => (a.d < b.d ? -1 : 1)).slice(-90), queries: agg(q.d, "Query"), pages: agg(pg.d, "Query") };
   } catch (e) { return { error: String(e.message || e) }; }
 }
 
 // ---------- own numbers ----------
 async function own(env) {
+  const cost = parseFloat(env.AI_COST_PER_CHECK || "0.001");
   const ai = [];
-  for (let i = 29; i >= 0; i--) { const d = daysAgo(i); ai.push({ d, n: parseInt((await env.STORE.get(`free:${d}:all`)) || "0", 10) }); }
-  let site = {};
+  for (let i = 29; i >= 0; i--) { const d = daysAgo(i); const n = parseInt((await env.STORE.get(`free:${d}:all`)) || "0", 10); ai.push({ d, n, usd: n * cost }); }
+  let site = {}, q = null;
   try {
-    const [inc, meta] = await Promise.all([
-      fetch("https://cyber-warning.ch/data/incidents.de.json").then((r) => r.json()),
-      fetch("https://cyber-warning.ch/data/meta.json").then((r) => r.json()),
-    ]);
-    const items = Array.isArray(inc) ? inc : inc.items || [];
+    const { items, updated } = await siteData();
     const wk = daysAgo(7), mo = daysAgo(30);
     const by = (f) => { const o = {}; for (const x of items) { const k = f(x) || "?"; o[k] = (o[k] || 0) + 1; } return Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ k, n })); };
     site = {
-      updated: meta.updated, total: items.length,
+      updated, total: items.length,
       ch: items.filter((x) => JSON.stringify(x.country || "").includes("CH")).length,
       last7: items.filter((x) => (x.date || "") >= wk).length, last30: items.filter((x) => (x.date || "") >= mo).length,
-      thin: items.filter((x) => String(x.summary || "").length < 300 || (x.sources || []).length < 2).length,
-      byCountry: by((x) => (Array.isArray(x.country) ? x.country[0] : x.country)).slice(0, 10),
+      thin: items.filter((x) => String(x.summary || "").length < 300 || nsrc(x) < 2).length,
+      byCountry: by(cc1).slice(0, 10),
       byType: by((x) => x.type).slice(0, 10), byMonth: by((x) => String(x.date || "").slice(0, 7)).sort((a, b) => (a.k < b.k ? -1 : 1)),
     };
+    q = quality(items);
   } catch { /* ignore */ }
   let fb = null;
   try { const l = await env.STORE.list({ prefix: "fb:", limit: 1000 }); fb = l.keys.length; } catch { /* ignore */ }
-  return { ai, site, feedback: fb };
+  return { ai, site, feedback: fb, quality: q, cap: parseInt(env.FREE_DAILY_CAP || "1000", 10), perDay: parseInt(env.FREE_PER_DAY || "5", 10), cost, mail: !!(env.RESEND_API_KEY && env.MAIL_FROM), gh: !!env.GITHUB_TOKEN };
+}
+
+// ---------- weekly e-mail report ----------
+const hx = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const nf = (n) => (n == null ? "–" : Number(n).toLocaleString("de-CH", { maximumFractionDigits: 1 }));
+export async function weeklyReport(env) {
+  const p = params(new URLSearchParams("range=7"));
+  const [cf, g, o, fb, ag] = await Promise.all([
+    cloudflare(env, p).catch((e) => ({ error: String(e) })), google(env, p).catch((e) => ({ error: String(e) })), own(env),
+    feedbackAgg(env, 7).catch(() => null), agent(env).catch((e) => ({ error: String(e) })),
+  ]);
+  const sum = (a, k) => (a || []).reduce((s, r) => s + (r[k] || 0), 0);
+  const { items } = await siteData().catch(() => ({ items: [] }));
+  const fresh = items.filter((x) => (x.date || "") >= daysAgo(7)).sort((a, b) => (a.date < b.date ? 1 : -1));
+  const ai7 = o.ai.slice(-7);
+  const sec = [];
+  const li = (rows) => "<ul>" + rows.join("") + "</ul>";
+  sec.push(["Besucher (7 Tage)", cf.off ? "<p>Cloudflare nicht verbunden.</p>" : cf.error ? "<p>Fehler: " + hx(cf.error) + "</p>" :
+    li([`<li>${nf(sum(cf.series, "v"))} Besuche, ${nf(sum(cf.series, "n"))} Seitenaufrufe</li>`].concat((cf.pages || []).slice(0, 5).map((r) => `<li>${hx(r.k)}: ${nf(r.n)}</li>`)))]);
+  sec.push(["Google-Suche (7 Tage)", g.off ? "<p>Search Console nicht verbunden.</p>" : g.error ? "<p>Fehler: " + hx(g.error) + "</p>" :
+    li([`<li>${nf(sum(g.series, "clicks"))} Klicks, ${nf(sum(g.series, "imp"))} Impressionen</li>`].concat((g.queries || []).slice(0, 5).map((r) => `<li>«${hx(r.k)}»: ${nf(r.clicks)} Klicks, Pos. ${nf(r.pos)}</li>`))) +
+    ((g.chances || []).length ? "<p>Chancen (oft gesehen, selten geklickt): " + g.chances.slice(0, 3).map((r) => "«" + hx(r.k) + "»").join(", ") + "</p>" : "")]);
+  sec.push([`Neue Fälle, gemeldet in den letzten 7 Tagen (${fresh.length})`, fresh.length ? li(fresh.slice(0, 15).map((x) => `<li><a href="https://cyber-warning.ch/incident/${hx(x.id)}.html">${hx(x.title)}</a> (${hx(cc1(x))})</li>`)) : "<p>Keine.</p>"]);
+  sec.push(["KI-Prüfung", `<p>${nf(sum(ai7, "n"))} Prüfungen in 7 Tagen, geschätzt USD ${nf(sum(ai7, "usd"))}. Höchster Tag: ${nf(Math.max(0, ...ai7.map((r) => r.n)))} von ${nf(o.cap)}.</p>`]);
+  if (fb) sec.push(["Scam-Checker-Rückmeldungen (7 Tage)", `<p>${nf(fb.total)} Rückmeldungen, davon ${nf(fb.missed)} übersehene Betrugsnachrichten und ${nf(fb.false_alarms)} Fehlalarme.</p>`]);
+  if (o.quality) sec.push(["Offene Qualitätspunkte", li([["nur eine Quelle", o.quality.single], ["ungeprüfte/alte Behauptungen", o.quality.stale], ["ohne Kartenort", o.quality.noPlace], ["Nachkontrolle fällig", o.quality.unchecked]].map(([l, a]) => `<li>${l}: ${a.length}</li>`))]);
+  if (ag && !ag.off) sec.push(["Hinweise des Agenten (7 Tage)", ag.error ? "<p>Fehler: " + hx(ag.error) + "</p>" : ag.problems.length ? li(ag.problems.slice(0, 25).map((x) => `<li>${hx(x.t)}</li>`)) : "<p>Keine.</p>"]);
+  const html = `<div style="font:14px/1.5 system-ui,sans-serif;max-width:680px"><h1 style="font-size:18px">Cyber Warning – Wochenbericht</h1>` + sec.map(([h, b]) => `<h2 style="font-size:15px;margin:18px 0 4px">${hx(h)}</h2>${b}`).join("") + `<p style="color:#6b7280;font-size:12px">Alle Details: <a href="https://ai.cyber-warning.ch/admin">ai.cyber-warning.ch/admin</a></p></div>`;
+  const text = sec.map(([h, b]) => h + "\n" + b.replace(/<li>/g, "- ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"')).join("\n\n");
+  return { subject: `Cyber Warning – Wochenbericht ${iso(new Date())}`, html, text };
+}
+export async function sendWeekly(env, force) {
+  const to = (env.REPORT_TO || env.ADMIN_EMAILS || "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (!env.RESEND_API_KEY || !env.MAIL_FROM || !to.length) return { off: true };
+  const key = "weekly:" + iso(new Date());
+  if (!force && (await env.STORE.get(key))) return { skipped: true };
+  const m = await weeklyReport(env);
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST", headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ from: env.MAIL_FROM, to, subject: m.subject, html: m.html, text: m.text }),
+  });
+  if (!r.ok) throw new Error("Resend " + r.status + " " + (await r.text()).slice(0, 200));
+  await env.STORE.put(key, "1", { expirationTtl: 8 * 86400 });
+  return { ok: true, to: to.length };
+}
+
+// ---------- actions from the admin page (write to GitHub) ----------
+const clean = (s, n) => String(s || "").replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim().slice(0, n);
+export async function adminAction(req, env, who) {
+  const b = await req.json().catch(() => ({}));
+  if (b.kind === "weekly") {
+    try { return { ok: true, result: await sendWeekly(env, true) }; } catch (e) { return { error: String(e.message || e) }; }
+  }
+  if (!env.GITHUB_TOKEN) return { error: "GitHub ist nicht verbunden (Secret GITHUB_TOKEN fehlt)." };
+  const today = iso(new Date());
+  try {
+    if (b.kind === "correction") {
+      const id = clean(b.id, 80).toLowerCase();
+      if (id && !/^[a-z0-9-]{3,80}$/.test(id)) return { error: "Ungültige Fall-ID." };
+      const text = clean(b.text, 1500);
+      if (text.length < 5) return { error: "Bitte beschreiben, was falsch ist." };
+      const r = await ghEdit(env, "content/corrections.md", (cur) => cur.replace(/\s*$/, "\n") + `\n## ${today} – ${id || "allgemein"}\n${text.replace(/\r/g, "")}\n(Eingereicht über die Adminseite von ${who})\n`, `admin: correction request${id ? " for " + id : ""}`);
+      return { ok: true, ...r };
+    }
+    if (b.kind === "suggestion") {
+      const line = Number(b.line), done = !!b.done, t = clean(b.t, 4000);
+      const r = await ghEdit(env, "content/checker_suggestions.md", (cur) => {
+        const L = cur.split("\n");
+        if (!(line >= 0 && line < L.length) || !/^- \[[ xX]\]/.test(L[line]) || L[line].replace(/^- \[[ xX]\]\s*/, "") !== t) throw new Error("Die Liste hat sich geändert – bitte neu laden.");
+        const n = L[line].replace(/^- \[[ xX]\]/, done ? "- [x]" : "- [ ]");
+        if (n === L[line]) return null;
+        L[line] = n; return L.join("\n");
+      }, `admin: checker suggestion ${done ? "done" : "reopened"}`);
+      return { ok: true, ...r };
+    }
+  } catch (e) { return { error: String(e.message || e) }; }
+  return { error: "Unbekannte Aktion." };
 }
 
 export async function adminData(env, ctx, sp) {
   const p = params(sp);
-  const src = ["cf", "google", "own", "bing", "beh"].includes(sp.get("src")) ? sp.get("src") : "cf";
+  const src = ["cf", "google", "own", "bing", "beh", "cases", "fb", "agent", "weekly"].includes(sp.get("src")) ? sp.get("src") : "cf";
   const k = "admin:v2:" + src + ":" + JSON.stringify(p);
   if (!sp.has("fresh")) { const c = await env.STORE.get(k, "json"); if (c) return c; }
-  const data = src === "beh" ? await behaviour(env, p) : src === "cf" ? await cloudflare(env, p) : src === "google" ? await google(env, p) : src === "bing" ? await bing(env) : await own(env);
+  const run = { beh: () => behaviour(env, p), cf: () => cloudflare(env, p), google: () => google(env, p), bing: () => bing(env), cases: () => cases(env, p), fb: async () => ({ ...(await feedbackAgg(env, RANGES[p.range])), gh: !!env.GITHUB_TOKEN }), agent: () => agent(env), weekly: () => weeklyReport(env), own: () => own(env) };
+  let data;
+  try { data = await run[src](); } catch (e) { data = { error: String((e && e.message) || e) }; }
   const out = { at: new Date().toISOString(), src, p, data };
   if (!data.error) ctx.waitUntil(env.STORE.put(k, JSON.stringify(out), { expirationTtl: 900 }));
   return out;
@@ -288,9 +522,9 @@ select,input{font:inherit;padding:6px 8px;border:1px solid var(--b);border-radiu
 h2{font-size:15px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center;gap:8px}h2 a{font-size:12px;font-weight:400;color:var(--a);cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;border-bottom:1px solid #f1f1f1;text-align:left;vertical-align:top}th{color:var(--m);font-weight:500;cursor:pointer;white-space:nowrap}
 td.n,th.n{text-align:right;white-space:nowrap}tr.c{cursor:pointer}tr.c:hover{background:#f8fafc}.w{word-break:break-all}.meter{height:4px;background:#e0e7ff;border-radius:2px;margin-top:3px}.meter i{display:block;height:4px;background:var(--a);border-radius:2px}
-.note{color:var(--m);font-size:12px}.err{color:var(--r)}svg text{font-size:10px;fill:#6b7280}.tbl{max-height:420px;overflow:auto}
+.note{color:var(--m);font-size:12px}.k.warn{border-color:#fca5a5;background:#fef2f2}textarea{font:inherit;width:100%;padding:8px;border:1px solid var(--b);border-radius:8px;margin:6px 0}.sl{padding-left:18px;margin:6px 0}.sl li{margin:6px 0}.sl li.done span{color:var(--m);text-decoration:line-through}.pre{white-space:pre-wrap;font-size:12px;max-height:380px;overflow:auto;background:#f8fafc;padding:8px;border-radius:8px}.mailprev{border:1px dashed var(--b);border-radius:8px;padding:10px;margin-top:10px}.err{color:var(--r)}svg text{font-size:10px;fill:#6b7280}.tbl{max-height:420px;overflow:auto}
 </style></head><body>
-<header><h1>Cyber Warning · Statistik</h1><nav id="tabs"><button data-t="cf" class="on">Besucher</button><button data-t="beh">Verhalten</button><button data-t="google">Google-Suche</button><button data-t="own">Inhalte &amp; KI</button></nav><span class="note" id="at"></span></header>
+<header><h1>Cyber Warning · Admin</h1><nav id="tabs"><button data-t="cf" class="on">Besucher</button><button data-t="beh">Verhalten</button><button data-t="google">Google-Suche</button><button data-t="bing">Bing</button><button data-t="cases">Fälle</button><button data-t="qual">Qualität</button><button data-t="fb">Scam-Checker</button><button data-t="agent">Agent</button><button data-t="own">Inhalte &amp; KI</button></nav><span class="note" id="at"></span></header>
 <main id="m"><p class="note">Lädt…</p></main>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -308,7 +542,7 @@ function chart(rows,key,lab,hourly){if(!rows.length)return'<p class="note">Keine
  rows.forEach((r,i)=>{const h=(H-10)*r[key]/mx,x=P+i*bw;s+='<rect x="'+(x+1)+'" y="'+(H-h)+'" width="'+Math.max(1,bw-2)+'" height="'+h+'" fill="#2563eb" rx="2"><title>'+esc(r.d)+': '+fmt(r[key])+' '+lab+'</title></rect>';
  if(rows.length<=31||i%Math.ceil(rows.length/15)===0)s+='<text x="'+(x+bw/2)+'" y="'+(H+14)+'" text-anchor="middle">'+esc(!/^\\d{4}-/.test(String(r.d))?r.d:hourly?String(r.d).slice(11,13)+'h':String(r.d).slice(5).split("-").reverse().join("."))+'</text>'});return s+"</svg>"}
 function table(id,rows,cols,click){if(!rows||!rows.length)return'<p class="note">Keine Daten.</p>';const mx=Math.max(1,...rows.map(r=>r[cols[1][1]]||0));
- return'<div class="tbl"><table data-id="'+id+'"><tr>'+cols.map((c,i)=>'<th class="'+(i?"n":"")+'" data-i="'+i+'">'+c[0]+"</th>").join("")+"</tr>"+rows.map((r,ri)=>'<tr class="'+(click?"c":"")+'" data-r="'+ri+'">'+cols.map((c,i)=>{const v=typeof c[2]=="function"?c[2](r):(i?fmt(r[c[1]]):esc(r[c[1]]));return'<td class="'+(i?"n":"w")+'">'+v+(i===1?'<div class="meter"><i style="width:'+(100*(r[c[1]]||0)/mx)+'%"></i></div>':"")+"</td>"}).join("")+"</tr>").join("")+"</table></div>"}
+ return'<div class="tbl"><table data-id="'+id+'"><tr>'+cols.map((c,i)=>'<th class="'+(i?"n":"")+'" data-i="'+i+'">'+c[0]+"</th>").join("")+"</tr>"+rows.map((r,ri)=>'<tr class="'+(click?"c":"")+'" data-r="'+ri+'">'+cols.map((c,i)=>{const v=typeof c[2]=="function"?c[2](r):(i?fmt(r[c[1]]):esc(r[c[1]]));return'<td class="'+(i?"n":"w")+'">'+v+(i===1&&typeof r[c[1]]==="number"?'<div class="meter"><i style="width:'+(100*(r[c[1]]||0)/mx)+'%"></i></div>':"")+"</td>"}).join("")+"</tr>").join("")+"</table></div>"}
 const tables={};
 function csv(id){const t=tables[id];if(!t)return;const lines=[t.cols.map(c=>c[0]).join(";")].concat(t.rows.map(r=>t.cols.map(c=>String(r[c[1]]??"").replace(/;/g,",")).join(";")));const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\\ufeff"+lines.join("\\n")],{type:"text/csv"}));a.download=id+".csv";a.click()}
 function block(id,title,rows,cols,filterKey,note){tables[id]={rows,cols,filterKey};return'<div class="card"><h2>'+title+'<a data-csv="'+id+'">CSV</a></h2>'+(note?'<p class="note">'+note+"</p>":"")+table(id,rows,cols,!!filterKey)+"</div>"}
@@ -319,14 +553,14 @@ function bar(keys){const r=st.range;let h='<div class="card"><div class="bar"><l
  const act=keys.filter(k=>st[k]);if(act.length)h+='<div class="chips" style="margin-top:8px">'+act.map(k=>'<span class="chip" data-k="'+k+'">'+LAB[k]+": "+esc(k==="country"?cname(st[k]):k==="gcountry"?g3(st[k]):st[k])+"</span>").join("")+"</div>";
  return h+"</div>"}
 function wire(keys){const v=id=>{const e=$("#f-"+id);return e?e.value.trim():undefined};
- $("#f-go").onclick=()=>{st.range=v("range");for(const k of keys){const x=v(k);if(x!==undefined)st[k]=k==="country"||k==="notcountry"?x.toUpperCase().replace(/\\s/g,""):x}load()};
+ if($("#f-go")){$("#f-go").onclick=()=>{st.range=v("range");for(const k of keys){const x=v(k);if(x!==undefined)st[k]=k==="country"||k==="notcountry"?x.toUpperCase().replace(/\\s/g,""):x}load()};
  $("#f-range").onchange=$("#f-go").onclick;document.querySelectorAll(".bar input").forEach(i=>i.onkeydown=e=>{if(e.key==="Enter")$("#f-go").onclick()});
- $("#f-clear").onclick=()=>{for(const k of keys)delete st[k];load()};$("#f-fresh").onclick=()=>load(true);
+ $("#f-clear").onclick=()=>{for(const k of keys)delete st[k];load()};$("#f-fresh").onclick=()=>load(true);}
  document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{delete st[c.dataset.k];load()});
  document.querySelectorAll("[data-csv]").forEach(a=>a.onclick=()=>csv(a.dataset.csv));
  document.querySelectorAll("table[data-id]").forEach(t=>{const T=tables[t.dataset.id];
   t.querySelectorAll("th").forEach(th=>th.onclick=()=>{const c=T.cols[th.dataset.i][1];T.desc=T.sortc===c?!T.desc:true;T.sortc=c;T.rows.sort((a,b)=>(a[c]>b[c]?1:a[c]<b[c]?-1:0)*(T.desc?-1:1));t.outerHTML=table(t.dataset.id,T.rows,T.cols,!!T.filterKey);wire(keys)});
-  if(T.filterKey)t.querySelectorAll("tr.c").forEach(tr=>tr.onclick=()=>{const r=T.rows[tr.dataset.r];st[T.filterKey]=T.filterKey==="page"?r.k.replace("https://cyber-warning.ch",""):r.k;load()})})}
+  if(T.filterKey)t.querySelectorAll("tr.c").forEach(tr=>tr.onclick=e=>{const r=T.rows[tr.dataset.r];if(T.filterKey==="corr"){if(e.target.tagName!=="A")corrPick(r.k);return}st[T.filterKey]=T.filterKey==="page"?r.k.replace("https://cyber-warning.ch",""):r.k;load()})})}
 const sum=(a,k)=>(a||[]).reduce((s,r)=>s+(r[k]||0),0);
 function renderCF(d){const x=d.data;let h=bar(CF_KEYS);if(x.off)return h+'<div class="card note">Cloudflare ist nicht verbunden.</div>';if(x.error)return h+'<div class="card err">Cloudflare: '+esc(x.error)+"</div>";
  const v=sum(x.series,"v"),n=sum(x.series,"n"),mob=(x.devices.find(r=>r.k==="mobile")||{}).n||0,dev=sum(x.devices,"n")||1,dir=(x.refs.find(r=>r.k==="(direkt)")||{}).n||0,google=x.refs.filter(r=>/google\\./.test(r.k)).reduce((s,r)=>s+r.n,0);
@@ -352,7 +586,7 @@ function renderBeh(d){const x=d.data;let h=bar(B_KEYS);if(x.off)return h+'<div c
  h+='<div class="card"><h2>Ø aktive Lesezeit '+(x.hourly?"pro Stunde":"pro Tag")+'</h2>'+chart(x.series.map(r=>({d:x.hourly?r.d:r.d.slice(0,10),avg:Math.round(r.avg)})),"avg","Sekunden",x.hourly)+'<p class="note">Eigene Messung ohne Cookies und ohne IP-Adressen: Es zählt nur die Zeit, in der der Tab sichtbar ist. Startet am Tag der Einführung – ältere Tage sind leer.</p></div>';
  h+=block("bseiten","Seiten: Lesezeit und Scrolltiefe",x.pages,[["Seite","k"],["Aufrufe","views"],["Ø Zeit","avg",r=>mmss(r.avg)],["Ø gescrollt","scroll",r=>Math.round(r.scroll)+" %"],["bis Ende","ends",r=>pct(r.ends)]],"path","Kurze Zeit und wenig Scrollen = Leute finden nicht, was sie suchen. Klick auf eine Zeile filtert.");
  h+='<div class="grid">'+block("flows","Wege: von Seite → zu Seite",x.flows,[["Weg","k"],["Anzahl","n"]])+block("einstieg","Einstiegsseiten (von aussen)",x.entries,[["Seite","k"],["Besuche","n"]],"path")+"</div>";
- h+='<div class="grid">'+block("fehlt","Gesucht, aber nicht gefunden",x.missing,[["Suchbegriff (Firma prüfen)","k"],["Anzahl","n"]],null,"Firmen, nach denen gesucht wurde, zu denen es keinen Fall gibt – Kandidaten für den Agenten.")+block("check","Nachrichten-Check: Ergebnis",x.checks.map(r=>({k:{high:"Betrug sehr wahrscheinlich",mid:"verdächtig",low:"wenig verdächtig",none:"keine Warnzeichen"}[r.k]||r.k,n:r.n})),[["Ergebnis","k"],["Anzahl","n"]])+"</div>";
+ h+='<div class="grid">'+block("fehlt","Gesucht, aber nicht gefunden",x.missing,[["Suchbegriff (Firma prüfen)","k"],["Anzahl","n"],["inzwischen vorhanden","now",r=>r.now?'<a href="https://cyber-warning.ch/incident/'+esc(r.now)+'.html" target="_blank" rel="noopener">'+esc(r.now)+"</a>":'<span class="err">fehlt noch</span>']],null,"Firmen, nach denen gesucht wurde, zu denen es beim Suchen keinen Fall gab. Rechts: ob es inzwischen einen gibt. Was noch fehlt, ist ein Kandidat für den Agenten.")+block("check","Nachrichten-Check: Ergebnis",x.checks.map(r=>({k:{high:"Betrug sehr wahrscheinlich",mid:"verdächtig",low:"wenig verdächtig",none:"keine Warnzeichen"}[r.k]||r.k,n:r.n})),[["Ergebnis","k"],["Anzahl","n"]])+"</div>";
  h+='<div class="grid">'+block("kiv","KI-Prüfung: Urteil",x.ai.map(r=>({k:{scam:"Betrug",likely_scam:"wahrscheinlich Betrug",unclear:"unklar",likely_legit:"wahrscheinlich echt"}[r.k]||r.k,n:r.n})),[["Urteil","k"],["Anzahl","n"]])+block("out","Klicks auf andere Websites",x.out,[["Ziel","k"],["Klicks","n"]],null,"z. B. Meldestellen, Quellen, Have I Been Pwned")+"</div>";
  const HB=Array.from({length:24},(_,i)=>({d:String(i).padStart(2,"0")+"h",n:0})),WD=["Mo","Di","Mi","Do","Fr","Sa","So"].map(d=>({d,n:0}));(x.hours||[]).forEach(r=>{const t=new Date(r.h);HB[t.getHours()].n+=r.n;WD[(t.getDay()+6)%7].n+=r.n});
  h+='<div class="grid"><div class="card"><h2>Tageszeit (Schweizer Zeit)</h2>'+chart(HB,"n","Aufrufe")+'</div><div class="card"><h2>Wochentag</h2>'+chart(WD,"n","Aufrufe")+"</div></div>";
@@ -361,13 +595,76 @@ function renderBeh(d){const x=d.data;let h=bar(B_KEYS);if(x.off)return h+'<div c
  h+=block("einzeln","Einzelne Seitenaufrufe (neueste zuerst)",(x.recent||[]).map(r=>({...r,when:tm(r.ts)})),[["Zeit","when"],["Seite","k"],["Dauer","t",r=>mmss(r.t)],["gescrollt","sc",r=>Math.round(r.sc)+" %"],["Gerät","dev",r=>r.dev==="mobile"?"Handy":"Computer"],["Land","cc"],["kam von","f",r=>esc(r.f||"direkt")]],null,"Jede Zeile ist ein Seitenaufruf ohne Kennung – aufeinanderfolgende Aufrufe derselben Person lassen sich nicht verbinden. «kam von» zeigt die vorherige Seite auf cyber-warning.ch oder die verweisende Website. Dauer = sichtbare Zeit bis zum ersten Verlassen des Tabs.");
  h+=block("einzelev","Einzelne Aktionen (neueste zuerst)",(x.recentEv||[]).map(r=>({...r,when:tm(r.ts)})),[["Zeit","when"],["Aktion","ev",r=>esc(EVN[r.ev]||r.ev)],["Detail","v"],["Seite","k"],["Gerät","dev",r=>r.dev==="mobile"?"Handy":"Computer"],["Land","cc"]],null,"Ergebnis des Checks (nie der Text), gesuchte Firma nur wenn nicht gefunden, angeklickte Domain.");
  return h}
-function renderOwn(d){const x=d.data,s=x.site||{};let h='<div class="kpis">'+[["Vorfälle total",fmt(s.total)],["davon Schweiz",fmt(s.ch)],["neu (7 Tage)",fmt(s.last7)],["neu (30 Tage)",fmt(s.last30)],["noch dünne Fälle",fmt(s.thin)],["KI-Prüfungen heute",fmt((x.ai.at(-1)||{}).n)],["KI-Prüfungen 30 Tage",fmt(sum(x.ai,"n"))],["Rückmeldungen (90 T.)",fmt(x.feedback)]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+"</span></div>").join("")+"</div>";
- h+='<div class="card"><h2>KI-Prüfungen pro Tag</h2>'+chart(x.ai,"n","Prüfungen")+'<p class="note">Limit: 5 pro Person und Tag, 1000 insgesamt. Agent-Daten zuletzt aktualisiert: '+(s.updated?new Date(s.updated).toLocaleString("de-CH"):"–")+"</p></div>";
+function renderOwn(d){const x=d.data,s=x.site||{},today=(x.ai.at(-1)||{}).n||0,peak=Math.max(0,...x.ai.map(r=>r.n)),cap=x.cap||1000;
+ let h=kpis([["Vorfälle total",fmt(s.total)],["davon Schweiz",fmt(s.ch)],["neu (7 Tage)",fmt(s.last7)],["neu (30 Tage)",fmt(s.last30)],["noch dünne Fälle",fmt(s.thin)],["KI-Prüfungen heute",fmt(today)],["Tageslimit heute ausgeschöpft",pct(today/cap),today>=0.8*cap],["KI-Prüfungen 30 Tage",fmt(sum(x.ai,"n"))],["KI-Kosten 30 Tage (geschätzt)","USD "+fmt(sum(x.ai,"usd"))],["Rückmeldungen (90 T.)",fmt(x.feedback)]]);
+ if(peak>=0.8*cap)h+='<div class="card err">An mindestens einem Tag wurden 80 % des Tageslimits von '+fmt(cap)+' KI-Prüfungen erreicht (Spitze: '+fmt(peak)+'). Bei Bedarf FREE_DAILY_CAP in worker/wrangler.toml erhöhen und das Monatslimit in der Anthropic-Konsole prüfen.</div>';
+ h+='<div class="card"><h2>KI-Prüfungen pro Tag</h2>'+chart(x.ai,"n","Prüfungen")+'<p class="note">Limit: '+fmt(x.perDay)+' pro Person und Tag, '+fmt(cap)+' insgesamt. Kostenschätzung mit USD '+esc(String(x.cost))+' pro Prüfung (AI_COST_PER_CHECK) – die echte Rechnung steht in der Anthropic-Konsole. Agent-Daten zuletzt aktualisiert: '+(s.updated?new Date(s.updated).toLocaleString("de-CH"):"–")+"</p></div>";
  h+='<div class="card"><h2>Erfasste Vorfälle pro Monat</h2>'+chart((s.byMonth||[]).map(r=>({d:r.k+"-01",n:r.n})),"n","Vorfälle")+"</div>";
- h+='<div class="grid">'+block("vlaender","Vorfälle nach Land",(s.byCountry||[]).map(r=>({k:r.k,n:r.n})),[["Land","k",r=>esc(cname(r.k))],["Fälle","n"]])+block("vtyp","Vorfälle nach Art",s.byType||[],[["Art","k"],["Fälle","n"]])+"</div>";return h}
-async function load(fresh){save();document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===tab));$("#at").textContent="Lädt…";
- const keys=tab==="cf"?CF_KEYS:tab==="beh"?B_KEYS:tab==="google"?G_KEYS:[];const q=new URLSearchParams({src:tab,range:st.range||"30"});for(const k of keys)if(st[k])q.set(k,st[k]);if(fresh)q.set("fresh","1");
+ h+='<div class="grid">'+block("vlaender","Vorfälle nach Land",(s.byCountry||[]).map(r=>({k:r.k,n:r.n})),[["Land","k",r=>esc(cname(r.k))],["Fälle","n"]])+block("vtyp","Vorfälle nach Art",s.byType||[],[["Art","k"],["Fälle","n"]])+"</div>";return h+weeklyCard(x)}
+const kpis=a=>'<div class="kpis">'+a.map(k=>'<div class="card k'+(k[2]?" warn":"")+'"><b>'+k[1]+"</b><span>"+k[0]+"</span></div>").join("")+"</div>";
+const caseLink=r=>'<a href="https://cyber-warning.ch/incident/'+esc(r.k)+'.html" target="_blank" rel="noopener">'+esc(r.t||r.k)+'</a><div class="note">'+esc(r.k)+"</div>";
+const STAT={confirmed:"bestätigt",reported:"berichtet",claimed:"behauptet",unverified:"unbestätigt",denied:"dementiert",resolved:"behoben"};
+const stat=r=>esc(STAT[r.s]||r.s);
+async function act(body){const r=await fetch("/admin/action",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-Admin":"1"},body:JSON.stringify(body)});if(!r.ok)return{error:"Kein Zugriff ("+r.status+")"};return r.json()}
+function corrForm(gh){return'<div class="card" id="corr"><h2>Korrektur an den Agenten melden</h2>'+(gh?"":'<p class="err">GitHub ist nicht verbunden (Secret GITHUB_TOKEN fehlt) – Senden geht erst danach.</p>')+'<p class="note">Wird unten in content/corrections.md eingetragen. Der Agent bearbeitet Korrekturen beim nächsten Lauf zuerst. Klick auf eine Fall-Zeile füllt die ID aus.</p><div class="bar"><label>Fall-ID (leer = allgemein)<input id="c-id" placeholder="roche-2026-12" size="28"></label></div><textarea id="c-text" rows="4" placeholder="Was ist falsch, was soll der Agent tun?"></textarea><div class="bar"><button class="s p" id="c-send">An den Agenten senden</button><span class="note" id="c-msg"></span></div></div>'}
+function corrPick(id){const e=$("#c-id");if(!e)return;e.value=id;$("#corr").scrollIntoView({behavior:"smooth"});$("#c-text").focus()}
+function wireCorr(){const b=$("#c-send");if(!b)return;b.onclick=async()=>{b.disabled=true;$("#c-msg").textContent="Sende…";const r=await act({kind:"correction",id:$("#c-id").value.trim(),text:$("#c-text").value});b.disabled=false;
+ if(r.error){$("#c-msg").innerHTML='<span class="err">'+esc(r.error)+"</span>"}else{$("#c-msg").textContent="Gespeichert – der Agent sieht es beim nächsten Lauf.";$("#c-text").value=""}}}
+function renderBing(d){const x=d.data;if(x.off)return'<div class="card note">Bing ist nicht verbunden. In Bing Webmaster Tools unter Einstellungen → API-Zugriff einen API-Schlüssel erzeugen und im Cloudflare-Dashboard (Workers → cyber-warning-ai → Variables and Secrets) als Secret BING_API_KEY eintragen.</div>';if(x.error)return'<div class="card err">Bing: '+esc(x.error)+"</div>";
+ const c=sum(x.series,"clicks"),i=sum(x.series,"imp");let h=kpis([["Klicks",fmt(c)],["Impressionen",fmt(i)],["Klickrate",i?pct(c/i):"–"],["Tage mit Daten",fmt(x.series.length)]]);
+ h+='<div class="card"><h2>Bing: Impressionen und Klicks pro Tag</h2>'+chart(x.series.map(r=>({d:r.d,imp:r.imp})),"imp","Impressionen")+chart(x.series.map(r=>({d:r.d,clicks:r.clicks})),"clicks","Klicks")+'<p class="note">Bing liefert die Daten mit einigen Tagen Verzögerung. Bing speist auch DuckDuckGo, Ecosia und Yahoo.</p></div>';
+ const C=[["Eintrag","k"],["Klicks","clicks"],["Impr.","imp"],["Pos.","pos",r=>fmt(r.pos)]];
+ return h+'<div class="grid">'+block("bsuch","Suchbegriffe in Bing",x.queries||[],C)+block("bseit","Seiten in Bing",(x.pages||[]).map(r=>({...r,k:String(r.k).replace("https://cyber-warning.ch","")})),C)+"</div>"}
+function renderCases(d){const x=d.data;let h=bar([]);if(x.error)return h+'<div class="card err">'+esc(x.error)+"</div>";
+ h+=kpis([["Fälle total",fmt(x.total)],["mit Besuchern oder Google",fmt(x.rows.length)],["ohne einen Aufruf (älter als 14 Tage)",x.google||x.own?fmt(x.silent.length):"–"],["Google-Klicks auf Fälle",fmt(sum(x.rows,"gc"))]]);
+ const miss=[];if(!x.google)miss.push(x.gErr?"Google: "+esc(x.gErr):"Google Search Console nicht verbunden");if(!x.own)miss.push(x.bErr?"Eigene Messung: "+esc(x.bErr):"Eigene Messung nicht verbunden");
+ if(miss.length)h+='<div class="card note">'+miss.join("<br>")+"</div>";
+ h+=block("faelle","Welche Fälle Besucher bringen",x.rows,[["Fall","k",caseLink],["Google-Klicks","gc"],["Impr.","gi"],["Pos.","pos",r=>r.gi?fmt(r.pos):"–"],["Aufrufe","v"],["Ø Zeit","avg",r=>r.v?mmss(r.avg):"–"],["Datum","d",r=>esc(r.d)],["Status","s",stat],["Land","c",r=>esc(r.c)]],null,"Alle Sprachen zusammengezählt. Google = Search Console, Aufrufe/Zeit = eigene Messung ohne Cookies. Fälle mit vielen Impressionen und wenigen Klicks brauchen einen klareren Titel.");
+ if(x.google||x.own)h+=block("stumm","Fälle ohne einen einzigen Aufruf",x.silent,[["Fall","k",caseLink],["Datum","d",r=>esc(r.d)],["Status","s",stat],["Land","c",r=>esc(r.c)]],null,"Kein Google-Treffer und kein gemessener Aufruf im gewählten Zeitraum. Kandidaten für einen besseren Titel oder zum Zusammenlegen.");return h}
+function renderQual(d){const x=d.data,q=x.quality;if(!q)return'<div class="card err">Falldaten der Website nicht erreichbar.</div>';
+ let h=kpis([["nur eine Quelle",fmt(q.single.length)],["alte, offene Behauptungen",fmt(q.stale.length),q.stale.length>0],["DACH-Fälle ohne Kartenort",fmt(q.noPlace.length)],["Nachkontrolle fällig",fmt(q.unchecked.length)],["Zusammenfassung unter 300 Zeichen",fmt(q.thin.length)]]);
+ h+=corrForm(x.gh);
+ const C=[["Fall","k",caseLink],["Quellen","src"],["Datum","d",r=>esc(r.d)],["Status","s",stat],["Land","c",r=>esc(r.c)],["geprüft","chk",r=>esc(r.chk||"nie")]];
+ h+=block("q1","Offene Behauptungen, die zu alt sind",q.stale,C,"corr","«unbestätigt» älter als 7 Tage oder «behauptet/berichtet» älter als 30 Tage. Laut Regeln: bestätigen, herabstufen oder löschen.");
+ h+='<div class="grid">'+block("q2","Nur eine Quelle",q.single,C,"corr","Der Agent ergänzt pro Lauf bis zu 10 davon.")+block("q3","Schweiz/DE/AT/LI ohne Kartenort",q.noPlace,C,"corr","Diese Fälle fehlen auf der Karte.")+"</div>";
+ h+='<div class="grid">'+block("q4","Nachkontrolle fällig",q.unchecked,C,"corr","30–365 Tage alt und seit 60 Tagen nicht geprüft (Busse, Klage, endgültige Zahl?).")+block("q5","Kurze Zusammenfassungen",q.thin,[["Fall","k",caseLink],["Zeichen","len"],["Datum","d",r=>esc(r.d)],["Status","s",stat]],"corr","Dünne Seiten können Google-Rankings drücken.")+"</div>";return h}
+const LEV={high:"Betrug sehr wahrscheinlich",mid:"verdächtig",low:"wenig verdächtig",none:"keine Warnzeichen"};
+function renderFb(d){const x=d.data;let h=bar([]);if(x.error)return h+'<div class="card err">'+esc(x.error)+"</div>";
+ h+=kpis([["Rückmeldungen",fmt(x.total)],["übersehen (Besucher: Betrug, Check: harmlos)",fmt(x.missed),x.missed>0],["Fehlalarme (Besucher: echt, Check: Betrug)",fmt(x.false_alarms),x.false_alarms>0],["Trefferquote",x.total?pct(1-(x.missed+x.false_alarms)/x.total):"–"]]);
+ const days=Object.keys(x.by_day||{}).sort().map(k=>({d:k,scam:x.by_day[k].scam,legit:x.by_day[k].legit}));
+ h+='<div class="card"><h2>Rückmeldungen pro Tag</h2>'+chart(days.map(r=>({d:r.d,n:r.scam})),"n","«war Betrug»")+chart(days.map(r=>({d:r.d,n:r.legit})),"n","«war echt»")+'<p class="note">Oben «war Betrug», unten «war echt». Es wird nie der Nachrichtentext gespeichert, nur Stufe, ausgelöste Regeln und Antwort.</p></div>';
+ const lv=Object.keys(x.by_level||{}).map(k=>({k:LEV[k]||k,scam:x.by_level[k].scam,legit:x.by_level[k].legit}));
+ const ru=Object.keys(x.by_rule||{}).map(k=>{const s=x.by_rule[k].scam,l=x.by_rule[k].legit,t=s+l;return{k,scam:s,legit:l,share:t?l/t:0,hint:l>=3&&l/t>0.5?"oft Fehlalarm – entschärfen?":s>=5&&l/t<0.1?"zuverlässig":""}}).sort((a,b)=>b.scam+b.legit-a.scam-a.legit);
+ h+='<div class="grid">'+block("fblev","Nach Ergebnis des Checks",lv,[["Ergebnis","k"],["«war Betrug»","scam"],["«war echt»","legit"]])+block("fbrule","Nach Regel",ru,[["Regel","k"],["«war Betrug»","scam"],["«war echt»","legit"],["Anteil echt","share",r=>pct(r.share)],["Hinweis","hint",r=>esc(r.hint)]],null,"Regeln, die oft bei echten Nachrichten anschlagen, machen Fehlalarme.")+"</div>";
+ h+='<div class="card" id="sugg"><h2>Vorschläge des Agenten für neue Regeln</h2><p class="note">'+(x.gh?"Lädt…":"GitHub nicht verbunden (Secret GITHUB_TOKEN) – Vorschläge stehen in content/checker_suggestions.md.")+"</p></div>";return h}
+function suggHtml(a){if(!a)return'<p class="note">Datei nicht lesbar.</p>';if(!a.sugg||!a.sugg.length)return'<p class="note">Keine Vorschläge.</p>';
+ const open=a.sugg.filter(s=>!s.done),done=a.sugg.filter(s=>s.done);
+ const li=s=>'<li'+(s.done?' class="done"':"")+'><span>'+esc(s.t)+'</span> <button class="s" data-sl="'+s.i+'" data-done="'+(s.done?0:1)+'">'+(s.done?"wieder öffnen":"erledigt")+"</button></li>";
+ return'<p class="note">Neue Regeln baust du in site/assets/scamcore.js ein (die Testsammlung muss danach grün bleiben). «erledigt» setzt das Häkchen in der Datei.</p><ul class="sl">'+open.map(li).join("")+"</ul>"+(done.length?'<details><summary class="note">'+done.length+" erledigt</summary><ul class='sl'>"+done.map(li).join("")+"</ul></details>":"")}
+function wireSugg(a){document.querySelectorAll("[data-sl]").forEach(b=>b.onclick=async()=>{const s=a.sugg.find(z=>String(z.i)===b.dataset.sl);b.disabled=true;b.textContent="speichert…";
+ const r=await act({kind:"suggestion",line:s.i,t:s.t,done:b.dataset.done==="1"});if(r.error){b.outerHTML='<span class="err">'+esc(r.error)+"</span>";return}load(true)})}
+async function loadSugg(){const box=$("#sugg");if(!box||box.textContent.indexOf("Lädt")<0)return;const r=await fetch("/admin/data?src=agent",{credentials:"same-origin"});const a=r.ok?(await r.json()).data:null;
+ box.innerHTML="<h2>Vorschläge des Agenten für neue Regeln</h2>"+(a&&a.error?'<p class="err">'+esc(a.error)+"</p>":suggHtml(a));if(a)wireSugg(a)}
+function renderAgent(d){const x=d.data;if(x.off)return'<div class="card"><h2>GitHub verbinden</h2><p>Der Run-Log liegt im privaten Repository. So geht es:</p><ol><li>github.com → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li><li>Repository access: <b>Only select repositories</b> → threat-radar.</li><li>Permissions → Repository → <b>Contents: Read and write</b> (nur «Read», wenn du keine Korrekturen und Häkchen aus dem Admin senden willst).</li><li>Im Cloudflare-Dashboard: Workers → cyber-warning-ai → Settings → Variables and Secrets → Secret <b>GITHUB_TOKEN</b> eintragen.</li></ol></div>';
+ if(x.error)return'<div class="card err">'+esc(x.error)+"</div>";
+ const wk=new Date(Date.now()-7*864e5).toISOString().slice(0,16),r7=x.runs.filter(r=>r.at>=wk),dead=x.links&&x.links.dead;
+ let h=kpis([["letzter Lauf",x.last?String(x.last).slice(8,10)+"."+String(x.last).slice(5,7)+". "+String(x.last).slice(11,16):"–",x.last&&Date.now()-new Date(x.last)>36*3600e3],["Läufe (7 Tage)",fmt(r7.length)],["neue Fälle (7 Tage)",fmt(sum(r7,"nw"))],["aktualisiert (7 Tage)",fmt(sum(r7,"up"))],["Hinweise (7 Tage)",fmt(x.problems.length)],["tote Links",Array.isArray(dead)?fmt(dead.length):fmt(dead),Array.isArray(dead)?dead.length>0:dead>0]]);
+ h+='<div class="card"><h2>Neue Fälle pro Tag (laut Run-Log)</h2>'+chart(x.perDay.map(r=>({d:r.d,n:r.new})),"n","neue Fälle")+'<p class="note">Fehlende Fälle, die der Abdeckungs-Check gefunden hat, sollten gegen 0 gehen: '+x.perDay.slice(-7).map(r=>esc(r.d.slice(5))+": "+fmt(r.miss)).join(" · ")+"</p></div>";
+ h+=block("hinw","Hinweise des Agenten, die einen Entscheid brauchen (7 Tage)",x.problems.map(p=>({at:String(p.at).replace("T"," "),t:p.t})),[["Hinweis","t",r=>esc(r.t)],["Lauf","at",r=>esc(r.at)]],null,"Doppelte Hinweise aus mehreren Läufen sind zusammengefasst. Antworten kannst du unten als Korrektur.");
+ h+=corrForm(true);
+ h+=block("laeufe","Läufe",x.runs.map(r=>({...r,at:String(r.at).replace("T"," ")})),[["Zeit","at"],["Suchen","s"],["neu","nw"],["aktual.","up"],["Rückblick","bf"],["Warnungen","sc"],["Hinweise","pr"],["neue IDs","ids",r=>'<span class="note">'+esc(r.ids)+"</span>"]]);
+ let lk='<div class="card"><h2>Linkprüfung</h2>';if(!x.links)lk+='<p class="note">Kein Bericht.</p>';else{lk+='<p class="note">Stand: '+esc(x.links.checked||"noch nie")+" · geprüft "+fmt(x.links.total)+" · blockiert "+fmt(x.links.blocked)+" · Fehler "+fmt(x.links.errors)+"</p>";if(Array.isArray(dead)&&dead.length)lk+='<ul class="sl">'+dead.slice(0,100).map(u=>"<li>"+esc(typeof u==="string"?u:(u.url||JSON.stringify(u)))+"</li>").join("")+"</ul>"}
+ h+='<div class="grid">'+lk+'</div><div class="card"><h2>Korrekturliste (content/corrections.md)</h2><pre class="pre">'+esc(x.corr||"–")+"</pre></div></div>";
+ h+='<div class="card" id="sugg"><h2>Vorschläge für den Scam-Checker</h2>'+suggHtml(x)+"</div>";return h}
+function weeklyCard(x){return'<div class="card"><h2>Wochenbericht per E-Mail</h2><p class="note">Jeden Montag um 07:17 (Winterzeit) an '+esc("die Admin-Adresse")+': Besucher, Google, neue Fälle, KI-Prüfungen, Rückmeldungen, offene Qualitätspunkte und Hinweise des Agenten.</p>'+(x.mail?"":'<p class="err">Mailversand ist nicht eingerichtet: Secret RESEND_API_KEY fehlt (und die Absenderdomain muss bei Resend bestätigt sein). Die Vorschau geht trotzdem.</p>')+'<div class="bar"><button class="s" id="w-prev">Vorschau</button><button class="s p" id="w-send"'+(x.mail?"":" disabled")+'>Jetzt senden</button><span class="note" id="w-msg"></span></div><div id="w-box"></div></div>'}
+function wireWeekly(){const p=$("#w-prev");if(!p)return;p.onclick=async()=>{$("#w-msg").textContent="Erstellt…";const r=await fetch("/admin/data?src=weekly&fresh=1",{credentials:"same-origin"});const d=r.ok?(await r.json()).data:{error:"HTTP "+r.status};$("#w-msg").textContent="";$("#w-box").innerHTML=d.error?'<p class="err">'+esc(d.error)+"</p>":'<div class="mailprev">'+d.html+"</div>"};
+ $("#w-send").onclick=async()=>{$("#w-msg").textContent="Sendet…";const r=await act({kind:"weekly"});$("#w-msg").innerHTML=r.error?'<span class="err">'+esc(r.error)+"</span>":r.result&&r.result.off?"Mailversand nicht eingerichtet.":"Gesendet."}}
+
+const TABS={cf:{src:"cf",keys:CF_KEYS,r:renderCF},beh:{src:"beh",keys:B_KEYS,r:renderBeh},google:{src:"google",keys:G_KEYS,r:renderG},bing:{src:"bing",r:renderBing},cases:{src:"cases",keys:[],r:renderCases},qual:{src:"own",r:renderQual},fb:{src:"fb",keys:[],r:renderFb},agent:{src:"agent",r:renderAgent},own:{src:"own",r:renderOwn}};
+async function load(fresh){if(!TABS[tab])tab="cf";save();document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===tab));$("#at").textContent="Lädt…";
+ const T=TABS[tab],keys=T.keys||[];const q=new URLSearchParams({src:T.src,range:st.range||"30"});for(const k of keys)if(st[k])q.set(k,st[k]);if(fresh)q.set("fresh","1");
  const r=await fetch("/admin/data?"+q,{credentials:"same-origin"});if(!r.ok){$("#m").innerHTML='<p class="err">Kein Zugriff ('+r.status+"). Seite neu laden, um dich neu anzumelden.</p>";return}
- const d=await r.json();$("#m").innerHTML=tab==="cf"?renderCF(d):tab==="beh"?renderBeh(d):tab==="google"?renderG(d):renderOwn(d);$("#at").textContent="Stand "+new Date(d.at).toLocaleTimeString("de-CH");if(keys.length)wire(keys);else document.querySelectorAll("[data-csv]").forEach(a=>a.onclick=()=>csv(a.dataset.csv))}
+ const d=await r.json();$("#m").innerHTML=T.r(d);$("#at").innerHTML="Stand "+new Date(d.at).toLocaleTimeString("de-CH")+' · <a href="#" id="reload">neu laden</a>';$("#reload").onclick=e=>{e.preventDefault();load(true)};
+ wire(keys);wireCorr();wireWeekly();if(tab==="agent"&&d.data&&d.data.sugg)wireSugg(d.data);if(tab==="fb")loadSugg()}
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;load()});load();
 </script></body></html>`;
