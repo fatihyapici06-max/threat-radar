@@ -5091,6 +5091,11 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-12-04/hackergruppe-droht-roche-mit-datenveroeffentlichung",
      "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/de/news/roche-offenbar-von-cyberattacke-getroffen-li.3697774",
+     "kind": "news"
     }
    ],
    "org": "Roche",
@@ -5105,6 +5110,11 @@
      "date": "2026-12-24",
      "change": "enriched: longer summary, specific advice, added reports on Inception's other pharma claims",
      "source": "https://bankinfosecurity.com/ransomware-newcomer-claims-hacks-on-3-pharma-giants-a-33615"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: Swiss sources added, summary expanded; still claimed",
+     "source": "https://www.netzwoche.ch/news/2026-12-04/hackergruppe-droht-roche-mit-datenveroeffentlichung"
     }
    ],
    "place": {
@@ -5496,10 +5506,11 @@
     "licence serial numbers"
    ],
    "summary": "Berlin music software maker Native Instruments found on 1 December 2026 that a technical access credential belonging to a related party, which had not been revoked, was used in November to copy customer account information. The copied data includes names, email and postal addresses and, according to several reports, product licence serial numbers. The company revoked the credential and informed customers in a notice on its website in December. It has not said how many customers are affected.",
-   "status_note": "Confirmed by the organisation.",
+   "status_note": "Confirmed by the organisation; serial numbers are mentioned in reports.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
-    "Be wary of emails saying your Native Instruments licence or serial number is blocked or must be re-activated – check your account only through Native Access or the official website."
+    "Be suspicious of emails about your Native Instruments licences or product registrations that ask you to log in or pay.",
+    "Change your Native Instruments password if you use it on other sites as well."
    ],
    "sources": [
     {
@@ -8725,7 +8736,7 @@
    "id": "hwz-2026-08",
    "date": "2026-08-26",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "HWZ (Hochschule für Wirtschaft Zürich)",
    "title": "HWZ: student and alumni data stolen at external IT provider",
    "country": "CH",
@@ -8742,16 +8753,32 @@
     "sick-note data",
     "study administration data"
    ],
-   "summary": "The Zurich business school HWZ said attackers broke into an external IT service provider and took HWZ data, including students' and alumni's names, addresses, phone numbers, bank details, sick-note information and study records. HWZ says its own systems were not hacked and that there is no sign yet of the data being published. Affected people were contacted directly and police were informed.",
-   "status_note": "Confirmed by HWZ; number of people not published.",
+   "summary": "In late August 2026 the Zurich business school HWZ said attackers had broken into an external IT service provider and taken HWZ data about students and alumni: names, addresses, phone numbers, bank details, information from sick notes and study records. HWZ said its own systems were not hacked, contacted the people affected directly and informed the police. At first there was no sign that the data had been published, but a few days later, on 31 August, inside-it.ch reported that HWZ data had appeared on the dark web. HWZ has not said how many people are affected.",
+   "status_note": "Confirmed by HWZ; inside-it.ch later reported the data on the dark web. Number of people not published.",
    "advice": [
-    "Check your bank account for unexpected debits if you are an HWZ student or graduate.",
-    "Verify any unusual payment demand or request for personal data through a known HWZ contact channel."
+    "If you are an HWZ student or graduate, check your bank account for unexpected debits and tell your bank if you see one.",
+    "Expect convincing scam emails or calls that use your real study or bank details – verify any payment demand or data request through a known HWZ contact channel.",
+    "Never give out passwords or card codes, even if the caller or sender knows details about your studies."
    ],
    "sources": [
     {
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-08-26/hacker-greifen-hwz-daten-ueber-externen-dienstleister-ab",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/hwz-daten-landen-im-darkweb-20260831",
+     "kind": "news"
+    },
+    {
+     "name": "Inside Paradeplatz",
+     "url": "https://insideparadeplatz.ch/2026/08/22/cyber-attacke-konto-daten-von-hwz-studenten-geschnappt/",
+     "kind": "news"
+    },
+    {
+     "name": "ICTK",
+     "url": "https://ictk.ch/inhalt/hwz-opfer-eines-schweren-cyberangriffs",
      "kind": "news"
     }
    ],
@@ -8761,6 +8788,11 @@
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-08-26/hacker-greifen-hwz-daten-ueber-externen-dienstleister-ab"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: three sources added; data reported on the dark web on 31 August",
+     "source": "https://www.inside-it.ch/hwz-daten-landen-im-darkweb-20260831"
     }
    ],
    "place": {
@@ -12810,27 +12842,38 @@
    "type": "phishing_campaign",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Austria's Finance Ministry warned businesses about fake emails in its name asking them to 'check and update' their company data in FinanzOnline. The link leads to a fake form that collects personal and payment details. The ministry says it never asks for passwords, card or bank account data by email.",
+   "summary": "In January 2026 Austria's Finance Ministry (BMF) warned businesses about fake emails in its name asking them to 'check and update' their company data in FinanzOnline, the tax authority's online portal. The link in the email leads to a fake form that collects personal details and payment information. The ministry stresses that it never asks for passwords, card or bank account details by email. The Austrian fact-checking site Mimikama also warned about messages asking recipients to update their FinanzOnline master data.",
    "status_note": "Official warning by the ministry; no victim numbers published.",
    "advice": [
     "Log in to FinanzOnline only by typing finanzonline.bmf.gv.at yourself, never via a link in an email.",
-    "If you entered card details, block the card with your bank right away."
+    "If you entered card details, block the card with your bank right away.",
+    "Forward suspicious FinanzOnline emails to your accountant or check the warnings on bmf.gv.at before acting on them."
    ],
    "sources": [
     {
      "name": "Bundesministerium für Finanzen",
      "url": "https://bmf.gv.at/presse/pressemeldungen/2026/jaenner-2026/phishing-warnung.html",
      "kind": "official"
+    },
+    {
+     "name": "Mimikama Warnradar",
+     "url": "https://www.mimikama.org/warnradar/finanzonline-stammdaten-sollen-aktualisiert-werden/",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://bmf.gv.at/presse/pressemeldungen/2026/jaenner-2026/phishing-warnung.html"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: second source added, summary and advice expanded",
+     "source": "https://www.mimikama.org/warnradar/finanzonline-stammdaten-sollen-aktualisiert-werden/"
     }
    ]
   },
