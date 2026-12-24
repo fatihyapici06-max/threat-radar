@@ -1,6 +1,74 @@
 {
  "items": [
   {
+   "slug": "identity-theft-what-to-do",
+   "title": "Identity theft in Switzerland: what to do now",
+   "description": "Invoices for things you never ordered, a debt collection you know nothing about, a fake profile in your name: how to stop identity theft, where to report it and how to check what is registered under your name.",
+   "sections": [
+    {
+     "h": "How you notice identity theft",
+     "list": [
+      "Invoices, reminders or debt collection letters for orders you never placed – often from online shops that sell on account.",
+      "Parcels arrive for you that you did not order, or a shop asks you to confirm an address you do not know.",
+      "An entry in the debt collection register (Betreibungsregister) or a refused credit check, even though you have no debts.",
+      "A profile in your name on social media, a dating site or a marketplace that you did not create.",
+      "Your bank, mobile provider or insurer tells you about a contract or account you never opened."
+     ]
+    },
+    {
+     "h": "The first steps – today",
+     "list": [
+      "Write down what happened, with dates, and keep everything: letters, emails, screenshots, order numbers.",
+      "Contact every company involved in writing: say that you did not place the order, that your identity was misused and that you dispute the claim. Ask them to stop reminders and debt collection.",
+      "If you receive a payment order (Zahlungsbefehl) for a debt that is not yours, file an objection (Rechtsvorschlag) within 10 days – you can do this directly to the person who delivers it or to the debt collection office.",
+      "If an ID card, passport or driving licence was lost or stolen, report it to the police so it is registered as missing.",
+      "Change the passwords of your email and important accounts and turn on two-step login – the email account is usually the key to everything else."
+     ]
+    },
+    {
+     "h": "Report it to the police",
+     "p": [
+      "Since September 2023 identity misuse is a criminal offence in Switzerland (Article 179decies of the Swiss Criminal Code). It is prosecuted only if the victim files a complaint, so do not wait: file a report at any police station or online via Suisse ePolice (suisse-epolice.ch) in the cantons that offer it.",
+      "Take your collected evidence with you. A police report also helps when you have to show companies or the debt collection office that you are a victim and not the debtor.",
+      "You can also report the case to the Federal Office for Cybersecurity (BACS) at report.ncsc.admin.ch. The BACS does not investigate individual cases, but reports help it warn others."
+     ]
+    },
+    {
+     "h": "Check what is registered under your name",
+     "list": [
+      "Debt collection register: order an extract (Betreibungsregisterauszug) from the debt collection office of your place of residence, many offices offer this online. If you moved recently, check your previous place of residence as well.",
+      "Credit agencies: under the Swiss data protection law you can ask any company what data it holds about you. CRIF, one of the largest credit agencies in Switzerland, takes requests at selbstauskunft.ch@crif.com. Have wrong entries corrected and mention your police report.",
+      "Check bank and card statements for unknown payments, and ask your bank whether accounts or cards were requested in your name.",
+      "Check whether your email address appears in known data leaks, for example at haveibeenpwned.com."
+     ]
+    },
+    {
+     "h": "A fake profile in your name",
+     "list": [
+      "Report the profile to the platform using its form for impersonation – Instagram, Facebook, TikTok and LinkedIn all have one. You usually need to prove your identity.",
+      "Warn your contacts that the profile is not yours and that they should not send money or codes.",
+      "Take screenshots before the profile disappears – you need them for the police report."
+     ]
+    },
+    {
+     "h": "How to make it harder for criminals",
+     "list": [
+      "Only send a copy of your ID when it is really required, never in a chat. Write across the copy who it is for and the date, for example \"Copy for rental application X, 12.2026\".",
+      "A copy of your ID, your IBAN and your address alone are not enough to break into your e-banking. But they are enough to order on account in your name – so be careful who gets them.",
+      "Use a different password for every important account and a password manager; turn on two-step login for email, e-banking and social media.",
+      "Be suspicious of calls, emails or messages that ask for your ID, login codes or a selfie with your ID – real banks and authorities do not ask for this by phone or chat.",
+      "After a data leak at a company you use, read our case page and expect targeted scam messages for a while."
+     ]
+    },
+    {
+     "h": "Costs and insurance",
+     "p": [
+      "Some household, legal protection or cyber insurance policies cover advice, legal costs or damage caused by identity misuse. Coverage differs a lot – check your policy or ask your insurer before you hire a lawyer."
+     ]
+    }
+   ]
+  },
+  {
    "slug": "report-phishing-switzerland",
    "title": "How to report phishing and online fraud in Switzerland",
    "description": "Where to forward a fake email, how to report a scam website, and when to go to the police – the Swiss contacts in one place.",
