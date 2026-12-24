@@ -2376,7 +2376,7 @@
    "id": "titlis-2026-12",
    "date": "2026-12-16",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Titlis Bergbahnen",
    "title": "Titlis cable cars take online ticket shop offline after cyberattack",
    "country": "CH",
@@ -2384,7 +2384,7 @@
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Bergbahnen Engelberg-Trübsee-Titlis took its online ticket sales offline after detecting a cyberattack. The lifts are running normally and tickets can be bought at the counters. The company says some credit cards were restricted as a precaution; whether data was stolen is still being investigated.",
+   "summary": "Bergbahnen Engelberg-Trübsee-Titlis announced on 16 December 2026 that it had detected a cyberattack and took its online ticket shop offline. Card payments were also affected. The lifts kept running normally and tickets could still be bought at the counters. As a precaution some credit cards were restricted; whether customer or card data was stolen is still being investigated.",
    "sources": [
     {
      "name": "Inside IT",
@@ -2395,9 +2395,14 @@
      "name": "watson",
      "url": "https://www.watson.ch/digital/datenschutz/191617342-titlisbahnen-von-cybervorfall-betroffen-online-ticketverkauf-offline",
      "kind": "news"
+    },
+    {
+     "name": "Obwaldner Zeitung",
+     "url": "https://www.obwaldnerzeitung.ch/zentralschweiz/obwalden/cyber-vorfall-bei-den-titlisbahnen-beeintraechtigt-zahlungen-ld.4285674",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "data_types": [
     "payment card data (under investigation)"
    ],
@@ -2408,7 +2413,15 @@
     "name": "Engelberg",
     "lat": 46.8211,
     "lon": 8.4013
-   }
+   },
+   "status_note": "Attack confirmed by the company; possible data theft is still under investigation.",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: regional press source added, summary expanded",
+     "source": "https://www.obwaldnerzeitung.ch/zentralschweiz/obwalden/cyber-vorfall-bei-den-titlisbahnen-beeintraechtigt-zahlungen-ld.4285674"
+    }
+   ]
   },
   {
    "id": "konami-2026-12",
@@ -4045,7 +4058,7 @@
     "customer portal logins (some)"
    ],
    "summary": "According to CORRECTIV, unknown people published a dataset from the customer and payment system of the news portal Nius on 6 December 2026, the latest of several leaks this year. It reportedly contains about 8,700 customer records with names, email and postal addresses, around 800 full IBANs, about 2,000 PayPal addresses and about 4,800 customer portal logins. Nius did not answer questions; Berlin's data protection authority says it received a breach report from the company.",
-   "status_note": "Reported by CORRECTIV, which examined the data; Nius has not commented publicly. Numbers are CORRECTIV's.",
+   "status_note": "Reported by CORRECTIV, which examined the data, and by heise online; Nius has not commented publicly. Numbers are CORRECTIV's.",
    "advice": [
     "If you have a Nius account, change your password there and anywhere you reused it.",
     "Check your bank account for unfamiliar direct debits and have them reversed by your bank.",
@@ -4056,16 +4069,28 @@
      "name": "CORRECTIV",
      "url": "https://correctiv.org/aktuelles/datenschutz/2026/12/10/sechster-datenleck-bei-nius-bankverbindungen-und-login-daten-von-abonnenten-im-netz/",
      "kind": "news"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "checked": "2026-12-24",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
     "lon": 13.405
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: heise online added as second source",
+     "source": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html"
+    }
+   ]
   },
   {
    "id": "hashicorp-2026-12",
@@ -16318,7 +16343,7 @@
    "status": "confirmed",
    "confidence": 80,
    "summary": "The Zurich cantonal police warned in May 2026 about fraudsters who run fake competitions on social media that promise tickets for events. People who take part are led to fake pages where they are asked for personal or payment details, which are then misused. Genuine giveaways do not ask winners to pay or to enter card details.",
-   "status_note": "Official police warning, reported by Netzwoche.",
+   "status_note": "Official police warning on cybercrimepolice.ch, the Zurich cantonal police's cybercrime site; also reported by Netzwoche.",
    "advice": [
     "Do not enter card details or pay a fee to claim a prize from a social media competition.",
     "Check whether the account behind a giveaway is the organiser's verified official account."
@@ -16328,16 +16353,26 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-05-28/betrueger-locken-mit-falschen-ticket-gewinnspielen-auf-social-media",
      "kind": "news"
+    },
+    {
+     "name": "Cybercrimepolice (Kantonspolizei Zürich)",
+     "url": "https://cybercrimepolice.ch/de/faelle/fake-gewinnspiele-mit-event-tickets-auf-social-media",
+     "kind": "official"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.netzwoche.ch/news/2026-05-28/betrueger-locken-mit-falschen-ticket-gewinnspielen-auf-social-media"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: police warning on cybercrimepolice.ch added as official source",
+     "source": "https://cybercrimepolice.ch/de/faelle/fake-gewinnspiele-mit-event-tickets-auf-social-media"
     }
    ]
   },
@@ -22177,7 +22212,7 @@
    "id": "tum-2026-11",
    "date": "2026-11-06",
    "first_seen": "2026-12-23",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "org": "Technical University of Munich (TUM)",
    "title": "Technical University of Munich (TUM) switches off campus system after IT security incident",
    "country": "DE",
@@ -22192,10 +22227,11 @@
    "confidence": 80,
    "actor": null,
    "data_types": [
-    "login details"
+    "login details",
+    "passwords"
    ],
-   "summary": "TUM reported an IT security incident on 6 November 2026 and switched off its central campus management system as a precaution. Students and staff were asked to reset their passwords. The university has not said publicly who was behind it or how much data was affected.",
-   "status_note": "Confirmed by the university.",
+   "summary": "The Technical University of Munich (TUM) reported an IT security incident on 6 November 2026 and switched off its central campus management system TUMonline as a precaution. According to several reports, attackers broke into the older myTUM web portal and took the passwords of all its registered users. Students and staff were asked to reset their passwords. The university says TUMonline is running again; it has not said publicly who was behind the attack.",
+   "status_note": "Incident and password reset confirmed by the university; that passwords of all myTUM users were taken comes from media reports.",
    "advice": [
     "If you study or work at TUM, reset your password as instructed and do not reuse it elsewhere.",
     "Be careful with emails that claim to come from TUM and ask you to log in."
@@ -22215,13 +22251,28 @@
      "name": "Forschung & Lehre",
      "url": "https://www.forschung-und-lehre.de/management/zentrales-campus-system-abgeschaltet-7998",
      "kind": "news"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/cyber-crime/2026/11/09/portal-breach-at-germanys-top-university-exposes-every-registered-users-password/5308380",
+     "kind": "news"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/tumonline-cyberangriff-auf-die-tu-muenchen-2611-214955.html",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-23",
      "change": "Added"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: reports on stolen myTUM passwords and restored TUMonline added",
+     "source": "https://www.theregister.com/cyber-crime/2026/11/09/portal-breach-at-germanys-top-university-exposes-every-registered-users-password/5308380"
     }
    ]
   },
