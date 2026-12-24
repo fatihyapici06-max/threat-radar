@@ -5190,7 +5190,7 @@
    "id": "moncucco-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Moncucco Hospital Group (Clinica Moncucco, Clinica Santa Chiara)",
    "title": "Moncucco Hospital Group: ransomware attack on Lugano clinics",
    "country": "CH",
@@ -5202,10 +5202,11 @@
    "data_types": [
     "possibly patient personal data (not yet determined)"
    ],
-   "summary": "The Moncucco Hospital Group, which runs the Moncucco and Santa Chiara clinics in Lugano, said it was hit by a ransomware attack from an international hacker group in early December. Both clinics kept operating normally. The group could not yet say whether personal data was stolen and does not rule it out; it is working with police, specialists and the supervisory authorities.",
+   "summary": "The Moncucco Hospital Group, which runs the Moncucco and Santa Chiara clinics in Lugano, announced in early December 2026 that it had been hit by a ransomware attack by an international hacker group. Both clinics kept treating patients normally. The group could not yet say whether personal data was stolen and did not rule it out; it is working with the police, IT specialists and the supervisory authorities. According to local reports, patients were warned to be wary of suspicious text messages that could follow the attack.",
    "status_note": "Attack confirmed by the hospital group; data theft not yet confirmed or ruled out.",
    "advice": [
     "If you were treated at Clinica Moncucco or Clinica Santa Chiara, be very careful with unexpected emails, calls or messages that mention your treatment.",
+    "Do not click links or pay bills in text messages that claim to come from the clinics – check with the clinic directly first.",
     "Never give out passwords or bank details to anyone claiming to be from the clinics – call the clinic back on its official number.",
     "Wait for a direct letter from the clinic before assuming your data is affected; the group says it will contact people individually if a breach is confirmed."
    ],
@@ -5214,14 +5215,24 @@
      "name": "tio.ch",
      "url": "https://www.tio.ch/ticino/cronaca/1966803/attacco-informatico-alle-cliniche-moncucco-e-santa-chiara",
      "kind": "news"
+    },
+    {
+     "name": "Frontaliere Ticino",
+     "url": "https://frontaliereticino.ch/en/ticino-articles/hacker-attack-ticino-clinics/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.tio.ch/ticino/cronaca/1966803/attacco-informatico-alle-cliniche-moncucco-e-santa-chiara"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: second source added, summary and advice expanded",
+     "source": "https://frontaliereticino.ch/en/ticino-articles/hacker-attack-ticino-clinics/"
     }
    ],
    "place": {
@@ -15234,7 +15245,7 @@
    "type": "fraud",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "BACS warned again about messages from an unknown number in which scammers pose as a son or daughter whose phone is supposedly broken. After a short chat they ask for an urgent payment, for example for a bill that cannot be paid from the 'new' phone.",
+   "summary": "In its weekly review for week 17 (late April 2026), the Federal Office for Cyber Security (BACS) again warned about messages from unknown numbers in which scammers pretend to be a son or daughter whose phone is supposedly broken or lost. After a short, friendly chat the 'child' asks for an urgent payment, for example for a bill that supposedly cannot be paid from the new phone. The Swiss IT news site Netzwoche reported at the same time that such family-emergency messages also arrive through Apple's iMessage, not only via WhatsApp or SMS. BACS did not publish figures on how many people were contacted or lost money.",
    "status_note": "Official warning by BACS (weekly review, week 17); no victim numbers published.",
    "advice": [
     "If a 'child' writes from a new number, call the old number or ask a question only your child can answer.",
@@ -15246,16 +15257,26 @@
      "name": "BACS weekly review week 17",
      "url": "https://www.bacs.admin.ch/de/26w17-de",
      "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-04-29/familiennotfall-betrueger-melden-sich-ueber-imessage",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.bacs.admin.ch/de/26w17-de"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: second source added, summary expanded",
+     "source": "https://www.netzwoche.ch/news/2026-04-29/familiennotfall-betrueger-melden-sich-ueber-imessage"
     }
    ]
   },
