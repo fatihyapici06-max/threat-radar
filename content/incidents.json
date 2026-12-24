@@ -3356,7 +3356,7 @@
    "id": "wilen-school-2026-12",
    "date": "2026-12-11",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Primarschule Wilen",
    "title": "Thurgau primary school Wilen hit by ransomware attack",
    "country": "CH",
@@ -3364,20 +3364,40 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "The primary school in Wilen (Thurgau) was attacked on 10 December and then appeared on the leak list of an extortion group. The school board confirmed the attack to the Keystone-SDA news agency and filed a police complaint; Thurgau cantonal police are investigating. It is not yet known what data was affected.",
+   "summary": "The primary school in Wilen near Wil (Thurgau) was hit by a ransomware attack on 10 December 2026, and the attackers later listed the school on their leak site. The school board confirmed the attack to the Keystone-SDA news agency and filed a criminal complaint; according to the Wiler Zeitung, it did not pay the ransom demand. Thurgau cantonal police are investigating. Which data were taken, and whether information about pupils or parents is involved, has not been published.",
    "sources": [
     {
      "name": "swissinfo.ch / Keystone-SDA",
      "url": "https://www.swissinfo.ch/ger/cyberkriminelle-greifen-ostschweizer-primarschule-an/92529237",
      "kind": "news"
+    },
+    {
+     "name": "Wiler Zeitung",
+     "url": "https://www.wilerzeitung.ch/ostschweiz/wil/hackerangriff-auf-primarschule-wilen-haben-loesegeldforderung-nicht-bezahlt-ld.4283834",
+     "kind": "news"
+    },
+    {
+     "name": "inside-it.ch",
+     "url": "https://www.inside-it.ch/cyberkriminelle-greifen-primarschule-wilen-an-20261214",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "place": {
     "name": "Wilen",
     "lat": 47.4517,
     "lon": 9.0303
-   }
+   },
+   "advice": [
+    "Parents: be careful with emails or messages that claim to come from the school and ask you to click a link, open an attachment or pay something – check with the school directly.",
+    "If someone threatens to publish your or your child's data, don't pay or reply; report it to the Thurgau cantonal police."
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: ransom not paid (Wiler Zeitung), two sources and advice for parents added"
+    }
+   ]
   },
   {
    "id": "vestiaire-collective-2026-12",
@@ -4148,7 +4168,7 @@
    "id": "guebelin-2026-12",
    "date": "2026-12-09",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Gübelin",
    "title": "Lucerne jeweller Gübelin: customer data affected by cyberattack",
    "country": "CH",
@@ -4158,26 +4178,40 @@
    "confidence": 80,
    "actor": null,
    "data_types": [
-    "customer data"
+    "customer data",
+    "purchase history"
    ],
-   "summary": "Swiss watch and jewellery house Gübelin said on 16 December that an attack on its IT infrastructure on 9 December exploited a vulnerability and affected customer data. Gübelin is informing the people concerned.",
-   "status_note": "Confirmed by Gübelin; details on data and numbers not published.",
+   "summary": "Gübelin, the watch and jewellery house based in Lucerne, said on 16 December 2026 that attackers had broken into its IT systems on 9 December by exploiting a security gap. Customer data was affected; according to the French site cyberattaque.org, this includes customers' purchase histories. Gübelin is informing the people concerned directly but has not said publicly how many customers are affected. Because such data shows who bought valuable jewellery or watches, affected customers may be targeted by tailored scam attempts.",
+   "status_note": "Confirmed by Gübelin; the number of affected customers was not published. The mention of purchase histories comes from cyberattaque.org.",
    "advice": [
-    "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself."
+    "Gübelin customers: treat calls, emails or letters that mention your purchases with caution – contact Gübelin yourself using the number on its official website.",
+    "Never pay an 'outstanding amount', insurance fee or certificate fee for jewellery that someone asks for by phone or email without checking with Gübelin first.",
+    "Be careful with unexpected visitors or deliveries that claim to come from the jeweller, and don't confirm what valuables you own."
    ],
    "sources": [
     {
      "name": "20 Minuten live ticker",
      "url": "https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215",
      "kind": "news"
+    },
+    {
+     "name": "cyberattaque.org",
+     "url": "https://www.cyberattaque.org/la-maison-suisse-de-joaillerie-gubelin-touchee-par-une-cyberattaque/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "place": {
     "name": "Luzern",
     "lat": 47.0502,
     "lon": 8.3093
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, purchase history added as data type, second source and case-specific advice added"
+    }
+   ]
   },
   {
    "id": "csbe-2026-12",
@@ -6960,7 +6994,7 @@
    "id": "swiss-basketball-2026-11",
    "date": "2026-11-03",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Swiss Basketball",
    "title": "Swiss Basketball: player data including thousands of minors published by hacker",
    "country": "CH",
@@ -6981,7 +7015,7 @@
     "AHV numbers",
     "licence and club data"
    ],
-   "summary": "A hacker posted data taken from the Swiss Basketball Federation's extranet on a hacking forum. An analysis by the Frenchbreaches platform found about 52,000 player profiles, with around 21,600 records showing birth dates of minors, and fields such as names, addresses, phone numbers, nationality and AHV social security numbers. The federation reported the incident to the federal cybersecurity office and says the attacker got in despite two-factor login protection.",
+   "summary": "At the end of October 2026 a hacker posted data taken from the extranet of the Swiss Basketball Federation on a hacking forum, only days after a similar theft at the Swiss Ice Hockey Federation. An analysis by the Frenchbreaches platform found about 52,000 player profiles, around 21,600 of them belonging to minors, with names, addresses, phone numbers, dates of birth, nationality and AHV social security numbers. The federation confirmed the attack to 20 minutes, reported it to the Federal Office for Cyber Security and says the attacker got in despite two-factor login protection.",
    "status_note": "Incident acknowledged by the federation; record counts come from the hacker and a third-party analysis.",
    "advice": [
     "Parents of young players: watch for fake licence renewals, membership fees or tournament registrations asking for payment.",
@@ -6993,14 +7027,28 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-11-03/hacker-stiehlt-daten-des-schweizer-basketballverbands",
      "kind": "news"
+    },
+    {
+     "name": "20 minutes",
+     "url": "https://www.20min.ch/fr/story/la-federation-confirme-apres-le-hockey-le-basket-suisse-victime-d-une-cyberattaque-103660607",
+     "kind": "news"
+    },
+    {
+     "name": "cyberattaque.org",
+     "url": "https://www.cyberattaque.org/swiss-basketball-52-344-licencies-en-fuite-apres-une-cyberattaque/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-11-03/hacker-stiehlt-daten-des-schweizer-basketballverbands"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: federation confirmation via 20 minutes added, second and third source"
     }
    ],
    "place": {
@@ -15035,7 +15083,7 @@
    "type": "fraud",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "The Federal Office for Cyber Security (BACS) warned about fraudulent job offers published on websites of companies that pose as Swiss firms but do not exist or have nothing to do with the real company. Such fake employers typically aim to collect copies of ID documents and bank details, or to use applicants to pass on money or goods.",
+   "summary": "In its weekly review for week 12 of 2026, published around 24 March, the Federal Office for Cyber Security (BACS) warned about fake job offers on websites of supposedly Swiss companies. These firms either do not exist at all or only borrow the name of a real company. The fraudsters mainly want copies of ID documents and bank details, or they recruit applicants to receive and pass on money or goods – which can make the applicants themselves liable for money laundering. BACS described it as a new variant of job fraud and did not publish how many people were affected.",
    "status_note": "Official warning by BACS (weekly review, week 12); no victim numbers published.",
    "advice": [
     "Check a company in the commercial register (zefix.ch) and call it on a number you find yourself before sending documents.",
@@ -15047,16 +15095,25 @@
      "name": "BACS weekly review week 12",
      "url": "https://www.bacs.admin.ch/de/26w12-de",
      "kind": "official"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-03-25/betrueger-nutzen-not-stellensuchender-aus",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.bacs.admin.ch/de/26w12-de"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary expanded, Netzwoche added as second source"
     }
    ]
   },
@@ -17377,10 +17434,11 @@
    "type": "data_breach",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Medienwerkstatt, a media production and printing company in the canton of Thurgau, reported a cyber incident in late October 2026. According to inside-it.ch and Netzwoche, the company says data was taken in the attack. It has not said publicly how many customers or which data are affected.",
-   "status_note": "Data outflow confirmed by the company; scope not published.",
+   "summary": "Medienwerkstatt AG, a media production and printing company in Sulgen in the canton of Thurgau, reported a cyber incident on 23 October 2026. The company said data had been taken from its systems, as inside-it.ch and Netzwoche reported. According to the threat-intelligence site DeXpose, the ransomware group Akira has claimed the attack; the company has not commented on that claim. Medienwerkstatt has not said publicly which data or how many customers are affected.",
+   "status_note": "Data outflow confirmed by the company; the Akira claim comes from a threat-intelligence site and is not confirmed. Scope not published.",
    "advice": [
-    "If you are a customer of Medienwerkstatt, be careful with invoices or payment requests that arrive with changed bank details – confirm them by phone."
+    "If you are a customer of Medienwerkstatt, be careful with invoices or payment requests that arrive with changed bank details – confirm them by phone.",
+    "If you sent print files or documents containing personal data to Medienwerkstatt, ask the company whether your files were affected."
    ],
    "sources": [
     {
@@ -17392,17 +17450,26 @@
      "name": "Netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-10-26/medienwerkstatt-meldet-datenabfluss",
      "kind": "news"
+    },
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/akira-targets-swiss-media-giant-medienwerkstatt-ag/",
+     "kind": "researcher"
     }
    ],
-   "actor": null,
+   "actor": "Akira (claimed)",
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-24",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.inside-it.ch/thurgauer-medienwerkstatt-meldet-cybervorfall-20261023"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "enriched: summary rewritten, Akira claim added (unconfirmed), extra advice"
     }
    ]
   },
