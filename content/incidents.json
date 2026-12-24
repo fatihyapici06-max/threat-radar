@@ -8276,7 +8276,7 @@
    "id": "novocure-2026-09",
    "date": "2026-09-02",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Novocure",
    "title": "Novocure: patient ID numbers and staff contacts accessed in cyberattack",
    "country": "CH",
@@ -8297,14 +8297,29 @@
      "name": "Netzwoche (citing BleepingComputer and SEC filing)",
      "url": "https://www.netzwoche.ch/news/2026-09-02/onkologiekonzern-novocure-erleidet-einen-cyberangriff",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/novocure-data-breach-affects-more-than-1-400-cancer-patients",
+     "kind": "news"
+    },
+    {
+     "name": "Novocure investor filing",
+     "url": "https://investor.novocure.com/static-files/1c48379f-9a34-42ab-ba7e-b198c40664fe",
+     "kind": "official"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-09-02/onkologiekonzern-novocure-erleidet-einen-cyberangriff"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "Second source added",
+     "source": "https://bleepingcomputer.com/news/security/novocure-data-breach-affects-more-than-1-400-cancer-patients"
     }
    ],
    "place": {
@@ -10139,7 +10154,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "place": {
     "name": "Hildesheim",
     "lat": 52.1508,
@@ -10501,7 +10516,7 @@
    "id": "soreco-2026-03",
    "date": "2026-03-04",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "org": "Soreco",
    "title": "Soreco: business software maker hit by ransomware, Bravox claims 118 GB",
    "country": "CH",
@@ -10517,14 +10532,24 @@
      "name": "Netzwoche (citing Inside IT)",
      "url": "https://www.netzwoche.ch/news/2026-03-04/business-software-anbieter-soreco-wird-opfer-eines-ransomware-angriffs",
      "kind": "news"
+    },
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/bravox-ransomware-strikes-swiss-software-firm-soreco/",
+     "kind": "researcher"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-24",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
      "source": "https://www.netzwoche.ch/news/2026-03-04/business-software-anbieter-soreco-wird-opfer-eines-ransomware-angriffs"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "Second source added",
+     "source": "https://www.dexpose.io/bravox-ransomware-strikes-swiss-software-firm-soreco/"
     }
    ],
    "place": {
@@ -21873,6 +21898,122 @@
      "date": "2026-12-24",
      "change": "Added",
      "source": "https://tsn.ca/world-juniors/article/iihf-website-hit-by-apparent-hack-after-russia-excluded-from-world-juniors/"
+    }
+   ]
+  },
+  {
+   "id": "yazio-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "updated": "2026-12-24",
+   "org": "Yazio",
+   "title": "Yazio: calorie-counting app discloses breach of user data, about 26.5 million accounts reported affected",
+   "country": "DE",
+   "place": {
+    "name": "Erfurt",
+    "lat": 50.9787,
+    "lon": 11.0328
+   },
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 26500000,
+   "records_basis": "estimated by BleepingComputer and SecurityWeek",
+   "data_types": [
+    "names",
+    "emails",
+    "body weight and height",
+    "diet and fitness goals",
+    "profile data",
+    "invoice data"
+   ],
+   "summary": "Yazio, the calorie-counting and diet app from Erfurt, has told users that attackers got into its systems in November 2026 and accessed user data. According to reports, profile details such as names, e-mail addresses, weight, height and diet goals as well as invoice data are affected. Several outlets put the number of affected accounts at about 26.5 million, far more than first reported. Because the data is personal and health-related, users should expect targeted phishing e-mails that mention their diet or subscription.",
+   "status_note": "Breach disclosed by Yazio; the figure of 26.5 million accounts comes from media reports, not from a published company statement visible to us.",
+   "advice": [
+    "Be careful with e-mails or messages in Yazio's name that mention your weight, goals or subscription – log in through the app instead of clicking links.",
+    "Change your Yazio password, and change it anywhere else you used the same password.",
+    "Never pay or enter card details because of a message about your Yazio subscription; check it in the app store or your account.",
+    "Check on haveibeenpwned.com whether your e-mail address appears in known breaches."
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+     "kind": "news"
+    },
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/yazio-datenleck-deutlich-groesser-als-bisher-bekannt/",
+     "kind": "news"
+    },
+    {
+     "name": "Malwarebytes (DE)",
+     "url": "https://www.malwarebytes.com/de/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+     "kind": "researcher"
+    }
+   ],
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Added",
+     "source": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users"
+    }
+   ]
+  },
+  {
+   "id": "fernheizwerk-neukoelln-2026-04",
+   "date": "2026-04-16",
+   "first_seen": "2026-12-24",
+   "updated": "2026-12-24",
+   "org": "Fernheizwerk Neukölln",
+   "title": "Fernheizwerk Neukölln: Berlin district heating company says internal data was published on the darknet after a cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Energy",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": "DragonForce",
+   "data_types": [
+    "internal company documents"
+   ],
+   "summary": "Fernheizwerk Neukölln AG, a listed company that supplies district heating in Berlin-Neukölln, announced in an ad-hoc notice on 16 April 2026 that specific internal company data had been published on the darknet after an earlier cyberattack. The ransomware group DragonForce had listed the company on its leak site at the start of the year, according to ransomware trackers. The notice did not report any interruption of the heat supply.",
+   "status_note": "The cyberattack and the publication of data were confirmed by the company in a stock-exchange notice; the attribution to DragonForce comes from ransomware trackers.",
+   "sources": [
+    {
+     "name": "EQS ad-hoc notice via finanzen.net",
+     "url": "https://www.finanzen.net/nachricht/aktien/eqs-adhoc-nach-zur-ckliegendem-cyberangriff-auf-die-fernheizwerk-neuk-lln-ag-nunmehr-ver-ffentlichung-konkreter-unternehmensinterna-im-darknet-15615337",
+     "kind": "official"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://de.investing.com/news/global-filings/fernheizwerk-neukolln-ag-unternehmensdaten-nach-cyberangriff-im-darknet-93CH-3430992",
+     "kind": "news"
+    },
+    {
+     "name": "DeXpose",
+     "url": "https://www.dexpose.io/dragonforce-breaches-fernheizwerk-neukolln-gmbh/",
+     "kind": "researcher"
+    }
+   ],
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "Added (history backfill)",
+     "source": "https://www.finanzen.net/nachricht/aktien/eqs-adhoc-nach-zur-ckliegendem-cyberangriff-auf-die-fernheizwerk-neuk-lln-ag-nunmehr-ver-ffentlichung-konkreter-unternehmensinterna-im-darknet-15615337"
     }
    ]
   }

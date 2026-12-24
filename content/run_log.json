@@ -1912,6 +1912,41 @@
     "Out of scope by the rules, owner may decide: Crédit Mutuel Arkéa (FR bank, about EUR 220 million fraudulent transfers after a cyberattack, Nov–Dec 2026) – no count of affected people; Luxembourg government administration cyberattack (CERC meeting 21 Dec) – small country, no numbers.",
     "Update pass skipped re-searching: all claimed/reported entries (roche, nius, deutz-serdia, fbi-hr) were rechecked 4 hours earlier. No new official scam alert, summaries, HIBP or backfill this run; weekly intro not due (Thursday)."
    ]
+  },
+  {
+   "at": "2026-12-24T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "yazio-2026-12"
+   ],
+   "updated": [
+    "novocure-2026-09",
+    "soreco-2026-03"
+   ],
+   "backfilled": [
+    "fernheizwerk-neukoelln-2026-04"
+   ],
+   "second_sources": 2,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Coverage gap closed: Yazio (Erfurt calorie app) breach, about 26.5 million accounts according to BleepingComputer/SecurityWeek – added as confirmed. Exact first-report date not visible in snippets (set to 23 Dec); the company's own statement and the HIBP listing were not visible – please check and set 'hibp' if listed.",
+    "Not added, too little detail in search snippets: 'Cyberkriminelle greifen Linke-Landesverband an' (dpa via Tagesspiegel/Nordkurier/Volksstimme, apparently Die Linke Berlin, around 23 Dec) – only the headline visible; separate from die-linke-2026-04 (Qilin, April). Good candidate for a run that may open pages.",
+    "Not added: X outage on 22 Dec 2026 (Downdetector peak ~15,000 reports, outlets call it brief) – duration of an hour or more not confirmed. USPS cyberattack confirmed after 'The Cabal' claim (22 Dec) – US-only service, left out under the scope rules; owner may decide.",
+    "Backfill: Fernheizwerk Neukölln AG (Berlin district heating, EQS ad-hoc 16 Apr 2026, data published on darknet, DragonForce) added for April. No second source found for tedox-2026-04.",
+    "Update pass skipped re-searching: roche, nius, deutz-serdia, fbi-hr were rechecked 4 and 8 hours earlier. No new official scam alert (Watchlist Internet, Verbraucherzentrale, Swiss police searches showed nothing new and dated). Summaries not advanced; weekly intro not due (Thursday)."
+   ]
   }
  ]
 }
