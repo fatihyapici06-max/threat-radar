@@ -23030,6 +23030,480 @@
      "source": "https://www.presseportal.de/pm/59097/6414769"
     }
    ]
+  },
+  {
+   "id": "kelag-2026-12",
+   "date": "2026-12-23",
+   "org": "Kelag",
+   "title": "Kelag: cyberattack on Carinthian energy supplier affects up to 240,000 customer records",
+   "country": "AT",
+   "place": {
+    "name": "Klagenfurt",
+    "lat": 46.6249,
+    "lon": 14.305
+   },
+   "sector": "Energy",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 240000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "addresses",
+    "customer account data",
+    "bank details (some customers)"
+   ],
+   "summary": "Austrian energy supplier Kelag, based in Klagenfurt, said on 23 December 2026 that attackers had accessed customer data in a cyberattack. According to the company, up to 240,000 customer records are affected. Austrian media report that bank details were also taken for a small number of customers. Kelag warns customers about fraudulent emails, letters and calls that use the stolen details.",
+   "status_note": "Confirmed by Kelag; the share of records with bank details is from media reports.",
+   "advice": [
+    "Be suspicious of emails, letters or calls about your Kelag contract, refunds or overdue bills – check them through the official Kelag customer portal or hotline.",
+    "Check your bank statements for direct debits you do not recognise and dispute them with your bank.",
+    "Never give passwords or card details to anyone who contacts you unexpectedly."
+   ],
+   "sources": [
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/cyberangriff-auf-kelag-bis-zu-240000-kundendaten-und-auch-bankdaten-abgegriffen-art-348841",
+     "kind": "news"
+    },
+    {
+     "name": "Heute",
+     "url": "https://www.heute.at/s/hackerangriff-auf-kelag-240000-kunden-betroffen-120301222",
+     "kind": "news"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/asia-pacific/cyberattack-on-austrian-energy-firm-kelag-may-affect-240-000-customer-records/4169131",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen"
+    }
+   ]
+  },
+  {
+   "id": "visilab-2026-12",
+   "date": "2026-12-23",
+   "org": "Visilab",
+   "title": "Visilab: customer data, in some cases health data, stolen from Swiss optician group",
+   "country": "CH",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "contact details",
+    "health data (some customers)"
+   ],
+   "summary": "Swiss optician chain Visilab announced shortly before Christmas 2026 that it had been hit by a cyberattack in which personal data of customers was exposed. According to Swiss media, customers of the group's brands Visilab, McOptic and Linsenmax are affected, and in some cases the data includes health information. The number of people affected has not been published.",
+   "status_note": "Confirmed by Visilab in a statement reported by the news agency Keystone-SDA; number of affected customers not known.",
+   "advice": [
+    "Be careful with emails, SMS or calls that mention your glasses, contact lens orders or eye tests – contact Visilab, McOptic or Linsenmax through their official websites.",
+    "Do not open attachments or links in unexpected messages about orders or refunds.",
+    "Report suspicious messages to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/cyber/visilab-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-exposees",
+     "kind": "news"
+    },
+    {
+     "name": "Moneycab",
+     "url": "https://www.moneycab.com/schweiz/visilab-opfer-eines-cyberangriffs/",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/it/attualita/borsa-economia/hacker-contro-visilab-rubati-dati-clienti-in-alcuni-casi-sanitari-li.3726656",
+     "kind": "news"
+    },
+    {
+     "name": "24 heures",
+     "url": "https://www.24heures.ch/visilab-lopticien-suisse-victime-dune-cyberattaque-994690813485",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.letemps.ch/cyber/visilab-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-exposees"
+    }
+   ]
+  },
+  {
+   "id": "railaway-2026-12",
+   "date": "2026-12-24",
+   "org": "RailAway",
+   "title": "RailAway: security gap at SBB subsidiary affects about 31,000 customers",
+   "country": "CH",
+   "place": {
+    "name": "Luzern",
+    "lat": 47.0502,
+    "lon": 8.3093
+   },
+   "sector": "Transport",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "records": 31000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "customer data"
+   ],
+   "summary": "Swiss Federal Railways (SBB) said that a security gap at its leisure-travel subsidiary RailAway exposed data of about 31,000 customers. The announcement came on 24 December 2026, during a wave of data breaches at Swiss companies before Christmas. Details on exactly which data was affected were not given in the reports available.",
+   "status_note": "Confirmed by SBB; which data fields were exposed is not yet clear.",
+   "advice": [
+    "Be suspicious of emails or SMS about RailAway or SBB bookings, refunds or vouchers – check your bookings directly on sbb.ch.",
+    "SBB does not ask for passwords or card details by email or phone.",
+    "Report suspicious messages to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "nau.ch (Keystone-SDA)",
+     "url": "https://www.nau.ch/news/schweiz/datenleck-bei-railaway-trifft-rund-31000-kunden-67219219",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/fr/suisse/cff-une-faille-informatique-touche-31000-clients-de-railaway/pv9sqtp",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/en/news/data-breach-at-railaway-affects-about-31-000-customers-li.3727677",
+     "kind": "news"
+    },
+    {
+     "name": "La Liberté",
+     "url": "https://www.laliberte.ch/articles/une-faille-informatique-touche-31000-clients-de-rail-away-1513698",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.nau.ch/news/schweiz/datenleck-bei-railaway-trifft-rund-31000-kunden-67219219"
+    }
+   ]
+  },
+  {
+   "id": "mcdrogerie-benu-2026-12",
+   "date": "2026-12-24",
+   "org": "McDrogerie and Benu.ch",
+   "title": "McDrogerie and Benu.ch: online shops report theft of customer data",
+   "country": "CH",
+   "place": {
+    "name": "Bern",
+    "lat": 46.948,
+    "lon": 7.4474
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "customer data",
+    "order data"
+   ],
+   "summary": "The Swiss online drugstore McDrogerie and the online shop of the Benu pharmacy chain, Benu.ch, informed customers on 24 December 2026 that attackers had copied customer data in a cyberattack. Swiss media report the case as part of the series of data thefts at Swiss online retailers before Christmas. The number of customers affected was not published.",
+   "status_note": "Confirmed by the companies in customer notices reported by Keystone-SDA; scope not known.",
+   "advice": [
+    "Be careful with emails or SMS about orders, deliveries or refunds from McDrogerie or Benu – log in to the shop yourself to check.",
+    "Never give passwords or card details in reply to a message.",
+    "Report suspicious messages to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "nau.ch (Keystone-SDA)",
+     "url": "https://www.nau.ch/news/schweiz/online-shops-mcdrogerie-und-benuch-melden-datenabfluss-67219239",
+     "kind": "news"
+    },
+    {
+     "name": "watson",
+     "url": "https://www.watson.ch/wirtschaft/schweiz/496618544-online-shops-mcdrogerie-und-benu-ch-melden-datenabfluss",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/en/news/online-retailers-mcdrogerie-and-benu.ch-report-a-data-breach-li.3727837",
+     "kind": "news"
+    },
+    {
+     "name": "La Liberté",
+     "url": "https://www.laliberte.ch/articles/mc-drogerie-et-benu-ch-victimes-dune-fuite-de-donnees-1513719",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.nau.ch/news/schweiz/online-shops-mcdrogerie-und-benuch-melden-datenabfluss-67219239"
+    }
+   ]
+  },
+  {
+   "id": "interdiscount-2026-12",
+   "date": "2026-12-23",
+   "org": "Interdiscount",
+   "title": "Interdiscount: attackers accessed customer order data, bank details not affected",
+   "country": "CH",
+   "place": {
+    "name": "Jegenstorf",
+    "lat": 47.0478,
+    "lon": 7.5072
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "contact details",
+    "order data"
+   ],
+   "summary": "Electronics retailer Interdiscount, part of the Coop group, confirmed shortly before Christmas 2026 that unauthorised persons had gained access to customer order data. According to the reports, bank and payment details were not affected. Interdiscount is one of several Swiss retailers that reported data thefts in the days before Christmas. The number of customers affected was not published.",
+   "status_note": "Confirmed by Interdiscount; scope not known.",
+   "advice": [
+    "Watch out for fake delivery, warranty or refund messages that mention a real Interdiscount order – check orders in your account on interdiscount.ch.",
+    "Do not pay invoices or fees requested by email or SMS without checking them in your account.",
+    "Report suspicious messages to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/de/news/wirtschaft/interdiscount-ist-opfer-einer-cyberattacke-li.3727350",
+     "kind": "news"
+    },
+    {
+     "name": "cash.ch",
+     "url": "https://cash.ch/news/interdiscount-ebenfalls-opfer-der-hackerangriffswelle-994836",
+     "kind": "news"
+    },
+    {
+     "name": "zentralplus",
+     "url": "https://www.zentralplus.ch/news/cyberangriff-auf-interdiscount-2920960/",
+     "kind": "news"
+    },
+    {
+     "name": "watson",
+     "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-interdiscount-opfer-von-angriff",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.bluewin.ch/de/news/wirtschaft/interdiscount-ist-opfer-einer-cyberattacke-li.3727350"
+    }
+   ]
+  },
+  {
+   "id": "toom-2026-12",
+   "date": "2026-12-22",
+   "org": "toom",
+   "title": "toom: names and loyalty card numbers taken at loyalty service provider",
+   "country": "DE",
+   "place": {
+    "name": "Köln",
+    "lat": 50.9375,
+    "lon": 6.9603
+   },
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "loyalty card numbers"
+   ],
+   "summary": "DIY chain toom warned customers on 22 December 2026 about a data leak affecting its toom loyalty card (Vorteilskarte). According to reports, names and loyalty card numbers were taken through an attack on an external loyalty-programme provider. German media report that other retailers such as Intersport, OBI and Euronics also use the affected provider. toom says customers should watch out for fake messages about coupons or the card wallet.",
+   "status_note": "Confirmed by toom in customer notices; the name of the provider and the total number of affected customers were not published.",
+   "advice": [
+    "Be careful with emails or SMS about toom coupons, points or your loyalty card – check them in the official toom app.",
+    "Do not enter passwords or payment data via links in such messages.",
+    "If in doubt, contact toom customer service through toom.de."
+   ],
+   "sources": [
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/datenleck-bei-toom-baumarktkette-warnt-ihre-kunden/",
+     "kind": "news"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter",
+     "url": "https://wortfilter.de/toom-datenleck/",
+     "kind": "news"
+    },
+    {
+     "name": "Lebensmittel Zeitung",
+     "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/it-sicherheit-datenklau-bei-loyalty-dienstleister-betrifft-grosse-haendler-195030",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.mobiflip.de/datenleck-bei-toom-baumarktkette-warnt-ihre-kunden/"
+    }
+   ]
+  },
+  {
+   "id": "intersport-de-2026-12",
+   "date": "2026-12-23",
+   "org": "Intersport Deutschland",
+   "title": "Intersport Germany: customer data copied at service provider, CLUB bonus programme suspended",
+   "country": "DE",
+   "place": {
+    "name": "Heilbronn",
+    "lat": 49.1427,
+    "lon": 9.2109
+   },
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "data_types": [
+    "names",
+    "dates of birth",
+    "loyalty programme data"
+   ],
+   "summary": "Intersport Germany informed members of its Intersport CLUB loyalty programme shortly before Christmas 2026 that customer data had been copied in an attack on an external service provider. According to reports, the copied data includes dates of birth; Intersport temporarily locked the CLUB platform, so points could not be used. German media link the case to the same loyalty-programme provider whose breach also hit toom.",
+   "status_note": "Confirmed by Intersport; the provider and the number of affected members were not published.",
+   "advice": [
+    "Expect fake messages about Intersport CLUB points, vouchers or account unlocks – only use the official Intersport app or website.",
+    "Do not click links or give passwords in unexpected messages.",
+    "Change your Intersport password if you used it elsewhere too."
+   ],
+   "sources": [
+    {
+     "name": "mobiFlip",
+     "url": "https://www.mobiflip.de/cyberangriff-auf-intersport-kundendaten-kopiert-bonusprogramm-gesperrt/",
+     "kind": "news"
+    },
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/intersport-club-datenleck-cyberangriff/",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/intersport-hackerangriff-kopiert",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter",
+     "url": "https://wortfilter.de/intersport-datenleck/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.mobiflip.de/cyberangriff-auf-intersport-kundendaten-kopiert-bonusprogramm-gesperrt/"
+    }
+   ]
+  },
+  {
+   "id": "matrix42-2026-12",
+   "date": "2026-12-16",
+   "org": "Matrix42",
+   "title": "Matrix42: attack on IT management software provider; customers including the University of Vienna told to change credentials",
+   "country": "DE",
+   "place": {
+    "name": "Frankfurt am Main",
+    "lat": 50.1109,
+    "lon": 8.6821
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Frankfurt-based IT service-management software provider Matrix42 reported in mid-December 2026 that attackers had got into its internal systems. Customers were asked to change access credentials as a precaution. The University of Vienna's IT service informed staff and students about the security incident at its external provider Matrix42, and derStandard reported on the effects in Austria. It is not yet known whether customer data was taken.",
+   "status_note": "Confirmed by Matrix42 and the University of Vienna; the extent of any data theft is not yet known.",
+   "sources": [
+    {
+     "name": "University of Vienna (ZID)",
+     "url": "https://zid.univie.ac.at/artikel/sicherheitsvorfall-beim-externen-it-dienstleister-matrix42",
+     "kind": "official"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "checked": "2026-12-25",
+   "actor": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://zid.univie.ac.at/artikel/sicherheitsvorfall-beim-externen-it-dienstleister-matrix42"
+    }
+   ]
   }
  ]
 }

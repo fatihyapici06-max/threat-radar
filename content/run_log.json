@@ -2111,6 +2111,48 @@
     "No new scam alert: Oberbank 'Geldwäschegesetz' and BKS Bank phishing (mimikama) had no visible date or official source in snippets; 15+ alerts already added in the past 7 days.",
     "Update pass: Roche (claimed), Nius, DEUTZ SerDia, FBI HR, X outage rechecked – no new statements found. Second sources: Galliker, Hornbach, Falkensteiner, Ti&m searched again, no independent second source found. Follow-ups, dead links (report empty) and history backfill not repeated (done on 24 December)."
    ]
+  },
+  {
+   "at": "2026-12-25T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 38,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 6
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 5
+   },
+   "new": [
+    "kelag-2026-12",
+    "visilab-2026-12",
+    "railaway-2026-12",
+    "mcdrogerie-benu-2026-12",
+    "interdiscount-2026-12",
+    "toom-2026-12",
+    "intersport-de-2026-12",
+    "matrix42-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "month:2026-12",
+    "country:ch",
+    "country:at"
+   ],
+   "problems": [
+    "Eight confirmed incidents added from search titles only (no page details visible): data types and dates are kept general; owner may check the full articles, especially RailAway (data fields not known), Visilab (number affected) and Interdiscount (number affected).",
+    "mcdrogerie-benu-2026-12: map place set to Bern as a placeholder – the head office of McDrogerie/Benu.ch could not be confirmed from search results; please correct.",
+    "toom and Intersport Germany are separate entries for the same unnamed loyalty-card provider; reports say OBI and Euronics also use it. The existing obi-2026-12 entry (online-shop gap, 8–9 Dec) was not merged because it is not clear it is the same incident.",
+    "Matrix42 (DE) added with the University of Vienna's own notice; one outlet (shattered.io) says no hack at the university itself was proven – left as an attack on the provider.",
+    "Not added (precaution, not an incident): Swiss cantons (Aargau, Solothurn, Basel-Stadt, Basel-Landschaft) and Signal Iduna restricting online services over the holidays for fear of attacks. Owner may decide whether such shutdowns should be recorded.",
+    "Update pass: Roche (claimed) rechecked – no new statement. Other claimed/reported entries, second sources, follow-ups, dead links (report empty), history backfill and HIBP were done in the runs earlier today; no HIBP listing found for December breaches. No new scam alert: no official warning with a visible date found in this run."
+   ]
   }
  ]
 }
