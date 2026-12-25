@@ -343,3 +343,4 @@ nav a[aria-current=page]{color:var(--text);font-weight:600;box-shadow:inset 0 -2
 .stay form{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start}.stay textarea{flex:1 1 100%;min-height:70px;font:inherit;padding:8px;border:1px solid #d1d5db;border-radius:8px}
 .stay-co input{flex:1 1 200px;font:inherit;padding:8px;border:1px solid #d1d5db;border-radius:8px}
 .stay-g{margin:4px 0 0;padding-left:18px}.stay-g li{margin:4px 0}
+button:disabled,.btn:disabled{opacity:.45;cursor:not-allowed}
