@@ -75,6 +75,16 @@
     }
   } catch {}
 
+  // ---- "check a message" boxes on incident pages: hand the text to the checker without putting it in the address ----
+  document.querySelectorAll("form.ck-handoff").forEach((f) => f.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const t = (f.querySelector("textarea") || {}).value || "";
+    if (!t.trim()) return;
+    try { sessionStorage.setItem("ckText", t.trim()); } catch (e) { /* ignore */ }
+    if (window.cwTrack) cwTrack("check", "from-incident");
+    location.href = f.getAttribute("action");
+  }));
+
   // ---- own anonymous usage statistics: no cookies, no storage, no identifiers ----
   // Sends per page view: path, active reading time, scroll depth, previous page on this site, a few tool events.
   (() => {

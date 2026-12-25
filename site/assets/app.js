@@ -79,6 +79,8 @@
         : `<p class="hit-line">${I.no_hit.replace("{q}", esc($("#hq").value))}</p>`;
     };
     $("#hq").addEventListener("input", show);
+    const pre = new URLSearchParams(location.search).get("q");
+    if (pre) { $("#hq").value = pre.slice(0, 80); show(); }
     // anonymous statistics: was the company found? (search term only when nothing was found, to learn what is missing)
     let st;
     $("#hq").addEventListener("input", () => { clearTimeout(st); st = setTimeout(() => {

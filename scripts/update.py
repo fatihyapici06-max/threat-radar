@@ -480,6 +480,45 @@ def build_warnings(ed, scams, alts):
     page(ed, "warnings.html", f"{L['warn_title']} | {BRAND}", L["warn_intro"], alts, body)
 
 
+# ---------- incident page: keep readers going (check a message, matching guide, other companies) ----------
+GUIDE_TITLES = {}
+STAY = {
+    "en": {"ck_h": "Got a suspicious email, SMS or call about {org}?", "ck_p": "After a data leak, criminals often pose as the company. Paste the message here – we show the warning signs in seconds, for free, and the text never leaves your device.", "ck_btn": "Check message",
+           "g_h": "Read next", "co_h": "Check the other companies you use", "co_p": "Were your bank, shop or health insurer hit too? Type a name:", "co_btn": "Check", "co_ph": "e.g. Galaxus, Swisscom…"},
+    "de": {"ck_h": "Verdächtige E-Mail, SMS oder Anruf im Namen von {org}?", "ck_p": "Nach einem Datenleck geben sich Betrüger oft als die Firma aus. Fügen Sie die Nachricht hier ein – wir zeigen die Warnzeichen in Sekunden, gratis, und der Text verlässt Ihr Gerät nicht.", "ck_btn": "Nachricht prüfen",
+           "g_h": "Weiterlesen", "co_h": "Weitere Firmen prüfen, die Sie nutzen", "co_p": "Wurden auch Ihre Bank, Ihr Shop oder Ihre Krankenkasse gehackt? Namen eingeben:", "co_btn": "Prüfen", "co_ph": "z. B. Galaxus, Swisscom…"},
+}
+def guide_picks(x):
+    t = " ".join(x.get("data_types") or []).lower() + " " + (x.get("sector") or "").lower()
+    picks = []
+    def add(slug):
+        if slug not in picks: picks.append(slug)
+    if re_any(t, ["card", "credit", "payment", "iban", "bank", "karte", "kredit", "zahlung", "konto"]): add("card-fraud-what-to-do")
+    if re_any(t, ["password", "login", "credential", "passwort", "zugangsdaten"]): add("hacked-account-recovery")
+    if re_any(t, ["birth", "social security", "ahv", "passport", "id card", "identity", "health", "geburt", "ausweis", "pass", "identität", "gesundheit", "versicherten"]): add("identity-theft-what-to-do")
+    if re_any(t, ["phone", "mobile", "telefon", "handy"]): add("fake-police-and-support-calls")
+    if re_any(t, ["logistic", "parcel", "shipping", "delivery", "paket", "versand", "liefer"]): add("fake-parcel-sms")
+    if x["type"] == "ransomware": add("what-is-ransomware")
+    if x["type"] in ("data_breach", "extortion", "intrusion", "supply_chain") or x.get("data_types"): add("what-to-do-after-a-data-breach")
+    if re_any(t, ["email", "e-mail", "contact", "kontakt"]): add("how-to-spot-phishing")
+    return picks
+def re_any(t, words):
+    return any(w in t for w in words)
+def stay_blocks(ed, x, p):
+    S_ = STAY.get(ed.lang, STAY["en"])
+    out_ = []
+    if x["type"] not in ("outage", "ddos", "disruption"):
+        org = x.get("org") or ""
+        out_.append(f'''<div class="stay stay-ck"><h2>{e(S_["ck_h"].format(org=org) if org else S_["ck_h"].replace(" {org}", "").replace(" von {org}", "").replace(" about {org}", ""))}</h2><p>{e(S_["ck_p"])}</p>
+<form class="ck-handoff" action="../tools/scam-check.html"><textarea rows="3" placeholder="{e(ed.L['ck_ph'])}"></textarea><button class="btn" type="submit">{e(S_["ck_btn"])}</button></form></div>''')
+    titles = GUIDE_TITLES.get(ed.lang, {})
+    gl = [g for g in guide_picks(x) if g in titles][:2]
+    if gl:
+        out_.append(f'<div class="stay"><h2>{e(S_["g_h"])}</h2><ul class="stay-g">' + "".join(f'<li><a href="../guides/{g}.html">{e(titles[g])} →</a></li>' for g in gl) + "</ul></div>")
+    out_.append(f'''<div class="stay"><h2>{e(S_["co_h"])}</h2><p>{e(S_["co_p"])}</p><form class="stay-co" action="../check.html" method="get"><input name="q" type="search" placeholder="{e(S_["co_ph"])}" aria-label="{e(S_["co_h"])}"><button class="btn" type="submit">{e(S_["co_btn"])}</button></form></div>''')
+    return out_
+
+
 def build_incident(ed, x, items, alts):
     L, f = ed.L, ed.file(f"incident/{x['id']}.html")
     p = depth_prefix(f)
@@ -511,6 +550,9 @@ def build_incident(ed, x, items, alts):
     if x["country"] in LAND[ed.lang]["country"]: land.append(f'<a href="../country/{slug(x["country"])}.html">{e(ed.country(x["country"]))}</a>')
     if slug(x["sector"]) in LAND[ed.lang]["sector"]: land.append(f'<a href="../sector/{slug(x["sector"])}.html">{e(ed.sector(x["sector"]))}</a>')
     if slug(x.get("org") or "") in LAND[ed.lang]["company"]: land.append(f'<a href="../company/{slug(x["org"])}.html">{e(x["org"])}</a>')
+    stay = stay_blocks(ed, x, p)
+    stay_ck = stay[0] if stay and "stay-ck" in stay[0] else ""
+    stay_rest = "".join(b for b in stay if b is not stay_ck)
     body = f"""<main class="wrap article">
 <p class="crumbs"><a href="../incidents.html">{e(L['nav_all'])}</a> › {' › '.join(land) if land else e(x.get('org'))}</p>
 <h1>{e(x['title'])}</h1>
@@ -523,8 +565,10 @@ def build_incident(ed, x, items, alts):
 <h2>{e(L['happened'])}</h2><p>{e(x['summary'])}</p>{f"<p class='hint'>{e(x['status_note'])}</p>" if x.get('status_note') else ''}
 {('<div class="todo"><h2>' + e(L['means']) + '</h2><ul>' + ''.join(f'<li>{e(s)}</li>' for s in imp) + '</ul></div>') if imp else ''}
 {('<div class="todo"><h2>' + e(L['todo']) + '</h2><ul>' + ''.join(f'<li>{e(s)}</li>' for s in x['advice']) + '</ul></div>') if x.get('advice') else ''}
+{stay_ck}
 {('<div class="todo hibp"><h2>' + e(L['hibp_h']) + '</h2><p>' + e(L['hibp_p']) + '</p><a class="btn" href="https://haveibeenpwned.com/breach/' + quote(x['hibp']) + '" target="_blank" rel="noopener">' + e(L['hibp_btn']) + '</a></div>') if x.get('hibp') else ''}
 {('<h2>' + e(L['updates']) + '</h2><ol class="timeline">' + ''.join(f"<li><b>{e(ed.date(h['date']))}</b> {e(h['change'])}" + (f' <a href="{e(h["source"])}" target="_blank" rel="noopener nofollow">{e(L["h_source"])}</a>' if h.get('source') else '') + '</li>' for h in sorted(x['history'], key=lambda h: h['date'], reverse=True)) + '</ol>') if x.get('history') else ''}
+{stay_rest}
 <h2>{e(L['sources'])}</h2><ul>{''.join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener nofollow">{e(s["name"])}</a></li>' for s in x['sources'])}</ul>
 <p class="note">{e(L['note'].format(brand=BRAND))} <a href="../contact.html">{e(L['mistake'])}</a></p>
 {share(ed, ed.url(f"incident/{x['id']}.html"), x['title'])}
@@ -856,6 +900,7 @@ def main():
         build_guides(ed, guides[l], all_guides, alts_for, urls)
         build_weekly(ed, items[l], scams[l], alts_for, urls)
         urls.append((ed.url(), TODAY.isoformat(), home_alts))
+        GUIDE_TITLES[l] = {g["slug"]: g["title"] for g in guides[l]}
         for x in items[l]:
             if not x["tr"]:
                 continue  # shown in English on lists; links to the English page
