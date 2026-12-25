@@ -2153,6 +2153,47 @@
     "Not added (precaution, not an incident): Swiss cantons (Aargau, Solothurn, Basel-Stadt, Basel-Landschaft) and Signal Iduna restricting online services over the holidays for fear of attacks. Owner may decide whether such shutdowns should be recorded.",
     "Update pass: Roche (claimed) rechecked – no new statement. Other claimed/reported entries, second sources, follow-ups, dead links (report empty), history backfill and HIBP were done in the runs earlier today; no HIBP listing found for December breaches. No new scam alert: no official warning with a visible date found in this run."
    ]
+  },
+  {
+   "at": "2026-12-25T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 62,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 2
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "cleverreach-2026-12",
+    "euronics-2026-12",
+    "netbeat-2026-11"
+   ],
+   "updated": [
+    "x-outage-2026-12",
+    "toom-2026-12"
+   ],
+   "backfilled": [
+    "netbeat-2026-11"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "month:2026-12",
+    "country:de"
+   ],
+   "problems": [
+    "CleverReach (cleverreach-2026-12) added from search titles only: exact data fields, start date and number of affected customers are not visible; 'account details' is taken from a headline (ad-hoc-news: 'Kontakt- und Kontodaten') – owner may check whether bank details are meant.",
+    "Euronics added as 'reported' (two outlets name it among retailers hit by the loyalty-card provider leak); OBI is also named by the same outlets but its existing entry obi-2026-12 covers a separate online-shop gap of 8–9 Dec, so no second OBI entry was made. Owner may decide whether to record OBI's loyalty-card exposure.",
+    "euronics-2026-12: map place Ditzingen (Euronics Deutschland head office) is from memory, not from a search result – please confirm.",
+    "Not added: Untereisesheim (municipality near Heilbronn, citizen data incl. ID copies on the darknet) – no date visible in search results; Stadtwerke Neumünster (offline after espionage attempt) – no date visible. Owner may check.",
+    "X had a second outage on 23 Dec; recorded as a history line on x-outage-2026-12 instead of a new entry.",
+    "Second sources: 7 single-source entries rechecked (inp-schweiz, tedox, oomnium, falkensteiner, hornbach-bazaarvoice, galliker, tim) – no independent second source found in search results. History backfill for March 2026: roundup snippets showed no datable new cases. No new official scam warning with a visible date beyond those already listed. No follow-ups due; dead-link report empty; no HIBP listings found."
+   ]
   }
  ]
 }

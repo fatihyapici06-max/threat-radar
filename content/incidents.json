@@ -101,7 +101,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-22",
@@ -1438,7 +1438,7 @@
     "lat": 47.3769,
     "lon": 8.5417
    },
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "id": "clubmed-2026-12",
@@ -2365,7 +2365,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "place": {
     "name": "Dagmersellen",
     "lat": 47.2128,
@@ -5680,7 +5680,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "place": {
     "name": "Bornheim",
     "lat": 49.2222,
@@ -8452,7 +8452,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -10545,7 +10545,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-21",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "place": {
     "name": "Hildesheim",
     "lat": 52.1508,
@@ -10633,7 +10633,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -22956,6 +22956,11 @@
      "name": "GV Wire (Reuters)",
      "url": "https://gvwire.com/2026/12/22/x-down-for-thousands-of-users-tuesday-downdetector-shows/",
      "kind": "news"
+    },
+    {
+     "name": "GV Wire (Reuters), 23 Dec",
+     "url": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-25",
@@ -22964,6 +22969,11 @@
      "date": "2026-12-25",
      "change": "Added",
      "source": "https://www.tomsguide.com/news/live/x-outage-december-22-2026"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "X failed again for thousands of users on Wednesday 23 December 2026, according to Downdetector data reported by Reuters.",
+     "source": "https://gvwire.com/2026/12/23/x-down-for-thousands-of-users-wednesday-downdetector-shows/"
     }
    ]
   },
@@ -23384,6 +23394,11 @@
      "name": "Lebensmittel Zeitung",
      "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/it-sicherheit-datenklau-bei-loyalty-dienstleister-betrifft-grosse-haendler-195030",
      "kind": "news"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/kundenkarten-gehackt-obi-euronics-intersport-und-toom-von-cyber-angriff-betroffen-79893524.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-25",
@@ -23502,6 +23517,177 @@
      "date": "2026-12-25",
      "change": "Added",
      "source": "https://zid.univie.ac.at/artikel/sicherheitsvorfall-beim-externen-it-dienstleister-matrix42"
+    }
+   ]
+  },
+  {
+   "id": "cleverreach-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "CleverReach",
+   "title": "CleverReach: attackers accessed customer data at German newsletter service",
+   "country": "DE",
+   "place": {
+    "name": "Rastede",
+    "lat": 53.2453,
+    "lon": 8.1985
+   },
+   "sector": "Software",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "contact details",
+    "account details"
+   ],
+   "summary": "German email-newsletter provider CleverReach reported a security incident shortly before Christmas 2026 in which attackers accessed customer data. According to German media, contact and account details of business customers may be affected, and reports also mention newsletter address lists. Thousands of shops, associations and companies use CleverReach to send newsletters, so their subscribers may also receive fake emails. The number of affected customers has not been published.",
+   "status_note": "Confirmed by CleverReach in customer notices according to several outlets; the exact data and number of people affected were not published.",
+   "advice": [
+    "Be careful with newsletter emails that ask you to log in, pay or confirm data – open the sender's website yourself.",
+    "If you use CleverReach for your business: change your password, renew API keys and DKIM keys, and check whether you must report the incident to your data protection authority.",
+    "Ignore emails claiming to be from CleverReach that ask for login details."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/24/sicherheitsvorfall-bei-cleverreach-mit-datenabfluss/",
+     "kind": "news"
+    },
+    {
+     "name": "finanznachrichten.de (dts)",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70467537-hacker-angriff-bei-mail-versender-cleverreach-sorgt-fuer-unruhe-003.htm",
+     "kind": "news"
+    },
+    {
+     "name": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/cleverreach-angreifer-hatten-zugriff-auf-kundendaten/",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter",
+     "url": "https://wortfilter.de/cleverreach-datenleck/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://borncity.com/blog/2026/12/24/sicherheitsvorfall-bei-cleverreach-mit-datenabfluss/"
+    }
+   ]
+  },
+  {
+   "id": "netbeat-2026-11",
+   "date": "2026-11-22",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "netbeat",
+   "title": "netbeat: web hoster resets customer passwords after cyberattack",
+   "country": "DE",
+   "place": {
+    "name": "Regensburg",
+    "lat": 49.0134,
+    "lon": 12.1016
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "customer data",
+    "login details"
+   ],
+   "summary": "German web hosting company netbeat reported a cyberattack on its hosting infrastructure on 22 November 2026. Servers were taken offline and the company reset its customers' passwords. Media reports say customer data and access data may have been affected; netbeat did not publish how many customers were hit.",
+   "status_note": "Attack and password reset confirmed by netbeat according to several outlets; whether data was copied was not confirmed.",
+   "advice": [
+    "If you host a website or email with netbeat, set new passwords for the customer account, email boxes, FTP and databases.",
+    "Use passwords you have not used anywhere else, and turn on two-factor login where offered.",
+    "Be careful with emails about invoices or domain renewals that claim to come from your hoster."
+   ],
+   "sources": [
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/11/22/cyberangriff-auf-hoster-netbeat-22-11-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "Security-Insider",
+     "url": "https://www.security-insider.de/cyberangriff-netbeat-hosting-kundendaten-zugangsdaten-a-90e8e16a4b5cf99959ecf996a6b7f5c1/",
+     "kind": "news"
+    },
+    {
+     "name": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/netbeat-cyberangriff-auf-hosting-infrastruktur-passwoerter-werden-zurueckgesetzt/",
+     "kind": "news"
+    },
+    {
+     "name": "netzwelt",
+     "url": "https://www.netzwelt.de/news/261226-netbeat-gehackt-kunden-cyberangriff-tun.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://borncity.com/blog/2026/11/22/cyberangriff-auf-hoster-netbeat-22-11-2026/"
+    }
+   ]
+  },
+  {
+   "id": "euronics-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "Euronics",
+   "title": "Euronics reported to be affected by loyalty-card provider data leak",
+   "country": "DE",
+   "place": {
+    "name": "Ditzingen",
+    "lat": 48.8264,
+    "lon": 9.0669
+   },
+   "sector": "Retail",
+   "type": "supply_chain",
+   "status": "reported",
+   "confidence": 55,
+   "actor": null,
+   "data_types": [
+    "names",
+    "loyalty card numbers"
+   ],
+   "summary": "According to t-online and Stuttgarter Zeitung, electronics retailer Euronics is among the German retailers affected by the attack on an external loyalty-card provider that also hit toom and Intersport. toom said names and loyalty card numbers were taken there. Euronics has not published its own statement or numbers.",
+   "status_note": "Reported by two outlets; no statement from Euronics seen. Details are taken from the toom and Intersport notices about the same provider.",
+   "advice": [
+    "Be careful with emails or SMS about Euronics points, coupons or your customer card.",
+    "Do not enter passwords or payment data via links in such messages – open the Euronics website yourself."
+   ],
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html",
+     "kind": "news"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/kundenkarten-gehackt-obi-euronics-intersport-und-toom-von-cyber-angriff-betroffen-79893524.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html"
     }
    ]
   }
