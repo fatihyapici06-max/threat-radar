@@ -23812,6 +23812,116 @@
      "source": "https://smartscope.blog/en/blog/zurich-life-japan-up-1-5-million-records-2026/"
     }
    ]
+  },
+  {
+   "id": "salling-group-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "Salling Group",
+   "title": "Salling Group: Netto's Danish parent company reports hacker attack, data of up to 175,000 employees affected",
+   "country": "DK",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 175000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "employee personal data"
+   ],
+   "summary": "Salling Group, Denmark's largest retailer and the parent company of the Netto discount chain, announced on 23 December 2026 that it had been hit by a hacker attack. According to the company and news reports, personal data of up to 175,000 current and former employees may have been taken. Netto also runs several hundred stores in north-eastern Germany, which is why German media covered the case. Reports so far concern employee data, not customer data.",
+   "status_note": "Confirmed by Salling Group in a press release; the 175,000 figure is the company's upper estimate. Which countries' staff are affected was not visible in the reports.",
+   "advice": [
+    "If you work or worked for Netto or another Salling Group company, watch for fake emails or calls about salary, payslips or HR matters.",
+    "Do not give out passwords or bank details in response to such messages – check with your employer's HR department directly."
+   ],
+   "sources": [
+    {
+     "name": "Salling Group (Ritzau press release)",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15368184/salling-group-udsat-for-hackerangreb?lang=da",
+     "kind": "official"
+    },
+    {
+     "name": "Tagesspiegel (dpa)",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-cyberkriminalitat-hackerangriff-bei-danischem-mutterkonzern-von-netto-16448916.html",
+     "kind": "news"
+    },
+    {
+     "name": "Lebensmittel Zeitung",
+     "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/salling-group-hackerangriff-bei-daenischer-netto-mutter-195034",
+     "kind": "news"
+    },
+    {
+     "name": "To Vima",
+     "url": "https://www.tovima.gr/2026/12/23/finance/kyvernoepithesi-se-kolosso-tou-lianemporiou-sti-dania/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://via.ritzau.dk/pressemeddelelse/15368184/salling-group-udsat-for-hackerangreb?lang=da"
+    }
+   ]
+  },
+  {
+   "id": "nonstop-gym-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "NonStop Gym",
+   "title": "NonStop Gym: Swiss fitness chain says customer names may have been stolen in cyberattack",
+   "country": "CH",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "customer data"
+   ],
+   "summary": "The Swiss fitness chain NonStop Gym, based in Geneva, said shortly before Christmas 2026 that it had been hit by a cyberattack and that customer names may have been stolen. The case was reported by Blick, 24 heures and Ticinonline as the latest in a long series of data thefts at Swiss companies this December. The chain has not published how many members are affected or whether other data such as contact or payment details was taken.",
+   "status_note": "The attack was confirmed by NonStop Gym according to Swiss media; the number of people affected and the full list of data were not published.",
+   "advice": [
+    "Be careful with emails, SMS or calls about your NonStop Gym membership, fees or refunds – log in through the official app or website yourself.",
+    "Never give card details or passwords in response to such messages.",
+    "Check your bank and card statements for unknown debits."
+   ],
+   "sources": [
+    {
+     "name": "Blick (FR)",
+     "url": "https://www.blick.ch/fr/suisse/nonstop-gym-des-noms-de-clients-pourraient-avoir-ete-voles/0jtzq0g",
+     "kind": "news"
+    },
+    {
+     "name": "24 heures",
+     "url": "https://www.24heures.ch/nonstop-gym-la-chaine-victime-dune-cyberattaque-512457932654",
+     "kind": "news"
+    },
+    {
+     "name": "Ticinonline",
+     "url": "https://www.tio.ch/ticino/attualita/1970251/attacco-informatico-a-nonstopgym-potrebbero-essere-stati-sottratti-i-nomi-dei-clienti",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://www.blick.ch/fr/suisse/nonstop-gym-des-noms-de-clients-pourraient-avoir-ete-voles/0jtzq0g"
+    }
+   ]
   }
  ]
 }

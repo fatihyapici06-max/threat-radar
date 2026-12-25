@@ -2252,6 +2252,37 @@
     "Not added: Steam 'Christmas Eve outage' and AWS Christmas outage results are from December 2025 (gvwire 2025/12/24, siliconreview 2025/12), before the tracker's scope year – skipped. No new DACH incidents surfaced in the 20:04 searches; Hugendubel has no restart news yet.",
     "Update pass, second sources and follow-ups were already done in today's earlier runs (all open claimed/reported entries and all single-source entries checked today); no newer statements found for Roche or Euronics. History backfill (March 2026, 18 incidents): searches found only cases already tracked (Stadtwerke Landsberg, Reichenau an der Rax). Dead-link report empty. No new HIBP listings found (Yazio not listed). Weekly intro not due (Friday)."
    ]
+  },
+  {
+   "at": "2026-12-26T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 1
+   },
+   "new": [
+    "salling-group-2026-12",
+    "nonstop-gym-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "nonstop-gym-2026-12: date 24 Dec is estimated from the Ticinonline article number (1970251, after the 3 Dec article 1966803) – exact date, number of affected members and full data fields not visible in snippets. Sector set to 'Other' (no fitness sector in the list).",
+    "salling-group-2026-12: Danish company added under the 'many customers in DACH' rule (Netto stores in north-eastern Germany, covered by dpa). Date 23 Dec from the To Vima URL; the 175,000 figure is employees (the company's upper estimate). Which countries' staff are affected was not visible.",
+    "Not added (backfill candidate): Pocket Bitcoin (Swiss bitcoin broker), breach announced 21 Aug 2026, 5,411 customers, names/addresses and some bitcoin addresses exposed (pocketbitcoin.com blog, btc-echo, crypto.news). Left out because the head-office town needed for 'place' was not visible in search results – owner may supply the town, then it can be added.",
+    "Not added: ÖAW (Austrian Academy of Sciences) notice about a data leak at an external service provider affecting former staff – no date visible in results. UK cases (The Range, Wilko, Homebase, 15 Dec) are UK-only chains and out of scope.",
+    "Update pass, second sources and follow-ups were already done in the 25 Dec runs (all checked 2026-12-25); rechecks of Roche and Euronics found no new statements. No new official scam waves beyond the 12 alerts already added since 18 Dec. Dead-link report empty. Weekly intro not due (Saturday)."
+   ]
   }
  ]
 }
