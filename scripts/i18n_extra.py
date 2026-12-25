@@ -26,7 +26,7 @@ X = {
  "rk_tasks": {"password": "Change your password at {x} and anywhere you reused it", "bank": "Watch your bank and card statements (because of {x})", "id": "Watch for identity fraud (ID data at {x})", "phish": "Expect convincing scam messages mentioning {x}"},
  "al_title": "Get an email when a company you use is hacked", "al_intro": "Choose companies and we'll email you when we track an incident involving them – plus, if you like, the weekly briefing. Free, unsubscribe anytime.",
  "al_pick": "Your companies", "al_ph": "Type a company name and press Enter…", "al_any": "Also alert me about every major breach (1 million+ people)", "al_weekly": "Send me the weekly briefing",
- "al_email": "Your email", "al_btn": "Create my alerts", "al_note": "You'll get a confirmation email first. We only use your email for these alerts.", "al_soon": "Alerts launch soon – the email service isn't connected yet.", "al_need": "Pick at least one company or option.",
+ "al_email": "Your email", "al_btn": "Create my alerts", "al_note": "You'll get a confirmation email first. We only use your email for these alerts.", "al_soon": "Email alerts are starting soon. Until then, check the incident list or look up a company directly.", "al_need": "Pick at least one company or option.",
  "more_guides": "More guides", "all_weekly": "All weekly briefings",
 },
 "de": {
@@ -55,7 +55,7 @@ X = {
  "rk_tasks": {"password": "Passwort bei {x} ändern – und überall, wo Sie es ebenfalls nutzen", "bank": "Bank- und Kartenauszüge prüfen (wegen {x})", "id": "Auf Identitätsbetrug achten (Ausweisdaten bei {x})", "phish": "Mit glaubwürdigen Betrugsnachrichten rund um {x} rechnen"},
  "al_title": "E-Mail erhalten, wenn eine Ihrer Firmen gehackt wird", "al_intro": "Firmen wählen, und wir schreiben Ihnen, sobald wir einen Vorfall erfassen – auf Wunsch auch den Wochenbericht. Kostenlos, jederzeit abbestellbar.",
  "al_pick": "Ihre Firmen", "al_ph": "Firmenname eingeben und Enter drücken…", "al_any": "Auch bei jedem grossen Datenleck (über 1 Million Betroffene) benachrichtigen", "al_weekly": "Wochenbericht senden",
- "al_email": "Ihre E-Mail", "al_btn": "Alarme einrichten", "al_note": "Sie erhalten zuerst eine Bestätigungs-E-Mail. Wir nutzen Ihre E-Mail nur für diese Alarme.", "al_soon": "Alarme starten bald – der E-Mail-Dienst ist noch nicht verbunden.", "al_need": "Bitte mindestens eine Firma oder Option wählen.",
+ "al_email": "Ihre E-Mail", "al_btn": "Alarme einrichten", "al_note": "Sie erhalten zuerst eine Bestätigungs-E-Mail. Wir nutzen Ihre E-Mail nur für diese Alarme.", "al_soon": "Die E-Mail-Alarme starten in Kürze. Bis dahin finden Sie alle Fälle in der Vorfallsliste oder unter «Firma prüfen».", "al_need": "Bitte mindestens eine Firma oder Option wählen.",
  "more_guides": "Weitere Ratgeber", "all_weekly": "Alle Wochenberichte",
 },
 "fr": {
@@ -84,7 +84,7 @@ X = {
  "rk_tasks": {"password": "Changez votre mot de passe chez {x} et partout où vous l'avez réutilisé", "bank": "Surveillez vos relevés bancaires et de carte (à cause de {x})", "id": "Surveillez l'usurpation d'identité (données d'identité chez {x})", "phish": "Attendez-vous à des messages frauduleux crédibles mentionnant {x}"},
  "al_title": "Recevez un e-mail quand une entreprise que vous utilisez est piratée", "al_intro": "Choisissez des entreprises et nous vous écrivons dès que nous recensons un incident – et, si vous voulez, le bilan hebdo. Gratuit, désinscription à tout moment.",
  "al_pick": "Vos entreprises", "al_ph": "Tapez un nom d'entreprise puis Entrée…", "al_any": "M'alerter aussi pour chaque fuite majeure (plus d'un million de personnes)", "al_weekly": "Envoyez-moi le bilan hebdomadaire",
- "al_email": "Votre e-mail", "al_btn": "Créer mes alertes", "al_note": "Vous recevrez d'abord un e-mail de confirmation. Votre adresse sert uniquement à ces alertes.", "al_soon": "Les alertes arrivent bientôt – le service e-mail n'est pas encore connecté.", "al_need": "Choisissez au moins une entreprise ou une option.",
+ "al_email": "Votre e-mail", "al_btn": "Créer mes alertes", "al_note": "Vous recevrez d'abord un e-mail de confirmation. Votre adresse sert uniquement à ces alertes.", "al_soon": "Les alertes par e-mail arrivent bientôt. D'ici là, consultez la liste des incidents ou vérifiez une entreprise.", "al_need": "Choisissez au moins une entreprise ou une option.",
  "more_guides": "Autres guides", "all_weekly": "Tous les bilans hebdo",
 },
 "it": {
@@ -113,7 +113,7 @@ X = {
  "rk_tasks": {"password": "Cambiate la password su {x} e ovunque l'abbiate riutilizzata", "bank": "Controllate estratti conto e carta (per {x})", "id": "Attenzione al furto d'identità (dati d'identità presso {x})", "phish": "Aspettatevi messaggi truffaldini credibili che citano {x}"},
  "al_title": "Ricevete un'e-mail quando un'azienda che usate viene violata", "al_intro": "Scegliete le aziende e vi scriviamo appena registriamo un incidente – e, se volete, il bollettino settimanale. Gratis, disiscrizione in qualsiasi momento.",
  "al_pick": "Le vostre aziende", "al_ph": "Scrivete il nome e premete Invio…", "al_any": "Avvisatemi anche per ogni fuga importante (oltre 1 milione di persone)", "al_weekly": "Inviatemi il bollettino settimanale",
- "al_email": "La vostra e-mail", "al_btn": "Crea i miei avvisi", "al_note": "Riceverete prima un'e-mail di conferma. Usiamo l'indirizzo solo per questi avvisi.", "al_soon": "Gli avvisi arrivano presto – il servizio e-mail non è ancora collegato.", "al_need": "Scegliete almeno un'azienda o un'opzione.",
+ "al_email": "La vostra e-mail", "al_btn": "Crea i miei avvisi", "al_note": "Riceverete prima un'e-mail di conferma. Usiamo l'indirizzo solo per questi avvisi.", "al_soon": "Gli avvisi via e-mail arrivano presto. Nel frattempo consultate l'elenco degli incidenti o verificate un'azienda.", "al_need": "Scegliete almeno un'azienda o un'opzione.",
  "more_guides": "Altre guide", "all_weekly": "Tutti i bollettini",
 },
 "es": {

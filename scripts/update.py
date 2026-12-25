@@ -299,6 +299,10 @@ def days(x):
 # Which sources the browser may load code and content from. Starts in report-only mode (CSP_ENFORCE = False):
 # nothing is blocked, violations are reported to the worker (/csp) and shown on the admin page.
 CSP_ENFORCE = False
+def newsletter_on():
+    cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
+    return bool(re.search(r'newsletterAction:\s*"https://', cfg))
+EMAIL_PH = {"de": "name@beispiel.ch", "en": "name@example.com", "fr": "nom@exemple.ch", "it": "nome@esempio.ch"}
 def csp_header():
     cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
     ads = bool(re.search(r'adsenseClient:\s*"ca-pub', cfg))
@@ -389,7 +393,7 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 </section>
 <div class="ad ad-wide" data-slot="top"></div>
 {('<section class="card"><div class="card-head"><h2>' + e(L['h_guides_h']) + '</h2><a href="' + home + 'guides/">' + e(L['more_guides']) + ' →</a></div><div class="guide-grid">' + ''.join(f'<a class="guide-card" href="{home}guides/{e(g["slug"])}.html"><b>{e(g["title"])}</b><span>{e(g["description"])}</span></a>' for g in list(guides)[:3]) + '</div></section>') if guides else ''}
-<section class="card newsletter"><h2>{e(L['nl_h'])}</h2><p>{e(L['nl_p'])}</p><form id="nl-form" method="post" target="_blank"><input type="email" name="email" required placeholder="name@beispiel.ch" aria-label="E-Mail"><button type="submit">{e(L['subscribe'])}</button></form><p class="note" id="nl-note" data-soon="{e(L['nl_soon'])}"></p></section>
+{(f'<section class="card newsletter"><h2>{e(L["nl_h"])}</h2><p>{e(L["nl_p"])}</p><form id="nl-form" method="post" target="_blank"><input type="email" name="email" required placeholder="{EMAIL_PH.get(ed.lang, EMAIL_PH["en"])}" aria-label="{e(L["al_email"])}"><button type="submit">{e(L["subscribe"])}</button></form><p class="note" id="nl-note" data-soon="{e(L["nl_soon"])}"></p></section>') if newsletter_on() else ''}
 </main>"""
     out(f, head(ed, f, f"{BRAND}: {L['site_title']}", L["site_desc"], alts)
         + header(ed, f, alts) + body + footer(ed, f) + f'<script src="{p}assets/app.js?v={_v("app.js")}"></script></body></html>')
@@ -726,7 +730,7 @@ def build_tools(ed, alts_for):
 </div>
 <div id="ck-result" aria-live="polite"></div><div id="ck-links-online" aria-live="polite"></div><div id="ck-fb" class="ck-fb" hidden></div>
 <section id="ai" class="ai-box" hidden><h2>{e(L['ai_h'])}</h2><p id="ai-p">{e(L['ai_p'])}</p>
-<label for="ai-email"><b id="ai-email-l">{e(L['ai_email'])}</b></label><input type="email" id="ai-email" autocomplete="email" placeholder="you@example.com">
+<label for="ai-email"><b id="ai-email-l">{e(L['ai_email'])}</b></label><input type="email" id="ai-email" autocomplete="email" placeholder="{EMAIL_PH.get(ed.lang, EMAIL_PH['en'])}">
 <label class="check" id="ai-img-row" hidden><input type="checkbox" id="ai-img" checked> {e(L['ai_img'])}</label>
 <label class="check"><input type="checkbox" id="ai-consent"> <span><span id="ai-consent-t">{e(L['ai_consent'].replace('{b}', BRAND))}</span> <a href="{P_}{lroot(ed)}privacy.html">{e(L['privacy'])}</a> · <a href="{P_}{lroot(ed)}terms.html">{e(L['ai_terms'])}</a></span></label>
 <div id="ai-ts"></div><p class="ai-free" hidden><button type="button" class="btn" id="ai-free"></button> <span class="hint" id="ai-left"></span></p>
@@ -753,14 +757,15 @@ def build_tools(ed, alts_for):
          scripts=i18n_js(ed, ["rk_none", "rk_found", "rk_todo", "rk_suggest", "rk_tasks"]) + f'<script src="{pfx(f)}assets/tools.js?v={_v("tools.js")}"></script>')
     f = "alerts.html"
     body = f"""<main class="wrap article"><h1>{e(L['al_title'])}</h1><p>{e(L['al_intro'])}</p>
+{'' if newsletter_on() else f'<p class="verdict low">{e(L["al_soon"])}</p>'}
 <form id="al-form" method="post" target="_blank" class="alerts-form">
 <label><b>{e(L['al_pick'])}</b></label>
 <div id="al-picker" class="picker"><input type="search" placeholder="{e(L['al_ph'])}" autocomplete="off"><div class="sug"></div><div class="chips"></div></div>
 <p class="hint">{e(L['al_hint'])}</p>
 <label class="check"><input type="checkbox" id="al-major"> {e(L['al_any'])}</label>
 <label class="check"><input type="checkbox" id="al-weekly" checked> {e(L['al_weekly'])}</label>
-<label for="al-email"><b>{e(L['al_email'])}</b></label><input type="email" id="al-email" name="email" required placeholder="you@example.com">
-<button type="submit" class="btn">{e(L['al_btn'])}</button><p class="hint">{e(L['al_note'])}</p><p id="al-msg" class="hint" aria-live="polite"></p></form></main>"""
+<label for="al-email"><b>{e(L['al_email'])}</b></label><input type="email" id="al-email" name="email" required placeholder="{EMAIL_PH.get(ed.lang, EMAIL_PH['en'])}">
+<button type="submit" class="btn"{'' if newsletter_on() else ' disabled'}>{e(L['al_btn'])}</button><p class="hint">{e(L['al_note'])}</p><p id="al-msg" class="hint" aria-live="polite"></p></form></main>"""
     page(ed, f, f"{L['al_title']} | {BRAND}", L["al_intro"], alts_for(f), body, tool="alerts",
          scripts=i18n_js(ed, ["al_soon", "al_need", "al_add"]) + f'<script src="{depth_prefix(ed.file(f))}assets/tools.js?v={_v("tools.js")}"></script>')
     return ["tools/scam-check.html", "tools/risk-check.html", "alerts.html"]

@@ -393,7 +393,9 @@ ${j.email ? `<p class="hint">${esc(fill(I.ai_emailed, { e: j.email }))}</p>` : "
       document.querySelectorAll(".tasks input").forEach((c) => { c.checked = !!done[c.parentElement.textContent.trim()]; c.onchange = () => { done[c.parentElement.textContent.trim()] = c.checked; store.set("riskDone", done); }; });
     };
     const add = picker($("#rk-picker"), orgs, chosen, render);
-    const popular = [...new Set(inc.filter((x) => (x.data_types || []).length && x.records > 1e6).map((x) => x.org))].slice(0, 10);
+    // Swiss cases with personal data first (newest first), then big breaches elsewhere
+    const withData = inc.filter((x) => (x.data_types || []).length).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const popular = [...new Set(withData.filter((x) => x.country === "CH").map((x) => x.org).concat(withData.filter((x) => x.records > 1e6).map((x) => x.org)))].slice(0, 10);
     $("#rk-popular").innerHTML = `<span class="hint">${esc(I.rk_suggest)}</span> ` + popular.map((o) => `<button type="button" class="chip">${esc(o)}</button>`).join("");
     $("#rk-popular").querySelectorAll(".chip").forEach((b) => (b.onclick = () => add(b.textContent)));
     $("#rk-clear").onclick = () => { chosen.length = 0; store.set("riskDone", {}); render(); $("#rk-picker .chips").innerHTML = ""; };
