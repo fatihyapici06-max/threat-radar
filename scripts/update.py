@@ -295,12 +295,45 @@ def days(x):
     return (TODAY - dt.date.fromisoformat(x["date"])).days
 
 
+# ---------- Content Security Policy ----------
+# Which sources the browser may load code and content from. Starts in report-only mode (CSP_ENFORCE = False):
+# nothing is blocked, violations are reported to the worker (/csp) and shown on the admin page.
+CSP_ENFORCE = False
+def csp_header():
+    cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
+    ads = bool(re.search(r'adsenseClient:\s*"ca-pub', cfg))
+    nl = re.search(r'newsletterAction:\s*"(https://[^/"]+)', cfg)
+    ad_hosts = " https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google" if ads else ""
+    d = {
+        "default-src": "'self'",
+        "script-src": "'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://challenges.cloudflare.com" + ad_hosts,
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: blob: https://tile.openstreetmap.org" + ad_hosts,
+        "font-src": "'self'",
+        "connect-src": "'self' https://ai.cyber-warning.ch https://cloudflareinsights.com" + ad_hosts,
+        "frame-src": "https://challenges.cloudflare.com" + ad_hosts,
+        "worker-src": "'self' blob:",
+        "form-action": "'self'" + (" " + nl.group(1) if nl else " https://buttondown.com"),
+        "base-uri": "'self'",
+        "object-src": "'none'",
+        "frame-ancestors": "'none'",
+        "report-uri": "https://ai.cyber-warning.ch/csp",
+    }
+    name = "Content-Security-Policy" if CSP_ENFORCE else "Content-Security-Policy-Report-Only"
+    return name + ": " + "; ".join(f"{k} {v}" for k, v in d.items())
+
+
 # ---------- pages ----------
+def data_block(name, obj):
+    """Page data as a non-executable JSON block (allowed by the Content Security Policy, unlike inline scripts)."""
+    return f'<script type="application/json" id="d-{name}">{json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")}</script>'
+
+
 def page_js(ed, p):
     L = ed.L
     js = {k: L[k] for k in ("near", "rest", "n_of", "n_found", "no_hit", "no_match", "status", "type", "sources_n", "certainty", "records", "actor", "todo", "full", "impact", "ago_min", "ago_h", "updated_ago", "all_countries", "load_err", "other_lang", "sectors_map", "month_all")}
     js["langs"] = {l: {"home": p + (LANGS[l]["path"] + "/" if LANGS[l]["path"] else ""), "hint": T[l]["other_lang"]} for l in LANGS}
-    return f"<script>window.I18N={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"
+    return data_block("I18N", js)
 
 
 def mini(ed, x, p):
@@ -311,19 +344,16 @@ def mini(ed, x, p):
 
 
 def home_map(ed, p, home):
-    """Small map of all incidents on the home page. Leaflet is only loaded when the map scrolls into view."""
+    """Small map of all incidents on the home page. Leaflet (self-hosted) is only loaded when the map scrolls into view (see site.js)."""
     L = ed.L
-    cdn = "https://cdn.jsdelivr.net/npm/"
+    v = f"{p}assets/vendor/leaflet/"
     js = {"status": L["status"], "full": L["full"], "load_err": L["load_err"], "in_view": L["map_in_view"], "none": L["map_none"], "no_town": L["map_no_town"], "mini": True}
-    files = [cdn + "leaflet@1.9.4/dist/leaflet.css", cdn + "leaflet.markercluster@1.5.3/dist/MarkerCluster.css", cdn + "leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"]
-    scripts = [cdn + "leaflet@1.9.4/dist/leaflet.js", cdn + "leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js", f"{p}assets/map.js?v={_v('map.js')}"]
-    return f"""<section class="card home-map"><div class="card-head"><h2>{e(L['map_title'])}</h2><a href="{home}map.html">{e(L['map_open'])} →</a></div>
+    files = [v + "leaflet.css", v + "MarkerCluster.css", v + "MarkerCluster.Default.css"]
+    scripts = [v + "leaflet.js", v + "leaflet.markercluster.js", f"{p}assets/map.js?v={_v('map.js')}"]
+    return f"""<section class="card home-map" data-css="{e(json.dumps(files))}" data-js="{e(json.dumps(scripts))}"><div class="card-head"><h2>{e(L['map_title'])}</h2><a href="{home}map.html">{e(L['map_open'])} →</a></div>
 <div id="map" class="map-home" role="region" aria-label="{e(L['map_title'])}"></div>
 <p class="hint">{e(L['map_legend'])} {''.join(f'<span class="lg"><i class="dot {k}"></i>{e(L["status"][k])}</span>' for k in ("confirmed", "reported", "claimed"))}</p></section>
-<script>window.MAPI={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};(function(){{var el=document.getElementById("map"),done=false;
-function load(){{if(done)return;done=true;{''.join(f'var c=document.createElement("link");c.rel="stylesheet";c.href="{u}";document.head.appendChild(c);' for u in files)}
-var s={json.dumps(scripts)};(function next(i){{if(i>=s.length)return;var t=document.createElement("script");t.src=s[i];t.onload=function(){{next(i+1)}};document.body.appendChild(t)}})(0)}}
-if("IntersectionObserver" in window){{new IntersectionObserver(function(en,o){{if(en.some(function(x){{return x.isIntersecting}})){{o.disconnect();load()}}}},{{rootMargin:"300px"}}).observe(el)}}else load()}})();</script>"""
+{data_block("MAPI", js)}"""
 
 
 def build_home(ed, items, scams, alts, landing, guides=()):
@@ -376,7 +406,7 @@ def build_check(ed, items, alts):
     body = f"""<main class="wrap article">
 <h1>{e(L['co_title'])}</h1><p class="lead">{e(L['co_intro'])}</p>
 <section class="company-check card">
-<form class="hero-search" role="search" onsubmit="return false"><input id="hq" type="search" placeholder="{e(L['hero_ph'])}" aria-label="{e(L['n_company'])}" autocomplete="off" autofocus></form>
+<form class="hero-search" role="search"><input id="hq" type="search" placeholder="{e(L['hero_ph'])}" aria-label="{e(L['n_company'])}" autocomplete="off" autofocus></form>
 <div class="hero-row"><label class="hint">{e(L['your_country'])} <select id="my-country"><option value="">{e(L['all_countries'])}</option>{''.join(f'<option value="{c}">{e(ed.country(c))}</option>' for c, _ in sorted(tally(items, lambda x: x['country']), key=lambda kv: ed.country(kv[0])))}</select></label></div>
 <div class="recent-chips">{('<span class="hint">' + e(L['recent']) + '</span> ' + ''.join(f'<button class="chip" type="button" data-org="{e(x["org"])}">{e(x["org"])}</button>' for x in recent)) if recent else ''}</div>
 <div id="hero-result" class="hero-result" aria-live="polite"></div></section>
@@ -423,10 +453,10 @@ def build_incidents_page(ed, items, alts, landing):
 def build_map(ed, items, alts):
     L, f = ed.L, ed.file("map.html")
     p = depth_prefix(f)
-    cdn = "https://cdn.jsdelivr.net/npm/"
-    headx = (f'<link rel="stylesheet" href="{cdn}leaflet@1.9.4/dist/leaflet.css">'
-             f'<link rel="stylesheet" href="{cdn}leaflet.markercluster@1.5.3/dist/MarkerCluster.css">'
-             f'<link rel="stylesheet" href="{cdn}leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">')
+    v = f"{p}assets/vendor/leaflet/"
+    headx = (f'<link rel="stylesheet" href="{v}leaflet.css">'
+             f'<link rel="stylesheet" href="{v}MarkerCluster.css">'
+             f'<link rel="stylesheet" href="{v}MarkerCluster.Default.css">')
     js = {"status": L["status"], "full": L["full"], "load_err": L["load_err"], "in_view": L["map_in_view"], "none": L["map_none"], "no_town": L["map_no_town"]}
     legend = "".join(f'<span><i class="dot {k}"></i>{e(L["status"][k])}</span>' for k in ("confirmed", "reported", "claimed", "unverified", "denied"))
     body = f"""<main class="wrap map-page">
@@ -441,8 +471,8 @@ def build_map(ed, items, alts):
 <p class="map-legend hint">{e(L['map_legend'])} {legend}</p>
 <section class="card"><div class="card-head"><h2 id="map-count" aria-live="polite"></h2></div><ul id="map-list" class="mini-list"></ul><p id="map-more" class="hint" hidden>{e(L['map_more'])}</p></section>
 </main>"""
-    scripts = (f"<script>window.MAPI={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"
-               f'<script src="{cdn}leaflet@1.9.4/dist/leaflet.js"></script><script src="{cdn}leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>'
+    scripts = (data_block("MAPI", js)
+               + f'<script src="{v}leaflet.js"></script><script src="{v}leaflet.markercluster.js"></script>'
                f'<script src="{p}assets/map.js?v={_v("map.js")}"></script>')
     page(ed, "map.html", f"{L['map_title']} | {BRAND}", L["map_intro"], alts, body, extra_head=headx, scripts=scripts)
 
@@ -458,13 +488,7 @@ def warn_filters(ed, scams):
     return f"""<div class="toolbar warn-tools"><input id="w-q" type="search" placeholder="{e(L['f_search_warn'])}" aria-label="{e(L['f_search_warn'])}">
 <select id="w-ch" aria-label="{e(L['f_all_channels'])}"><option value="">{e(L['f_all_channels'])}</option>{''.join(f'<option value="{k}">{e(L["ch_" + k])}</option>' for k in chs)}</select>{cc_sel}
 <button id="w-reset" class="linkbtn" type="button" hidden>{e(L['f_reset'])}</button></div>
-<p class="hint" id="w-count" aria-live="polite"></p><p class="hint" id="w-none" hidden>{e(L['f_none'])}</p>
-<script>(function(){{var q=document.getElementById("w-q"),ch=document.getElementById("w-ch"),cc=document.getElementById("w-cc"),r=document.getElementById("w-reset"),n=document.getElementById("w-none"),cnt=document.getElementById("w-count");
-function run(){{var cards=[].slice.call(document.querySelectorAll("#warn-list .scam")),tot=cards.length;var t=(q.value||"").toLowerCase().trim(),c=ch.value,k=cc?cc.value:"",v=0;
-cards.forEach(function(a){{var ok=(!t||a.textContent.toLowerCase().indexOf(t)>-1)&&(!c||(" "+a.dataset.ch+" ").indexOf(" "+c+" ")>-1)&&(!k||!a.dataset.cc||(" "+a.dataset.cc+" ").indexOf(" "+k+" ")>-1);a.hidden=!ok;if(ok)v++;}});
-var act=!!(t||c||k);r.hidden=!act;n.hidden=v>0;cnt.textContent=act?v+" / "+tot:"";}}
-q.addEventListener("input",run);ch.addEventListener("change",run);if(cc)cc.addEventListener("change",run);
-r.addEventListener("click",function(){{q.value="";ch.value="";if(cc)cc.value="";run();}});}})();</script>"""
+<p class="hint" id="w-count" aria-live="polite"></p><p class="hint" id="w-none" hidden>{e(L['f_none'])}</p>"""
 
 
 def build_warnings(ed, scams, alts):
@@ -680,7 +704,7 @@ def page(ed, rel, title, desc, alts, body, extra_head="", scripts="", tool="", n
 
 def i18n_js(ed, keys):
     js = {k: ed.L[k] for k in keys}
-    return f"<script>window.I18N={json.dumps(js, ensure_ascii=False).replace('</', '<\\/')};</script>"
+    return data_block("I18N", js)
 
 
 # ---------- tools ----------
@@ -719,7 +743,7 @@ def build_tools(ed, alts_for):
             "ai_buy1", "ai_buy5", "ai_pack_note", "ai_need_text", "ai_need_email", "ai_need_consent", "ai_redirect", "ai_wait", "ai_wait_pay", "ai_err", "ai_bot", "ai_err_free",
             "ai_code_bad", "ai_res_h", "ai_free_p", "ai_free_btn", "ai_email_opt", "ai_limit", "ai_busy", "ai_left_today", "ai_consent_free", "ai_conf", "ai_flags", "ai_good", "ai_todo", "ai_disclaimer", "ai_code_issued", "ai_left", "ai_emailed", "ai_v", "lc_checking", "lc_threat", "lc_new", "lc_newish", "lc_ok", "lc_up", "lc_note", "fb_q", "fb_scam", "fb_legit", "fb_thanks", "t_threat"]
     page(ed, f, f"{L['ck_title']} | {BRAND}", L["ck_intro"], alts_for(f), body, tool="scam",
-         scripts=i18n_js(ed, keys) + "<script>window.CNAMES=" + json.dumps({c: ed.country(c) for c in ["CH", "DE", "AT", "FR", "IT", "ES", "GB", "IE", "NL", "US", "CA", "AU", "NZ"]}, ensure_ascii=False) + ";</script>" + f'<script src="{P_}assets/scamcore.js?v={_v("scamcore.js")}"></script><script src="{P_}assets/tools.js?v={_v("tools.js")}"></script>')
+         scripts=i18n_js(ed, keys) + data_block("CNAMES", {c: ed.country(c) for c in ["CH", "DE", "AT", "FR", "IT", "ES", "GB", "IE", "NL", "US", "CA", "AU", "NZ"]}) + f'<script src="{P_}assets/scamcore.js?v={_v("scamcore.js")}"></script><script src="{P_}assets/tools.js?v={_v("tools.js")}"></script>')
     f = "tools/risk-check.html"
     body = f"""<main class="wrap article"><h1>{e(L['rk_title'])}</h1><p>{e(L['rk_intro'])}</p>
 <div id="rk-picker" class="picker"><input type="search" placeholder="{e(L['rk_ph'])}" autocomplete="off"><div class="sug"></div><div class="chips"></div></div>
@@ -971,6 +995,7 @@ def main():
 """)
     out("_redirects", "/admin https://ai.cyber-warning.ch/admin 302\n")
     out("_headers", """/*
+  """ + csp_header() + """
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

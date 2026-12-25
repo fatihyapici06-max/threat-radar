@@ -1,7 +1,7 @@
 // Interactive map: every incident as a marker (town for Swiss/German/Austrian cases, country centre otherwise).
 // Zoom and pan; the list under the map shows the cases in the visible area.
 (() => {
-  const I = window.MAPI || {};
+  const I = window.MAPI || (window.cwData && cwData("MAPI")) || {};
   const $ = (s) => document.querySelector(s);
   const lang = document.body.dataset.lang || "de";
   const P = document.body.dataset.prefix || "";

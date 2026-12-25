@@ -1,6 +1,6 @@
 // Scam checker, personal risk check and alert signup. Everything runs in the browser.
 (() => {
-  const I = window.I18N || {};
+  const I = window.I18N || (window.cwData && cwData("I18N")) || {};
   const S = window.SITE || {};
   const $ = (s) => document.querySelector(s);
   const lang = document.body.dataset.lang || "de";
@@ -236,7 +236,7 @@
     // ----- help: report links for the visitor's country -----
     const sel = $("#hp-country"), RC = reports.countries || {};
     const codes = Object.keys(RC).filter((c) => !c.startsWith("_"));
-    const CN = window.CNAMES || {};
+    const CN = window.CNAMES || (window.cwData && cwData("CNAMES")) || {};
     sel.innerHTML = codes.map((c) => `<option value="${c}">${esc(CN[c] || c)}</option>`).join("") + `<option value="_default">…</option>`;
     sel.value = codes.includes(country) ? country : "_default";
     const drawReport = () => {

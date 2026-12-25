@@ -1,7 +1,7 @@
 // Company check page and incidents page: company search, your-country-first list, filters, map.
 // The page is already fully rendered by the build; this only adds interaction.
 (() => {
-  const I = window.I18N || {};
+  const I = window.I18N || (window.cwData && cwData("I18N")) || {};
   const $ = (s) => document.querySelector(s);
   const lang = document.body.dataset.lang || "de";
   const P = document.body.dataset.prefix || "";
@@ -67,7 +67,6 @@
     }
     $("#incident-list").innerHTML = html;
     $("#inc-count").textContent = I.n_of.replace("{n}", Math.min(list.length, shown)).replace("{t}", ALL.length);
-    document.querySelectorAll("#map-box .c").forEach((p) => p.classList.toggle("sel", p.id === "c-" + F.country));
   }
 
   function hero() {
@@ -79,6 +78,7 @@
         : `<p class="hit-line">${I.no_hit.replace("{q}", esc($("#hq").value))}</p>`;
     };
     $("#hq").addEventListener("input", show);
+    const hf = $("#hq").closest("form"); if (hf) hf.addEventListener("submit", (ev) => ev.preventDefault());
     const pre = new URLSearchParams(location.search).get("q");
     if (pre) { $("#hq").value = pre.slice(0, 80); show(); }
     // anonymous statistics: was the company found? (search term only when nothing was found, to learn what is missing)
@@ -126,37 +126,6 @@
     $("#more").onclick = () => { shown += 20; renderList(); };
   }
 
-  async function map() {
-    const box = $("#map-box");
-    try {
-      const [svg, cent] = await Promise.all([fetch(P + "assets/world.svg").then((r) => r.text()), fetch(P + "assets/centroids.json").then((r) => r.json())]);
-      box.innerHTML = svg;
-      const counts = {};
-      ALL.forEach((x) => (counts[x.country] = (counts[x.country] || 0) + 1));
-      const max = Math.max(1, ...Object.values(counts));
-      for (const [c, n] of Object.entries(counts)) {
-        const p = box.querySelector("#c-" + c);
-        const t = Math.sqrt(n / max);
-        if (p) { p.style.fill = `rgb(${Math.round(255 - 30 * t)},${Math.round(215 - 155 * t)},${Math.round(205 - 150 * t)})`; p.classList.add("hit"); p.querySelector("title").textContent = `${cname(c)}: ${n}`; }
-      }
-      box.querySelectorAll(".c.hit").forEach((p) => (p.onclick = () => {
-        const c = p.id.slice(2); F.country = F.country === c ? "" : c; shown = 20; renderList();
-        $("#incidents").scrollIntoView({ behavior: "smooth" });
-      }));
-      // gentle pulse where incidents were reported in the last 3 days (also for tiny countries like CH)
-      const recent = [...new Set(ALL.filter((x) => daysAgo(x.date) <= 3).map((x) => x.country))].filter((c) => cent[c]);
-      const svgEl = box.querySelector("svg"), NS = "http://www.w3.org/2000/svg";
-      if (recent.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        recent.forEach((c, i) => {
-          const dot = document.createElementNS(NS, "circle");
-          dot.setAttribute("cx", cent[c][0]); dot.setAttribute("cy", cent[c][1]); dot.setAttribute("r", 4);
-          dot.setAttribute("class", "ping"); dot.style.animationDelay = (i * 0.37) % 2 + "s";
-          svgEl.appendChild(dot);
-        });
-      }
-    } catch { box.textContent = ""; }
-  }
-
   async function main() {
     if (!$("#hq") && !$("#incident-list")) return; // home page: nothing to load
     try {
@@ -170,7 +139,6 @@
     countrySelect();
     if ($("#hq")) hero();
     if ($("#incident-list")) { filters(); renderList(); }
-    if ($("#map-box")) map();
   }
   main();
 })();

@@ -58,14 +58,6 @@ h2{font-size:21px;margin:0}
 .hint,.note{color:var(--muted);font-size:14px}
 
 /* map */
-.map-box{min-height:120px}
-.map-box svg{width:100%;height:auto;display:block}
-.map-box .sphere{fill:#eef2f6}
-.map-box .c{fill:#d9dee5;stroke:#fff;stroke-width:.5}
-.map-box .c.hit{cursor:pointer} .map-box .c.hit:hover{stroke:#14181f;stroke-width:1}
-.map-box .c.sel{stroke:#14181f;stroke-width:1.5}
-.map-box .ping{fill:var(--accent);transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
-@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(4);opacity:0}}
 .side-lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 20px;margin-top:14px}
 .side-lists h3{grid-row:1;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0}
 .side-lists .bars{grid-row:2}

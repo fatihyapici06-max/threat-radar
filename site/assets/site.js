@@ -1,3 +1,7 @@
+// Page data lives in non-executable JSON blocks (<script type="application/json" id="d-NAME">), so the
+// Content Security Policy can forbid inline scripts. cwData("NAME") reads one (cached).
+window.cwData = (() => { const c = {}; return (n) => { if (n in c) return c[n]; const el = document.getElementById("d-" + n); try { return (c[n] = el ? JSON.parse(el.textContent) : undefined); } catch { return undefined; } }; })();
+
 // Shared by every page: brand name, ads, analytics, language hint, newsletter, affiliates.
 (() => {
   const S = window.SITE || {};
@@ -67,13 +71,45 @@
     const want = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => ["de", "en", "fr", "it"].includes(l));
     const link = want && want !== lang && document.querySelector(`.langs a[hreflang="${want}"]`);
     if (link && !localStorage.getItem("langHintDismissed")) {
-      const I = window.I18N?.langs?.[want]?.hint || link.textContent;
+      const I = (window.I18N || (window.cwData && cwData("I18N")) || {}).langs?.[want]?.hint || link.textContent;
       const h = $("#lang-hint");
       h.innerHTML = `<a href="${esc(link.getAttribute("href"))}">${esc(I)} →</a> <button aria-label="Close">×</button>`;
       h.hidden = false;
       h.querySelector("button").onclick = () => { h.hidden = true; try { localStorage.setItem("langHintDismissed", "1"); } catch {} };
     }
   } catch {}
+
+  // ---- home page map: load the self-hosted map library only when the map scrolls into view ----
+  (() => {
+    const sec = document.querySelector(".home-map[data-js]");
+    if (!sec) return;
+    let done = false;
+    const load = () => {
+      if (done) return; done = true;
+      JSON.parse(sec.dataset.css || "[]").forEach((u) => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = u; document.head.appendChild(l); });
+      const js = JSON.parse(sec.dataset.js || "[]");
+      (function next(i) { if (i >= js.length) return; const t = document.createElement("script"); t.src = js[i]; t.onload = () => next(i + 1); document.body.appendChild(t); })(0);
+    };
+    if ("IntersectionObserver" in window) new IntersectionObserver((en, o) => { if (en.some((x) => x.isIntersecting)) { o.disconnect(); load(); } }, { rootMargin: "300px" }).observe(sec);
+    else load();
+  })();
+
+  // ---- warnings page: search and filters ----
+  (() => {
+    const q = document.getElementById("w-q"); if (!q) return;
+    const ch = document.getElementById("w-ch"), cc = document.getElementById("w-cc"), r = document.getElementById("w-reset"), n = document.getElementById("w-none"), cnt = document.getElementById("w-count");
+    const run = () => {
+      const cards = [...document.querySelectorAll("#warn-list .scam")], tot = cards.length;
+      const t = (q.value || "").toLowerCase().trim(), c = ch.value, k = cc ? cc.value : ""; let v = 0;
+      cards.forEach((a) => {
+        const ok = (!t || a.textContent.toLowerCase().includes(t)) && (!c || (" " + a.dataset.ch + " ").includes(" " + c + " ")) && (!k || !a.dataset.cc || (" " + a.dataset.cc + " ").includes(" " + k + " "));
+        a.hidden = !ok; if (ok) v++;
+      });
+      const act = !!(t || c || k); r.hidden = !act; n.hidden = v > 0; cnt.textContent = act ? v + " / " + tot : "";
+    };
+    q.addEventListener("input", run); ch.addEventListener("change", run); if (cc) cc.addEventListener("change", run);
+    r.addEventListener("click", () => { q.value = ""; ch.value = ""; if (cc) cc.value = ""; run(); });
+  })();
 
   // ---- "check a message" boxes on incident pages: hand the text to the checker without putting it in the address ----
   document.querySelectorAll("form.ck-handoff").forEach((f) => f.addEventListener("submit", (ev) => {

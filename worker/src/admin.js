@@ -179,6 +179,27 @@ export async function metric(req, env) {
   return ok;
 }
 
+// Content Security Policy violation reports from the browser (report-uri). Stored like the usage statistics:
+// page path, violated rule, blocked host – no IP, no identifiers.
+export async function cspReport(req, env) {
+  const ok = new Response(null, { status: 204 });
+  if (!env.METRICS) return ok;
+  const raw = await req.text();
+  if (raw.length > 8000) return ok;
+  let r; try { r = JSON.parse(raw); } catch { return ok; }
+  const list = Array.isArray(r) ? r.map((x) => x && x.body).filter(Boolean) : [r["csp-report"] || r];
+  for (const c of list.slice(0, 5)) {
+    const doc = String(c["document-uri"] || c.documentURL || "");
+    let path = ""; try { const u = new URL(doc); if (!/(^|\.)cyber-warning\.ch$/.test(u.hostname)) continue; path = u.pathname.slice(0, 150); } catch { continue; }
+    const dir = String(c["effective-directive"] || c.effectiveDirective || c["violated-directive"] || "").split(" ")[0].slice(0, 40);
+    let blocked = String(c["blocked-uri"] || c.blockedURL || "");
+    try { if (/^https?:/.test(blocked)) blocked = new URL(blocked).host; } catch { /* keep keyword like inline/eval */ }
+    blocked = blocked.slice(0, 80).replace(/[^A-Za-z0-9.:\-_*]/g, "");
+    env.METRICS.writeDataPoint({ indexes: ["csp"], blobs: ["csp", path, dir, blocked, "", "", (req.cf && req.cf.country) || "", ""], doubles: [0, 0, 0, 0] });
+  }
+  return ok;
+}
+
 async function aeSql(env, sql) {
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${env.CF_ACCOUNT_ID}/analytics_engine/sql`, {
     method: "POST", headers: { Authorization: "Bearer " + env.CF_ANALYTICS_TOKEN }, body: sql + " FORMAT JSON",
@@ -199,7 +220,7 @@ async function behaviour(env, p) {
   const W = where.join(" AND ");
   const si = "_sample_interval";
   try {
-    const [pages, series, flows, events, entries, recent, recentEv, hours] = await Promise.all([
+    const [pages, series, flows, events, entries, recent, recentEv, hours, csp] = await Promise.all([
       aeSql(env, `SELECT blob2 AS k, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs, SUM(${si} * double3) AS scroll, SUM(${si} * double4) AS ends FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY k ORDER BY views DESC LIMIT 100`),
       aeSql(env, `SELECT ${days === 1 ? "toStartOfHour" : "toStartOfDay"}(timestamp) AS d, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY d ORDER BY d`),
       aeSql(env, `SELECT blob5 AS f, blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND blob5 LIKE '/%' GROUP BY f, k ORDER BY n DESC LIMIT 40`),
@@ -208,6 +229,7 @@ async function behaviour(env, p) {
       aeSql(env, `SELECT timestamp AS ts, blob2 AS k, double2 AS t, double3 AS sc, blob6 AS dev, blob7 AS cc, blob5 AS f, blob8 AS lang FROM ${T} WHERE ${W} AND blob1 = 'view' ORDER BY ts DESC LIMIT 300`),
       aeSql(env, `SELECT timestamp AS ts, blob2 AS k, blob3 AS ev, blob4 AS v, blob6 AS dev, blob7 AS cc FROM ${T} WHERE ${W} AND blob1 = 'ev' ORDER BY ts DESC LIMIT 200`),
       aeSql(env, `SELECT toStartOfHour(timestamp) AS h, SUM(${si} * double1) AS views FROM ${T} WHERE ${W} AND blob1 = 'view' GROUP BY h ORDER BY h`),
+      aeSql(env, `SELECT blob3 AS dir, blob4 AS blocked, SUM(${si}) AS n, MAX(blob2) AS page FROM ${T} WHERE timestamp > NOW() - INTERVAL '${days}' DAY AND blob1 = 'csp' GROUP BY dir, blocked ORDER BY n DESC LIMIT 50`),
     ]);
     const num = (x) => Number(x) || 0;
     const pg = pages.map((x) => ({ k: x.k, views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0, scroll: num(x.views) ? num(x.scroll) / num(x.views) : 0, ends: num(x.views) ? num(x.ends) / num(x.views) : 0 })).filter((x) => x.views > 0);
@@ -224,6 +246,7 @@ async function behaviour(env, p) {
       recent: recent.map((x) => ({ ts: String(x.ts).replace(" ", "T") + "Z", k: x.k, t: num(x.t), sc: num(x.sc), dev: x.dev, cc: x.cc, f: x.f, lang: x.lang })),
       recentEv: recentEv.map((x) => ({ ts: String(x.ts).replace(" ", "T") + "Z", k: x.k, ev: x.ev, v: x.v, dev: x.dev, cc: x.cc })),
       hours: hours.map((x) => ({ h: String(x.h).replace(" ", "T") + "Z", n: num(x.views) })),
+      csp: csp.map((x) => ({ k: x.dir + " ← " + (x.blocked || "?"), n: num(x.n), page: x.page })),
     };
   } catch (e) { return { error: String(e.message || e) }; }
 }
@@ -594,6 +617,7 @@ function renderBeh(d){const x=d.data;let h=bar(B_KEYS);if(x.off)return h+'<div c
  const EVN={check:"Nachricht geprüft",ai:"KI-Prüfung",search:"Firma gesucht",out:"Link nach aussen",newsletter:"Newsletter"};
  h+=block("einzeln","Einzelne Seitenaufrufe (neueste zuerst)",(x.recent||[]).map(r=>({...r,when:tm(r.ts)})),[["Zeit","when"],["Seite","k"],["Dauer","t",r=>mmss(r.t)],["gescrollt","sc",r=>Math.round(r.sc)+" %"],["Gerät","dev",r=>r.dev==="mobile"?"Handy":"Computer"],["Land","cc"],["kam von","f",r=>esc(r.f||"direkt")]],null,"Jede Zeile ist ein Seitenaufruf ohne Kennung – aufeinanderfolgende Aufrufe derselben Person lassen sich nicht verbinden. «kam von» zeigt die vorherige Seite auf cyber-warning.ch oder die verweisende Website. Dauer = sichtbare Zeit bis zum ersten Verlassen des Tabs.");
  h+=block("einzelev","Einzelne Aktionen (neueste zuerst)",(x.recentEv||[]).map(r=>({...r,when:tm(r.ts)})),[["Zeit","when"],["Aktion","ev",r=>esc(EVN[r.ev]||r.ev)],["Detail","v"],["Seite","k"],["Gerät","dev",r=>r.dev==="mobile"?"Handy":"Computer"],["Land","cc"]],null,"Ergebnis des Checks (nie der Text), gesuchte Firma nur wenn nicht gefunden, angeklickte Domain.");
+ h+=block("csp","Sicherheitsregel (CSP): Meldungen",x.csp||[],[["Regel ← blockierte Quelle","k"],["Anzahl","n"],["z. B. Seite","page"]],null,(x.csp&&x.csp.length?"Diese Quellen würden blockiert. Echte Dienste in die Regel aufnehmen, Unbekanntes prüfen.":"Keine Meldungen – die Regel kann von «nur melden» auf «blockieren» umgestellt werden.")+" Browser-Erweiterungen der Besucher erzeugen manchmal Meldungen; die sind harmlos.");
  return h}
 function renderOwn(d){const x=d.data,s=x.site||{},today=(x.ai.at(-1)||{}).n||0,peak=Math.max(0,...x.ai.map(r=>r.n)),cap=x.cap||1000;
  let h=kpis([["Vorfälle total",fmt(s.total)],["davon Schweiz",fmt(s.ch)],["neu (7 Tage)",fmt(s.last7)],["neu (30 Tage)",fmt(s.last30)],["noch dünne Fälle",fmt(s.thin)],["KI-Prüfungen heute",fmt(today)],["Tageslimit heute ausgeschöpft",pct(today/cap),today>=0.8*cap],["KI-Prüfungen 30 Tage",fmt(sum(x.ai,"n"))],["KI-Kosten 30 Tage (geschätzt)","USD "+fmt(sum(x.ai,"usd"))],["Rückmeldungen (90 T.)",fmt(x.feedback)]]);

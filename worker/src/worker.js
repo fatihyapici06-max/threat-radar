@@ -3,7 +3,7 @@
 // result shown on the site and e-mailed via Resend. 5-check packs get a code by e-mail.
 // Message text and screenshot are deleted as soon as the analysis is done.
 
-import { accessUser, adminData, adminAction, ADMIN_HTML, metric, feedbackAgg, sendWeekly } from "./admin.js";
+import { accessUser, adminData, adminAction, ADMIN_HTML, metric, cspReport, feedbackAgg, sendWeekly } from "./admin.js";
 
 const MAX_TEXT = 3000;
 const MAX_IMAGE = 2_500_000; // characters of the base64 data URL (~1.8 MB image)
@@ -34,6 +34,7 @@ export default {
         return new Response(ADMIN_HTML, { headers: { ...sec, "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'" } });
       }
       if (url.pathname === "/m" && req.method === "POST") return await metric(req, env);
+      if (url.pathname === "/csp" && req.method === "POST") return await cspReport(req, env);
       let res;
       const paidOn = (env.MODE || "free") !== "free";
       if (url.pathname === "/free" && req.method === "POST") res = await freeCheck(req, env, ctx);
