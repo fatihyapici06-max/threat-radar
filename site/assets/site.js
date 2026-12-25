@@ -1,6 +1,6 @@
 // Page data lives in non-executable JSON blocks (<script type="application/json" id="d-NAME">), so the
 // Content Security Policy can forbid inline scripts. cwData("NAME") reads one (cached).
-window.cwData = (() => { const c = {}; return (n) => { if (n in c) return c[n]; const el = document.getElementById("d-" + n); try { return (c[n] = el ? JSON.parse(el.textContent) : undefined); } catch { return undefined; } }; })();
+window.cwData = (() => { const c = {}; return (n) => { if (c[n] !== undefined) return c[n]; const el = document.getElementById("d-" + n); if (!el) return undefined; try { return (c[n] = JSON.parse(el.textContent)); } catch { return undefined; } }; })();
 
 // Shared by every page: brand name, ads, analytics, language hint, newsletter, affiliates.
 (() => {
