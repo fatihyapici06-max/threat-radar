@@ -2194,6 +2194,36 @@
     "X had a second outage on 23 Dec; recorded as a history line on x-outage-2026-12 instead of a new entry.",
     "Second sources: 7 single-source entries rechecked (inp-schweiz, tedox, oomnium, falkensteiner, hornbach-bazaarvoice, galliker, tim) – no independent second source found in search results. History backfill for March 2026: roundup snippets showed no datable new cases. No new official scam warning with a visible date beyond those already listed. No follow-ups due; dead-link report empty; no HIBP listings found."
    ]
+  },
+  {
+   "at": "2026-12-25T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 57,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 2
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 1
+   },
+   "new": [
+    "zermatt-bergbahnen-2026-12",
+    "zurich-life-japan-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "zermatt-bergbahnen-2026-12: added from search titles only (nau.ch, SRF, travelnews, The Circuitry). Date 23 Dec is estimated from the nau.ch article number next to the Visilab report; number of affected customers and exact data fields not visible – data_types kept general ('customer data').",
+    "zurich-life-japan-2026-12: Japanese subsidiary of the Swiss Zurich group, added under the 'globally known company' rule. Sources are smaller outlets/blogs plus the 20min ticker headline; no Zurich press release URL surfaced in search results. Data fields ('names, contact details, insurance contract details') are inferred from 'customer records'/'policyholders' wording – owner may verify.",
+    "Not added again: Untereisesheim (attack on the municipality appears to date from October 2025, kommunaler-notbetrieb.de 2025-10-20; date of the darknet publication still not visible). Geneva canton taking some online services offline over the holidays is a precaution, not an incident – not added. Kantonspolizei Basel-Stadt warning about fraudulent calls (bs.ch) has no visible date – not added as scam alert.",
+    "Update pass, second sources and follow-ups were already done in the 12:04 run today (all open claimed/reported entries checked today); no newer statements found for Roche, Euronics or X. No new official scam warning with a visible date beyond those already listed; dead-link report empty; no HIBP listings for the new entries; summaries for month:2026-12 and country:ch were rewritten today and not changed materially."
+   ]
   }
  ]
 }

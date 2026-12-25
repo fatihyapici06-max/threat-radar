@@ -23690,6 +23690,128 @@
      "source": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html"
     }
    ]
+  },
+  {
+   "id": "zermatt-bergbahnen-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "Zermatt Bergbahnen",
+   "title": "Zermatt Bergbahnen: hackers stole customer data from the online booking system",
+   "country": "CH",
+   "place": {
+    "name": "Zermatt",
+    "lat": 46.0207,
+    "lon": 7.7491
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "customer data"
+   ],
+   "summary": "Zermatt Bergbahnen, which runs the ski lifts and cable cars at the Matterhorn, informed customers just before Christmas 2026 that attackers had got into its online booking and ticket system and taken customer data. Swiss media reported the case as the latest in a series of attacks on Swiss tourism businesses this December. The company has not published how many customers are affected or exactly which data was taken.",
+   "status_note": "Confirmed by Zermatt Bergbahnen in messages to customers, according to several Swiss outlets; the number of people affected and the exact data were not published.",
+   "advice": [
+    "Be careful with emails, SMS or WhatsApp messages about ski passes, bookings or refunds from Zermatt – log in to the official shop yourself instead of clicking links.",
+    "Never enter card details or pay a 'deposit' because a message quotes your real booking.",
+    "Check your card statement for unknown payments and call your bank if you see any."
+   ],
+   "sources": [
+    {
+     "name": "nau.ch",
+     "url": "https://www.nau.ch/news/schweiz/bergbahnen-zermatt-sind-gehackt-worden-67218817",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-greifen-buchungssystem-der-zermatt-bergbahnen-an",
+     "kind": "news"
+    },
+    {
+     "name": "travelnews.ch",
+     "url": "https://www.travelnews.ch/destinationen/33579-noch-ein-tourismusbetrieb-wurde-gehackt.html",
+     "kind": "news"
+    },
+    {
+     "name": "The Circuitry",
+     "url": "https://thecircuitry.to/brief/ac804551-8a4b-49d5-a56a-ba80b77aaf1f",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.nau.ch/news/schweiz/bergbahnen-zermatt-sind-gehackt-worden-67218817"
+    }
+   ]
+  },
+  {
+   "id": "zurich-life-japan-2026-12",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "Zurich Life Insurance Japan",
+   "title": "Zurich Life Insurance Japan: up to 1.5 million customer records exposed, member portals offline",
+   "country": "JP",
+   "sector": "Insurance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 1500000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "contact details",
+    "insurance contract details"
+   ],
+   "summary": "The Japanese life insurance arm of the Swiss Zurich group reported unauthorised access to its policyholder websites around Christmas 2026. According to the company's notice as reported by several outlets, up to 1.5 million customer records may be affected, including those of former policyholders and people who only made insurance enquiries in the past. The member portals were taken offline, and year-end claims are being handled by phone. Customers in Switzerland and the rest of Europe are not reported to be affected.",
+   "status_note": "Confirmed by Zurich Life Insurance Japan; '1.5 million' is the company's upper estimate. The exact data fields could not be checked in detail.",
+   "advice": [
+    "If you have or had a Zurich Life policy in Japan, expect fake emails, SMS and calls that mention your contract – contact the insurer only via the number on your policy documents.",
+    "Do not enter login or bank details via links while the portals are offline.",
+    "Customers of Zurich in Switzerland or Germany are not reported to be affected, but stay alert to fake 'Zurich' messages."
+   ],
+   "sources": [
+    {
+     "name": "SmartScope",
+     "url": "https://smartscope.blog/en/blog/zurich-life-japan-up-1-5-million-records-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/5ab2cebd-4f18-44c4-9fb7-1e64f75db8c3",
+     "kind": "news"
+    },
+    {
+     "name": "IP Crime",
+     "url": "https://www.ipcrime.com/2026/12/25/zurich-life-japan-z-life-z-navi-breach-claims/",
+     "kind": "news"
+    },
+    {
+     "name": "PRSOL:CC",
+     "url": "https://www.prsol.cc/2026/12/25/zurich-life-breach-15m-records-zlife-znavi-analysis/",
+     "kind": "news"
+    },
+    {
+     "name": "20 Minuten (Liveticker)",
+     "url": "https://www.20min.ch/story/cyberangriffe-weltweit-schweiz-unternehmen-datenklau-liveticker-103663215",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://smartscope.blog/en/blog/zurich-life-japan-up-1-5-million-records-2026/"
+    }
+   ]
   }
  ]
 }
