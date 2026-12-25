@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "id": "fake-shops-holiday-2026-12",
+   "date": "2026-12-23",
+   "title": "Fake online shops lure Christmas shoppers with huge discounts",
+   "channel": "Websites, social media ads and search results",
+   "impersonates": "Online shops and well-known brands",
+   "related": null,
+   "countries": [
+    "CH"
+   ],
+   "looks_like": "An ad or search result for a shop with brand clothing, electronics or gifts at 50–80% off, often with a Swiss-sounding name, a countdown and 'only a few left'. Some shops are built with AI and look very professional. You pay in advance, and the goods never arrive or are worthless copies.",
+   "do": [
+    "Before you order from an unknown shop, search its name together with 'Erfahrungen' or 'Betrug' and check for a real address and phone number in Switzerland.",
+    "Be suspicious of prices far below other shops and of payment only by bank transfer, prepaid card or crypto – pay by credit card or on invoice instead.",
+    "If you have already paid, contact your bank or card issuer at once and report the shop to the police and to BACS."
+   ],
+   "basis": "Warnings from the Federal Office for Cyber Security (BACS), which reported more tips about fake shops before the discount days, repeated in Swiss media before Christmas.",
+   "sources": [
+    {
+     "name": "swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/ger/vorsicht-vor-schn%c3%a4ppchen-fallen-und-gef%c3%a4lschten-online-shops/92588192"
+    },
+    {
+     "name": "Südostschweiz: BACS warnt vor KI-Fakeshops",
+     "url": "https://www.suedostschweiz.ch/panorama/bacs-warnt-vor-ki-fakeshops-in-der-schweiz-so-erkennt-ihr-betruegerische-angebote-2230322"
+    },
+    {
+     "name": "Netzwoche",
+     "url": "https://www.netzwoche.ch/news/2026-11-11/betrueger-haben-es-auf-schnaeppchenjaeger-abgesehen"
+    }
+   ]
+  },
+  {
    "id": "bacs-teams-ceo-fraud-2026-12",
    "date": "2026-12-15",
    "title": "'CEO fraud 2.0': fake bosses contact finance staff through Microsoft Teams",

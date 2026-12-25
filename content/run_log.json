@@ -2224,6 +2224,34 @@
     "Not added again: Untereisesheim (attack on the municipality appears to date from October 2025, kommunaler-notbetrieb.de 2025-10-20; date of the darknet publication still not visible). Geneva canton taking some online services offline over the holidays is a precaution, not an incident – not added. Kantonspolizei Basel-Stadt warning about fraudulent calls (bs.ch) has no visible date – not added as scam alert.",
     "Update pass, second sources and follow-ups were already done in the 12:04 run today (all open claimed/reported entries checked today); no newer statements found for Roche, Euronics or X. No new official scam warning with a visible date beyond those already listed; dead-link report empty; no HIBP listings for the new entries; summaries for month:2026-12 and country:ch were rewritten today and not changed materially."
    ]
+  },
+  {
+   "at": "2026-12-25T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 41,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "fake-shops-holiday-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "fake-shops-holiday-2026-12: date 23 Dec is estimated from the swissinfo/bluewin article numbers (Keystone-SDA story 'Vorsicht vor Schnäppchen-Fallen und gefälschten Online-Shops'); the issuing authority of that story is not visible in snippets – the BACS basis comes from the Südostschweiz and Netzwoche (11 Nov) reports. No BACS page URL surfaced, so no official source link.",
+    "Not added: Steam 'Christmas Eve outage' and AWS Christmas outage results are from December 2025 (gvwire 2025/12/24, siliconreview 2025/12), before the tracker's scope year – skipped. No new DACH incidents surfaced in the 20:04 searches; Hugendubel has no restart news yet.",
+    "Update pass, second sources and follow-ups were already done in today's earlier runs (all open claimed/reported entries and all single-source entries checked today); no newer statements found for Roche or Euronics. History backfill (March 2026, 18 incidents): searches found only cases already tracked (Stadtwerke Landsberg, Reichenau an der Rax). Dead-link report empty. No new HIBP listings found (Yazio not listed). Weekly intro not due (Friday)."
+   ]
   }
  ]
 }
