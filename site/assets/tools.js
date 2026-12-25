@@ -89,11 +89,27 @@
       const words = o.split(/[\s,()/&.]+/).filter((w) => w.length >= 5 && !STOP.has(w.toLowerCase()));
       return [...new Set([...parts, ...words])].map((s) => [s, o]);
     }).sort((a, b) => b[0].length - a[0].length);
-    let last = null;
+    let last = null, linkRun = 0, aiRun = 0, imageData = null;
+
+    // Clear everything that belongs to the previous message, so an old result never sits under a new one.
+    function resetResults() {
+      $("#ck-result").innerHTML = "";
+      $("#ck-links-online").innerHTML = ""; linkRun++;
+      const fb = $("#ck-fb"); fb.hidden = true; fb.innerHTML = "";
+      $("#ai-result").innerHTML = ""; $("#ai-msg").textContent = ""; aiRun++;
+      $("#ai-free").disabled = false;
+      $("#help").classList.remove("hl-box");
+    }
+    $("#ck-text").addEventListener("input", () => {
+      const t = $("#ck-text").value;
+      if (last && t !== last.text) { resetResults(); last = null; }
+      if (!t.trim()) { imageData = null; $("#ai-img-row").hidden = true; $("#ck-ocr").textContent = ""; }
+    });
 
     $("#ck-btn").onclick = () => {
       const t = $("#ck-text").value;
       if (!t.trim()) return;
+      resetResults();
       const r = C.analyze(t, { _prepped: brands, sender: $("#ck-sender").value, country });
       last = { text: t, r };
       const items = r.signals.map((x) => ({ ranges: x.ranges, label: I.sig[x.key] || x.key }));
@@ -122,10 +138,11 @@
       onlineLinks(r);
       feedbackBox(r);
       if (r.level === "high" || r.level === "mid") $("#help").classList.add("hl-box");
+      const res = $("#ck-result"), top = res.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight - 80) res.scrollIntoView({ behavior: "smooth", block: "start" });
     };
 
     // ----- online link check: only the links go to our server (Google Web Risk + domain age) -----
-    let linkRun = 0;
     async function onlineLinks(r) {
       const box = $("#ck-links-online"), run = ++linkRun;
       box.innerHTML = "";
@@ -174,10 +191,10 @@
     if (location.hash === "#img") { const lb = document.querySelector('label[for="ck-img"]'); if (lb) { lb.scrollIntoView({ block: "center" }); lb.classList.add("pulse"); } }
 
     // ----- screenshot: text recognition on the device (tesseract.js, self-hosted) -----
-    let imageData = null;
     $("#ck-img").onchange = async (ev) => {
       const f = ev.target.files && ev.target.files[0];
       if (!f) return;
+      if (last) { resetResults(); last = null; }
       const st = $("#ck-ocr");
       st.textContent = fill(I.ck_img_loading, { p: 0 });
       try {
@@ -290,11 +307,14 @@
       if (!b) return;
       b.turnstile = tsToken;
       if (A.turnstileSiteKey && !tsToken) return msg(I.ai_bot);
+      const run = ++aiRun;
+      $("#ai-result").innerHTML = "";
       msg(I.ai_wait);
       $("#ai-free").disabled = true;
       try {
         const r = await post("/free", b);
         if (A.turnstileSiteKey && window.turnstile) { window.turnstile.reset("#ai-ts"); tsToken = null; }
+        if (run !== aiRun) return; // the visitor started over with another message meanwhile
         if (r.status === 429) return msg(I.ai_limit);
         if (r.status === 403) return msg(I.ai_bot);
         if (r.status === 503) return msg(I.ai_busy);
@@ -302,19 +322,22 @@
         msg("");
         $("#ai-left").textContent = fill(I.ai_left_today, { n: r.j.left_today });
         renderAI(r.j);
-      } catch { msg(I.ai_err_free); } finally { $("#ai-free").disabled = false; }
+      } catch { if (run === aiRun) msg(I.ai_err_free); } finally { if (run === aiRun) $("#ai-free").disabled = false; }
     };
     $("#ai-redeem").onclick = async () => {
       const b = payload();
       if (!b) return;
       b.code = $("#ai-code").value.trim();
+      const run = ++aiRun;
+      $("#ai-result").innerHTML = "";
       msg(I.ai_wait);
       try {
         const r = await post("/redeem", b);
+        if (run !== aiRun) return;
         if (r.status === 402 || r.j.error === "code") return msg(I.ai_code_bad);
         if (!r.ok) throw new Error();
         msg(""); renderAI(r.j);
-      } catch { msg(I.ai_err); }
+      } catch { if (run === aiRun) msg(I.ai_err); }
     };
     function renderAI(j) {
       const x = j.result || {};
