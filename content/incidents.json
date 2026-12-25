@@ -5977,7 +5977,7 @@
    "id": "ochsner-dosenbach-2026-11",
    "date": "2026-11-25",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-22",
+   "updated": "2026-12-25",
    "org": "Ochsner Sport and Dosenbach (Deichmann)",
    "title": "Ochsner Sport and Dosenbach: customer data from online shop purchases accessed",
    "country": "CH",
@@ -6018,11 +6018,6 @@
      "kind": "news"
     },
     {
-     "name": "Netzwoche",
-     "url": "https://www.netzwoche.ch/news/2026-12-01/dosenbach-mutter-deichmann-meldet-datenabfluss",
-     "kind": "news"
-    },
-    {
      "name": "Modaes",
      "url": "https://www.modaes.com/global/companies/deichmann-suffers-a-cyberattack-on-its-e-commerce-site-which-also-affects-snipes",
      "kind": "news"
@@ -6033,7 +6028,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-21",
@@ -22534,7 +22529,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "history": [
     {
      "date": "2026-12-24",
@@ -22969,6 +22964,70 @@
      "date": "2026-12-25",
      "change": "Added",
      "source": "https://www.tomsguide.com/news/live/x-outage-december-22-2026"
+    }
+   ]
+  },
+  {
+   "id": "daad-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "org": "DAAD (German Academic Exchange Service)",
+   "title": "DAAD: attackers got into IT systems, email addresses probably taken",
+   "country": "DE",
+   "place": {
+    "name": "Bonn",
+    "lat": 50.7374,
+    "lon": 7.0982
+   },
+   "sector": "Education",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "emails"
+   ],
+   "summary": "The German Academic Exchange Service (DAAD) in Bonn, which funds study and research stays abroad, reported an IT security incident on 22 December 2026 in which unknown attackers got into parts of its IT systems. According to the DAAD and dpa reports, email addresses were probably copied; it has not said how many people are affected or whether other data was taken. The organisation says it took the affected systems offline, informed the data protection authority and is investigating with outside specialists. Students, researchers and scholarship holders in contact with the DAAD should expect phishing emails that use its name.",
+   "status_note": "Incident confirmed by the DAAD; the number of people affected and the full list of data concerned have not been published.",
+   "advice": [
+    "Be careful with emails about scholarships, applications or payments that claim to come from the DAAD – check them in your DAAD portal account instead of clicking links.",
+    "Never send passwords, ID copies or bank details in reply to such an email.",
+    "If you reused your DAAD portal password elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "DAAD – IT-Sicherheitsvorfall beim DAAD (presseportal)",
+     "url": "https://www.presseportal.de/pm/59097/6414769",
+     "kind": "official"
+    },
+    {
+     "name": "Tagesspiegel (dpa)",
+     "url": "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html",
+     "kind": "news"
+    },
+    {
+     "name": "t-online Bonn",
+     "url": "https://bonn.t-online.de/region/bonn/id_101588214/cyberangriff-auf-deutschen-akademischen-austauschdienst.html",
+     "kind": "news"
+    },
+    {
+     "name": "Forschung & Lehre",
+     "url": "https://forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
+     "kind": "news"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/cyberangriff-daad",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-25",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "change": "Added",
+     "source": "https://www.presseportal.de/pm/59097/6414769"
     }
    ]
   }
