@@ -2342,6 +2342,37 @@
     "Not added (scope): new intrusion at the French Interior Ministry on 24 Dec 2026 (Hesperis mobile mail suspended after suspicious logins) – neighbouring country but no number of people affected; plattformj.ch 'Möbelgeschäft wird Opfer von Hackern' (22 Dec) – store name not visible in snippets; plattformj.ch 'Erneuter Cyberangriff bei Partner' (18 Dec) still unnamed.",
     "Update pass, second sources and follow-ups were done in today's earlier runs; Euronics still has no own statement, Hugendubel no restart news. History backfill (March 2026, 18 incidents): searches only returned cases already tracked. Dead-link report empty. No HIBP listing found for KFC Japan or Sompo. No new official scam warnings surfaced. Weekly intro not due (Saturday)."
    ]
+  },
+  {
+   "at": "2026-12-26T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 74,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [],
+   "updated": [
+    "fnac-darty-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "No new in-scope DACH incidents in the 26 Dec 12:04 searches; every organisation named in Swiss, German and Austrian results was already tracked (Mobiliar, Verivox, Kelag, Visilab, Vaudoise, Maerki Baumann, Bedag, Ti&m, Galaxus, IKEA, toom/OBI/Euronics/Intersport, dm/Rossmann/Hornbach Bazaarvoice, Nius, NonStop Gym, McDrogerie/Benu, Planzer, Roche).",
+    "fnac-darty-2026-12 updated: Italian outlets (TuttoTech, Tom's Hardware Italia, 23 Dec) report an attack on the Unieuro Club loyalty programme of Fnac Darty's Italian chain Unieuro. Whether it is the same incident and how many members are affected is not visible in snippets – recheck; if Unieuro confirms a separate incident with 1 million+ members it may deserve its own entry.",
+    "Not added (scope): French press-card / journalist database hack (ORF, derstandard, zdfheute, about 22 Dec; arrest reported) – tens of thousands of journalists, below the 1 million threshold for neighbouring countries. BRED Banque Populaire (FR, 51,000 accounts) – below threshold. CSC Telecom Latvia SMS leak (125 million messages, November) – outside the 14-day window and not DACH-relevant. Unicoop Etruria and Mondo Convenienza (IT) – local.",
+    "Still too thin: HelloFresh France (only La Libre/DH, same publisher, 24 Dec); derstandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' (provider and impact not visible; possibly linked to the ÖAW notice about an external service provider); Delius Klasing data protection incident (heise -11282033, date unclear, possible backfill candidate).",
+    "Scam alert not added: borncity 'Lidl-Gewinnspiel-Betrug überschwemmt WhatsApp zu Weihnachten' – year could not be confirmed from snippets and no official warning found. Kantonspolizei Zürich page 'Vorsicht: Falsche E-Mails im Namen der Kantonspolizei Zürich' (2026) – date and content not visible; owner may check whether it is new.",
+    "Outages: no major outage on 25/26 Dec found for 2026 (Steam Christmas Eve and ChatGPT 'day after Christmas' results are from 2024/2025). Update pass, second sources and follow-ups were done in today's earlier runs; Euronics still has no own statement. History backfill (March 2026, 18 incidents): roundup snippets only show cases already tracked. Dead-link report empty. Weekly intro not due (Saturday)."
+   ]
   }
  ]
 }
