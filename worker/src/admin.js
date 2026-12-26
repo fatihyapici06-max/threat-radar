@@ -128,22 +128,27 @@ async function google(env, p) {
   try {
     const tok = await googleToken(env);
     const site = encodeURIComponent(env.GSC_SITE || "sc-domain:cyber-warning.ch");
-    const days = Math.max(7, RANGES[p.range] === 30 ? 28 : RANGES[p.range]);
+    const days = RANGES[p.range] === 30 ? 28 : RANGES[p.range];
+    const hourly = days === 1;
     const filters = [];
     if (p.q) filters.push({ dimension: "query", operator: "contains", expression: p.q });
     if (p.page) filters.push({ dimension: "page", operator: "contains", expression: p.page });
     if (p.gcountry) filters.push({ dimension: "country", operator: "equals", expression: p.gcountry });
     if (p.gdevice) filters.push({ dimension: "device", operator: "equals", expression: p.gdevice });
-    const q = (dims, rowLimit) => fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
+    // 24 hours: Google's hourly data (last ~10 days); tables then cover today and yesterday (Google counts whole days)
+    const q = (dims, rowLimit, state = "all") => fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, {
       method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" },
-      body: JSON.stringify({ startDate: daysAgo(days + 2), endDate: daysAgo(0), dimensions: dims, rowLimit, dataState: "all", ...(filters.length ? { dimensionFilterGroups: [{ filters }] } : {}) }),
+      body: JSON.stringify({ startDate: daysAgo(hourly ? 2 : days + 2), endDate: daysAgo(0), dimensions: dims, rowLimit, dataState: state, ...(filters.length ? { dimensionFilterGroups: [{ filters }] } : {}) }),
     }).then((r) => r.json());
-    const [byDay, queries, pages, countries, devices] = await Promise.all([q(["date"], 120), q(["query"], 100), q(["page"], 50), q(["country"], 30), q(["device"], 5)]);
+    let [byDay, queries, pages, countries, devices] = await Promise.all([hourly ? q(["hour"], 200, "hourly_all") : q(["date"], 120), q(["query"], 100), q(["page"], 50), q(["country"], 30), q(["device"], 5)]);
+    let isHourly = hourly && !byDay.error;
+    if (hourly && byDay.error) byDay = await q(["date"], 10);
     if (byDay.error) return { error: byDay.error.message };
+    if (isHourly) byDay.rows = (byDay.rows || []).filter((x) => Date.parse(x.keys[0]) >= Date.now() - 864e5);
     const row = (x) => ({ k: x.keys[0], clicks: x.clicks, imp: x.impressions, ctr: x.ctr, pos: x.position });
     const qs = (queries.rows || []).map(row);
     return {
-      days, series: (byDay.rows || []).map(row), queries: qs, pages: (pages.rows || []).map(row),
+      days, hourly: isHourly, series: (byDay.rows || []).map(row), queries: qs, pages: (pages.rows || []).map(row),
       countries: (countries.rows || []).map(row), devices: (devices.rows || []).map(row),
       // chances: seen often, rarely clicked, already on page 1-2
       chances: qs.filter((x) => x.imp >= 10 && x.pos >= 4 && x.pos <= 20 && x.ctr < 0.05).sort((a, b) => b.imp - a.imp).slice(0, 15),
@@ -599,8 +604,9 @@ function renderCF(d){const x=d.data;let h=bar(CF_KEYS);if(x.off)return h+'<div c
  h+='<div class="grid">'+block("browser","Browser",x.browsers,C,"browser")+block("system","Betriebssysteme",x.oses,C,"os")+"</div>";return h}
 function renderG(d){const x=d.data;let h=bar(G_KEYS);if(x.off)return h+'<div class="card note">Google Search Console ist noch nicht verbunden (Secret GSC_SA_JSON fehlt).</div>';if(x.error)return h+'<div class="card err">Google: '+esc(x.error)+'</div><div class="card note">Häufigste Ursache: Das technische Konto ist in der Search Console noch nicht als Nutzer eingetragen.</div>';
  const c=sum(x.series,"clicks"),i=sum(x.series,"imp"),pos=i?x.series.reduce((s,r)=>s+r.pos*r.imp,0)/i:0;
- h+='<div class="kpis">'+[["Klicks",fmt(c)],["Impressionen",fmt(i)],["Klickrate",i?pct(c/i):"–"],["Ø Position",i?fmt(pos):"–"],["Suchbegriffe",fmt(x.queries.length)+(x.queries.length>=100?"+":"")]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+" ("+x.days+" Tage)</span></div>").join("")+"</div>";
- h+='<div class="card"><h2>Impressionen und Klicks pro Tag</h2>'+chart(x.series.map(r=>({d:r.k,imp:r.imp})),"imp","Impressionen")+chart(x.series.map(r=>({d:r.k,clicks:r.clicks})),"clicks","Klicks")+'<p class="note">Oben Impressionen (wie oft die Seite in Google erschien), unten Klicks. Google-Daten sind 2–3 Tage verzögert; die letzten Tage sind vorläufig.</p></div>';
+ h+='<div class="kpis">'+[["Klicks",fmt(c)],["Impressionen",fmt(i)],["Klickrate",i?pct(c/i):"–"],["Ø Position",i?fmt(pos):"–"],["Suchbegriffe",fmt(x.queries.length)+(x.queries.length>=100?"+":"")]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+" ("+(x.hourly?"24 Std.":x.days+(x.days===1?" Tag":" Tage"))+")</span></div>").join("")+"</div>";
+ const p2=n=>String(n).padStart(2,"0"),sd=r=>{if(!x.hourly)return r.k;const t=new Date(r.k);return t.getFullYear()+"-"+p2(t.getMonth()+1)+"-"+p2(t.getDate())+"T"+p2(t.getHours())+":00"};
+ h+='<div class="card"><h2>Impressionen und Klicks pro '+(x.hourly?"Stunde":"Tag")+'</h2>'+chart(x.series.map(r=>({d:sd(r),imp:r.imp})),"imp","Impressionen",x.hourly)+chart(x.series.map(r=>({d:sd(r),clicks:r.clicks})),"clicks","Klicks",x.hourly)+'<p class="note">Oben Impressionen (wie oft die Seite in Google erschien), unten Klicks. '+(x.hourly?"Stundenwerte der letzten 24 Stunden. Die Tabellen unten zählen ganze Tage (heute und gestern), weil Google sie nur tageweise liefert.":"Google-Daten sind 2–3 Tage verzögert; die letzten Tage sind vorläufig.")+'</p></div>';
  const C=[["Eintrag","k"],["Klicks","clicks"],["Impr.","imp"],["CTR","ctr",r=>pct(r.ctr)],["Pos.","pos",r=>fmt(r.pos)]];
  if(x.chances.length)h+=block("chancen","Chancen: oft gesehen, selten geklickt",x.chances,C,"q","Position 4–20 und Klickrate unter 5 %. Hier lohnt sich ein besserer Titel oder ein eigener Ratgeber.");
  h+='<div class="grid">'+block("suchbegriffe","Suchbegriffe",x.queries,C,"q")+block("gseiten","Seiten in Google",x.pages,[["Seite","k",r=>esc(r.k.replace("https://cyber-warning.ch",""))]].concat(C.slice(1)),"page")+"</div>";
