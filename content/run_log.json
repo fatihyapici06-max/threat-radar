@@ -2403,6 +2403,36 @@
     "Not added (scope): Chick-fil-A rewards data breach (US chain little known in DACH); Russian pharmacy chains hit by a suspected attack (t-online) – local outside DACH.",
     "Kantonspolizei Zürich warning 'Falsche E-Mails im Namen der Kantonspolizei Zürich' appears to date from March 2026 (netzwoche 5 Mar 2026), so no new scam alert. No other new official scam waves found this run. Weekly intro not due (Saturday). Dead-link report empty. Second sources, follow-ups and backfill were covered in today's earlier runs."
    ]
+  },
+  {
+   "at": "2026-12-26T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 62,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 13,
+    "new": 0
+   },
+   "new": [
+    "interhome-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "interhome-2026-12 added as 'reported' (Blick FR, RTS and a Keystone-SDA overview on swissinfo say customer reservation details and invoices were lost in an attack around 20 Dec). No Interhome statement or number of affected customers visible in search results; publication date estimated as 22 Dec – recheck and upgrade to confirmed if Interhome's own notice appears. It was missed by earlier runs because it only appeared in French-language Swiss coverage.",
+    "Possible backfill candidate, not added: municipality of Untereisesheim (Landkreis Heilbronn, DE) – Heilbronner Stimme and kommunal.de report a cyberattack on the town hall with data (including ID copies and Covid health data) published on the darknet, claimed by SafePay. The date (2025 or early 2026?) is not visible in snippets, so it could be outside the tracker's range – owner or a page-opening run should check.",
+    "Second sources: searched again for galliker-2026-12, falkensteiner-2026-11 and tim-2026-12 – no independent second source found. Follow-up queue empty (all 30–365-day entries checked within 60 days). Roche still only investigating, Euronics still no own statement, Yahoo still no cause published.",
+    "Still too thin: HelloFresh France (only La Libre/DH, same publisher); derstandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' (provider and impact not visible).",
+    "No new official scam waves found (Watchlist Internet, Verbraucherzentrale, BACS, cantonal police searches only returned alerts already listed). No major new outage on 25/26 Dec 2026 found; Steam Christmas Eve results appear to be from 2025. History backfill (March 2026, 18 incidents): week roundups (computerweekly KW10–14) show no names in snippets. Dead-link report empty. Weekly intro not due (Saturday)."
+   ]
   }
  ]
 }

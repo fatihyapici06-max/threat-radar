@@ -24104,6 +24104,63 @@
      "source": "https://news.web.nhk/newsweb/na/nd-20261221de95203"
     }
    ]
+  },
+  {
+   "id": "interhome-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "Interhome",
+   "title": "Interhome: booking details of holiday-home customers reported stolen in cyberattack",
+   "country": "CH",
+   "place": {
+    "name": "Glattbrugg",
+    "lat": 47.4308,
+    "lon": 8.5628
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 75,
+   "actor": null,
+   "data_types": [
+    "names",
+    "contact details",
+    "booking details",
+    "invoices"
+   ],
+   "summary": "The Swiss holiday-home rental company Interhome, based near Zurich, was hit by a cyberattack around 20 December 2026 in which customer data was lost, according to Blick and Swiss public broadcaster RTS. Reports say reservation details and invoices of travellers are among the exposed data. The number of customers affected has not been published.",
+   "status_note": "Reported by several Swiss outlets (Blick, RTS, Keystone-SDA overview); no Interhome statement was visible in search results and the number of people affected is not known.",
+   "advice": [
+    "Be careful with emails, SMS or WhatsApp messages about your holiday rental, a payment or a changed bank account – real booking details can make them look genuine.",
+    "Never pay a rental or deposit to a new account because of a message; check in your Interhome account or call Interhome using the number on its official website.",
+    "Report suspicious messages to the Federal Office for Cyber Security (BACS)."
+   ],
+   "sources": [
+    {
+     "name": "Blick (French edition)",
+     "url": "https://www.blick.ch/fr/suisse/suisse-interhome-subit-une-cyberattaque-et-perd-des-donnees-clients/wdlyf64",
+     "kind": "news"
+    },
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html",
+     "kind": "news"
+    },
+    {
+     "name": "swissinfo.ch (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/fre/la-liste-des-entreprises-pirat%c3%a9es-s%27allonge/92585192",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://www.blick.ch/fr/suisse/suisse-interhome-subit-une-cyberattaque-et-perd-des-donnees-clients/wdlyf64"
+    }
+   ]
   }
  ]
 }
