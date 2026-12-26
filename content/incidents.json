@@ -23922,6 +23922,128 @@
      "source": "https://www.blick.ch/fr/suisse/nonstop-gym-des-noms-de-clients-pourraient-avoir-ete-voles/0jtzq0g"
     }
    ]
+  },
+  {
+   "id": "kfc-japan-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "KFC Japan",
+   "title": "KFC Japan: data of up to 17.45 million app members may have leaked via an analytics provider",
+   "country": "JP",
+   "sector": "Food & beverage",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 17450000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "email addresses",
+    "app member data"
+   ],
+   "summary": "KFC Japan said on 23 December 2026 that unauthorised persons got into an external data-analysis service it uses for its app and membership programme. Information on up to 17.45 million app members may have been exposed. The company is still checking exactly which data was taken; reports mention e-mail addresses. KFC restaurants in Switzerland, Germany and Austria are run separately and are not reported to be affected.",
+   "status_note": "Confirmed by KFC Japan; '17.45 million' is the company's upper estimate. The exact data fields could not be checked in detail.",
+   "advice": [
+    "If you use the KFC Japan app, expect fake e-mails about coupons, prizes or your account – do not click links, open the app yourself.",
+    "Change your KFC app password if you used it elsewhere too.",
+    "KFC customers in Switzerland, Germany and Austria are not reported to be affected, but stay alert to fake 'KFC' voucher messages."
+   ],
+   "sources": [
+    {
+     "name": "ITmedia",
+     "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
+     "kind": "news"
+    },
+    {
+     "name": "Impress Watch",
+     "url": "https://www.watch.impress.co.jp/docs/news/2167497.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+    }
+   ]
+  },
+  {
+   "id": "sompo-japan-2026-12",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "Sompo Japan",
+   "title": "Sompo Japan: up to 27.57 million customer records may have leaked at a survey contractor",
+   "country": "JP",
+   "sector": "Insurance",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 27570000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "addresses",
+    "contact details",
+    "insurance policy numbers",
+    "possibly health information"
+   ],
+   "summary": "Japanese insurer Sompo Japan said on 21 December 2026 that the systems of a contractor it used for customer surveys were accessed without permission – the second break-in at the same contractor. Up to 27.57 million records may have leaked; the figure includes duplicates. According to Japanese media, up to 11.62 million of them contain names, contact details and policy numbers, and some may include health information. Sompo says no bank details were involved.",
+   "status_note": "Confirmed by Sompo Japan; '27.57 million' is the company's upper estimate and includes duplicate records.",
+   "advice": [
+    "If you have a Sompo Japan policy, expect fake calls, e-mails and letters that mention your contract – contact the insurer only via the number on your policy documents.",
+    "Never give bank or card details to someone who contacts you about a 'survey' or 'refund'.",
+    "Customers of insurers in Switzerland, Germany and Austria are not reported to be affected."
+   ],
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95203",
+     "kind": "news"
+    },
+    {
+     "name": "ITmedia",
+     "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+     "kind": "news"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk",
+     "kind": "news"
+    },
+    {
+     "name": "Techno Edge",
+     "url": "https://www.techno-edge.net/article/2026/12/22/6096.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://news.web.nhk/newsweb/na/nd-20261221de95203"
+    }
+   ]
   }
  ]
 }

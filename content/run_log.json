@@ -2311,6 +2311,37 @@
     "Not added (scope): Mondo Convenienza (Italian furniture retailer, order data and some IBANs stolen, ~15 Dec) – number affected not visible and brand little known in DACH; Chick-fil-A and Navia (US only).",
     "Rechecked Hugendubel (no restart news), Euronics (no own statement), Roche (still only an investigation), Galliker, Ti&m and Falkensteiner (no second source found): checked set to today, status unchanged. Follow-ups: no entries due. History backfill (March 2026, 18 incidents): no new cases found from snippets alone. Dead-link report empty. No new official scam waves beyond the alerts already added since 18 Dec. Weekly intro not due (Saturday)."
    ]
+  },
+  {
+   "at": "2026-12-26T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 46,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 2
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "kfc-japan-2026-12",
+    "sompo-japan-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "kfc-japan-2026-12 and sompo-japan-2026-12 added under the '10 million or more affected' rule (company upper estimates). KFC Japan data fields beyond e-mail addresses were not visible in snippets; Sompo's 11.62 million figure (names, contact details, policy numbers) comes from Techno Edge.",
+    "Not added (too thin): HelloFresh – La Libre / DH (same publisher) report on 24 Dec 2026 that French HelloFresh customers were targeted by a cyberattack; no details, numbers or company statement visible. HelloFresh has many DACH customers – recheck next run.",
+    "Not added (too thin): derstandard.at 'Cyberangriff auf IT-Dienstleister der Uni Wien' (story 3000000355836, probably around 23 Dec) – provider name, date and impact not visible in snippets. Possibly linked to the ÖAW notice about an external service provider. Good candidate for a run that may open pages.",
+    "Not added (scope): new intrusion at the French Interior Ministry on 24 Dec 2026 (Hesperis mobile mail suspended after suspicious logins) – neighbouring country but no number of people affected; plattformj.ch 'Möbelgeschäft wird Opfer von Hackern' (22 Dec) – store name not visible in snippets; plattformj.ch 'Erneuter Cyberangriff bei Partner' (18 Dec) still unnamed.",
+    "Update pass, second sources and follow-ups were done in today's earlier runs; Euronics still has no own statement, Hugendubel no restart news. History backfill (March 2026, 18 incidents): searches only returned cases already tracked. Dead-link report empty. No HIBP listing found for KFC Japan or Sompo. No new official scam warnings surfaced. Weekly intro not due (Saturday)."
+   ]
   }
  ]
 }
