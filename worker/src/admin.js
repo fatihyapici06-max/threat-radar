@@ -219,17 +219,20 @@ async function behaviour(env, p) {
   if (p.device) where.push(`blob6 = '${safe(p.device)}'`);
   const W = where.join(" AND ");
   const si = "_sample_interval";
+  // each query on its own: one failing query must not blank the whole tab
+  const errs = [];
+  const q = (sql, name) => aeSql(env, sql).catch((e) => { errs.push(name + ": " + String(e.message || e).slice(0, 160)); return []; });
   try {
     const [pages, series, flows, events, entries, recent, recentEv, hours, csp] = await Promise.all([
-      aeSql(env, `SELECT blob2 AS k, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs, SUM(${si} * double3) AS scroll, SUM(${si} * double4) AS ends FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY k ORDER BY views DESC LIMIT 100`),
-      aeSql(env, `SELECT ${days === 1 ? "toStartOfHour" : "toStartOfDay"}(timestamp) AS d, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY d ORDER BY d`),
-      aeSql(env, `SELECT blob5 AS f, blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND blob5 LIKE '/%' GROUP BY f, k ORDER BY n DESC LIMIT 40`),
-      aeSql(env, `SELECT blob3 AS ev, blob4 AS v, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'ev' GROUP BY ev, v ORDER BY n DESC LIMIT 300`),
-      aeSql(env, `SELECT blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND NOT (blob5 LIKE '/%') GROUP BY k ORDER BY n DESC LIMIT 30`),
-      aeSql(env, `SELECT timestamp AS ts, blob2 AS k, double2 AS t, double3 AS sc, blob6 AS dev, blob7 AS cc, blob5 AS f, blob8 AS lang FROM ${T} WHERE ${W} AND blob1 = 'view' ORDER BY ts DESC LIMIT 300`),
-      aeSql(env, `SELECT timestamp AS ts, blob2 AS k, blob3 AS ev, blob4 AS v, blob6 AS dev, blob7 AS cc FROM ${T} WHERE ${W} AND blob1 = 'ev' ORDER BY ts DESC LIMIT 200`),
-      aeSql(env, `SELECT toStartOfHour(timestamp) AS h, SUM(${si} * double1) AS views FROM ${T} WHERE ${W} AND blob1 = 'view' GROUP BY h ORDER BY h`),
-      aeSql(env, `SELECT blob3 AS dir, blob4 AS blocked, SUM(${si}) AS n, MAX(blob2) AS page FROM ${T} WHERE timestamp > NOW() - INTERVAL '${days}' DAY AND blob1 = 'csp' GROUP BY dir, blocked ORDER BY n DESC LIMIT 50`),
+      q(`SELECT blob2 AS k, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs, SUM(${si} * double3) AS scroll, SUM(${si} * double4) AS ends FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY k ORDER BY views DESC LIMIT 100`, "Seiten"),
+      q(`SELECT ${days === 1 ? "toStartOfHour" : "toStartOfDay"}(timestamp) AS d, SUM(${si} * double1) AS views, SUM(${si} * double2) AS secs FROM ${T} WHERE ${W} AND blob1 IN ('view','more') GROUP BY d ORDER BY d`, "Verlauf"),
+      q(`SELECT blob5 AS f, blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND blob5 LIKE '/%' GROUP BY f, k ORDER BY n DESC LIMIT 40`, "Wege"),
+      q(`SELECT blob3 AS ev, blob4 AS v, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'ev' GROUP BY ev, v ORDER BY n DESC LIMIT 300`, "Aktionen"),
+      q(`SELECT blob2 AS k, SUM(${si}) AS n FROM ${T} WHERE ${W} AND blob1 = 'view' AND NOT (blob5 LIKE '/%') GROUP BY k ORDER BY n DESC LIMIT 30`, "Einstieg"),
+      q(`SELECT timestamp AS ts, blob2 AS k, double2 AS t, double3 AS sc, blob6 AS dev, blob7 AS cc, blob5 AS f, blob8 AS lang FROM ${T} WHERE ${W} AND blob1 = 'view' ORDER BY ts DESC LIMIT 300`, "Einzelne Aufrufe"),
+      q(`SELECT timestamp AS ts, blob2 AS k, blob3 AS ev, blob4 AS v, blob6 AS dev, blob7 AS cc FROM ${T} WHERE ${W} AND blob1 = 'ev' ORDER BY ts DESC LIMIT 200`, "Einzelne Aktionen"),
+      q(`SELECT toStartOfHour(timestamp) AS h, SUM(${si} * double1) AS views FROM ${T} WHERE ${W} AND blob1 = 'view' GROUP BY h ORDER BY h`, "Tageszeit"),
+      q(`SELECT blob3 AS dir, blob4 AS blocked, blob2 AS page, SUM(${si}) AS n FROM ${T} WHERE timestamp > NOW() - INTERVAL '${days}' DAY AND blob1 = 'csp' GROUP BY dir, blocked, page ORDER BY n DESC LIMIT 50`, "CSP"),
     ]);
     const num = (x) => Number(x) || 0;
     const pg = pages.map((x) => ({ k: x.k, views: num(x.views), avg: num(x.views) ? num(x.secs) / num(x.views) : 0, scroll: num(x.views) ? num(x.scroll) / num(x.views) : 0, ends: num(x.views) ? num(x.ends) / num(x.views) : 0 })).filter((x) => x.views > 0);
@@ -247,6 +250,7 @@ async function behaviour(env, p) {
       recentEv: recentEv.map((x) => ({ ts: String(x.ts).replace(" ", "T") + "Z", k: x.k, ev: x.ev, v: x.v, dev: x.dev, cc: x.cc })),
       hours: hours.map((x) => ({ h: String(x.h).replace(" ", "T") + "Z", n: num(x.views) })),
       csp: csp.map((x) => ({ k: x.dir + " ← " + (x.blocked || "?"), n: num(x.n), page: x.page })),
+      errs,
     };
   } catch (e) { return { error: String(e.message || e) }; }
 }
@@ -604,6 +608,7 @@ function renderG(d){const x=d.data;let h=bar(G_KEYS);if(x.off)return h+'<div cla
 
 const mmss=s=>{s=Math.round(s||0);return s<60?s+" s":Math.floor(s/60)+" min "+String(s%60).padStart(2,"0")+" s"};
 function renderBeh(d){const x=d.data;let h=bar(B_KEYS);if(x.off)return h+'<div class="card note">Nicht verbunden.</div>';if(x.error)return h+'<div class="card err">'+esc(x.error)+'</div>';
+ if((x.errs||[]).length)h+='<div class="card err">Teile konnten nicht geladen werden: '+x.errs.map(esc).join(" · ")+'</div>';
  const v=sum(x.pages,"views"),avg=v?x.pages.reduce((s,r)=>s+r.avg*r.views,0)/v:0,ends=v?x.pages.reduce((s,r)=>s+r.ends*r.views,0)/v:0,chk=sum(x.checks,"n"),ai=sum(x.ai,"n"),miss=sum(x.missing,"n");
  h+='<div class="kpis">'+[["Seitenaufrufe (gemessen)",fmt(v)],["Ø aktive Lesezeit",mmss(avg)],["bis zum Ende gelesen",pct(ends)],["Nachrichten geprüft",fmt(chk)],["KI-Prüfungen",fmt(ai)],["Firmen-Suchen gefunden / nicht",fmt(x.searchFound)+" / "+fmt(miss)],["Newsletter-Anmeldungen",fmt(x.newsletter)]].map(k=>'<div class="card k"><b>'+k[1]+"</b><span>"+k[0]+"</span></div>").join("")+"</div>";
  h+='<div class="card"><h2>Ø aktive Lesezeit '+(x.hourly?"pro Stunde":"pro Tag")+'</h2>'+chart(x.series.map(r=>({d:x.hourly?r.d:r.d.slice(0,10),avg:Math.round(r.avg)})),"avg","Sekunden",x.hourly)+'<p class="note">Eigene Messung ohne Cookies und ohne IP-Adressen: Es zählt nur die Zeit, in der der Tab sichtbar ist. Startet am Tag der Einführung – ältere Tage sind leer.</p></div>';
