@@ -1,10 +1,66 @@
 {
  "items": [
   {
+   "id": "casio-yotpo-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "Casio",
+   "title": "Casio: about 1.35 million customer records exposed through the Yotpo breach",
+   "country": "JP",
+   "sector": "Manufacturing",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 1350000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "names",
+    "emails"
+   ],
+   "summary": "Japanese electronics and watch maker Casio confirmed on 23 December 2026 that customer data from its online stores, including the G-Shock shop, was exposed in the break-in at the US marketing platform Yotpo. According to Casio, about 1.35 million customer records may be affected. German tech site Notebookcheck reports that the affected stores are in three countries and that customers in Germany are not affected. Casio has not reported that payment data was taken.",
+   "status_note": "Confirmed by Casio; part of the wider Yotpo breach (see yotpo-2026-12). Which countries' stores are affected was reported by Notebookcheck.",
+   "advice": [
+    "Be careful with emails about Casio or G-Shock orders, reviews or support – log in on the official Casio website yourself instead of clicking links.",
+    "Never give passwords or payment details in reply to such a message."
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+     "kind": "news"
+    },
+    {
+     "name": "Neowin",
+     "url": "https://neowin.net/news/casio-confirms-third-party-data-breach-affecting-135-million-customer-records",
+     "kind": "news"
+    },
+    {
+     "name": "Notebookcheck (DE)",
+     "url": "https://www.notebookcheck.com/Casio-warnt-G-Shock-Kaeufer-nach-Hackerangriff-deutsche-Kunden-bleiben-verschont.1487704.0.html",
+     "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/casio-confirms-data-breach-via-third-party-provider-yotpo",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records"
+    }
+   ]
+  },
+  {
    "id": "yahoo-mail-outage-2026-12",
    "date": "2026-12-24",
    "first_seen": "2026-12-26",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "org": "Yahoo",
    "title": "Yahoo Mail outage on Christmas Eve: users in Europe and the US could not reach their emails",
    "country": "US",
@@ -34,14 +90,29 @@
      "name": "Economedia",
      "url": "https://economedia.ro/foto-yahoo-mail-si-aol-mail-au-picat-in-europa-inclusiv-in-romania-al-doilea-incident-la-yahoo-in-mai-putin-de-o-saptamana.html",
      "kind": "news"
+    },
+    {
+     "name": "GadgetReview",
+     "url": "https://www.gadgetreview.com/yahoo-mail-goes-dark-on-christmas-eve-after-dublin-outage",
+     "kind": "news"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/yahoo-mail-down-global-crash-leaves-thousands-facing-too-many-requests-error-1772800",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-26",
      "change": "Added",
      "source": "https://www.it-daily.net/shortnews/yahoo-mail-streikt"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Further reports link the outage to a problem in Dublin; some users saw 'Too Many Requests' error messages. Yahoo has still not published a cause.",
+     "source": "https://www.gadgetreview.com/yahoo-mail-goes-dark-on-christmas-eve-after-dublin-outage"
     }
    ]
   },
@@ -881,16 +952,26 @@
      "name": "TechBook",
      "url": "https://www.techbook.de/shop-pay/shops-marktplaetze/hackerangriff-auf-obi-achtung-vor-gefaelschten-rechnungen-6b1fff0e3ac23b09761a4bc1",
      "kind": "news"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "German media also list OBI among the retailers affected by the separate attack on a loyalty-card provider that hit toom and Intersport (see toom-2026-12); OBI has not published its own statement on this.",
+     "source": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html"
     }
    ]
   },
@@ -1493,7 +1574,7 @@
     "lat": 47.3769,
     "lon": 8.5417
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-26",
@@ -2427,7 +2508,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "place": {
     "name": "Dagmersellen",
     "lat": 47.2128,
@@ -3749,7 +3830,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   {
    "id": "rhb-2026-12",
@@ -3869,7 +3950,7 @@
    "id": "yotpo-2026-12",
    "date": "2026-12-10",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-25",
+   "updated": "2026-12-27",
    "org": "Yotpo",
    "title": "Yotpo breach exposes shoppers of IKEA, Barnes & Noble, Ledger and other retailers",
    "country": "US",
@@ -3884,7 +3965,7 @@
     "phone numbers",
     "order history"
    ],
-   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers. IKEA Switzerland says about 723,000 of its customers are affected.",
+   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC, Casio (about 1.35 million records) and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers. IKEA Switzerland says about 723,000 of its customers are affected.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
@@ -3932,7 +4013,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-21",
@@ -3953,6 +4034,11 @@
      "date": "2026-12-25",
      "change": "IKEA Switzerland says about 723,000 Swiss customers are affected (see ikea-ch-yotpo-2026-12)",
      "source": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Casio says about 1.35 million customer records from its online stores are affected (see casio-yotpo-2026-12)",
+     "source": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records"
     }
    ]
   },
@@ -4151,7 +4237,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-24",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -5132,7 +5218,7 @@
      "kind": "researcher"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-21",
@@ -5204,7 +5290,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-21",
@@ -8533,7 +8619,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-21",
@@ -10631,7 +10717,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-26",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "place": {
     "name": "Hildesheim",
     "lat": 52.1508,
@@ -10726,7 +10812,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-21",
@@ -23121,7 +23207,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-25",
@@ -23668,7 +23754,7 @@
    ],
    "first_seen": "2026-12-25",
    "updated": "2026-12-25",
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "actor": null,
    "history": [
     {
@@ -23840,7 +23926,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-25",
@@ -24251,7 +24337,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-26",

@@ -2433,6 +2433,42 @@
     "Still too thin: HelloFresh France (only La Libre/DH, same publisher); derstandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' (provider and impact not visible).",
     "No new official scam waves found (Watchlist Internet, Verbraucherzentrale, BACS, cantonal police searches only returned alerts already listed). No major new outage on 25/26 Dec 2026 found; Steam Christmas Eve results appear to be from 2025. History backfill (March 2026, 18 incidents): week roundups (computerweekly KW10–14) show no names in snippets. Dead-link report empty. Weekly intro not due (Saturday)."
    ]
+  },
+  {
+   "at": "2026-12-27T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 72,
+   "coverage": {
+    "checked": 7,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "casio-yotpo-2026-12"
+   ],
+   "updated": [
+    "yotpo-2026-12",
+    "yahoo-mail-outage-2026-12",
+    "obi-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "weekly_intro": "2026-W52",
+   "problems": [
+    "casio-yotpo-2026-12 added as confirmed (Casio statement via BleepingComputer/Neowin/SC Media, 1.35 million records). Which three countries' stores are affected and the exact data types were not visible in search snippets – data_types kept to names and emails; recheck and complete. HIBP: no Casio 2026 breach listed in search results.",
+    "Resolved from earlier runs: the derStandard item 'Cyberangriff auf IT-Dienstleister der Uni Wien' is the Matrix42 incident (already in matrix42-2026-12). ÖAW notice about a 'Cybervorfall bei externem Dienstleister' still has no visible date or provider – possibly the same Matrix42 case; a page-opening run should check.",
+    "Not added (scope / too thin): Unieuro Club loyalty-programme breach in Italy (23 Dec, part of Fnac Darty; number of members not visible, so the 1 million neighbour-country threshold cannot be checked); new cyberattack on the French Interior Ministry reported 24 Dec by Belga (La Libre/DH, same agency text, no numbers); Luxembourg government administration/Geoportail attack (CERC notices 21 and 23 Dec, Luxembourg is below the 1 million threshold); Mondo Convenienza (Italy, 15 Dec, no numbers). Possible backfill: Calumet Photographic (DE) data-protection incident reported by heise and borncity, date not visible (likely January 2026).",
+    "OBI: t-online and Stuttgarter Zeitung list OBI among retailers hit by the loyalty-card provider attack; added as history to obi-2026-12 instead of a new entry because OBI has not confirmed it. Euronics still without own statement (kept reported).",
+    "Rechecked without changes (checked set): roche-2026-12 (still claimed), euronics-2026-12, interhome-2026-12 (no Interhome statement found), x-outage-2026-12, nius-2026-12, deutz-serdia-2026-12 (no DEUTZ statement found), fbi-hr-2026-12. Second sources searched for tim-2026-12, galliker-2026-12, oomnium-2026-09, tedox-2026-04, inp-schweiz-2026-03 – none found.",
+    "No new official scam waves found (Watchlist Internet, Verbraucherzentrale, BACS, cantonal police searches returned only listed or older warnings). No new major outage on 25–26 Dec; Steam Christmas outage results are from 2025. Follow-up queue empty, dead-link report empty. Weekly intro 2026-W52 written. History backfill (March 2026) found no named new cases in search snippets."
+   ]
   }
  ]
 }
