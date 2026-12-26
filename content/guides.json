@@ -1,6 +1,146 @@
 {
  "items": [
   {
+   "slug": "payment-outage-what-to-do",
+   "title": "Card, TWINT and e-banking down: how to pay anyway",
+   "description": "A cyber attack on a payment provider, a network failure or a power cut can stop electronic payments. What works in Switzerland during an outage, what the new offline card payments are, and how to prepare.",
+   "sections": [
+    {
+     "h": "Why payments can fail",
+     "p": [
+      "Card terminals, TWINT and e-banking all need a working connection to banks and payment providers. A cyber attack, a faulty update at a service provider or a large power or network failure can interrupt this – sometimes for many shops at once."
+     ]
+    },
+    {
+     "h": "Offline card payments for essential goods",
+     "list": [
+      "In August 2026 banks, payment providers and retailers agreed, under the lead of the BWL and the Swiss National Bank, to allow card payments for essential goods even when the connection is down.",
+      "It is meant for food, medicine and fuel – mainly in grocery shops, pharmacies and petrol stations. It is an emergency system, not a general offline mode.",
+      "The number and amount of offline payments are limited. The limits are kept secret to prevent abuse, but are designed to cover basic needs for about a week.",
+      "The broad rollout is planned by the end of 2027, so not every shop and card supports it yet. Do not rely on it alone."
+     ]
+    },
+    {
+     "h": "Prepare in five minutes",
+     "list": [
+      "Keep a small cash reserve in small notes at home – see our guide on cash for emergencies.",
+      "Carry a physical card, not only your phone: if the phone is empty or TWINT is down, the card may still work offline.",
+      "If possible, have cards from two different banks or card issuers, so a problem at one provider does not block you completely.",
+      "Pay important bills a few days before they are due rather than on the last day.",
+      "Keep a power bank charged and know where your battery radio is."
+     ]
+    },
+    {
+     "h": "During an outage",
+     "list": [
+      "Check the status pages or official channels of your bank or TWINT, and the news – not links in text messages.",
+      "Buy only what you need. Panic buying makes shortages worse.",
+      "After the outage, check your statements: offline payments are booked later, sometimes days later."
+     ]
+    },
+    {
+     "h": "Scams after outages",
+     "p": [
+      "After every big outage, fake messages appear: «Payment failed – confirm your card», «Your TWINT account will be blocked», refund offers. Banks and TWINT never ask you to enter card data or codes via a link. When in doubt, paste the message into our message check."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bank-hacked-is-my-money-safe",
+   "title": "My bank was hacked or e-banking is down: is my money safe?",
+   "description": "What a cyber attack on a bank usually means for customers, how Swiss deposit insurance protects up to CHF 100,000, and what you should – and should not – do now.",
+   "sections": [
+    {
+     "h": "What usually happens",
+     "list": [
+      "Most cyber incidents at banks lead to temporary disruptions: e-banking, the app, card payments or ATMs do not work for hours or days.",
+      "Account balances are kept in several, partly offline systems with backups. A hack therefore rarely means that balances simply disappear.",
+      "The more common risk for customers is stolen personal data – and the scam messages that follow it."
+     ]
+    },
+    {
+     "h": "Deposit insurance: up to CHF 100,000",
+     "list": [
+      "If a Swiss bank goes bankrupt, deposit insurance (esisuisse) protects account balances up to CHF 100,000 per customer and bank. This applies to banks licensed by FINMA.",
+      "Several accounts at the same bank are added together; foreign-currency accounts count too.",
+      "A joint account is treated as one depositor and is protected up to CHF 100,000 once.",
+      "Pillar 3a and vested benefits accounts are not covered by deposit insurance but are given preference in bankruptcy up to CHF 100,000.",
+      "Deposit insurance is about bankruptcy, not about a hack. If money is stolen from your account by fraud, that is a matter between you and your bank – report it immediately."
+     ]
+    },
+    {
+     "h": "What to do now",
+     "list": [
+      "Get information only from your bank's official website, app or the number on your card – not from links in messages.",
+      "Check your account statements and card transactions for the next weeks and report anything you do not recognise.",
+      "If the bank says login data may be affected: change your e-banking password and make sure two-step login is on.",
+      "Keep a small cash reserve and, if you can, a card from a second bank, so a single outage does not leave you unable to pay."
+     ]
+    },
+    {
+     "h": "What you should not do",
+     "list": [
+      "Do not withdraw all your savings in a panic – authorities and banks see no reason for this, and large amounts of cash at home are a risk of their own.",
+      "Never give login codes, card numbers or passwords to a caller, even if they say they are from your bank's security team.",
+      "Do not move money to a «safe» or «security» account because someone tells you to. This is always a scam."
+     ]
+    },
+    {
+     "h": "If you already lost money",
+     "p": [
+      "Call your bank immediately to block cards and access and to try to stop transfers, then report it to the police. Our guide on card fraud explains the steps in detail. This page is general information, not legal advice."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cash-reserve-cyberattack",
+   "title": "Cash at home for emergencies: what the Swiss authorities recommend",
+   "description": "Card terminals, ATMs and e-banking can fail at the same time after a cyber attack or a large outage. How much cash the federal government advises you to keep at home, how to store it, and which scam uses exactly this topic.",
+   "sections": [
+    {
+     "h": "Why this is in the news",
+     "p": [
+      "In December 2026 a senior banking supervisor at the European Central Bank said that cyber incidents reported by banks had doubled within a year and advised people to keep enough cash at home. She considers temporary failures of e-banking and card payments more likely than a loss of savings.",
+      "Switzerland has had a similar recommendation for a long time: cash is part of the federal emergency supply list «Kluger Rat – Notvorrat» of the Federal Office for National Economic Supply (BWL)."
+     ]
+    },
+    {
+     "h": "How much cash?",
+     "list": [
+      "The BWL advises keeping enough small notes and coins to pay in cash for about one week of necessary shopping and, if you drive, one tank of fuel.",
+      "The BWL gives no fixed amount. A range of CHF 60 to 160 per person reported in the media is not an official BWL figure – calculate what your household really spends in a week on food, medicine and fuel.",
+      "Small notes (10, 20, 50 francs) and coins are better than a 1000-franc note: in an outage, shops may not be able to give change.",
+      "More is not better. There is no reason to withdraw your savings – the authorities expect short disruptions, not lost bank balances."
+     ]
+    },
+    {
+     "h": "How to keep it safely",
+     "list": [
+      "Keep it in a fixed place at home that you and your household know, not in your wallet where you would spend it.",
+      "Do not tell strangers, callers or people online that you keep cash at home.",
+      "Household insurance usually covers stolen cash only up to a limited amount. Check your policy if you keep more than a small reserve.",
+      "Check the reserve once a year together with the rest of your emergency supply."
+     ]
+    },
+    {
+     "h": "Watch out: scammers use this topic",
+     "list": [
+      "No police, bank or authority will ever collect your cash, keep it «safe» for you or ask you to move it to a «security account».",
+      "Callers claiming that your bank was hacked and your money is in danger are a known scam. Hang up and call your bank yourself on the number on your card.",
+      "Text messages saying «because of cyber attacks you must confirm your account» are phishing. Do not click – paste them into our message check if you are unsure."
+     ]
+    },
+    {
+     "h": "The rest of your emergency supply",
+     "p": [
+      "The federal list also includes 9 litres of water per person, food for about one week, a battery radio, a torch with spare batteries, candles, a gas cooker, regularly needed medicine and hygiene items, and food for pets. In an outage, the radio is often the most reliable source of official information."
+     ]
+    }
+   ]
+  },
+  {
    "slug": "identity-theft-what-to-do",
    "title": "Identity theft in Switzerland: what to do now",
    "description": "Invoices for things you never ordered, a debt collection you know nothing about, a fake profile in your name: how to stop identity theft, where to report it and how to check what is registered under your name.",

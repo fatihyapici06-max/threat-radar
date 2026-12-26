@@ -366,7 +366,9 @@ def build_home(ed, items, scams, alts, landing, guides=()):
     home = p + ed.root
     d7 = [x for x in items if days(x) <= 7]
     d30 = [x for x in items if days(x) <= 30]
-    rec = sum(x.get("records") or 0 for x in d30 if re.search("confirmed|verified", x.get("records_basis") or "", re.I))
+    # Swiss figure: people's records exposed in Swiss cases this year, only confirmed/verified counts
+    def _is_ch(x): return "CH" in (x["country"] if isinstance(x["country"], list) else [x["country"]])
+    rec = sum(x.get("records") or 0 for x in items if _is_ch(x) and str(x.get("date", ""))[:4] == str(TODAY.year) and re.search("confirmed|verified", x.get("records_basis") or "", re.I))
     ch = [x for x in items if x["country"] == "CH"][:6] or items[:6]
     what = "".join(f'<li><b>{e(h)}</b><span>{e(t)}</span></li>' for h, t in L["h_what"])
     tiles = "".join(f'<a class="tile" href="{e(home + rel)}"><b>{e(t)}</b><span>{e(d)}</span><i aria-hidden="true">→</i></a>' for rel, t, d in L["tiles"])
@@ -387,7 +389,7 @@ def build_home(ed, items, scams, alts, landing, guides=()):
 {home_map(ed, p, home)}
 <section class="stats">
 <div class="stat"><span class="num">{len({x.get('org') or x['id'] for x in d7})}</span><span class="lbl">{e(L['stat_7d'])}</span></div>
-<div class="stat"><span class="num">{big(rec, ed) if rec else '–'}</span><span class="lbl">{e(L['stat_rec'])}</span></div>
+<div class="stat"><span class="num">{big(rec, ed) if rec else '–'}</span><span class="lbl">{e(L['stat_rec'].format(y=TODAY.year))}</span></div>
 <div class="stat"><span class="num">{len([s for s in scams if days(s) <= 30])}</span><span class="lbl">{e(L['stat_scam'])}</span></div>
 <div class="stat"><span class="num">{len([x for x in items if x['date'][:4] == str(TODAY.year)])}</span><span class="lbl">{e(L['stat_year'].format(y=TODAY.year))}</span></div>
 </section>
@@ -521,6 +523,9 @@ def guide_picks(x):
     picks = []
     def add(slug):
         if slug not in picks: picks.append(slug)
+    sec = (x.get("sector") or "").lower()
+    if re_any(sec, ["financ", "bank", "payment"]):
+        add("payment-outage-what-to-do" if x["type"] in ("outage", "ddos", "disruption") else "bank-hacked-is-my-money-safe")
     if re_any(t, ["card", "credit", "payment", "iban", "bank", "karte", "kredit", "zahlung", "konto"]): add("card-fraud-what-to-do")
     if re_any(t, ["password", "login", "credential", "passwort", "zugangsdaten"]): add("hacked-account-recovery")
     if re_any(t, ["birth", "social security", "ahv", "passport", "id card", "identity", "health", "geburt", "ausweis", "pass", "identität", "gesundheit", "versicherten"]): add("identity-theft-what-to-do")

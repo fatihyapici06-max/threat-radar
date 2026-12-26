@@ -131,7 +131,7 @@
     "booked hotel",
     "arrival and departure dates"
    ],
-   "summary": "The Falkensteiner hotel group told guests by email that an external service provider had been hacked and that guest data was exposed: names, booked hotel, phone numbers, email addresses and arrival and departure dates. Scammers were already writing to guests via WhatsApp to obtain bank or card details. Falkensteiner says payment data was not affected and that it never asks for card or bank details by message.",
+   "summary": "The Falkensteiner hotel group told guests by email that an external service provider had been hacked and that guest data was exposed: names, booked hotel, phone numbers, email addresses and arrival and departure dates. Scammers were already writing to guests via WhatsApp to obtain bank or card details. Falkensteiner says payment data was not affected and that it never asks for card or bank details by message. The case is part of a wider wave in autumn 2026, in which attacks on booking software providers exposed guest data of many hotels in Austria and Germany; consumer advice centres warn that such messages quote real booking details.",
    "status_note": "Confirmed by Falkensteiner in an email to guests, reported by ORF Burgenland. The service provider was not named.",
    "advice": [
     "Do not reply to WhatsApp or SMS messages about your Falkensteiner booking and do not click their links.",
@@ -142,16 +142,26 @@
      "name": "5 Minuten",
      "url": "https://www.5min.at/burgenland/5202611211457/hackerangriff-auf-hotelgruppe-betrueger-schreiben-gaesten-per-whatsapp/",
      "kind": "news"
+    },
+    {
+     "name": "Verbraucherzentrale NRW",
+     "url": "https://www.verbraucherzentrale.nrw/warnungen/hotel-oder-ferienunterkunft-gebucht-betrugsversuche-bei-whatsapp-127848",
+     "kind": "official"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
+   "updated": "2026-12-26",
    "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added",
      "source": "https://www.5min.at/burgenland/5202611211457/hackerangriff-auf-hotelgruppe-betrueger-schreiben-gaesten-per-whatsapp/"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://www.verbraucherzentrale.nrw/warnungen/hotel-oder-ferienunterkunft-gebucht-betrugsversuche-bei-whatsapp-127848"
     }
    ]
   },
@@ -1462,14 +1472,14 @@
    "id": "tim-2026-12",
    "date": "2026-12-18",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-20",
+   "updated": "2026-12-26",
    "title": "Zurich IT provider Ti&m contains cyberattack",
    "country": "CH",
    "sector": "IT services",
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 95,
-   "summary": "Ti&m says it detected and quickly contained an attack. External specialists are reviewing its infrastructure. The company says productive customer systems were not affected and it has informed BACS and its customers.",
+   "summary": "Zurich IT services and software company Ti&m says it detected and quickly contained a cyberattack. External specialists are reviewing its infrastructure. The company says productive customer systems were not affected and it has informed the Federal Office for Cybersecurity (BACS) and affected customers. The incident came in a series of attacks on Swiss IT firms in December 2026, including Bedag Informatik and Abacus, and shortly after BACS warned of attacks that use AI agents.",
    "sources": [
     {
      "name": "IT Reseller",
@@ -1483,7 +1493,14 @@
     "lat": 47.3769,
     "lon": 8.5417
    },
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://itreseller.ch/Artikel/106851/Auch_IT-Dienstleister_Tim_von_Cyberangriff_betroffen.html"
+    }
+   ]
   },
   {
    "id": "clubmed-2026-12",
@@ -4311,7 +4328,7 @@
    "id": "csbe-2026-12",
    "date": "2026-12-09",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "org": "CsBe Computerschule Bern",
    "title": "Bern IT training school CsBe hit by ransomware",
    "country": "CH",
@@ -4319,7 +4336,7 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "CsBe Computerschule Bern, which trains about 100 IT apprentices, was hit by ransomware. The school says it will not pay the ransom. A group called Bravox had claimed the attack on 3 December; it is not known what data was affected.",
+   "summary": "CsBe Computerschule Bern, which trains about 100 IT apprentices, was hit by ransomware. The school says it will not pay the ransom. A group called Bravox had claimed the attack on 3 December and threatened to publish data if the school did not negotiate. It is not known which data was affected. Apprentices, parents and partner companies should be careful with unexpected emails that refer to the school.",
    "sources": [
     {
      "name": "Inside IT",
@@ -4332,13 +4349,20 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-26",
    "actor": "Bravox (claimed)",
    "place": {
     "name": "Bern",
     "lat": 46.948,
     "lon": 7.4474
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://www.inside-it.ch/computerschule-bern-erleidet-ransomware-angriff-20261209"
+    }
+   ]
   },
   {
    "id": "munichre-2026-12",
@@ -5710,7 +5734,7 @@
     "order dates",
     "approximate location"
    ],
-   "summary": "DIY chain Hornbach emailed customers that their data was taken in the breach at review service provider Bazaarvoice. Email addresses, IP addresses, order numbers, order dates and general location information from orders placed between 10 September and 22 October 2026 are affected. Hornbach says customer accounts can still be used safely, the gap was closed and data protection authorities were informed.",
+   "summary": "DIY chain Hornbach emailed customers that their data was taken in the breach at review service provider Bazaarvoice. Email addresses, IP addresses, order numbers, order dates and general location information from orders placed between 10 September and 22 October 2026 are affected. Hornbach says customer accounts can still be used safely, the gap was closed and data protection authorities were informed. Bazaarvoice, a US company that runs product reviews for many online shops, was also the source of the leak at drugstore chain dm; passwords and payment data were not part of it.",
    "status_note": "Confirmed by Hornbach in a customer email; number of affected customers not published.",
    "advice": [
     "If you get a message about an order you did not place, log in to your Hornbach account yourself and check whether the order exists.",
@@ -5721,16 +5745,28 @@
      "name": "ChannelPartner",
      "url": "https://www.channelpartner.de/article/4255022/hornbach-und-dm-gehackt.html",
      "kind": "news"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-25",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "place": {
     "name": "Bornheim",
     "lat": 49.2222,
     "lon": 8.1636
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm"
+    }
+   ]
   },
   {
    "id": "rossmann-bazaarvoice-2026-11",
@@ -8469,7 +8505,7 @@
    "id": "oomnium-2026-09",
    "date": "2026-09-10",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "org": "Oomnium",
    "title": "Oomnium: customer data possibly accessed via attacked analytics tool",
    "country": "CH",
@@ -8484,7 +8520,7 @@
     "profile data",
     "platform usage data"
    ],
-   "summary": "Swiss investment platform Oomnium said criminals attacked an external analytics tool it uses and may have reached part of its customers' contact and account data, including verification and profile data. Customer funds, investments and transactions were not affected and the platform kept running. Oomnium informed affected people and believes it was hit as part of a wider wave of similar attacks.",
+   "summary": "Swiss investment platform Oomnium said criminals attacked an external analytics tool it uses and may have reached part of its customers' contact and account data, including account information, verification data, profile data and information on how the platform was used. Customer funds, investments, funding rounds and transactions were not affected and the platform kept running. Oomnium informed affected people, is working with IT security specialists and believes it was hit as part of a wider wave of similar attacks.",
    "status_note": "Confirmed by Oomnium; number of affected people not published.",
    "advice": [
     "Be wary of messages asking you to re-verify your Oomnium account or identity via a link.",
@@ -8497,11 +8533,16 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
+     "source": "https://www.netzwoche.ch/news/2026-09-10/oomnium-wird-opfer-eines-cyberangriffs"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.netzwoche.ch/news/2026-09-10/oomnium-wird-opfer-eines-cyberangriffs"
     }
    ],
@@ -10575,7 +10616,7 @@
     "phone numbers",
     "order history"
    ],
-   "summary": "German renovation and DIY retailer tedox emailed customers in early April 2026 that attackers had got into its network and servers. Full names, postal addresses, email addresses, often phone numbers and complete order histories were taken; payment data is not stored in the affected system. The exploited vulnerability was patched and an external security firm brought in.",
+   "summary": "German renovation and DIY retailer tedox emailed customers in early April 2026 that attackers had got into its network and servers. Full names, postal addresses, email addresses, often phone numbers and complete order histories were taken; payment data is not stored in the affected system. The exploited vulnerability was patched and an external security firm brought in. tedox set up a dedicated data protection address for questions; affected customers should expect phishing that quotes real orders.",
    "status_note": "Confirmed by tedox in a notice to customers; number of affected customers not published.",
    "advice": [
     "Expect phishing or fake invoices that quote your real tedox orders – check orders only in your account on the official website.",
@@ -10589,13 +10630,20 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "checked": "2026-12-25",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "place": {
     "name": "Hildesheim",
     "lat": 52.1508,
     "lon": 9.9512
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://www.inside-digital.de/news/tedox-daten-leak-hackerangriff-kundendaten"
+    }
+   ]
   },
   {
    "id": "die-linke-2026-04",
@@ -10660,7 +10708,7 @@
    "id": "inp-schweiz-2026-03",
    "date": "2026-03-25",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "org": "INP Schweiz",
    "title": "INP Schweiz: engineering firm reports cyberattack with data stolen",
    "country": "CH",
@@ -10669,7 +10717,7 @@
    "status": "confirmed",
    "confidence": 80,
    "actor": null,
-   "summary": "Engineering services firm INP Schweiz in Turgi (Aargau) said it was hit by a cyberattack on the night of 25–26 February 2026 and data was apparently stolen. It disconnected its systems and was fully operational again from 28 February. INP says the data contains no sensitive customer, financial or personnel data but cannot rule out misuse, and asks business partners to check documents and invoices that appear to come from it.",
+   "summary": "Engineering services firm INP Schweiz in Turgi (Aargau) said it was hit by a cyberattack on the night of 25–26 February 2026, noticed it the next morning and data was apparently stolen. It disconnected its systems as a precaution, restored them with external security partners and was fully operational again from 28 February. INP says the data contains no sensitive customer, financial or personnel data but cannot rule out misuse, and asks business partners to check documents and invoices that appear to come from it.",
    "status_note": "Confirmed by INP Schweiz.",
    "sources": [
     {
@@ -10678,11 +10726,16 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-21",
      "change": "Added",
+     "source": "https://www.netzwoche.ch/news/2026-03-25/inp-schweiz-meldet-cyberangriff"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.netzwoche.ch/news/2026-03-25/inp-schweiz-meldet-cyberangriff"
     }
    ],
@@ -12801,7 +12854,7 @@
    "type": "intrusion",
    "status": "reported",
    "confidence": 55,
-   "summary": "The Leinerstift, a social care and youth welfare provider in Großefehn (East Frisia), was apparently hit by a cyberattack on its computer systems in January 2026. It was hard to reach by phone for a while. Care for the young people and residents continued.",
+   "summary": "The Leinerstift, a social care and youth welfare provider in Großefehn (East Frisia), was hit by a cyberattack on its computer systems in January 2026 that restricted access to its IT. It was hard to reach by phone for a while. Care for the young people and residents continued while staff worked to restore the systems. Nothing has been published about the attackers or whether data was taken.",
    "status_note": "Reported by the local newspaper as an apparent cyberattack; details not published.",
    "sources": [
     {
@@ -12816,12 +12869,17 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.ga-online.de/artikel/1626122/Leinerstift-in-Grossefehn-Ziel-von-Cyber-Kriminellen"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.ga-online.de/artikel/1626122/Leinerstift-in-Grossefehn-Ziel-von-Cyber-Kriminellen"
     }
    ]
@@ -14651,7 +14709,7 @@
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "Ransomware encrypted data on a separate IT system of the CHS Villach school in Carinthia. According to Carinthia's education directorate the attack was stopped early and data is being restored from backups. The education director said no data had leaked; the authorities are investigating.",
+   "summary": "Ransomware encrypted data on a separate IT system of the CHS Villach school in Carinthia. According to Carinthia's education directorate the attack was stopped early and data is being restored from backups. The education director said no data had leaked; the authorities are investigating. The ransomware group The Gentlemen later listed the school on its leak site and threatened to publish data, which the school's statement does not confirm.",
    "status_note": "Confirmed by the Carinthian education directorate; no group has publicly claimed it.",
    "sources": [
     {
@@ -14666,12 +14724,17 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.5min.at/villach/5202602271224/cyberangriff-auf-villacher-schule-konnte-rechtzeitig-verhindert-werden/"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.5min.at/villach/5202602271224/cyberangriff-auf-villacher-schule-konnte-rechtzeitig-verhindert-werden/"
     }
    ]
@@ -15097,7 +15160,7 @@
    "type": "intrusion",
    "status": "confirmed",
    "confidence": 80,
-   "summary": "The municipality of Matten bei Interlaken in the Bernese Oberland reported a cyberattack on its IT systems over the weekend of 14 and 15 March 2026. The administration's systems were affected and the incident was reported to the authorities. According to later reports, no outflow of data was found.",
+   "summary": "The municipality of Matten bei Interlaken in the Bernese Oberland reported a cyberattack on its IT systems over the weekend of 14 and 15 March 2026, in which some files were encrypted. External experts and the authorities were brought in to restore the systems, examine the attack and secure evidence. According to later reports, no outflow of data was found.",
    "status_note": "Confirmed by the municipality; specialist sites describe it as a ransomware attack.",
    "advice": [
     "Residents: be wary of unexpected emails or invoices that claim to come from the municipality and check by phone."
@@ -15125,12 +15188,17 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.inside-it.ch/cyberangriff-auf-gemeindeverwaltung-matten-20260318"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.inside-it.ch/cyberangriff-auf-gemeindeverwaltung-matten-20260318"
     }
    ]
@@ -15586,7 +15654,7 @@
    "status": "confirmed",
    "confidence": 80,
    "actor": "DragonForce (claimed)",
-   "summary": "Swiss elevator manufacturer Lift AG confirmed a cyberattack and published information about the incident on its website. The ransomware group DragonForce listed the company as a victim on its leak site and claims to have stolen data. Lift AG did not say in the sources used which data was affected.",
+   "summary": "Swiss elevator manufacturer Lift AG confirmed a cyberattack and published information about the incident on its website. The ransomware group DragonForce listed the company as a victim on its leak site around 13 April 2026 and claims to have stolen data; leak trackers mention technical elevator specifications and service contracts. Lift AG did not say in the sources used which data was affected. Customers and partners should be careful with unexpected invoices or payment requests in its name.",
    "status_note": "Attack confirmed by Lift AG; data theft claimed by DragonForce.",
    "sources": [
     {
@@ -15598,16 +15666,26 @@
      "name": "Lift AG (statement)",
      "url": "https://liftag.ch/cyberangriff-information/",
      "kind": "official"
+    },
+    {
+     "name": "Dexpose",
+     "url": "https://www.dexpose.io/dragonforce-strikes-swiss-elevator-manufacturer-lift-ag/",
+     "kind": "claim"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.inside-it.ch/dragonforce-greift-schweizer-lifthersteller-an-20260421"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://www.dexpose.io/dragonforce-strikes-swiss-elevator-manufacturer-lift-ag/"
     }
    ]
   },
@@ -16646,7 +16724,7 @@
    "type": "disruption",
    "status": "reported",
    "confidence": 65,
-   "summary": "The town of Oranienburg in Brandenburg switched off its administration network in June 2026 after signs of a cyberattack. For a time the town hall could only be reached by phone. Whether data was stolen was not reported in the sources used.",
+   "summary": "The town of Oranienburg in Brandenburg switched off its entire administration network as a precaution on a Thursday evening in June 2026, after a cyberattack on firewalls of the type it uses. According to the town, about 75,000 firewalls of that type were affected nationwide. For a time the town hall and all municipal facilities could only be reached by phone and the citizens' office cancelled its Friday hours. Whether data was stolen was not reported in the sources used.",
    "status_note": "Network shutdown reported by Berliner Zeitung and it-daily; attackers and data theft unknown.",
    "sources": [
     {
@@ -16661,12 +16739,17 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.berliner-zeitung.de/article/10111871"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://www.berliner-zeitung.de/article/10111871"
     }
    ]
@@ -16681,7 +16764,7 @@
    "type": "outage",
    "status": "resolved",
    "confidence": 85,
-   "summary": "On 22 June 2026 many websites and apps were unreachable or very slow worldwide, including X, Reddit, Microsoft Teams, Zoom and Fortnite. The disruption was linked to problems in Cloudflare's network; reports point to a routing failure after a fibre cut. Services were restored later the same day.",
+   "summary": "On 22 June 2026 many websites and apps were unreachable or very slow in more than 70 countries, including X, Reddit, Discord, Microsoft Teams, Zoom and Fortnite. Cloudflare traced the disruption to a break in a fibre-optic cable of network operator Zayo in eastern North America, which caused errors and slow connections across its network. It was not a cyberattack. Services were restored gradually later the same day; no user data was affected.",
    "status_note": "No sign of a cyberattack in the sources used; reports describe a network and routing failure.",
    "sources": [
     {
@@ -16698,16 +16781,26 @@
      "name": "WindowsForum",
      "url": "https://windowsforum.com/windows-news.4/x-reddit-fortnite-zoom-outage-routing-issue-behind-internet-is-down.429281/",
      "kind": "news"
+    },
+    {
+     "name": "abit.ee",
+     "url": "https://abit.ee/en/cybersecurity/cloudflare-outage-internet-disruption-discord-reddit-zoom-zayo-infrastructure-failure-en",
+     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.thenationalnews.com/future/technology/2026/06/22/internet-outage-x-cloudflare-reddit/"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
+     "source": "https://abit.ee/en/cybersecurity/cloudflare-outage-internet-disruption-discord-reddit-zoom-zayo-infrastructure-failure-en"
     }
    ]
   },
@@ -19544,7 +19637,7 @@
    "type": "ransomware",
    "status": "reported",
    "confidence": 65,
-   "summary": "Bavarian e-commerce software provider 4SELLERS, whose ERP and shop software is used by many online retailers, was hit by a cyberattack around 30 April 2026 that was described as ransomware. A follow-up report said customer systems were apparently not affected. Whether data was stolen was not known.",
+   "summary": "Bavarian e-commerce software provider 4SELLERS, whose ERP and shop software is used by many online retailers, was hit by a targeted ransomware attack in the night of 30 April 2026. The company told its customers that professional attackers had managed to impair parts of its systems despite protective measures. A follow-up statement from its lawyers on 12 May said no customer systems were affected. Whether data was stolen was not known.",
    "status_note": "Reported by Borns IT-Blog and a security news site; no public statement from 4SELLERS seen.",
    "sources": [
     {
@@ -19564,12 +19657,17 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-26",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://borncity.com/blog/?p=324580"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "Added more details from additional reporting",
      "source": "https://borncity.com/blog/?p=324580"
     }
    ]
