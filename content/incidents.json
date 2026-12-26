@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "yahoo-mail-outage-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "updated": "2026-12-26",
+   "org": "Yahoo",
+   "title": "Yahoo Mail outage on Christmas Eve: users in Europe and the US could not reach their emails",
+   "country": "US",
+   "sector": "Media",
+   "type": "outage",
+   "status": "reported",
+   "confidence": 60,
+   "summary": "On 24 December 2026 many Yahoo Mail users in Europe, the UK, the US and India reported that they could not log in or send and receive emails. AOL Mail, which runs on the same platform, was also reported down in parts of Europe. German-language and European outlets covered the disruption, and Romanian outlet Economedia called it the second Yahoo problem in less than a week.",
+   "status_note": "No sign of an attack reported. Yahoo's own explanation and the exact duration were not found.",
+   "sources": [
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/yahoo-mail-streikt",
+     "kind": "news"
+    },
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/yahoo-mail-outage-christmas-eve-5Hjdpsq_2/",
+     "kind": "news"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://outlookindia.com/international/yahoo-mail-down-today-christmas-eve-outage-login-problems-missing-emails-service-status-december-24-2026",
+     "kind": "news"
+    },
+    {
+     "name": "Economedia",
+     "url": "https://economedia.ro/foto-yahoo-mail-si-aol-mail-au-picat-in-europa-inclusiv-in-romania-al-doilea-incident-la-yahoo-in-mai-putin-de-o-saptamana.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-26",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "change": "Added",
+     "source": "https://www.it-daily.net/shortnews/yahoo-mail-streikt"
+    }
+   ]
+  },
+  {
    "id": "schweizerhof-lenzerheide-2026-09",
    "date": "2026-09-05",
    "org": "Hotel Schweizerhof Lenzerheide",
@@ -3687,7 +3732,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "id": "rhb-2026-12",
@@ -4089,7 +4134,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-24",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -5063,7 +5108,7 @@
      "kind": "researcher"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-21",
@@ -22978,7 +23023,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-25",
@@ -23047,7 +23092,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "history": [
     {
      "date": "2026-12-25",

@@ -2373,6 +2373,36 @@
     "Scam alert not added: borncity 'Lidl-Gewinnspiel-Betrug überschwemmt WhatsApp zu Weihnachten' – year could not be confirmed from snippets and no official warning found. Kantonspolizei Zürich page 'Vorsicht: Falsche E-Mails im Namen der Kantonspolizei Zürich' (2026) – date and content not visible; owner may check whether it is new.",
     "Outages: no major outage on 25/26 Dec found for 2026 (Steam Christmas Eve and ChatGPT 'day after Christmas' results are from 2024/2025). Update pass, second sources and follow-ups were done in today's earlier runs; Euronics still has no own statement. History backfill (March 2026, 18 incidents): roundup snippets only show cases already tracked. Dead-link report empty. Weekly intro not due (Saturday)."
    ]
+  },
+  {
+   "at": "2026-12-26T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 13,
+    "new": 0
+   },
+   "new": [
+    "yahoo-mail-outage-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "yahoo-mail-outage-2026-12 added as 'reported' outage (Christmas Eve, Europe/UK/US/India, AOL Mail also affected). No Yahoo status page or statement and no duration found in search results – recheck and add Yahoo's explanation if one appears.",
+    "Rechecked without changes (checked set): roche-2026-12 (still claimed, no new Roche statement), euronics-2026-12 (no own statement), nius-2026-12, deutz-serdia-2026-12, daad-2026-12, fbi-hr-2026-12, x-outage-2026-12.",
+    "Still too thin, not added: HelloFresh France (only La Libre/DH, same publisher, 24 Dec); derstandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' (provider, date and impact not visible); ÖAW notice 'Infos für ehemalige Mitarbeitende … zu Cybervorfall bei externem Dienstleister' is official but its date and the data involved are not visible in snippets – possibly the same provider as the Uni Wien case. Good candidates for a run that may open pages.",
+    "Not added (scope): Chick-fil-A rewards data breach (US chain little known in DACH); Russian pharmacy chains hit by a suspected attack (t-online) – local outside DACH.",
+    "Kantonspolizei Zürich warning 'Falsche E-Mails im Namen der Kantonspolizei Zürich' appears to date from March 2026 (netzwoche 5 Mar 2026), so no new scam alert. No other new official scam waves found this run. Weekly intro not due (Saturday). Dead-link report empty. Second sources, follow-ups and backfill were covered in today's earlier runs."
+   ]
   }
  ]
 }
