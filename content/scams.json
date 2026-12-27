@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "id": "whatsapp-ghost-pairing-2026-12",
+   "date": "2026-12-04",
+   "title": "'Ghost pairing': fake WhatsApp messages secretly link your account to a criminal's device",
+   "channel": "WhatsApp",
+   "impersonates": "WhatsApp contacts",
+   "related": null,
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "looks_like": "A message, often from a known contact whose account was already taken over, such as 'Hey, is this you in this photo?' with a link. The page that opens looks like a photo or video viewer and asks you to enter your phone number or a pairing code to 'view' it. In reality you are linking your WhatsApp to the criminal's device. They can then read all your chats unnoticed and write to your contacts in your name.",
+   "do": [
+    "Never enter your phone number or a code on a website to view a photo or video sent via WhatsApp.",
+    "In WhatsApp, open Settings > Linked devices and remove any device you don't recognise.",
+    "Switch on two-step verification in WhatsApp and warn your contacts if your account sent strange links."
+   ],
+   "basis": "Official warnings from several German police departments (e.g. Heidekreis on 4 December and Mainz on 10 December 2026) and from the Verbraucherzentrale Niedersachsen.",
+   "sources": [
+    {
+     "name": "news.de (Polizei Heidekreis)",
+     "url": "https://www.news.de/lokales/860242996/blaulicht-news-polizei-einsatz-heidekreis-04-12-26-betrug-heute/1/"
+    },
+    {
+     "name": "news.de (Polizei Mainz)",
+     "url": "https://www.news.de/lokales/860261476/blaulicht-news-polizei-einsatz-mainz-10-12-26-cyberkriminalitaet-heute/1/"
+    },
+    {
+     "name": "Verbraucherzentrale Niedersachsen",
+     "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/digitale-welt/datenschutz/ghost-pairing-erkennen-und-stoppen-schutz-vor-whatsappbetrug-126255"
+    }
+   ]
+  },
+  {
    "id": "fake-shops-holiday-2026-12",
    "date": "2026-12-23",
    "title": "Fake online shops lure Christmas shoppers with huge discounts",

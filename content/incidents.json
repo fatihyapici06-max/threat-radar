@@ -3965,7 +3965,7 @@
     "phone numbers",
     "order history"
    ],
-   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. Retailers using it are notifying shoppers: IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Kathmandu, Rip Curl, Liverpool FC, Casio (about 1.35 million records) and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers. IKEA Switzerland says about 723,000 of its customers are affected.",
+   "summary": "Marketing platform Yotpo confirmed that an unauthorised party downloaded customer data from one of its systems. More than 90 businesses are now reported to be affected and are notifying shoppers, among them IKEA (names or pseudonyms and emails of customers who wrote reviews in 2024 or earlier), Barnes & Noble (names, emails, sometimes phone numbers), Ledger (personal and order details), Casio (about 1.35 million records), Speedo, Liverpool FC, Wimbledon, Ann Summers, Kathmandu, Rip Curl and several French brands. Payment data was not included, according to Barnes & Noble. In Germany, online shops Flaconi, Lampenwelt and Caseking have also warned customers, and IKEA Switzerland says about 723,000 of its customers are affected. A customer in the US has filed a proposed class action against Yotpo.",
    "status_note": "Confirmed by the organisation.",
    "advice": [
     "Expect phishing that uses your real name and details from this breach – don't click links, go to the official app or website yourself.",
@@ -4011,6 +4011,21 @@
      "name": "swissinfo (Keystone-SDA)",
      "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
      "kind": "news"
+    },
+    {
+     "name": "IBTimes Singapore",
+     "url": "https://www.ibtimes.sg/A000PTh",
+     "kind": "news"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/liverpool-fc-and-wimbledon-among-entities-impacted-by-yotpo-data-breach",
+     "kind": "news"
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/litigation-finance/yotpo-sued-by-consumer-after-hacker-compromises-order-details",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-27",
@@ -4039,6 +4054,16 @@
      "date": "2026-12-27",
      "change": "Casio says about 1.35 million customer records from its online stores are affected (see casio-yotpo-2026-12)",
      "source": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Reports now count more than 90 affected businesses, including Speedo, Wimbledon and Ann Summers",
+     "source": "https://www.ibtimes.sg/A000PTh"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "A customer has filed a proposed class action against Yotpo over the breach",
+     "source": "https://news.bgov.com/litigation-finance/yotpo-sued-by-consumer-after-hacker-compromises-order-details"
     }
    ]
   },

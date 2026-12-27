@@ -2469,6 +2469,38 @@
     "Rechecked without changes (checked set): roche-2026-12 (still claimed), euronics-2026-12, interhome-2026-12 (no Interhome statement found), x-outage-2026-12, nius-2026-12, deutz-serdia-2026-12 (no DEUTZ statement found), fbi-hr-2026-12. Second sources searched for tim-2026-12, galliker-2026-12, oomnium-2026-09, tedox-2026-04, inp-schweiz-2026-03 – none found.",
     "No new official scam waves found (Watchlist Internet, Verbraucherzentrale, BACS, cantonal police searches returned only listed or older warnings). No new major outage on 25–26 Dec; Steam Christmas outage results are from 2025. Follow-up queue empty, dead-link report empty. Weekly intro 2026-W52 written. History backfill (March 2026) found no named new cases in search snippets."
    ]
+  },
+  {
+   "at": "2026-12-27T04:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 66,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [
+    "yotpo-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "whatsapp-ghost-pairing-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "No new DACH incident found since the 00:04 run (Christmas holiday lull). yotpo-2026-12 updated: more than 90 affected businesses (incl. Speedo, Wimbledon, Ann Summers) and a proposed US class action against Yotpo.",
+    "New scam alert whatsapp-ghost-pairing-2026-12 (German police Heidekreis 4 Dec and Mainz 10 Dec 2026, Verbraucherzentrale Niedersachsen). Police sources are via news.de's police-report pages; countries AT/CH added because Austrian media (weekend.at, futurezone) also report the scheme – owner may narrow to DE.",
+    "Possible outage entry not added: ChatGPT had several partial outages in December 2026 (e.g. Thursday 10 Dec, 'worldwide problems' per ms-aktuell/netzwelt; 17 and 18 Dec per uptimerobot) – duration and reach not visible in snippets, so the 1-hour/many-users rule could not be checked.",
+    "History backfill (March 2026, 18 incidents) found candidates without visible dates or detail: Tangerhütte (Saxony-Anhalt) town hall took its 'digital Rathaus' offline after a suspected AI-assisted attack (kommunal.de, diariobitcoin – month not visible); SAP service provider In4MD Service GmbH security incident (borncity, 22 Mar 2026 – single source, size of firm unknown); Forscherfabrik Schorndorf online shop (heise, up to 20,000 users, likely Jan/Feb 2026, small business). A page-opening run should check these.",
+    "Interhome still has no own statement; Roche still only 'investigating'; Euronics still no own statement. Casio's three affected countries are still not visible in snippets (Notebookcheck: German customers not affected)."
+   ]
   }
  ]
 }
