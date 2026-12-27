@@ -1,6 +1,221 @@
 {
  "items": [
   {
+   "id": "paycenter-2026-12",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "PayCenter",
+   "title": "PayCenter: cyberattack takes payment provider's online accounts and apps offline",
+   "country": "DE",
+   "place": {
+    "name": "Freising",
+    "lat": 48.4029,
+    "lon": 11.7489
+   },
+   "sector": "Finance",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The payment service provider PayCenter, based in Freising in Bavaria, said on 23 December 2026 that it had been hit by a cyberattack and took its online area and apps offline, according to dpa and other German media. Customers could not reach their online accounts for several days; card payments later worked again while the online account stayed blocked. PayCenter has not said whether customer data was taken. Around the same time, Signal Iduna and Hanseatic Bank paused some online services over the holidays as a precaution; a link to the PayCenter attack has not been shown.",
+   "status_note": "Attack and outage confirmed by PayCenter as quoted by dpa; whether any data was stolen has not been published.",
+   "data_types": [
+    "unknown – not yet published"
+   ],
+   "advice": [
+    "Check your PayCenter account and card statements for payments you don't recognise once access is back.",
+    "Be careful with emails, SMS or calls about the PayCenter outage that ask you to log in, confirm data or 'unlock' your account – open the official app or website yourself.",
+    "If you see an unknown payment, contact PayCenter and have the card blocked."
+   ],
+   "sources": [
+    {
+     "name": "dpa-AFX via ariva.de",
+     "url": "https://www.ariva.de/news/roundup-2-cyberattacke-auf-finanzdienstleister-paycenter-12250832",
+     "kind": "news"
+    },
+    {
+     "name": "IT Finanzmagazin",
+     "url": "https://www.it-finanzmagazin.de/paycenter-ausfall-online-konto-gesperrt-256375/",
+     "kind": "news"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/finanzen/aktuelles/verbraucher/id_101590854/paycenter-ausfall-bei-zahlungsdienst-was-betroffene-tun-koennen.html",
+     "kind": "news"
+    },
+    {
+     "name": "teltarif.de",
+     "url": "https://www.teltarif.de/paycenter-stoerung-cyberangriff-online-banking/news/108854.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.ariva.de/news/roundup-2-cyberattacke-auf-finanzdienstleister-paycenter-12250832"
+    }
+   ]
+  },
+  {
+   "id": "easybank-bawag-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "easybank",
+   "title": "easybank: outside parties sent strange push messages through the banking app, BAWAG blocks apps for hours",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Finance",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "Customers of the Austrian bank easybank received an unusual push message in their banking app in December 2026, which a security researcher described as content controlled by an attacker. The parent group BAWAG then blocked the easybank, BAWAG and PayLife apps and online banking for several hours as a precaution. BAWAG later said unauthorised 'external third parties' were responsible for the incident; the apps are back online. The bank has not reported any loss of money or customer data.",
+   "status_note": "BAWAG confirmed unauthorised access by external third parties to the push messaging; no data theft or financial loss has been reported.",
+   "data_types": [
+    "none reported so far"
+   ],
+   "advice": [
+    "Do not tap links or call numbers from unexpected push messages, SMS or emails about your bank account.",
+    "Your bank will never ask for your PIN, TAN or login details by message – log in only through the official app.",
+    "Check your account for transactions you don't recognise and call the bank's official number if anything looks wrong."
+   ],
+   "sources": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451855/",
+     "kind": "news"
+    },
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3451704/",
+     "kind": "news"
+    },
+    {
+     "name": "Der Standard",
+     "url": "https://www.derstandard.at/story/3000000355703/dubiose-nachrichten-der-easybank-app-waren-folge-von-sicherheitsproblem",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/ungewoehnliche-push-nachricht-an-kunden-bawag-sperrt-apps-und-online-banking-art-348643",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://orf.at/stories/3451855/"
+    }
+   ]
+  },
+  {
+   "id": "adesso-2026-12",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "adesso",
+   "title": "adesso: attackers hit Jira and Confluence project tools of the IT service provider",
+   "country": "DE",
+   "place": {
+    "name": "Dortmund",
+    "lat": 51.5136,
+    "lon": 7.4653
+   },
+   "sector": "IT services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The listed German IT service provider adesso said it was attacked on Christmas Eve 2026 and switched off the Jira and Confluence project tools used by its Mobile Solutions business unit. The company published a statement about the security incident and said it is investigating with outside specialists. Which project data, and which customers' projects, may have been accessed has not been published. adesso works for many companies and public bodies in Germany, Austria and Switzerland.",
+   "status_note": "Incident confirmed by adesso in a company statement; the scope of any data access is still under investigation.",
+   "sources": [
+    {
+     "name": "adesso (statement)",
+     "url": "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+     "kind": "official"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html",
+     "kind": "news"
+    },
+    {
+     "name": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/adesso-reports-cyberattack-on-project-tools-used-by-its-mobile-solutions-business-unit-ce7959dbd88ef521",
+     "kind": "news"
+    },
+    {
+     "name": "ChannelPartner",
+     "url": "https://www.channelpartner.de/article/4265276/adesso-an-heiligabend-angegriffen.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp"
+    }
+   ]
+  },
+  {
+   "id": "coinbase-2026-12",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "Coinbase",
+   "title": "Coinbase: attackers exploit software bug on Christmas Day and steal company funds",
+   "country": "US",
+   "sector": "Finance",
+   "type": "vulnerability_exploitation",
+   "status": "confirmed",
+   "confidence": 85,
+   "summary": "The crypto exchange Coinbase confirmed that attackers exploited a flaw in its deposit processing on 25 December 2026 and took company funds. Coinbase says customer balances were not affected. Blockchain analysts and crypto media estimate the loss at around 80 to 86 million US dollars; Coinbase has not confirmed a figure. Coinbase has many customers in Germany, Austria and Switzerland.",
+   "status_note": "Exploit and theft of corporate funds confirmed by Coinbase; the amount (about USD 80–86 million) is an estimate by on-chain analysts and media.",
+   "advice": [
+    "Expect fake 'Coinbase security' emails, SMS and calls after this news – Coinbase will never ask you to move funds to a 'safe wallet'.",
+    "Log in only through the official Coinbase app or by typing the address yourself, and keep two-factor authentication switched on."
+   ],
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+     "kind": "news"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-christmas-day-bug-151230321.html",
+     "kind": "news"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+     "kind": "news"
+    },
+    {
+     "name": "CryptoSlate",
+     "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    }
+   ]
+  },
+  {
    "id": "nexi-2026-12",
    "date": "2026-12-24",
    "first_seen": "2026-12-27",

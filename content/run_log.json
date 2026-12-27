@@ -2567,6 +2567,41 @@
     "Not added: Italian retailers Mondo Convenienza (15 Dec) and Unieuro Club (23 Dec) – number of affected customers not visible in snippets, so the 1-million neighbour-country rule cannot be checked; Polish clearing house KIR and LOT complaint system – local, numbers unknown. A nordkurier/aerzteblatt report of a renewed cyberattack on a hospital in Mecklenburg-Vorpommern could not be dated or named from snippets.",
     "Open entries (Interhome, Euronics, Roche) still have no new statements. Weekly intro 2026-W52 already written; no change needed. No new official scam wave found beyond existing alerts."
    ]
+  },
+  {
+   "at": "2026-12-27T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 4
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 2
+   },
+   "new": [
+    "paycenter-2026-12",
+    "easybank-bawag-2026-12",
+    "adesso-2026-12",
+    "coinbase-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "easybank-bawag-2026-12: exact date of the push message not visible in snippets; first coverage (Borncity, ORF) appears on 21–22 Dec, entry dated 22 Dec – correct if a page-opening run finds the exact day.",
+    "adesso-2026-12: dated 25 Dec (attack on Christmas Eve per ChannelPartner; adesso statement date not visible). This resolves the open adesso question from the 08:04 run – it is a new December 2026 incident.",
+    "coinbase-2026-12: loss amount (USD 80–86 million) is an on-chain/media estimate; Coinbase has not confirmed a figure – recheck.",
+    "Owner decision: Crédit Mutuel Arkéa (FR bank) – prosecutors now put the loss from the autumn 2026 hack at about EUR 220 million, nine people charged. Not added: French bank with few DACH customers and no customer data/accounts reported affected, so it does not meet the scope rules. Add manually if you want it covered.",
+    "Not added: Signal Iduna and Hanseatic Bank paused online portals over Christmas as a precaution (no attack confirmed; mentioned in the PayCenter entry). Rogers (Canada) warned customers of a cyberattack on 27 Dec – outside scope, numbers unknown.",
+    "The 'renewed cyberattack on a hospital in Mecklenburg-Vorpommern' from the 12:04 run is the BDH-Klinik Greifswald case already tracked (bdh-klinik-greifswald-2026-02).",
+    "Second sources, follow-ups, dead links and history backfill not done this run (third run today; time spent on new DACH finance incidents). No new official scam wave found."
+   ]
   }
  ]
 }
