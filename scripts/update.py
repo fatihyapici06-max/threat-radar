@@ -303,6 +303,50 @@ def newsletter_on():
     cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
     return bool(re.search(r'newsletterAction:\s*"https://', cfg))
 EMAIL_PH = {"de": "name@beispiel.ch", "en": "name@example.com", "fr": "nom@exemple.ch", "it": "nome@esempio.ch"}
+def retired_redirects():
+    """301s for pages that once existed (removed incidents, old languages, old weekly pages),
+    so Google and old links land on a useful page instead of a 404."""
+    site = ROOT / "site"
+    def exists(p):
+        p = p.strip("/")
+        return p == "" or (site / (p + ".html")).exists() or (site / p / "index.html").exists()
+    cur = {x["id"] for x in json.loads((ROOT / "content" / "incidents.json").read_text())["items"]}
+    pub_f = ROOT / "content" / "published_ids.json"
+    pub = set(json.loads(pub_f.read_text())) if pub_f.exists() else set()
+    if not cur <= pub:
+        pub |= cur
+        pub_f.write_text(json.dumps(sorted(pub), indent=0) + "\n")
+    ret_f = ROOT / "content" / "retired_paths.json"
+    paths = set(json.loads(ret_f.read_text())) if ret_f.exists() else set()
+    for i in pub - cur:
+        for pre in ("", "en/", "fr/", "it/"):
+            paths.add(pre + "incident/" + i)
+    rules = []
+    for p in sorted(paths):
+        p = p.strip("/")
+        if not p or exists(p):
+            continue
+        parts = p.split("/")
+        pre = ""
+        if parts[0] in ("en", "fr", "it", "de", "es"):
+            pre = {"de": "", "es": "en/"}.get(parts[0], parts[0] + "/")
+            parts = parts[1:]
+        rest = "/".join(parts)
+        if rest and exists(pre + rest):
+            target = pre + rest
+        elif parts and parts[0] in ("incident", "country", "month", "sector", "type"):
+            target = pre + "incidents"
+        elif parts and parts[0] == "weekly":
+            target = pre + "weekly/"
+        elif parts and parts[0] == "guides":
+            target = pre + "guides/"
+        else:
+            target = pre
+        if not exists(target):
+            target = pre if exists(pre) else ""
+        rules.append(f"/{p} /{target} 301")
+    return "\n".join(rules[:1900]) + ("\n" if rules else "")
+
 def csp_header():
     cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
     ads = bool(re.search(r'adsenseClient:\s*"ca-pub', cfg))
@@ -1003,7 +1047,7 @@ def main():
 - [Sitemap]({BASE}/sitemap.xml)
 - [About and methodology]({BASE}/about)
 """)
-    out("_redirects", "/admin https://ai.cyber-warning.ch/admin 302\n")
+    out("_redirects", "/admin https://ai.cyber-warning.ch/admin 302\n" + retired_redirects())
     out("_headers", """/*
   """ + csp_header() + """
   Strict-Transport-Security: max-age=31536000; includeSubDomains
