@@ -2501,6 +2501,38 @@
     "History backfill (March 2026, 18 incidents) found candidates without visible dates or detail: Tangerhütte (Saxony-Anhalt) town hall took its 'digital Rathaus' offline after a suspected AI-assisted attack (kommunal.de, diariobitcoin – month not visible); SAP service provider In4MD Service GmbH security incident (borncity, 22 Mar 2026 – single source, size of firm unknown); Forscherfabrik Schorndorf online shop (heise, up to 20,000 users, likely Jan/Feb 2026, small business). A page-opening run should check these.",
     "Interhome still has no own statement; Roche still only 'investigating'; Euronics still no own statement. Casio's three affected countries are still not visible in snippets (Notebookcheck: German customers not affected)."
    ]
+  },
+  {
+   "at": "2026-12-27T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 58,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "totalenergies-be-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [
+    "deutsche-bank-unsafe-2026-07"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "totalenergies-be-2026-12 added as confirmed (TotalEnergies statements quoted by La Libre/Belga, RTBF, Brussels Times on 24-25 Dec: Belgian customer portal shut, customer data possibly stolen). Number of affected customers and exact data types not visible in snippets – recheck and complete.",
+    "Not added (scope): Proximus (BE telecom) security incident on its website, 24 Dec – number of affected customers not visible, so the 1-million neighbour-country rule cannot be checked; Suez (FR water) suspended its 'Tout sur mon eau' billing portal after a cyberattack around 24 Dec – not a brand widely known in DACH and no numbers; new attack on the French Interior Ministry (already noted by earlier run).",
+    "adesso SE (Dortmund, listed IT service provider): boerse-express headline 'Angreifer treffen Jira und Confluence' and a marketscreener headline 'adesso meldet Cyberangriff auf Projekt-Tools des Geschäftsbereichs Mobile Solutions' – date not visible in snippets (could be 2026 or older; adesso had a known 2023 attack). A page-opening run or the owner should check and add if recent.",
+    "x-outage-2026-12: an Italian tech blog (pasqualepillitteri.it) attributes the X image/feed failures to a registrar 'clientHold' block on the twimg.com domain – single blog source, not added to the entry.",
+    "Second sources: tedox, Oomnium, Galliker, Ti&m and INP Schweiz searched again – no independent second source found. Follow-up queue empty. No new official scam wave found beyond existing alerts (Christmas lull)."
+   ]
   }
  ]
 }
