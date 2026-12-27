@@ -1,183 +1,7 @@
 {
  "checked": "2026-12-27",
  "total": 1531,
- "dead": [
-  {
-   "id": "orlen-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "atlascopco-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "axa-hk-2026-12",
-   "url": "https://thenextweb.com/news/axa-finds-unauthorised-access-to-some-hong-kong-and-macau-client-data",
-   "status": 404
-  },
-  {
-   "id": "apexx-airlines-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "changi-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "hashicorp-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "munichre-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "munichre-2026-12",
-   "url": "https://thenextweb.com/news/munich-re-cyberattack-ergo-dkv-systems-offline",
-   "status": 404
-  },
-  {
-   "id": "state-dept-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "agco-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "stanchart-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "lges-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "woolworths-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "verivox-2026-12",
-   "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
-   "status": 404
-  },
-  {
-   "id": "tower-records-jp-2026-11",
-   "url": "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records",
-   "status": 404
-  },
-  {
-   "id": "deloitte-2026-12",
-   "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people",
-   "status": 404
-  },
-  {
-   "id": "msg-2026-06",
-   "url": "https://thenextweb.com/news/shinyhunters-madison-square-garden-45gb-data-leak-facial-recognition",
-   "status": 404
-  },
-  {
-   "id": "meta-outage-2026-06",
-   "url": "https://thenextweb.com/news/meta-outage-facebook-instagram-whatsapp-down",
-   "status": 404
-  },
-  {
-   "id": "odido-2026-02",
-   "url": "https://dev.to/mark0_617b45cda9782a/16th-february-threat-intelligence-report-j1m",
-   "status": 404
-  },
-  {
-   "id": "rhb-vereina-2026-01",
-   "url": "https://www.rsi.ch/s/4307287",
-   "status": 404
-  },
-  {
-   "id": "under-armour-2026-01",
-   "url": "https://www.malwarebytes.com/blog/news/2026/01/under-armour-ransomware-breach",
-   "status": 404
-  },
-  {
-   "id": "esa-2026-01",
-   "url": "https://www.kaseya.com/blog/week-in-breach/",
-   "status": 404
-  },
-  {
-   "id": "ssv-jahn-rewag-2026-01",
-   "url": "https://www.conceptnet.de/26-01-19-PM-Status.pdf",
-   "status": 404
-  },
-  {
-   "id": "vgmt-2026-01",
-   "url": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-ist-nach-Cyberangriff-wieder-digital-erreichbar-Neue-Hardware-steht.php?ModID=255&FID=2894.37637.1&kat=,",
-   "status": 404
-  },
-  {
-   "id": "rituals-2026-04",
-   "url": "https://www.rituals.com/en-us/faq/data/",
-   "status": 404
-  },
-  {
-   "id": "github-2026-05",
-   "url": "https://thenextweb.com/news/github-confirms-hackers-stole-thousands-of-internal-code-repositories-after-employee-installed-a-poisoned-vs-code-extension",
-   "status": 404
-  },
-  {
-   "id": "meta-outage-2026-07",
-   "url": "https://thenextweb.com/news/facebook-instagram-sunday-outage",
-   "status": 404
-  },
-  {
-   "id": "thurcom-2026-08",
-   "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
-   "status": 404
-  },
-  {
-   "id": "youtube-outage-2026-04",
-   "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
-   "status": 404
-  },
-  {
-   "id": "chatgpt-outage-2026-07",
-   "url": "https://oecd.ai/en/incidents/2026-07-19-9e55",
-   "status": 404
-  },
-  {
-   "id": "stadtwerke-windsbach-2026-07",
-   "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach",
-   "status": 404
-  },
-  {
-   "id": "meta-outage-2026-09",
-   "url": "https://thenextweb.com/news/facebook-instagram-outage-downdetector-september",
-   "status": 404
-  },
-  {
-   "id": "eichstaett-2026-10",
-   "url": "https://www.nordbayern.de/bayern/hacker-erbeuteten-in-eichstatt-wohl-personliche-daten-1.15340670",
-   "status": 404
-  },
-  {
-   "id": "cham-district-2026-10",
-   "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
-   "status": 404
-  },
-  {
-   "id": "reichenau-rax-2026-10",
-   "url": "https://kommunal.at/cyberangriff-auf-reichenau-der-rax",
-   "status": 404
-  }
- ],
+ "dead": [],
  "errors": [
   {
    "id": "yahoo-mail-outage-2026-12",
@@ -405,5 +229,182 @@
    "status": 500
   }
  ],
- "blocked": 96
+ "blocked": 96,
+ "suspect": [
+  {
+   "id": "orlen-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "atlascopco-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "axa-hk-2026-12",
+   "url": "https://thenextweb.com/news/axa-finds-unauthorised-access-to-some-hong-kong-and-macau-client-data",
+   "status": 404
+  },
+  {
+   "id": "apexx-airlines-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "changi-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "hashicorp-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "munichre-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "munichre-2026-12",
+   "url": "https://thenextweb.com/news/munich-re-cyberattack-ergo-dkv-systems-offline",
+   "status": 404
+  },
+  {
+   "id": "state-dept-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "agco-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "stanchart-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "lges-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "woolworths-2026-12",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "status": 404
+  },
+  {
+   "id": "verivox-2026-12",
+   "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
+   "status": 404
+  },
+  {
+   "id": "tower-records-jp-2026-11",
+   "url": "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records",
+   "status": 404
+  },
+  {
+   "id": "deloitte-2026-12",
+   "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people",
+   "status": 404
+  },
+  {
+   "id": "msg-2026-06",
+   "url": "https://thenextweb.com/news/shinyhunters-madison-square-garden-45gb-data-leak-facial-recognition",
+   "status": 404
+  },
+  {
+   "id": "meta-outage-2026-06",
+   "url": "https://thenextweb.com/news/meta-outage-facebook-instagram-whatsapp-down",
+   "status": 404
+  },
+  {
+   "id": "odido-2026-02",
+   "url": "https://dev.to/mark0_617b45cda9782a/16th-february-threat-intelligence-report-j1m",
+   "status": 404
+  },
+  {
+   "id": "rhb-vereina-2026-01",
+   "url": "https://www.rsi.ch/s/4307287",
+   "status": 404
+  },
+  {
+   "id": "under-armour-2026-01",
+   "url": "https://www.malwarebytes.com/blog/news/2026/01/under-armour-ransomware-breach",
+   "status": 404
+  },
+  {
+   "id": "esa-2026-01",
+   "url": "https://www.kaseya.com/blog/week-in-breach/",
+   "status": 404
+  },
+  {
+   "id": "ssv-jahn-rewag-2026-01",
+   "url": "https://www.conceptnet.de/26-01-19-PM-Status.pdf",
+   "status": 404
+  },
+  {
+   "id": "vgmt-2026-01",
+   "url": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-ist-nach-Cyberangriff-wieder-digital-erreichbar-Neue-Hardware-steht.php?ModID=255&FID=2894.37637.1&kat=,",
+   "status": 404
+  },
+  {
+   "id": "rituals-2026-04",
+   "url": "https://www.rituals.com/en-us/faq/data/",
+   "status": 404
+  },
+  {
+   "id": "github-2026-05",
+   "url": "https://thenextweb.com/news/github-confirms-hackers-stole-thousands-of-internal-code-repositories-after-employee-installed-a-poisoned-vs-code-extension",
+   "status": 404
+  },
+  {
+   "id": "meta-outage-2026-07",
+   "url": "https://thenextweb.com/news/facebook-instagram-sunday-outage",
+   "status": 404
+  },
+  {
+   "id": "thurcom-2026-08",
+   "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
+   "status": 404
+  },
+  {
+   "id": "youtube-outage-2026-04",
+   "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
+   "status": 404
+  },
+  {
+   "id": "chatgpt-outage-2026-07",
+   "url": "https://oecd.ai/en/incidents/2026-07-19-9e55",
+   "status": 404
+  },
+  {
+   "id": "stadtwerke-windsbach-2026-07",
+   "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach",
+   "status": 404
+  },
+  {
+   "id": "meta-outage-2026-09",
+   "url": "https://thenextweb.com/news/facebook-instagram-outage-downdetector-september",
+   "status": 404
+  },
+  {
+   "id": "eichstaett-2026-10",
+   "url": "https://www.nordbayern.de/bayern/hacker-erbeuteten-in-eichstatt-wohl-personliche-daten-1.15340670",
+   "status": 404
+  },
+  {
+   "id": "cham-district-2026-10",
+   "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
+   "status": 404
+  },
+  {
+   "id": "reichenau-rax-2026-10",
+   "url": "https://kommunal.at/cyberangriff-auf-reichenau-der-rax",
+   "status": 404
+  }
+ ]
 }

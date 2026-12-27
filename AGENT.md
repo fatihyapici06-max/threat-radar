@@ -111,10 +111,12 @@ continue next run – except steps 1–3, which always run.
    stolen data published or not, service restored. Add each finding as a `history` entry with its own `source` URL
    (e.g. `{"date": "2026-12-21", "change": "Data protection authority fined the company EUR 2.1 million", "source": "https://…"}`)
    and update `records`, `status` or `summary` where the new facts change them. Set `checked`.
-8. **Dead links**: for each entry in `link_report.json` → `dead`, open `https://web.archive.org/web/2026*/<url>`;
-   if an archived copy exists, replace the URL with the archive URL and add `"archived": true` to the source. If not,
-   find another source for the same fact or remove the source; if that leaves a claim unsupported, lower the
-   status/confidence. `blocked` links are not dead – leave them.
+8. **Dead links**: only entries in `link_report.json` → `dead` (confirmed in two checks in a row); ignore
+   `suspect` and `blocked`. Use WebSearch only – never open the page or web.archive.org. Search for the article's
+   title or the outlet plus the company name. If the same URL still appears in the results, the page exists: leave
+   it. If the outlet moved it, use the new URL from the results. Otherwise use another source from the results for
+   the same fact, or remove the source; if that leaves a claim unsupported, lower the status/confidence.
+   Only ever take source URLs exactly as they appear in search results – never build or guess a URL.
 9. **History backfill** (section 8): the oldest month with fewer than 40 incidents first.
 10. **Have I Been Pwned**: for every breach that exposed e-mail addresses, check whether it is listed on
     haveibeenpwned.com (search "haveibeenpwned <company>" or open haveibeenpwned.com/breach/<Name>). If it is, set
