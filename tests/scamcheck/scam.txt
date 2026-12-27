@@ -149,3 +149,5 @@ country=CH|Weihnachts-Räumungsverkauf bei Swiss Brand Outlet: Alle Markenjacken
 country=CH|Liquidation Noël: iPhone et consoles à -70% seulement aujourd'hui ! Stock limité, paiement par virement ou carte prépayée uniquement. Commandez maintenant sur suisse-deals-noel.store
 country=DE|Hey, bist du das wirklich auf diesem Foto? 😳 Schau mal: foto-ansicht-teilen.top/view – zum Anzeigen einfach deine Handynummer eingeben und den Code bestätigen.
 country=AT|Hallo! Ich hab ein Video von dir gefunden, unglaublich. Hier ansehen: whats-video-viewer.click – zur Verifizierung bitte Telefonnummer und den angezeigten Kopplungscode in WhatsApp eingeben.
+country=AT|Skipass-Aktion nur heute: Saisonkarte Gerlitzen & Nassfeld -25%! Nur noch 12 Tickets verfügbar, Angebot endet in 01:45:10. Jetzt sichern und per Sofortüberweisung bezahlen: skipass-rabatt-alpen.shop
+country=DE|Winter-Deal: Tageskarten für Ischgl, Sölden und Kitzbühel 25% günstiger! Nur per Vorkasse/Überweisung, Ticket kommt per E-Mail. Bestellen unter alpen-skitickets-sale.store

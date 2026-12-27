@@ -2602,6 +2602,43 @@
     "The 'renewed cyberattack on a hospital in Mecklenburg-Vorpommern' from the 12:04 run is the BDH-Klinik Greifswald case already tracked (bdh-klinik-greifswald-2026-02).",
     "Second sources, follow-ups, dead links and history backfill not done this run (third run today; time spent on new DACH finance incidents). No new official scam wave found."
    ]
+  },
+  {
+   "at": "2026-12-27T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 66,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 2
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 2
+   },
+   "new": [
+    "hellofresh-2026-12",
+    "springer-nature-2026-12",
+    "seppmail-2026-12",
+    "nospamproxy-2026-12",
+    "afterbuy-2026-12",
+    "ccc-40c3-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "fake-skipass-shops-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "hellofresh-2026-12: dated 26 Dec (first dated coverage visible); HelloFresh's own statement URL and the number/countries of affected customers were not visible in snippets. A '12.3 million records' figure appears only on an aggregator as an unverified claim and was left out. Check HIBP once listed.",
+    "springer-nature-2026-12: filed under DE/Berlin (Springer Nature's registered seat; operational HQ also London). No company statement URL visible; sources are Forbes, The Next Web and ThinkPol. Note TNW links have shown 404 to the link checker before (likely bot blocking).",
+    "afterbuy-2026-12: place set to Fulda (operator ViA-Online) from general knowledge, not from a source – please confirm. Extent of the data outflow not published.",
+    "Not added (needs owner decision or more evidence): konfipay (cisbox EBICS payment software, DE) security incident reported only by IT blogs s-edv/blogspan and a BornCity roundup; Blackboard (Anthology, US) LMS taken offline worldwide after unauthorised access – US edtech, few DACH users, so outside scope; Redsys (Spain, up to 500,000 bank cards, mid-December) – Spain is not on the neighbour list and below 10 million; Austrian Academy of Sciences (ÖAW) notice about a data leak at an external provider affecting former staff – date not visible in snippets.",
+    "Open entries (Interhome, Euronics, Roche) still have no new statements. Second sources: the five single-source entries were already rechecked today, no new second source found. Follow-ups: no due candidates. History backfill (March 2026, 18 entries): searches found only incidents already tracked or from 2025 – nothing added. Weekly intro 2026-W52 already written; summaries unchanged."
+   ]
   }
  ]
 }

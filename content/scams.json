@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "id": "fake-skipass-shops-2026-12",
+   "date": "2026-12-26",
+   "title": "Fake online shops sell cheap ski passes that never arrive",
+   "channel": "Fake websites, social media ads",
+   "impersonates": "Austrian ski areas and lift operators",
+   "related": null,
+   "countries": [
+    "AT",
+    "DE",
+    "CH"
+   ],
+   "looks_like": "An ad or website offers day or season ski passes for well-known ski areas at about 25 percent off, often with a countdown or 'last tickets' notice. You pay by bank transfer or card, but no valid ticket ever arrives and the shop disappears.",
+   "do": [
+    "Buy ski passes only at the ski area's own website, the official app or the ticket desk.",
+    "Be suspicious of large discounts on ski passes – lift operators rarely sell through third-party shops.",
+    "Check the shop on the Watchlist Internet list of fraudulent shops before paying; if you already paid, contact your bank at once and report it to the police."
+   ],
+   "basis": "Warnings from Austrian ski areas such as the Gerlitzen (Carinthia) at the start of the 2026/27 season, reported by 5min.at and weekend.at; Watchlist Internet lists fake ski-related shops.",
+   "sources": [
+    {
+     "name": "5min.at (Gerlitzen warning)",
+     "url": "https://www.5min.at/villach/5202612261413/warnung-vor-fake-shop-gerlitzen-warnt-vor-betruegerischen-skitickets/"
+    },
+    {
+     "name": "weekend.at",
+     "url": "https://www.weekend.at/chronik/skipass-betrug-rabattmasche-oesterreich"
+    },
+    {
+     "name": "Watchlist Internet – list of fraudulent shops",
+     "url": "https://www.watchlist-internet.at/liste-betruegerischer-shops/"
+    }
+   ]
+  },
+  {
    "id": "whatsapp-ghost-pairing-2026-12",
    "date": "2026-12-04",
    "title": "'Ghost pairing': fake WhatsApp messages secretly link your account to a criminal's device",

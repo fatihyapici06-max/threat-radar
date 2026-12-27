@@ -24822,6 +24822,307 @@
      "source": "https://www.blick.ch/fr/suisse/suisse-interhome-subit-une-cyberattaque-et-perd-des-donnees-clients/wdlyf64"
     }
    ]
+  },
+  {
+   "id": "hellofresh-2026-12",
+   "date": "2026-12-26",
+   "org": "HelloFresh",
+   "title": "HelloFresh confirms attackers accessed customer data across several of its brands",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "order details"
+   ],
+   "summary": "Berlin-based meal-kit company HelloFresh confirmed around Christmas 2026 that unknown attackers had gained access to customer information, using AI-assisted methods according to the company. Names, delivery addresses and order details from several of the group's brands are affected; according to the reports, passwords and full payment card numbers were not exposed. HelloFresh has not said how many customers in which countries are affected.",
+   "status_note": "Confirmed by HelloFresh as reported by Global News, RTBF and Notebookcheck. The number of affected customers and countries is not known; a much higher figure circulating online is an unverified claim.",
+   "advice": [
+    "Be suspicious of emails, SMS or calls about a HelloFresh box, refund or voucher – log in through the official app or website yourself.",
+    "Never give card details or confirmation codes in reply to such a message.",
+    "Expect fake parcel or delivery messages that quote your real address and change your HelloFresh password if you reuse it elsewhere."
+   ],
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+     "kind": "news"
+    },
+    {
+     "name": "RTBF",
+     "url": "https://www.rtbf.be/article/hellofresh-a-son-tour-victime-d-une-cyberattaque-utilisant-l-intelligence-artificielle-11834847",
+     "kind": "news"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html",
+     "kind": "news"
+    },
+    {
+     "name": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/hellofresh-unbekannte-sind-mit-ki-methoden-an-kundendaten-gekommen/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+    }
+   ]
+  },
+  {
+   "id": "springer-nature-2026-12",
+   "date": "2026-12-26",
+   "org": "Springer Nature",
+   "title": "Springer Nature: cybersecurity incident takes Nature and SpringerLink offline over Christmas",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Media",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "The academic publisher Springer Nature, headquartered in Berlin and London, took websites offline from 24 December 2026 after a cybersecurity incident, including nature.com and the SpringerLink platform with more than 1,000 journals. The company said it was investigating the incident; on 27 December there was still no date for full restoration. It is not yet known whether data was taken.",
+   "status_note": "The incident and the outage were confirmed by Springer Nature, as reported by Forbes and The Next Web. Whether it was ransomware and whether data was stolen is not known.",
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+     "kind": "news"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+     "kind": "news"
+    },
+    {
+     "name": "ThinkPol",
+     "url": "https://thinkpol.ca/2026/12/26/springer-nature-cyber-incident-leaves-nature-and-springerlink-offline-over-christmas/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/"
+    }
+   ]
+  },
+  {
+   "id": "seppmail-2026-12",
+   "date": "2026-12-23",
+   "org": "SEPPmail",
+   "title": "SEPPmail: attacks on GINA encrypted-mail portal; Swiss provider temporarily disables the feature",
+   "country": "CH",
+   "place": {
+    "name": "Neuenhof",
+    "lat": 47.4469,
+    "lon": 8.3247
+   },
+   "sector": "Software",
+   "type": "vulnerability_exploitation",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Swiss e-mail encryption provider SEPPmail, based in Neuenhof (Aargau), told customers shortly before Christmas 2026 that attackers were targeting its GINA web portal, through which recipients read encrypted e-mails. SEPPmail temporarily disabled GINA, asked operators of its appliances to switch the portal off and released a hotfix (version 15.1.2.2) for the vulnerabilities. Many companies, banks and authorities in Switzerland and Germany use SEPPmail; for recipients of encrypted mails, the portal may be unavailable for a while.",
+   "status_note": "Confirmed by SEPPmail's own security notice. Which customer systems were actually broken into is not known.",
+   "sources": [
+    {
+     "name": "SEPPmail security notice",
+     "url": "https://www.seppmail.com/de/sicherheitsinformation-gina-vorbergehend-deaktiviert/",
+     "kind": "official"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/24/sicherheitsvorfaelle-bei-nospamproxy-und-seppmail-zum-23-12-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "BornCity (hotfix)",
+     "url": "https://borncity.com/news/seppmail-gina-appliances-brauchen-hotfix-15-1-2-2-gegen-die-schwachstelle/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.seppmail.com/de/sicherheitsinformation-gina-vorbergehend-deaktiviert/"
+    }
+   ]
+  },
+  {
+   "id": "nospamproxy-2026-12",
+   "date": "2026-12-23",
+   "org": "NoSpamProxy",
+   "title": "NoSpamProxy: attacker had access to e-mail security cloud for more than 24 hours",
+   "country": "DE",
+   "place": {
+    "name": "Paderborn",
+    "lat": 51.7189,
+    "lon": 8.7575
+   },
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Net at Work, the Paderborn company behind the e-mail security product NoSpamProxy, reported a security incident in its NoSpamProxy Cloud shortly before Christmas 2026. According to reports on the company's statement, an attacker had access to the cloud infrastructure for a little over 24 hours. Customers were asked to secure the connection between the cloud service and their own mail servers; the company publishes updates on its website.",
+   "status_note": "Confirmed by NoSpamProxy's own incident page. Whether e-mails or customer data were read or copied is not yet known.",
+   "sources": [
+    {
+     "name": "NoSpamProxy incident page",
+     "url": "https://www.nospamproxy.de/de/sicherheitsvorfall-in-der-nospamproxy-cloud/",
+     "kind": "official"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/24/sicherheitsvorfaelle-bei-nospamproxy-und-seppmail-zum-23-12-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/wissenschaft/nospamproxy-cloud-angreifer-hatte-gut-24-stunden-zugriff-auf-infrastruktur/70702452",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.nospamproxy.de/de/sicherheitsvorfall-in-der-nospamproxy-cloud/"
+    }
+   ]
+  },
+  {
+   "id": "afterbuy-2026-12",
+   "date": "2026-12-17",
+   "org": "Afterbuy",
+   "title": "Afterbuy: cyberattack takes e-commerce software offline; online shops warned of possible data outflow",
+   "country": "DE",
+   "place": {
+    "name": "Fulda",
+    "lat": 50.5558,
+    "lon": 9.6808
+   },
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "postal addresses",
+    "email addresses",
+    "order details"
+   ],
+   "summary": "Afterbuy, a German software service that many online sellers use to manage orders from eBay, Amazon and their own shops, was hit by a cyberattack on 17 December 2026 and went offline in the middle of the Christmas business. The service was restarted step by step afterwards, heise reports. Because customer and order data of the shops' buyers may have been taken, sellers were advised to check their data-protection reporting duty (72 hours). Buyers of shops that use Afterbuy could receive phishing messages that quote real orders.",
+   "status_note": "The attack and outage were confirmed by Afterbuy; trade media report a likely data outflow, but its extent has not been published.",
+   "advice": [
+    "If a shop tells you its order system was affected, be wary of emails about payments, refunds or delivery problems that quote your order.",
+    "Pay only through the shop's usual checkout and never via a link in an unexpected message."
+   ],
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter",
+     "url": "https://wortfilter.de/hackerangriff-afterbuy/",
+     "kind": "news"
+    },
+    {
+     "name": "wortfilter (data outflow)",
+     "url": "https://wortfilter.de/afterbuy-datenpanne-melden/",
+     "kind": "news"
+    },
+    {
+     "name": "digital-magazin",
+     "url": "https://digital-magazin.de/afterbuy-cyberangriff-neustart-datenabfluss/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html"
+    }
+   ]
+  },
+  {
+   "id": "ccc-40c3-2026-12",
+   "date": "2026-12-26",
+   "org": "Chaos Computer Club (40C3)",
+   "title": "Chaos Computer Club: false warning e-mails sent to 40C3 participants through misused ticket system",
+   "country": "DE",
+   "place": {
+    "name": "Hamburg",
+    "lat": 53.5511,
+    "lon": 9.9937
+   },
+   "sector": "Other",
+   "type": "other",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "Shortly before the 40th Chaos Communication Congress (40C3) in Hamburg, unknown persons used an openly reachable interface of the Chaos Computer Club's request-tracking system to send false warning e-mails to more than 5,000 addresses, including the call to 'leave Hamburg'. According to heise, the organisers say the warning came from a troll and there was no real threat. The CCC closed the gap and informed those who received the mail.",
+   "status_note": "Confirmed by the CCC as reported by heise; there was no real threat.",
+   "sources": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
+     "kind": "news"
+    },
+    {
+     "name": "techzeitgeist",
+     "url": "https://www.techzeitgeist.de/ccc-40c3-falsche-warnmails-alte-tickets/",
+     "kind": "news"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html"
+    }
+   ]
   }
  ]
 }
