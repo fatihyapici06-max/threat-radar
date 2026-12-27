@@ -2533,6 +2533,40 @@
     "x-outage-2026-12: an Italian tech blog (pasqualepillitteri.it) attributes the X image/feed failures to a registrar 'clientHold' block on the twimg.com domain – single blog source, not added to the entry.",
     "Second sources: tedox, Oomnium, Galliker, Ti&m and INP Schweiz searched again – no independent second source found. Follow-up queue empty. No new official scam wave found beyond existing alerts (Christmas lull)."
    ]
+  },
+  {
+   "at": "2026-12-27T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 63,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 2
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "nexi-2026-12",
+    "jysk-2026-12"
+   ],
+   "updated": [
+    "eichstaett-2026-10",
+    "reichenau-rax-2026-10"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 2,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "nexi-2026-12 added as confirmed (Nexi blog post quoted by Reuters, 24-25 Dec; about 42,000 transactions per Nexi). Nexi's own blog URL was not visible in search results, so no official source is linked yet; countries of affected cards unknown – recheck.",
+    "jysk-2026-12 added as confirmed (JYSK informed about 30,000 Polish business customers per money.pl/xyz.pl; Greek, Spanish and Czech business customers also reported). The exact first-report date was not visible in snippets; 10 Dec 2026 is an estimate based on surrounding coverage (TNW roundup with Nestlé) – please correct if a page-opening run finds the date. Whether DACH business customers are affected is unknown.",
+    "Dead links: eichstaett (nordbayern.de) and reichenau-rax (kommunal.at) replaced with other outlets found by search. thenextweb.com and finanztip links flagged dead are still found by search (AXA HK, Verivox), so they were left as is – the 404s may be bot blocking by thenextweb.",
+    "Not added: Italian retailers Mondo Convenienza (15 Dec) and Unieuro Club (23 Dec) – number of affected customers not visible in snippets, so the 1-million neighbour-country rule cannot be checked; Polish clearing house KIR and LOT complaint system – local, numbers unknown. A nordkurier/aerzteblatt report of a renewed cyberattack on a hospital in Mecklenburg-Vorpommern could not be dated or named from snippets.",
+    "Open entries (Interhome, Euronics, Roche) still have no new statements. Weekly intro 2026-W52 already written; no change needed. No new official scam wave found beyond existing alerts."
+   ]
   }
  ]
 }

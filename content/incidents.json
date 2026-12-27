@@ -1,6 +1,120 @@
 {
  "items": [
   {
+   "id": "nexi-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "Nexi",
+   "title": "Nexi confirms hackers stole payment card data, in some cases including CVV codes",
+   "country": "IT",
+   "sector": "Finance",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "payment card numbers",
+    "card expiry dates",
+    "CVV security codes (some cards)"
+   ],
+   "summary": "The Italian payment company Nexi said in a company blog post around Christmas 2026 that attackers had stolen payment card data in a cyber incident, in some cases including the three-digit CVV security code, as Reuters and Italian media reported. Nexi later said about 42,000 card transactions were involved and that it is working with card schemes and banks to protect affected cardholders. Nexi is one of Europe's largest payment processors and also handles card payments for many shops in Germany, Austria and Switzerland; which countries' cards were affected was not visible in the reports.",
+   "status_note": "Confirmed by Nexi; the figure of about 42,000 transactions comes from Nexi as quoted by Italian financial media. The number of people and the countries affected are not known.",
+   "advice": [
+    "Check your card statements for payments you don't recognise, especially small test amounts.",
+    "If you see an unknown payment, call your bank or card issuer at once and have the card blocked.",
+    "Never give your card number, CVV or a confirmation code in reply to a call, SMS or email – banks and Nexi don't ask for them this way."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40455315",
+     "kind": "news"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206405/cyber-crime/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+     "kind": "news"
+    },
+    {
+     "name": "Soldionline (42,000 transactions)",
+     "url": "https://www.soldionline.it/notizie/azioni-italia/nexi-chiarisce-sul-cyber-incidente-coinvolte-42mila-transazioni",
+     "kind": "news"
+    },
+    {
+     "name": "Dr. Web Magazin",
+     "url": "https://www.drweb.de/nexi-hacker-kartendaten-42000-zahlungen/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.brecorder.com/news/40455315"
+    }
+   ]
+  },
+  {
+   "id": "jysk-2026-12",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "org": "JYSK",
+   "title": "JYSK: data and invoices of about 30,000 business customers accessed by unauthorised parties",
+   "country": "DK",
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 30000,
+   "records_basis": "estimated by xyz.pl (Poland only)",
+   "data_types": [
+    "company names",
+    "contact details",
+    "invoices",
+    "order details"
+   ],
+   "summary": "The Danish furniture and home retailer JYSK informed business customers in December 2026 that unauthorised parties had gained access to their data, according to Polish media such as money.pl and xyz.pl. About 30,000 business customers in Poland are reported affected, and Greek, Spanish and Czech media report that business customers and invoices in their countries were affected too. Czech reports warn that criminals could send fake invoices that look real but name a different bank account. JYSK has many stores in Switzerland, Germany and Austria; whether business customers there are affected was not visible in the reports.",
+   "status_note": "JYSK informed affected customers, according to several outlets; the 30,000 figure is for Poland as reported by Polish media. Private shoppers were not reported as affected.",
+   "advice": [
+    "If your company buys from JYSK, check every invoice that asks you to pay to a new or changed bank account – call JYSK on a known number before paying.",
+    "Be wary of emails that quote real JYSK orders or invoices and ask for logins or urgent payment."
+   ],
+   "sources": [
+    {
+     "name": "money.pl",
+     "url": "https://www.money.pl/biznes/jysk-informuje-o-wycieku-danych-nieuprawnione-podmioty-uzyskaly-dostep-7361094503045600a.html",
+     "kind": "news"
+    },
+    {
+     "name": "xyz.pl",
+     "url": "https://xyz.pl/dzieje-sie/jysk-poinformowal-o-wycieku-danych-30-tys-klientow-biznesowych-2128",
+     "kind": "news"
+    },
+    {
+     "name": "SecNews (Greece)",
+     "url": "https://www.secnews.gr/en/757938/jysk-b2b-cybernetics-timologia/",
+     "kind": "news"
+    },
+    {
+     "name": "aRecenze (Czech Republic)",
+     "url": "https://www.arecenze.cz/clanky/hackeri-maji-data-zakazniku-jysku-jde-o-30-tisic-firem-falesnou-fakturu-prozradi-jen-jiny-bankovni-ucet/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-27",
+   "history": [
+    {
+     "date": "2026-12-27",
+     "change": "Added",
+     "source": "https://www.money.pl/biznes/jysk-informuje-o-wycieku-danych-nieuprawnione-podmioty-uzyskaly-dostep-7361094503045600a.html"
+    }
+   ]
+  },
+  {
    "id": "totalenergies-be-2026-12",
    "date": "2026-12-24",
    "first_seen": "2026-12-27",
@@ -21996,8 +22110,8 @@
      "kind": "news"
     },
     {
-     "name": "nordbayern.de (dpa)",
-     "url": "https://www.nordbayern.de/bayern/hacker-erbeuteten-in-eichstatt-wohl-personliche-daten-1.15340670",
+     "name": "SAT.1 Bayern (newstime)",
+     "url": "https://newstime.joyn.de/themen/sat1-bayern/cyberangriff-in-eichstaett-hacker-erbeuteten-wohl-persoenliche-daten-211755",
      "kind": "news"
     },
     {
@@ -22008,7 +22122,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-22",
@@ -22279,14 +22393,14 @@
      "kind": "official"
     },
     {
-     "name": "Kommunal.at",
-     "url": "https://kommunal.at/cyberangriff-auf-reichenau-der-rax",
+     "name": "MeinBezirk.at",
+     "url": "https://www.meinbezirk.at/c-lokales/cyberangriff-in-reichenau-an-der-rax-wirft-fragen-auf_a8975790",
      "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-22",
