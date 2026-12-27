@@ -5937,11 +5937,6 @@
      "name": "GameStar",
      "url": "https://www.gamestar.de/artikel/,3464536.html",
      "kind": "news"
-    },
-    {
-     "name": "Finanztip",
-     "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
-     "kind": "news"
     }
    ],
    "checked": "2026-12-23",
@@ -5954,6 +5949,11 @@
     {
      "date": "2026-12-23",
      "change": "enriched: IBANs added to data types after reports on Verivox's confirmation; GameStar and Finanztip added; bank advice added"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://ms-aktuell.de/welt/verivox-datenleck-12-12-2026/"
     }
    ]
   },
@@ -11928,11 +11928,6 @@
    "summary": "Dutch telecom company Odido said criminals got into a customer contact system and had access to a file with data from 6.2 million accounts, including customers of its Ben brand. Depending on the customer, this includes name, address, phone number, email, bank account number, date of birth and passport or driving licence number. Odido said no passwords, call records or billing data were involved and its services kept working.",
    "sources": [
     {
-     "name": "Threat intelligence report (dev.to)",
-     "url": "https://dev.to/mark0_617b45cda9782a/16th-february-threat-intelligence-report-j1m",
-     "kind": "news"
-    },
-    {
      "name": "NOS",
      "url": "https://nos.nl/l/2602080",
      "kind": "news"
@@ -11975,6 +11970,11 @@
      "date": "2026-12-22",
      "change": "July 2026: Dutch police said they suspect Dutch hackers were involved in the breach",
      "source": "https://www.scworld.com/brief/dutch-police-suspect-dutch-hackers-in-odido-data-breach"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://nos.nl/l/2602080"
     }
    ],
    "checked": "2026-12-22",
@@ -12637,11 +12637,6 @@
      "kind": "news"
     },
     {
-     "name": "Malwarebytes",
-     "url": "https://www.malwarebytes.com/blog/news/2026/01/under-armour-ransomware-breach",
-     "kind": "researcher"
-    },
-    {
      "name": "Have I Been Pwned",
      "url": "https://haveibeenpwned.com/Breach/UnderArmour",
      "kind": "researcher"
@@ -12652,6 +12647,11 @@
     {
      "date": "2026-12-21",
      "change": "Added",
+     "source": "https://www.infosecurity-magazine.com/news/under-armour-investigates-data/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
      "source": "https://www.infosecurity-magazine.com/news/under-armour-investigates-data/"
     }
    ]
@@ -12785,11 +12785,6 @@
    "summary": "The European Space Agency confirmed that intruders got into a small number of servers outside its main network that were used for unclassified engineering collaboration. In two separate claims, attackers said they took about 200 GB and then about 500 GB of files. ESA has not confirmed these amounts. In January 2026 it said it was informing the judicial authorities so that a criminal investigation could start.",
    "sources": [
     {
-     "name": "Kaseya Week in Breach",
-     "url": "https://www.kaseya.com/blog/week-in-breach/",
-     "kind": "news"
-    },
-    {
      "name": "The Register",
      "url": "https://www.theregister.com/2026/01/07/european_space_agency_breach_criminal_probe/",
      "kind": "news"
@@ -12805,6 +12800,11 @@
     {
      "date": "2026-12-21",
      "change": "Added second sources; corrected the summary because the 700 GB total is the attackers' claim, not an ESA figure",
+     "source": "https://www.theregister.com/2026/01/07/european_space_agency_breach_criminal_probe/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
      "source": "https://www.theregister.com/2026/01/07/european_space_agency_breach_criminal_probe/"
     }
    ],
@@ -13194,11 +13194,6 @@
      "name": "Borns IT- und Windows-Blog",
      "url": "https://borncity.com/blog/2026/01/22/concept-net-gmbh-opfer-von-ransomware/",
      "kind": "news"
-    },
-    {
-     "name": "Conceptnet (status release)",
-     "url": "https://www.conceptnet.de/26-01-19-PM-Status.pdf",
-     "kind": "official"
     }
    ],
    "first_seen": "2026-12-22",
@@ -13214,6 +13209,11 @@
      "date": "2026-12-23",
      "change": "enriched: provider identified as Conceptnet (ransomware); Conceptnet's status release and Born's blog added",
      "source": "https://www.conceptnet.de/26-01-19-PM-Status.pdf"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://borncity.com/blog/2026/01/14/cyberangriffe-auf-eurail-b-v-idw-ssv-jahn-und-rewag-sowie-auf-sirenen-in-halle/"
     }
    ]
   },
@@ -13476,11 +13476,6 @@
      "kind": "news"
     },
     {
-     "name": "Landratsamt Main-Tauber-Kreis (recovery)",
-     "url": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-ist-nach-Cyberangriff-wieder-digital-erreichbar-Neue-Hardware-steht.php?ModID=255&FID=2894.37637.1&kat=,",
-     "kind": "official"
-    },
-    {
      "name": "Radio Ton",
      "url": "https://www.radioton.de/elf-wochen-nach-cyberangriff-vgmt-wieder-vollstaendig-arbeitsfaehig-864003/",
      "kind": "news"
@@ -13499,6 +13494,11 @@
      "date": "2026-12-23",
      "change": "enriched: status confirmed → resolved after the district office reported VGMT fully working again; sources added",
      "source": "https://www.radioton.de/elf-wochen-nach-cyberangriff-vgmt-wieder-vollstaendig-arbeitsfaehig-864003/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-und-Mobilit,ätszentrale-von-Cyberangriff-betroffen.php"
     }
    ]
   },
@@ -16712,11 +16712,6 @@
      "kind": "news"
     },
     {
-     "name": "Rituals (customer information)",
-     "url": "https://www.rituals.com/en-us/faq/data/",
-     "kind": "official"
-    },
-    {
      "name": "heise online",
      "url": "https://heise.de/-11267988",
      "kind": "news"
@@ -16735,6 +16730,11 @@
      "date": "2026-12-24",
      "change": "enriched: longer summary, company information page and heise added as sources",
      "source": "https://www.rituals.com/en-us/faq/data/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://techcrunch.com/2026/04/22/cosmetics-giant-rituals-confirms-data-breach-of-customer-membership-records/"
     }
    ]
   },
@@ -17916,11 +17916,6 @@
      "name": "nau.ch",
      "url": "https://www.nau.ch/ort/wil-sg/wil-sg-unbekannte-greifen-auf-web-shop-der-thurcom-zu-67158423",
      "kind": "news"
-    },
-    {
-     "name": "Wiler Nachrichten",
-     "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
-     "kind": "news"
     }
    ],
    "first_seen": "2026-12-22",
@@ -17935,6 +17930,11 @@
     {
      "date": "2026-12-24",
      "change": "enriched: summary rewritten, regional sources added; no information on customer data found"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://www.stadtwil.ch/news/cyberangriff-auf-die-website-der-thurcom"
     }
    ]
   },
@@ -20259,11 +20259,6 @@
      "kind": "news"
     },
     {
-     "name": "AOL",
-     "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
-     "kind": "news"
-    },
-    {
      "name": "WinFuture",
      "url": "https://winfuture.de/news,156919.html",
      "kind": "news"
@@ -20281,6 +20276,11 @@
     {
      "date": "2026-12-23",
      "change": "enriched: German report (WinFuture) added; summary expanded"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://tech.yahoo.com/social-media/articles/youtube-outage-thousands-users-claim-013307061.html"
     }
    ]
   },
@@ -21603,11 +21603,6 @@
      "kind": "news"
     },
     {
-     "name": "OECD AI incidents monitor",
-     "url": "https://oecd.ai/en/incidents/2026-07-19-9e55",
-     "kind": "news"
-    },
-    {
      "name": "Express Tribune",
      "url": "https://tribune.com.pk/story/2620215/is-chatgpt-down-massive-outage-leaves-users-locked-out-worldwide",
      "kind": "news"
@@ -21620,6 +21615,11 @@
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-is-down-worldwide/"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
      "source": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-is-down-worldwide/"
     }
    ]
@@ -21650,11 +21650,6 @@
    ],
    "sources": [
     {
-     "name": "Stadtwerke Windsbach",
-     "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach",
-     "kind": "official"
-    },
-    {
      "name": "Stadt Windsbach",
      "url": "https://www.windsbach.de/rathaus-service/das-rathaus-informiert/1125/cyberangriff-auf-die-it-der-stadtwerke-windsbach-wichtige-informationen",
      "kind": "official"
@@ -21673,6 +21668,11 @@
      "date": "2026-12-22",
      "change": "Added (history backfill)",
      "source": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
+     "source": "https://www.windsbach.de/rathaus-service/das-rathaus-informiert/1125/cyberangriff-auf-die-it-der-stadtwerke-windsbach-wichtige-informationen"
     }
    ]
   },
@@ -22371,11 +22371,6 @@
      "kind": "official"
     },
     {
-     "name": "nordbayern.de (dpa)",
-     "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
-     "kind": "news"
-    },
-    {
      "name": "Kommunaler Notbetrieb (13 Oct 2026)",
      "url": "https://kommunaler-notbetrieb.de/2026/10/13/kreisverwaltung-cham/",
      "kind": "researcher"
@@ -22388,6 +22383,11 @@
     {
      "date": "2026-12-22",
      "change": "Added (history backfill)",
+     "source": "https://www.landkreis-cham.de/aktuelles-nachrichten/alle-meldungen/cyberangriff-auf-landratsamt-cham-erfolgreich-abgewehrt"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "Removed a source link that no longer works",
      "source": "https://www.landkreis-cham.de/aktuelles-nachrichten/alle-meldungen/cyberangriff-auf-landratsamt-cham-erfolgreich-abgewehrt"
     }
    ]

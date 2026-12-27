@@ -1,68 +1,7 @@
 {
  "checked": "2026-12-27",
  "total": 1574,
- "dead": [
-  {
-   "id": "verivox-2026-12",
-   "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
-   "status": 404
-  },
-  {
-   "id": "odido-2026-02",
-   "url": "https://dev.to/mark0_617b45cda9782a/16th-february-threat-intelligence-report-j1m",
-   "status": 404
-  },
-  {
-   "id": "under-armour-2026-01",
-   "url": "https://www.malwarebytes.com/blog/news/2026/01/under-armour-ransomware-breach",
-   "status": 404
-  },
-  {
-   "id": "esa-2026-01",
-   "url": "https://www.kaseya.com/blog/week-in-breach/",
-   "status": 404
-  },
-  {
-   "id": "ssv-jahn-rewag-2026-01",
-   "url": "https://www.conceptnet.de/26-01-19-PM-Status.pdf",
-   "status": 404
-  },
-  {
-   "id": "vgmt-2026-01",
-   "url": "https://www.main-tauber-kreis.de/Landratsamt/Aktuelles/Pressemitteilungen/VGMT-ist-nach-Cyberangriff-wieder-digital-erreichbar-Neue-Hardware-steht.php?ModID=255&FID=2894.37637.1&kat=,",
-   "status": 404
-  },
-  {
-   "id": "rituals-2026-04",
-   "url": "https://www.rituals.com/en-us/faq/data/",
-   "status": 404
-  },
-  {
-   "id": "thurcom-2026-08",
-   "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
-   "status": 404
-  },
-  {
-   "id": "youtube-outage-2026-04",
-   "url": "https://www.aol.com/articles/youtube-restored-major-tuesday-night-052700237.html",
-   "status": 404
-  },
-  {
-   "id": "chatgpt-outage-2026-07",
-   "url": "https://oecd.ai/en/incidents/2026-07-19-9e55",
-   "status": 404
-  },
-  {
-   "id": "stadtwerke-windsbach-2026-07",
-   "url": "https://www.stadtwerke-windsbach.de/unternehmen/aktuelles/1716/cyberangriff-auf-die-it-der-stadtwerke-windsbach",
-   "status": 404
-  },
-  {
-   "id": "cham-district-2026-10",
-   "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
-   "status": 404
-  }
- ],
+ "dead": [],
  "suspect": [],
  "errors": [
   {
