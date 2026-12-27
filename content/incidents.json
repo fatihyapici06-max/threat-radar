@@ -935,11 +935,16 @@
      "name": "Borns IT-Blog",
      "url": "https://borncity.com/blog/2026/08/17/cyberangriff-auf-berliner-landesnetz-senatsverwaltungen-offline-14-8-2026/",
      "kind": "news"
+    },
+    {
+     "name": "Land Berlin (official)",
+     "url": "https://www.berlin.de/aktuelles/10700588-958090-nach-hackerangriff-akute-gefaehrdung-fue.html",
+     "kind": "official"
     }
    ],
    "first_seen": "2026-12-22",
-   "updated": "2026-12-22",
-   "checked": "2026-12-22",
+   "updated": "2026-12-28",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-22",
@@ -950,6 +955,11 @@
      "date": "2026-12-22",
      "change": "The attack on the Berlin state network was noticed on 14 August 2026; several Senate administrations went offline",
      "source": "https://borncity.com/blog/2026/08/17/cyberangriff-auf-berliner-landesnetz-senatsverwaltungen-offline-14-8-2026/"
+    },
+    {
+     "date": "2026-12-28",
+     "change": "Berlin's state government said the acute threat to the administration after the hack has been averted",
+     "source": "https://www.berlin.de/aktuelles/10700588-958090-nach-hackerangriff-akute-gefaehrdung-fue.html"
     }
    ]
   },
@@ -1949,7 +1959,7 @@
    ],
    "first_seen": "2026-12-22",
    "updated": "2026-12-22",
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-22",
@@ -2501,7 +2511,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "ms365-outage-dec-2026-12",
@@ -2960,7 +2970,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "place": {
     "name": "Dagmersellen",
     "lat": 47.2128,
@@ -5695,7 +5705,7 @@
      "kind": "researcher"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -5767,7 +5777,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -5905,7 +5915,7 @@
    "id": "verivox-2026-12",
    "date": "2026-12-03",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-23",
+   "updated": "2026-12-28",
    "org": "Verivox",
    "title": "Comparison site Verivox: customer data stolen, site later offline",
    "country": "DE",
@@ -5937,9 +5947,19 @@
      "name": "GameStar",
      "url": "https://www.gamestar.de/artikel/,3464536.html",
      "kind": "news"
+    },
+    {
+     "name": "Stadt-Bremerhaven.de (Caschys Blog)",
+     "url": "https://stadt-bremerhaven.de/verivox-cyber-angriff-kundendaten-wurden-kopiert/",
+     "kind": "news"
+    },
+    {
+     "name": "KRITIS-Cyber",
+     "url": "https://kritis-cyber.de/2026/12/07/cyberangriff-auf-verivox-kundendaten-und-ibans-gestohlen/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-28",
    "place": {
     "name": "Heidelberg",
     "lat": 49.3988,
@@ -5954,6 +5974,11 @@
      "date": "2026-12-27",
      "change": "Removed a source link that no longer works",
      "source": "https://ms-aktuell.de/welt/verivox-datenleck-12-12-2026/"
+    },
+    {
+     "date": "2026-12-28",
+     "change": "Added two further reports on the confirmed data theft as sources",
+     "source": "https://stadt-bremerhaven.de/verivox-cyber-angriff-kundendaten-wurden-kopiert/"
     }
    ]
   },
@@ -9096,7 +9121,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -11194,7 +11219,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-26",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "place": {
     "name": "Hildesheim",
     "lat": 52.1508,
@@ -24403,7 +24428,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-25",
@@ -24814,7 +24839,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-26",
@@ -25074,7 +25099,7 @@
    ],
    "first_seen": "2026-12-27",
    "updated": "2026-12-27",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-27",
@@ -25121,6 +25146,55 @@
      "date": "2026-12-27",
      "change": "Added",
      "source": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html"
+    }
+   ]
+  },
+  {
+   "id": "vodafonethree-2026-12",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "VodafoneThree",
+   "title": "VodafoneThree: cyberattack gives access to limited details of fewer than 25,000 UK customers",
+   "country": "GB",
+   "sector": "Telecom",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "records": 25000,
+   "records_basis": "confirmed",
+   "data_types": [
+    "limited customer details (not specified)"
+   ],
+   "summary": "VodafoneThree, the UK mobile operator formed from the merger of Vodafone and Three, said on 27 December 2026 that it had been hit by a cyberattack in which attackers accessed limited information about some customers. According to reports, fewer than 25,000 UK customers are affected. The company has not said exactly which details were taken or how the attackers got in. Vodafone customers in Germany, Switzerland and Austria are not reported to be affected.",
+   "status_note": "Attack confirmed by the company; the figure of fewer than 25,000 customers is an upper limit given in reports.",
+   "advice": [
+    "If you are a Vodafone or Three customer in the UK, watch for calls, texts or emails that mention your contract and ask for passwords, PINs or payment.",
+    "Never share one-time codes; contact the operator yourself through its app or the number on your bill."
+   ],
+   "sources": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/vodafonethree-hit-cyberattack-uk-faces-180149036.html",
+     "kind": "news"
+    },
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/27/vodafone-cyber-attack-december-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "ms-aktuell",
+     "url": "https://ms-aktuell.de/welt/vodafone-cyberangriff-27-12-2026/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added",
+     "source": "https://www.yahoo.com/news/world/articles/vodafonethree-hit-cyberattack-uk-faces-180149036.html"
     }
    ]
   }

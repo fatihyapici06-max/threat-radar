@@ -2639,6 +2639,43 @@
     "Not added (needs owner decision or more evidence): konfipay (cisbox EBICS payment software, DE) security incident reported only by IT blogs s-edv/blogspan and a BornCity roundup; Blackboard (Anthology, US) LMS taken offline worldwide after unauthorised access – US edtech, few DACH users, so outside scope; Redsys (Spain, up to 500,000 bank cards, mid-December) – Spain is not on the neighbour list and below 10 million; Austrian Academy of Sciences (ÖAW) notice about a data leak at an external provider affecting former staff – date not visible in snippets.",
     "Open entries (Interhome, Euronics, Roche) still have no new statements. Second sources: the five single-source entries were already rechecked today, no new second source found. Follow-ups: no due candidates. History backfill (March 2026, 18 entries): searches found only incidents already tracked or from 2025 – nothing added. Weekly intro 2026-W52 already written; summaries unchanged."
    ]
+  },
+  {
+   "at": "2026-12-28T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 58,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "vodafonethree-2026-12"
+   ],
+   "updated": [
+    "berlin-senate-2026-09",
+    "verivox-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 1,
+   "followups": [
+    "berlin-senate-2026-09"
+   ],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "card-sms-stuttgart-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "vodafonethree-2026-12: the 'fewer than 25,000 customers' figure and the description 'limited information' come from news reports (Guardian quote via aggregators, Yahoo, ms-aktuell); the company's own statement URL was not visible in search results – add it when found.",
+    "Universität Wien: derstandard reports a cyberattack on an IT service provider of the University of Vienna (story 3000000355836), but the date and details were not visible in snippets – not added; please check whether it is new (December 2026) and whether it is linked to the Matrix42 case already tracked.",
+    "Not added: Signal Iduna, Hanseatic Bank, the town of Bocholt and several Swiss authorities switched off portals or websites over the holidays as a precaution (no attack reported). This is a trend worth a guide or weekly-intro mention, not an incident.",
+    "Update pass: no new statements found for Interhome, Euronics, Roche, Deutz SerDia, Hugendubel, Afterbuy or Booking.com – only 'checked' set. Second sources: tedox, Galliker and Oomnium still single-source (no further coverage in search results).",
+    "Weekly intro 2026-W52 already written by an earlier run; left unchanged. Summaries, history backfill and HIBP not done this run (night run, time spent on discovery)."
+   ]
   }
  ]
 }

@@ -795,6 +795,40 @@
      "url": "https://www.snb.ch/de/srv/disclaimer_e-mails"
     }
    ]
+  },
+  {
+   "id": "card-sms-stuttgart-2026-12",
+   "date": "2026-12-23",
+   "title": "Fake card-security texts: Stuttgart man loses several hundred thousand euros",
+   "channel": "SMS, sometimes followed by a phone call",
+   "impersonates": "Banks and credit card issuers",
+   "related": null,
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "looks_like": "A text that looks genuine – often in the same thread as real messages from your bank – says your card or account has been blocked or a suspicious payment needs to be checked, and links to a page that looks like your bank's. Whatever you type there, or confirm in your banking app afterwards, lets the criminals make payments in your name.",
+   "do": [
+    "Don't tap links in texts about blocked cards or suspicious payments – open your banking app or website yourself.",
+    "Never confirm a payment or a 'release' in your banking app that you didn't start yourself.",
+    "If you entered details, call your bank's emergency number or the card blocking line (in Germany 116 116) at once and report it to the police."
+   ],
+   "basis": "Police warning: Stuttgart police reported on 23 December 2026 that a 50-year-old lost several hundred thousand euros after a deceptively real text message; several transactions were made in his name.",
+   "sources": [
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/mehrere-transaktionen-durchgefuehrt-betruegerische-sms-50-jaehriger-um-mehrere-hunderttausend-euro-gebracht-79892307.html"
+    },
+    {
+     "name": "Schwäbische Zeitung",
+     "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/taeuschend-echte-sms-betrueger-erbeuten-hunderttausende-euro-5108242"
+    },
+    {
+     "name": "news.de (police report Stuttgart-Süd)",
+     "url": "https://www.news.de/lokales/860294653/blaulicht-news-polizei-einsatz-stuttgart-sued-23-12-26-betrug-heute/1/"
+    }
+   ]
   }
  ]
 }

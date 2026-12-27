@@ -151,3 +151,5 @@ country=DE|Hey, bist du das wirklich auf diesem Foto? 😳 Schau mal: foto-ansic
 country=AT|Hallo! Ich hab ein Video von dir gefunden, unglaublich. Hier ansehen: whats-video-viewer.click – zur Verifizierung bitte Telefonnummer und den angezeigten Kopplungscode in WhatsApp eingeben.
 country=AT|Skipass-Aktion nur heute: Saisonkarte Gerlitzen & Nassfeld -25%! Nur noch 12 Tickets verfügbar, Angebot endet in 01:45:10. Jetzt sichern und per Sofortüberweisung bezahlen: skipass-rabatt-alpen.shop
 country=DE|Winter-Deal: Tageskarten für Ischgl, Sölden und Kitzbühel 25% günstiger! Nur per Vorkasse/Überweisung, Ticket kommt per E-Mail. Bestellen unter alpen-skitickets-sale.store
+country=DE|Ihre Kreditkarte wurde aus Sicherheitsgründen vorübergehend gesperrt. Verdächtige Zahlung über 1.249,00 EUR. Bitte bestätigen Sie umgehend Ihre Identität: karten-sicherheit-pruefen.info
+country=DE|Sparkasse: Ungewöhnliche Aktivität auf Ihrem Konto erkannt. Zur Vermeidung einer Sperrung jetzt verifizieren: konto-freigabe-online.top
