@@ -1,334 +1,15 @@
 {
  "checked": "2026-12-27",
- "total": 1531,
- "dead": [],
- "errors": [
-  {
-   "id": "yahoo-mail-outage-2026-12",
-   "url": "https://www.it-daily.net/shortnews/yahoo-mail-streikt",
-   "status": 500
-  },
-  {
-   "id": "berlin-senate-2026-09",
-   "url": "https://de.euronews.com/2026/09/05/mega-datenleck-berlin-hochsensible-staatsdaten-darknet",
-   "status": 406
-  },
-  {
-   "id": "ionos-2026-12",
-   "url": "https://www.it-daily.net/shortnews/ionos-angriff-public-cloud",
-   "status": 500
-  },
-  {
-   "id": "klinikum-chemnitz-2026-12",
-   "url": "https://www.it-daily.net/shortnews/hacker-klinikum-chemnitz",
-   "status": 500
-  },
-  {
-   "id": "abz-dental-billing-2026-12",
-   "url": "https://www.it-daily.net/shortnews/hackerangriff-zahnarzt-rechnungen",
-   "status": 500
-  },
-  {
-   "id": "konami-2026-12",
-   "url": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
-   "status": 504
-  },
-  {
-   "id": "efj-cantons-2026-12",
-   "url": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/elektronische-fischerei-und-jagdverwaltung-derzeit-nicht-verfuegbar/",
-   "status": "ConnectTimeout"
-  },
-  {
-   "id": "yodobashi-2026-12",
-   "url": "https://global.yodobashi/announcement/2382/",
-   "status": "ReadTimeout"
-  },
-  {
-   "id": "apexx-airlines-2026-12",
-   "url": "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers",
-   "status": "ReadTimeout"
-  },
-  {
-   "id": "webgo-2026-12",
-   "url": "https://www.it-daily.net/shortnews/angriffswelle-kontist-clark-webgo",
-   "status": 500
-  },
-  {
-   "id": "ochsner-dosenbach-2026-11",
-   "url": "https://www.it-daily.net/shortnews/kundendaten-snipes-abgegriffen",
-   "status": 500
-  },
-  {
-   "id": "nitori-2026-11",
-   "url": "https://www.nitori-net.jp/ec/notices/info261109/",
-   "status": "ReadTimeout"
-  },
-  {
-   "id": "dk-cpr-2026-10",
-   "url": "https://de.euronews.com/2026/11/27/danemark-achtzehnjahriger-nach-datenleck-mit-11000-cpr-eintragen-festgenommen",
-   "status": 406
-  },
-  {
-   "id": "deloitte-2026-12",
-   "url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
-   "status": 504
-  },
-  {
-   "id": "bdh-klinik-greifswald-2026-02",
-   "url": "https://www.it-daily.net/shortnews/patiente-bdh-klinik-hacker-erpresst",
-   "status": 500
-  },
-  {
-   "id": "klinikum-dessau-2026-01",
-   "url": "https://www.pharmazeutische-zeitung.de/notaufnahme-von-klinik-in-dessau-abgemeldet-161594/",
-   "status": "ReadTimeout"
-  },
-  {
-   "id": "klinikum-dessau-2026-01",
-   "url": "https://www.it-daily.net/shortnews/it-stoerung-klinik-dessau-behoben",
-   "status": 500
-  },
-  {
-   "id": "heinsberg-2026-01",
-   "url": "https://www.it-daily.net/?p=167638",
-   "status": 500
-  },
-  {
-   "id": "endesa-2026-01",
-   "url": "https://www.incibe.es/ciudadania/avisos/endesa-notifica-sus-clientes-una-filtracion-de-datos-personales",
-   "status": "ConnectTimeout"
-  },
-  {
-   "id": "x-outages-2026-01",
-   "url": "https://new.intellinews.com/articles/x-platform-suffers-second-major-outage-in-week-affecting-thousands-globally-420578",
-   "status": "ConnectionError"
-  },
-  {
-   "id": "werkstatt-bremen-2026-02",
-   "url": "https://www.it-daily.net/shortnews/hackerangriff-it-polizei-beweisstelle",
-   "status": 500
-  },
-  {
-   "id": "de-signal-phishing-2026-02",
-   "url": "https://www.verfassungsschutz.de/SharedDocs/kurzmeldungen/DE/2026/2026-02-06-gemeinsamer-sicherheitshinweis-phishing.html",
-   "status": 400
-  },
-  {
-   "id": "adidas-2026-02",
-   "url": "https://www.it-daily.net/shortnews/adidas-stolpert-drittanbieter",
-   "status": 500
-  },
-  {
-   "id": "autovista-2026-04",
-   "url": "https://www.it-daily.net/shortnews/ransomware-angriff-autovista",
-   "status": 500
-  },
-  {
-   "id": "arwini-2026-05",
-   "url": "https://www.aerztezeitung.de/Wirtschaft/Praxis-und-Patientendaten-gehackt-KV-Niedersachsen-und-Ministerium-raten-zur-Vorsicht-463245.html",
-   "status": "ConnectTimeout"
-  },
-  {
-   "id": "github-2026-05",
-   "url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
-   "status": 504
-  },
-  {
-   "id": "oranienburg-2026-06",
-   "url": "https://www.it-daily.net/shortnews/cyberangriff-stadt-oranienburg",
-   "status": 500
-  },
-  {
-   "id": "gsw-kamen-2026-07",
-   "url": "https://www.it-daily.net/shortnews/hackerangriff-60-000-gsw-kunden",
-   "status": 500
-  },
-  {
-   "id": "zego-2026-07",
-   "url": "https://www.it-daily.net/shortnews/cyberangriff-zego-insolvenz",
-   "status": 500
-  },
-  {
-   "id": "lecos-leipzig-2026-07",
-   "url": "https://www.it-daily.net/shortnews/leipzig-meldet-datenklau-diese-einrichtungen-sind-betroffen",
-   "status": 500
-  },
-  {
-   "id": "liechtenstein-justice-2026-08",
-   "url": "https://euronews.com/my-europe/2026/08/03/cyberattack-hits-liechtensteins-anti-money-laundering-data-register-vaduz-says",
-   "status": 406
-  },
-  {
-   "id": "ch-vehicle-owner-data-2026-08",
-   "url": "https://www.ag.ch/media/kanton-aargau/portal/aktuell/medien/aktuelle-medienmitteilungen/2026/dokumente/260828-qa-datenabfluss.pdf",
-   "status": 473
-  },
-  {
-   "id": "quantum-systems-2026-11",
-   "url": "https://de.euronews.com/2026/11/13/bundeswehr-besorgt-nach-cyberangriff-auf-deutschen-drohnen-hersteller-quantum",
-   "status": 406
-  },
-  {
-   "id": "deutsche-bank-leak-2026-11",
-   "url": "https://www.euronews.com/2026/11/18/data-watchdog-probes-massive-deutsche-bank-leak-of-15m-files",
-   "status": 406
-  },
-  {
-   "id": "bundestag-signal-2026-04",
-   "url": "https://www.euronews.com/2026/04/26/germany-suspects-russia-of-signal-phishing-attacks-targeting-politicians",
-   "status": 406
-  },
-  {
-   "id": "saarland-uni-2026-06",
-   "url": "https://www.it-daily.net/shortnews/hacker-moodle-erpresst-hochschule",
-   "status": 500
-  },
-  {
-   "id": "netze-bw-2026-07",
-   "url": "https://www.it-daily.net/shortnews/kundendaten-netze-bw-stuttgart-netze",
-   "status": 500
-  },
-  {
-   "id": "uni-halle-2026-10",
-   "url": "https://pressemitteilungen.pr.uni-halle.de/index.php?modus=pmanzeige&pm_id=6144",
-   "status": "SSLError"
-  },
-  {
-   "id": "uni-leipzig-2026-10",
-   "url": "https://www.it-daily.net/shortnews/hackerangriff-legt-universitaet-leipzig-lahm",
-   "status": 500
-  },
-  {
-   "id": "leclerc-2026-12",
-   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-afp-0aede469e8356e4491d2411ea1c2babfc9038cf7",
-   "status": "ConnectTimeout"
-  },
-  {
-   "id": "fnac-darty-2026-12",
-   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-afp-08fcfb2aff2feebd54de44b924b8ee35de6c5c21",
-   "status": "ConnectTimeout"
-  },
-  {
-   "id": "die-linke-berlin-2026-12",
-   "url": "https://www.it-daily.net/shortnews/hacker-linke-landesverband",
-   "status": 500
-  },
-  {
-   "id": "daad-2026-12",
-   "url": "https://forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
-   "status": "SSLError"
-  },
-  {
-   "id": "daad-2026-12",
-   "url": "https://www.it-daily.net/shortnews/cyberangriff-daad",
-   "status": 500
-  },
-  {
-   "id": "intersport-de-2026-12",
-   "url": "https://www.it-daily.net/shortnews/intersport-hackerangriff-kopiert",
-   "status": 500
-  }
- ],
- "blocked": 96,
- "suspect": [
-  {
-   "id": "orlen-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "atlascopco-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "axa-hk-2026-12",
-   "url": "https://thenextweb.com/news/axa-finds-unauthorised-access-to-some-hong-kong-and-macau-client-data",
-   "status": 404
-  },
-  {
-   "id": "apexx-airlines-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "changi-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "hashicorp-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "munichre-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "munichre-2026-12",
-   "url": "https://thenextweb.com/news/munich-re-cyberattack-ergo-dkv-systems-offline",
-   "status": 404
-  },
-  {
-   "id": "state-dept-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "agco-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "stanchart-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "lges-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
-  {
-   "id": "woolworths-2026-12",
-   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
-   "status": 404
-  },
+ "total": 1574,
+ "dead": [
   {
    "id": "verivox-2026-12",
    "url": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/",
    "status": 404
   },
   {
-   "id": "tower-records-jp-2026-11",
-   "url": "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records",
-   "status": 404
-  },
-  {
-   "id": "deloitte-2026-12",
-   "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people",
-   "status": 404
-  },
-  {
-   "id": "msg-2026-06",
-   "url": "https://thenextweb.com/news/shinyhunters-madison-square-garden-45gb-data-leak-facial-recognition",
-   "status": 404
-  },
-  {
-   "id": "meta-outage-2026-06",
-   "url": "https://thenextweb.com/news/meta-outage-facebook-instagram-whatsapp-down",
-   "status": 404
-  },
-  {
    "id": "odido-2026-02",
    "url": "https://dev.to/mark0_617b45cda9782a/16th-february-threat-intelligence-report-j1m",
-   "status": 404
-  },
-  {
-   "id": "rhb-vereina-2026-01",
-   "url": "https://www.rsi.ch/s/4307287",
    "status": 404
   },
   {
@@ -357,16 +38,6 @@
    "status": 404
   },
   {
-   "id": "github-2026-05",
-   "url": "https://thenextweb.com/news/github-confirms-hackers-stole-thousands-of-internal-code-repositories-after-employee-installed-a-poisoned-vs-code-extension",
-   "status": 404
-  },
-  {
-   "id": "meta-outage-2026-07",
-   "url": "https://thenextweb.com/news/facebook-instagram-sunday-outage",
-   "status": 404
-  },
-  {
    "id": "thurcom-2026-08",
    "url": "https://www.wilernachrichten.ch/wil-/-zuzwil/detail/cyberangriff-auf-thurcom-website",
    "status": 404
@@ -387,24 +58,238 @@
    "status": 404
   },
   {
-   "id": "meta-outage-2026-09",
-   "url": "https://thenextweb.com/news/facebook-instagram-outage-downdetector-september",
-   "status": 404
-  },
-  {
-   "id": "eichstaett-2026-10",
-   "url": "https://www.nordbayern.de/bayern/hacker-erbeuteten-in-eichstatt-wohl-personliche-daten-1.15340670",
-   "status": 404
-  },
-  {
    "id": "cham-district-2026-10",
    "url": "https://www.nordbayern.de/bayern/cyberangriff-auf-landratsamt-cham-1.15314468",
    "status": 404
+  }
+ ],
+ "suspect": [],
+ "errors": [
+  {
+   "id": "berlin-senate-2026-09",
+   "url": "https://de.euronews.com/2026/09/05/mega-datenleck-berlin-hochsensible-staatsdaten-darknet",
+   "status": 406
   },
   {
-   "id": "reichenau-rax-2026-10",
-   "url": "https://kommunal.at/cyberangriff-auf-reichenau-der-rax",
-   "status": 404
+   "id": "rolex-2026-12",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "transa-2026-12",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "eurostar-2026-12",
+   "url": "https://cybersecuritynews.com/eurostar-hacked",
+   "status": 520
+  },
+  {
+   "id": "sig-2026-12",
+   "url": "https://latele.ch/articles/geneve-les-sig-victimes-d-un-vol-de-donnees-de-clients",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "us-doj-2026-12",
+   "url": "https://securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability",
+   "status": 504
+  },
+  {
+   "id": "tl-lausanne-2026-12",
+   "url": "https://latele.ch/articles/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "titlis-2026-12",
+   "url": "https://www.watson.ch/digital/datenschutz/191617342-titlisbahnen-von-cybervorfall-betroffen-online-ticketverkauf-offline",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "konami-2026-12",
+   "url": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+   "status": 504
+  },
+  {
+   "id": "efj-cantons-2026-12",
+   "url": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/elektronische-fischerei-und-jagdverwaltung-derzeit-nicht-verfuegbar/",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "yodobashi-2026-12",
+   "url": "https://global.yodobashi/announcement/2382/",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "apexx-airlines-2026-12",
+   "url": "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "nestle-2026-12",
+   "url": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+   "status": 504
+  },
+  {
+   "id": "dhl-2026-12",
+   "url": "https://www.dhl.com/de-de/home/wichtige-informationen/2026/statement-zu-einem-unbefugten-datenzugriff-durch-dritte.html",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "valais-zmlp-2026-12",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-digitec-galaxus-bestaetigt-datendiebstahl",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "avant-2026-12",
+   "url": "https://securityweek.com/avant-data-breach-impacts-close-to-11-million-people",
+   "status": 504
+  },
+  {
+   "id": "woolworths-2026-12",
+   "url": "https://itnews.com.au/news/woolworths-group-customer-database-breached-630876",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "dk-cpr-2026-10",
+   "url": "https://www.securityweek.com/8-8-million-impacted-by-data-breach-at-denmarks-central-person-register/amp/",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "dk-cpr-2026-10",
+   "url": "https://de.euronews.com/2026/11/27/danemark-achtzehnjahriger-nach-datenleck-mit-11000-cpr-eintragen-festgenommen",
+   "status": 406
+  },
+  {
+   "id": "fbi-shinyhunters-2026-09",
+   "url": "https://www.securityweek.com/fbi-blames-contractors-missed-patch-for-shinyhunters-breach/",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "pentagon-2026-09",
+   "url": "https://www.securityweek.com/pentagon-personnel-agency-data-breach-impacts-3-million-people/",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "deloitte-2026-12",
+   "url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+   "status": 504
+  },
+  {
+   "id": "martigny-combe-2026-08",
+   "url": "https://latele.ch/articles/violation-de-la-securite-des-donnees-a-martigny-combe-vs",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "abbott-2026-12",
+   "url": "https://securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people",
+   "status": 504
+  },
+  {
+   "id": "vetroz-2026-04",
+   "url": "https://latele.ch/articles/cyberattaque-a-vetroz-plainte-penale-deposee-contre-le-groupe-akira",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "vetroz-2026-04",
+   "url": "https://latele.ch/articles/situation-en-cours-de-normalisation-a-vetroz-apres-une-cyberattaque",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "trisa-2026-02",
+   "url": "https://www.watson.ch/schweiz/digital/897795667-hacker-erpressen-schweizer-zahnbuerstenhersteller-trisa",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "x-outages-2026-01",
+   "url": "https://new.intellinews.com/articles/x-platform-suffers-second-major-outage-in-week-affecting-thousands-globally-420578",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "de-signal-phishing-2026-02",
+   "url": "https://www.verfassungsschutz.de/SharedDocs/kurzmeldungen/DE/2026/2026-02-06-gemeinsamer-sicherheitshinweis-phishing.html",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "sunrise-outage-2026-04",
+   "url": "https://www.watson.ch/schweiz/digital/219106252-sunrise-meldet-stoerung-ist-wieder-behoben",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "rituals-2026-04",
+   "url": "https://www.retaildetail.eu/news/beauty-care/hackers-steal-customer-data-from-rituals/",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "arwini-2026-05",
+   "url": "https://www.aerztezeitung.de/Wirtschaft/Praxis-und-Patientendaten-gehackt-KV-Niedersachsen-und-Ministerium-raten-zur-Vorsicht-463245.html",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "liechtenstein-justice-2026-08",
+   "url": "https://euronews.com/my-europe/2026/08/03/cyberattack-hits-liechtensteins-anti-money-laundering-data-register-vaduz-says",
+   "status": 406
+  },
+  {
+   "id": "ch-vehicle-owner-data-2026-08",
+   "url": "https://www.ag.ch/media/kanton-aargau/portal/aktuell/medien/aktuelle-medienmitteilungen/2026/dokumente/260828-qa-datenabfluss.pdf",
+   "status": 473
+  },
+  {
+   "id": "quantum-systems-2026-11",
+   "url": "https://de.euronews.com/2026/11/13/bundeswehr-besorgt-nach-cyberangriff-auf-deutschen-drohnen-hersteller-quantum",
+   "status": 406
+  },
+  {
+   "id": "deutsche-bank-leak-2026-11",
+   "url": "https://www.euronews.com/2026/11/18/data-watchdog-probes-massive-deutsche-bank-leak-of-15m-files",
+   "status": 406
+  },
+  {
+   "id": "bundestag-signal-2026-04",
+   "url": "https://www.euronews.com/2026/04/26/germany-suspects-russia-of-signal-phishing-attacks-targeting-politicians",
+   "status": 406
+  },
+  {
+   "id": "ey-2026-07",
+   "url": "https://www.securityweek.com/shinyhunters-claims-ernst-young-hack/amp/",
+   "status": "ReadTimeout"
+  },
+  {
+   "id": "uni-halle-2026-10",
+   "url": "https://pressemitteilungen.pr.uni-halle.de/index.php?modus=pmanzeige&pm_id=6144",
+   "status": "SSLError"
+  },
+  {
+   "id": "leclerc-2026-12",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/e-leclerc-cible-par-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-afp-0aede469e8356e4491d2411ea1c2babfc9038cf7",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "vaudoise-2026-12",
+   "url": "https://versicherungsmonitor.de/2026/12/22/datendiebstahl-beim-schweizer-versicherer-vaudoise/",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "fnac-darty-2026-12",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-afp-08fcfb2aff2feebd54de44b924b8ee35de6c5c21",
+   "status": "ConnectTimeout"
+  },
+  {
+   "id": "daad-2026-12",
+   "url": "https://forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
+   "status": "SSLError"
+  },
+  {
+   "id": "mcdrogerie-benu-2026-12",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/496618544-online-shops-mcdrogerie-und-benu-ch-melden-datenabfluss",
+   "status": "ConnectionError"
+  },
+  {
+   "id": "interdiscount-2026-12",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-interdiscount-opfer-von-angriff",
+   "status": "ConnectionError"
   }
- ]
+ ],
+ "blocked": 111
 }
