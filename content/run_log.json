@@ -2712,6 +2712,42 @@
     "Update pass: no new statements for Roche, Interhome, Euronics or Nius; 'checked' set. Second sources: Ti&m, INP Schweiz and Galliker still single-source (only the existing article appears in results). History backfill: March 2026 (18 entries) searched again via ComputerWeekly KW10–13 and LeakWatch roundups – only tracked or out-of-scope cases visible.",
     "Scam-checker feedback stats (Monday task) not read: it requires opening ai.cyber-warning.ch, which this run may not do (WebSearch only). Weekly intro 2026-W52 already written; summaries unchanged; no new HIBP matches checked."
    ]
+  },
+  {
+   "at": "2026-12-28T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 62,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "yodeck-2026-12"
+   ],
+   "updated": [
+    "fbi-hr-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "sector:retail"
+   ],
+   "problems": [
+    "yodeck-2026-12 added as 'reported' (Help Net Security, Cloud Security Alliance, retail-news.de, mobiflip): digital-signage SaaS breach that blanked shop screens. Country set to GR (Yodeck staff are in Athens per job listings) – the company's own notice was not visible in search results; please confirm the country and add the official notice if you open pages. Included under the 'everyday equipment people notice' rule; owner may disagree on scope.",
+    "Correction to earlier run logs: THE LÄND (Baden-Württemberg state shop) is NOT in the tracker. The attack was in December 2025 (borncity 2 Jan 2026, heise -11127464), so it falls before the tracker's start – not added; owner decision whether to add it for January 2026.",
+    "Not added (scope): Charter Communications / Spectrum (US) – 4.9 million accounts confirmed (in HIBP as 'Charter'), 42 million claimed by ShinyHunters, around late May/June 2026; below the 10-million confirmed threshold and not a DACH brand. Rogers/Fido (Canada, March 2026) and Navia (US) also out of scope.",
+    "hugging-face-2026-07: its first source is a Bright Defense page whose URL slug is 'ivanti-data-breach' – probably a wrong or changing list page; the entry is still supported by the OpenAI report and BleepingComputer. Please check and remove that source if it doesn't mention Hugging Face.",
+    "Summaries backlog: 42 country/sector/company pages meet the page thresholds but have no summary (e.g. sector:software, sector:healthcare, country:fr, country:us, company:microsoft). This run wrote sector:retail only; more will follow in later runs.",
+    "Update pass: no new statements for Interhome, Euronics, Roche or the FBI HR breach. Second sources: INP Schweiz, tedox, Oomnium, Galliker and Ti&m still single-source. No dead links in link_report. Follow-ups: no entries due. History backfill (March 2026, 18 entries): roundup and DACH searches only returned tracked or out-of-scope cases (Detmold and Untereisesheim are from 2025).",
+    "Weekly intro 2026-W52 already exists; no new scam alerts this run (enough alerts this week; no new official warning found). Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch."
+   ]
   }
  ]
 }

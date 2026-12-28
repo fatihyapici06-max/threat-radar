@@ -35,6 +35,11 @@
    "key": "country:at",
    "text": "Austria's recorded incidents in 2026 are dominated by hotel booking software. Breaches at Seekda (Vienna), at an interface partner of Feratel (Innsbruck) and at a service provider of the Falkensteiner hotel group exposed guests' names, contact details and travel dates, and scammers then wrote to guests by email and WhatsApp asking for card details.\n\nIn December the State Protection and Intelligence Directorate (DSN) was hit via a Microsoft flaw, cable-car maker Doppelmayr cut its systems off the internet after an attack, the International Biathlon Union confirmed that athlete and staff data was stolen, and Carinthian energy supplier Kelag said up to 240,000 customer records were affected, some with bank details.\n\nWhat to do: a real hotel or energy supplier will not ask for card details by WhatsApp or with a short deadline – check with the company on the number from its official website before paying anything.",
    "updated": "2026-12-25"
+  },
+  {
+   "key": "sector:retail",
+   "text": "Retail is one of the most affected sectors in the tracker, with 75 incidents, almost half of them in December 2026. Many retailers were hit through service providers rather than their own shops: IKEA in Germany and Switzerland (about 723,000 Swiss customers) lost data at the review provider Yotpo, while toom and Intersport confirmed, and Euronics was reported, to be affected through a loyalty-card provider. Others confirmed direct attacks on their online shops, including OBI, Hagemeyer (about 56,000 customers), Douglas, Birkenstock, Interdiscount, Visilab, McDrogerie and Benu.ch, and HelloFresh.\n\nIn most cases names, contact details and order or loyalty data were taken. What to do: expect fake messages that quote a real order, delivery or bonus programme. Do not click links in them; log in through the shop's own app or website and change your password if the shop asks you to.",
+   "updated": "2026-12-28"
   }
  ]
 }

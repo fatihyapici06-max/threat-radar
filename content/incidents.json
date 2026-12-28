@@ -4292,7 +4292,7 @@
      "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
     }
    ],
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "rhb-2026-12",
@@ -25240,6 +25240,62 @@
      "date": "2026-12-28",
      "change": "Added (history backfill)",
      "source": "https://www.idos-research.de/en/about-us/technical-security-incident-july-2026-idos/"
+    }
+   ]
+  },
+  {
+   "id": "yodeck-2026-12",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "Yodeck",
+   "title": "Yodeck: attackers break into digital-signage cloud, advertising screens in shops go blank",
+   "country": "GR",
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "reported",
+   "confidence": 75,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "phone numbers",
+    "addresses"
+   ],
+   "summary": "Attackers got into the cloud platform of Yodeck, a provider of software for advertising and information screens used by shops, restaurants and offices, shortly before Christmas 2026. According to Help Net Security and a Cloud Security Alliance research note, they used the platform to push malicious code to the small computers that run customers' screens, which then showed blank pictures and were reportedly used to mine cryptocurrency. Customer account details such as names, e-mail addresses, phone numbers and addresses were reported to be exposed. German retail media reported that shop screens suddenly stopped working; the service was reportedly restored after about three days.",
+   "status_note": "Reported by several specialist outlets; Yodeck's own notice was not visible in search results, and the number of affected customers and screens is not known.",
+   "advice": [
+    "If your business uses Yodeck, restart the screen players, change your Yodeck password and check any connected integrations as the provider recommends.",
+    "Be careful with e-mails or calls about your Yodeck account or invoices – go to the provider's website yourself instead of clicking links."
+   ],
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed",
+     "kind": "news"
+    },
+    {
+     "name": "Cloud Security Alliance research note",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-yodeck-signage-saas-device-push-compromise/",
+     "kind": "researcher"
+    },
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/cyberangriffe-digital-signage-yodeck-cms/",
+     "kind": "news"
+    },
+    {
+     "name": "mobiflip",
+     "url": "https://www.mobiflip.de/cyberangriffe-wenn-ploetzlich-die-werbebildschirme-ausfallen/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added",
+     "source": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
     }
    ]
   }
