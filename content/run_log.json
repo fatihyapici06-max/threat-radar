@@ -2817,6 +2817,37 @@
     "Update pass: no new statements for Interhome, Roche, Euronics, Yodeck, Nius or DEUTZ SerDia. Second sources: Ti&m, Galliker, Oomnium, tedox, INP Schweiz still single-source. No follow-ups due, no dead links.",
     "Scam alerts: none added – 14 alerts already this month's last two weeks; the Basel-Stadt police warning about scam calls (bs.ch) still has no visible date or details in snippets. Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch, which this run may not do."
    ]
+  },
+  {
+   "at": "2026-12-28T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 34,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 8,
+    "new": 0
+   },
+   "new": [
+    "phoenix-contact-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "phoenix-contact-2026-12 added as confirmed on the basis of the company's own notice ('IT Security Incident at Phoenix Contact') plus hol.org/que.com headlines; the details (data taken on 26 December, systems taken offline over signs of ransomware preparation) come from headlines only – please check the notice for the scope of stolen data and whether customers/employees are affected.",
+    "Discovery (last 72 h): mandatory Swiss searches, German/Austrian searches (Gemeinden, Kliniken, Stadtwerke, derStandard, borncity) and FR/IT searches returned only tracked cases, except Phoenix Contact.",
+    "Not added (before tracker start, 1 Jan 2026): THE LÄND shop (Baden-Württemberg, attack December 2025), Untereisesheim municipality (attack October 2025, data later on the dark web), Mondial Relay (December 2025), Radix Schweiz (2025).",
+    "Not added (scope): Orlando Health (US regional hospital, attack contained, December 2026); Suez 'Tout sur mon eau' billing site suspended after a cyberattack around 24 December (France, number of people affected unknown – add if it passes 1 million); Rogers (Canada).",
+    "Backfill candidates without enough detail in snippets: RADIO 21 (Lower Saxony radio, data incident via the 'Brands Are Live' hack, July 2026, borncity 9 Aug 2026 – single source); SRF report 'Hunderte Schweizer Armeeangehörige tauchen in neuem Datenleck auf' (date unknown). History backfill for March 2026 (18 incidents) not done this run – roundup pages (computerweekly KW11–14, igorslab LeakWatch KW10–12) only show titles in search results.",
+    "Update pass: no new statements found for Roche or Interhome (searched again); other open entries were rechecked by the 16:04 run. No dead links in link_report.json. No new official scam warnings found this run."
+   ]
   }
  ]
 }

@@ -25416,6 +25416,56 @@
      "source": "https://haveibeenpwned.com/Breach/Mytheresa"
     }
    ]
+  },
+  {
+   "id": "phoenix-contact-2026-12",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "Phoenix Contact",
+   "title": "Phoenix Contact: data stolen in cyberattack, IT systems taken offline",
+   "country": "DE",
+   "place": {
+    "name": "Blomberg",
+    "lat": 51.9431,
+    "lon": 9.0911
+   },
+   "sector": "Manufacturing",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The German industrial automation maker Phoenix Contact, based in Blomberg, has published a notice about an IT security incident. According to reports on the notice, attackers took data from its network on 26 December 2026, and the company then took IT systems offline as a precaution because it saw signs that an encryption attack was being prepared. Which data was stolen, and whether customer or employee data is involved, has not been published. Phoenix Contact supplies electrical connectors and control technology to many industrial and energy companies in Germany, Austria and Switzerland.",
+   "status_note": "The incident is confirmed by Phoenix Contact's own notice; details on the stolen data come from news reports and have not been specified by the company.",
+   "sources": [
+    {
+     "name": "Phoenix Contact (statement)",
+     "url": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact",
+     "kind": "official"
+    },
+    {
+     "name": "HOL",
+     "url": "https://hol.org/blog/phoenix-contact-it-security-incident",
+     "kind": "news"
+    },
+    {
+     "name": "QUE.com",
+     "url": "https://que.com/industrial-automation-maker-phoenix-contact-pulls-its-it-offline-after-a-december-26-data-theft-with-signs-of-ransomware-prep-as-orlando-health-says-its-attack-is-contained/",
+     "kind": "news"
+    },
+    {
+     "name": "Medien Lippe",
+     "url": "https://medien-lippe.de/cybersicherheit-bei-phoenix-contact/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added",
+     "source": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact"
+    }
+   ]
   }
  ]
 }
