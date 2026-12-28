@@ -2848,6 +2848,37 @@
     "Backfill candidates without enough detail in snippets: RADIO 21 (Lower Saxony radio, data incident via the 'Brands Are Live' hack, July 2026, borncity 9 Aug 2026 – single source); SRF report 'Hunderte Schweizer Armeeangehörige tauchen in neuem Datenleck auf' (date unknown). History backfill for March 2026 (18 incidents) not done this run – roundup pages (computerweekly KW11–14, igorslab LeakWatch KW10–12) only show titles in search results.",
     "Update pass: no new statements found for Roche or Interhome (searched again); other open entries were rechecked by the 16:04 run. No dead links in link_report.json. No new official scam warnings found this run."
    ]
+  },
+  {
+   "at": "2026-12-29T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 68,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 0
+   },
+   "new": [],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Discovery (last 72 h): mandatory Swiss searches (dated 28/29 Dec, EQS, Medienmitteilung, Gemeinde/Spital, watson/20min/netzwoche/inside-it), German/Austrian searches (heise, borncity, derStandard, orf, Kliniken, Landkreise, Stadtwerke) and FR/IT/ES searches returned only tracked cases or pre-2026 cases (IDEAL Versicherung Dec 2025, Stadtwerke Detmold Nov 2025, woom 2025, Bitcoin Suisse 2023). No new incident added.",
+    "Scope cases already listed by earlier runs and still not added (owner decision): new French Interior Ministry intrusion (24 Dec), Suez 'Tout sur mon eau' portal, Renfe (retired earlier for scope).",
+    "Possible new items with no date visible in snippets – not added: Austrian Academy of Sciences (ÖAW) notice about a data leak affecting former staff at an external service provider (oeaw.ac.at news, may be linked to the Matrix42 incident or older); Basel-Stadt finance department warning about fake e-mails on tax payments and reminders (bs.ch, 2026, exact date not visible) – could become a CH scam alert if recent.",
+    "Second sources: searched again for galliker-2026-12, tim-2026-12 and tedox-2026-04 – no second independent source in results. inp-schweiz-2026-03 and oomnium-2026-09 not retried this run.",
+    "Follow-ups: none due (all entries 30–365 days old were checked within the last 60 days).",
+    "History backfill (March 2026, 18 incidents): searches only surfaced tracked cases (asgoodasnew, Kirstein, brillen.de Feb, Odido Feb, Swiss BIT SharePoint Aug); roundup pages (computerweekly KW11–14, igorslab LeakWatch KW10–12, privacyguides Mar roundups) show titles only. In4MD Service GmbH (borncity 22 Mar 2026) still too thin for an entry.",
+    "HIBP: no listing found for Yazio, Konami or other recent e-mail breaches (no Name guessed). Mozilla Monitor lists a 'NIUS' breach, probably the 2025 leak, so nius-2026-12 left without hibp.",
+    "Scam alerts: no new official DACH warning with a clear recent date found this run (Watchlist Internet, Verbraucherzentrale, BACS, Kantonspolizei searches); 8 alerts already added this week."
+   ]
   }
  ]
 }
