@@ -2036,7 +2036,7 @@
     "lat": 47.3769,
     "lon": 8.5417
    },
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-26",
@@ -4724,7 +4724,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-24",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -11314,7 +11314,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "history": [
     {
      "date": "2026-12-21",
@@ -25195,6 +25195,51 @@
      "date": "2026-12-28",
      "change": "Added",
      "source": "https://www.yahoo.com/news/world/articles/vodafonethree-hit-cyberattack-uk-faces-180149036.html"
+    }
+   ]
+  },
+  {
+   "id": "idos-2026-08",
+   "date": "2026-08-07",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "IDOS (German Institute of Development and Sustainability)",
+   "title": "IDOS: Bonn research institute reports technical security incident in July 2026",
+   "country": "DE",
+   "place": {
+    "name": "Bonn",
+    "lat": 50.7374,
+    "lon": 7.0982
+   },
+   "sector": "Research",
+   "type": "other",
+   "status": "confirmed",
+   "confidence": 80,
+   "summary": "The German Institute of Development and Sustainability (IDOS), a federally funded development research institute in Bonn, reported a technical security incident that happened in July 2026. It published a statement on 7 August 2026 and updates on 17 and 20 August 2026 on its website. What exactly was affected was not visible in the search results used for this entry.",
+   "status_note": "Confirmed by IDOS in its own statements; extent and data affected not yet checked in detail.",
+   "sources": [
+    {
+     "name": "IDOS – Technical Security Incident, July 2026",
+     "url": "https://www.idos-research.de/en/about-us/technical-security-incident-july-2026-idos/",
+     "kind": "official"
+    },
+    {
+     "name": "IDOS statement 7 August 2026 (PDF)",
+     "url": "https://www.idos-research.de/fileadmin/user_upload/pdfs/Sonstige/20260807_Sicherheitsvorfall_Juli_2026_dt_engl_GL_1.pdf",
+     "kind": "official"
+    },
+    {
+     "name": "IDOS update 20 August 2026 (PDF)",
+     "url": "https://www.idos-research.de/fileadmin/user_upload/pdfs/ueber_uns/20260820_Update_Statement_IDOS_final.pdf",
+     "kind": "official"
+    }
+   ],
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added (history backfill)",
+     "source": "https://www.idos-research.de/en/about-us/technical-security-incident-july-2026-idos/"
     }
    ]
   }

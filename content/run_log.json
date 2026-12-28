@@ -2676,6 +2676,42 @@
     "Update pass: no new statements found for Interhome, Euronics, Roche, Deutz SerDia, Hugendubel, Afterbuy or Booking.com – only 'checked' set. Second sources: tedox, Galliker and Oomnium still single-source (no further coverage in search results).",
     "Weekly intro 2026-W52 already written by an earlier run; left unchanged. Summaries, history backfill and HIBP not done this run (night run, time spent on discovery)."
    ]
+  },
+  {
+   "at": "2026-12-28T04:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 71,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "idos-2026-08"
+   ],
+   "updated": [],
+   "backfilled": [
+    "idos-2026-08"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "fake-police-holidays-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "Discovery (last 72 h) found no new DACH incidents beyond what the 20:04 and 00:04 runs already added; Swiss, German and Austrian searches only returned tracked cases (Kelag, Visilab, Interdiscount, Zermatt Bergbahnen, IKEA, Galaxus, Moncucco/Santa Chiara, Swica, Helsana, Vaudoise, Nestlé, Westfield, THE LÄND, Lausanne transport).",
+    "Not added – owner decision on scope (France, no affected numbers of 1 million+): French Interior Ministry hit by a new cyberattack on 24 December 2026 (fewer than 20 mail accounts reported, DGSI investigating; lalibre/dhnet, econostrum, blick.ch/fr); Suez took its 'Tout sur mon eau' water-bill portal offline after a cyberattack on 24 December (mediaterranee, lemondeinformatique); Cdiscount confirmed a cyberattack with possible password theft on 16 December (dhnet, clubic, journaldugeek – number of customers not visible). Crédit Mutuel Arkéa (October 2026 fraud, loss re-estimated at EUR 220 million, nine people charged) also not added: French bank without DACH presence.",
+    "Not added – details missing for a non-thin entry: Secra Bookings (HomeToGo subsidiary, holiday-rental booking software) reported a data outflow on 29 October 2026 (ms-aktuell, aviation.direct) – town of the head office and affected data not visible in snippets; please confirm place so it can be added.",
+    "idos-2026-08 (backfill, July 2026): IDOS statements exist (7, 17 and 20 August 2026) but their content was not visible in search snippets; entry says so. Please check whether data were taken and adjust type/summary.",
+    "Scam checker missed both new fake-police examples (low risk) – suggestions added to content/checker_suggestions.md.",
+    "Update pass: no new statements for Roche, Interhome, Euronics or Nius; 'checked' set. Second sources: Ti&m, INP Schweiz and Galliker still single-source (only the existing article appears in results). History backfill: March 2026 (18 entries) searched again via ComputerWeekly KW10–13 and LeakWatch roundups – only tracked or out-of-scope cases visible.",
+    "Scam-checker feedback stats (Monday task) not read: it requires opening ai.cyber-warning.ch, which this run may not do (WebSearch only). Weekly intro 2026-W52 already written; summaries unchanged; no new HIBP matches checked."
+   ]
   }
  ]
 }

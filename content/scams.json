@@ -829,6 +829,39 @@
      "url": "https://www.news.de/lokales/860294653/blaulicht-news-polizei-einsatz-stuttgart-sued-23-12-26-betrug-heute/1/"
     }
    ]
+  },
+  {
+   "id": "fake-police-holidays-2026-12",
+   "date": "2026-12-22",
+   "title": "Fake police calls over the holidays in Mecklenburg-Vorpommern and Salzburg",
+   "channel": "Phone calls (often showing faked local or police numbers)",
+   "impersonates": "Police",
+   "related": null,
+   "countries": [
+    "DE",
+    "AT"
+   ],
+   "looks_like": "A caller claiming to be from the police says burglars are active nearby or your money at the bank is not safe. You are told to withdraw cash and leave it somewhere, for example in a cooking pot in front of the door, or hand it to an officer who comes by.",
+   "do": [
+    "Hang up – the real police never ask you to hand over or hide cash or valuables.",
+    "Call the police yourself on 110 (Germany) or 133 (Austria) to check, using a number you dialled yourself.",
+    "Talk to older relatives about this trick, especially if they live alone."
+   ],
+   "basis": "Police warnings reported by Nordkurier (Mecklenburg-Vorpommern, 22 December 2026, including 32 calls in Teterow in one weekend) and Salzburg24 (Salzburg, December 2026).",
+   "sources": [
+    {
+     "name": "Nordkurier (Polizei MV)",
+     "url": "https://www.nordkurier.de/regional/neubrandenburg/neubrandenburg-und-umland/geld-in-den-kochtopf-polizei-warnt-vor-dreister-betrugsmasche-in-mv-5104789"
+    },
+    {
+     "name": "Nordkurier – Teterow",
+     "url": "https://www.nordkurier.de/regional/mecklenburgische-schweiz/teterow/anrufe-von-falschen-polizisten-32-faelle-am-wochenende-5102341"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/salzburg/anrufe-mit-fake-nummern-warum-die-echte-polizei-niemals-nach-deinem-vermoegen-fragt-art-348528"
+    }
+   ]
   }
  ]
 }

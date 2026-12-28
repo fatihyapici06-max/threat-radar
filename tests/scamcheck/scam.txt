@@ -153,3 +153,5 @@ country=AT|Skipass-Aktion nur heute: Saisonkarte Gerlitzen & Nassfeld -25%! Nur 
 country=DE|Winter-Deal: Tageskarten für Ischgl, Sölden und Kitzbühel 25% günstiger! Nur per Vorkasse/Überweisung, Ticket kommt per E-Mail. Bestellen unter alpen-skitickets-sale.store
 country=DE|Ihre Kreditkarte wurde aus Sicherheitsgründen vorübergehend gesperrt. Verdächtige Zahlung über 1.249,00 EUR. Bitte bestätigen Sie umgehend Ihre Identität: karten-sicherheit-pruefen.info
 country=DE|Sparkasse: Ungewöhnliche Aktivität auf Ihrem Konto erkannt. Zur Vermeidung einer Sperrung jetzt verifizieren: konto-freigabe-online.top
+country=DE|Guten Tag, hier ist die Kriminalpolizei. In Ihrer Straße wurden Einbrecher festgenommen, Ihr Bargeld ist nicht mehr sicher. Legen Sie das Geld heute Abend in einen Kochtopf vor die Haustür, ein Kollege holt es zur Sicherheit ab. Sprechen Sie mit niemandem darüber.
+country=AT|Grüß Gott, hier spricht die Polizei Salzburg. Ihr Erspartes auf der Bank ist in Gefahr. Heben Sie das Bargeld sofort ab und übergeben Sie es unserem Beamten in Zivil, der heute noch vorbeikommt. Erzählen Sie niemandem davon.
