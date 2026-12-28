@@ -2748,6 +2748,41 @@
     "Update pass: no new statements for Interhome, Euronics, Roche or the FBI HR breach. Second sources: INP Schweiz, tedox, Oomnium, Galliker and Ti&m still single-source. No dead links in link_report. Follow-ups: no entries due. History backfill (March 2026, 18 entries): roundup and DACH searches only returned tracked or out-of-scope cases (Detmold and Untereisesheim are from 2025).",
     "Weekly intro 2026-W52 already exists; no new scam alerts this run (enough alerts this week; no new official warning found). Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch."
    ]
+  },
+  {
+   "at": "2026-12-28T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 92,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "mytheresa-2026-04"
+   ],
+   "updated": [],
+   "backfilled": [
+    "mytheresa-2026-04"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Discovery (last 72 h) found no new DACH incidents beyond what the earlier runs today already added; Swiss, German and Austrian searches (mandatory set, Gemeinde/Spital/Kanton, borncity, heise, derStandard, futurezone, Ticino and Romandie) only returned tracked cases.",
+    "mytheresa-2026-04 added as 'reported' (history backfill found via HIBP check): Have I Been Pwned lists about 84,000 email addresses from a ShinyHunters leak of the Munich luxury retailer (April 2026); TechRadar and it-daily reported the campaign. No Mytheresa statement was visible – please add it if you find one.",
+    "Resolved from the 00:04 run: the University of Vienna case on derStandard is the Matrix42 provider attack and is already covered in matrix42-2026-12.",
+    "Backfill candidates not added because the date was not visible in search snippets: TKMS/Atlas Elektronik (Bremen) – The Gentlemen claimed about 1 TB of data, TKMS reportedly acknowledged a cyber incident (tech-insider, boerse-express, ad-hoc-news; probably June/July 2026, computerweekly KW27); Hensoldt 'von Cyberangriff getroffen' (Tagesspiegel Background, paywalled, date unknown); Plusnet ONE portal exposed customer orders (borncity, 17 Sept 2026 – single source, not added).",
+    "Not added (scope): Latvian road-traffic authority CSDD data theft (1.2 million people; Latvia is not a neighbouring country and below 10 million); Russian pharmacy chains hit by a suspected hack (t-online); Cdiscount (FR) still without a customer number.",
+    "Second sources: Ti&m, Galliker, Oomnium, tedox and INP Schweiz still single-source – searches only returned the original article or leak-tracker pages (not usable).",
+    "Update pass: no new statements for Interhome, Euronics, Roche, Yodeck, VodafoneThree (official statement URL still not visible) or Kelag. No follow-ups due, no dead links in link_report.",
+    "Scam alerts: none added – nine alerts already this week, and the new waves seen (Lidl WhatsApp prize game on borncity/mimikama; Basel-Stadt police warning about scam calls) had no visible date or official source. Weekly intro 2026-W52 already exists. Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch."
+   ]
   }
  ]
 }

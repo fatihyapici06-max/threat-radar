@@ -25298,6 +25298,73 @@
      "source": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
     }
    ]
+  },
+  {
+   "id": "mytheresa-2026-04",
+   "date": "2026-04-12",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "Mytheresa",
+   "title": "Mytheresa: data on about 84,000 online customers leaked after ShinyHunters extortion attempt",
+   "country": "DE",
+   "place": {
+    "name": "Aschheim",
+    "lat": 48.1717,
+    "lon": 11.7158
+   },
+   "sector": "Retail",
+   "type": "data_breach",
+   "status": "reported",
+   "confidence": 70,
+   "actor": "ShinyHunters",
+   "records": 84000,
+   "records_basis": "verified by HIBP",
+   "data_types": [
+    "names",
+    "emails",
+    "postal addresses",
+    "phone numbers",
+    "purchase history",
+    "partial card numbers"
+   ],
+   "summary": "Munich-based luxury fashion retailer Mytheresa was targeted by the ShinyHunters extortion group in April 2026, according to TechRadar and other security outlets that reported the group publishing data from dozens of companies. Have I Been Pwned later loaded the leaked Mytheresa data and counted about 84,000 email addresses, together with names, postal addresses, phone numbers, purchase details and partial payment card data. A public statement from Mytheresa was not visible in search results.",
+   "status_note": "The leak was checked by Have I Been Pwned; no statement from Mytheresa was found, so the way the data was taken is not confirmed.",
+   "advice": [
+    "Check on haveibeenpwned.com whether your email address is part of the Mytheresa breach.",
+    "Be careful with emails, SMS or calls about Mytheresa orders, refunds or exclusive offers – the senders may know what you bought.",
+    "Check your card statements for unknown payments; the full card number was not reported as leaked, but tell your bank if you see anything unusual."
+   ],
+   "sources": [
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Mytheresa",
+     "kind": "researcher"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://techradar.com/pro/security/shinyhunters-exposes-data-on-mytheresa-zara-carnival-7-eleven-over-40-organizations-tied-up-in-new-data-trove-which-will-stay-up-indefinitely",
+     "kind": "news"
+    },
+    {
+     "name": "Have I Been Pwned on X",
+     "url": "https://x.com/haveibeenpwned/status/2059505421111693404",
+     "kind": "social"
+    },
+    {
+     "name": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/shinyhunters-zara-carnival-7-eleven",
+     "kind": "news"
+    }
+   ],
+   "hibp": "Mytheresa",
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added (history backfill); Have I Been Pwned lists about 84,000 email addresses from the leak",
+     "source": "https://haveibeenpwned.com/Breach/Mytheresa"
+    }
+   ]
   }
  ]
 }
