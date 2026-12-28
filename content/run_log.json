@@ -2783,6 +2783,40 @@
     "Update pass: no new statements for Interhome, Euronics, Roche, Yodeck, VodafoneThree (official statement URL still not visible) or Kelag. No follow-ups due, no dead links in link_report.",
     "Scam alerts: none added – nine alerts already this week, and the new waves seen (Lidl WhatsApp prize game on borncity/mimikama; Basel-Stadt police warning about scam calls) had no visible date or official source. Weekly intro 2026-W52 already exists. Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch."
    ]
+  },
+  {
+   "at": "2026-12-28T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 78,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 14,
+    "new": 0
+   },
+   "new": [
+    "takkt-2026-10"
+   ],
+   "updated": [],
+   "backfilled": [
+    "takkt-2026-10"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Discovery (last 72 h) found no new DACH incidents beyond those already tracked; mandatory Swiss searches, German/Austrian searches (heise, borncity, derStandard, Kliniken, Gemeinden, Stadtwerke) and FR/IT searches only returned tracked cases (Kelag, ABZ dental billing, Die Linke Berlin, Fnac Darty, Hugendubel, Greiz, etc.).",
+    "takkt-2026-10 added via history backfill (October 2026): confirmed by EQS ad hoc notice; the 'about 10 percent delivery capacity' figure comes from financial news (trading-treff) – check against TAKKT's Q3 report if you open pages.",
+    "Not added: Eckert & Ziegler cyberattack ad hoc – search results show it was issued under the old company name 'Eckert & Ziegler Strahlen- und Medizintechnik AG', so it is most likely from 2023, before the tracker's start, despite 2026 date labels on some pages.",
+    "Not added (too little detail in snippets for a non-thin entry): In4MD Service GmbH (SAP service provider, security incident reported by borncity on 22 March 2026 and on the company's own site); Wein- und Ferienregion Bernkastel-Kues GmbH (cyberattack, borncity 25 June 2026, single source); Luxembourg government CERC notice of 21 December 2026 about an attack forcing an administration to cut services (Luxembourg below the 1-million threshold).",
+    "Possible Deutsche Telekom disruption on Monday afternoon (netzwelt 'Telekom Störung aktuell … Montagnachmittag'; winfuture says Telekom denied a major outage) – date and duration not confirmed in snippets, not recorded as an outage.",
+    "Update pass: no new statements for Interhome, Roche, Euronics, Yodeck, Nius or DEUTZ SerDia. Second sources: Ti&m, Galliker, Oomnium, tedox, INP Schweiz still single-source. No follow-ups due, no dead links.",
+    "Scam alerts: none added – 14 alerts already this month's last two weeks; the Basel-Stadt police warning about scam calls (bs.ch) still has no visible date or details in snippets. Scam-checker feedback stats (Monday task) not read – needs opening ai.cyber-warning.ch, which this run may not do."
+   ]
   }
  ]
 }

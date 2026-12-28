@@ -1,6 +1,57 @@
 {
  "items": [
   {
+   "id": "takkt-2026-10",
+   "date": "2026-10-29",
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "org": "TAKKT",
+   "title": "TAKKT: cyberattack disrupts orders and deliveries at Stuttgart-based equipment supplier",
+   "country": "DE",
+   "place": {
+    "name": "Stuttgart",
+    "lat": 48.7758,
+    "lon": 9.1829
+   },
+   "sector": "Retail",
+   "type": "disruption",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "summary": "TAKKT, a listed company based in Stuttgart that sells office, warehouse and catering equipment to businesses by mail order and online, announced in an ad hoc notice at the end of October 2026 that it had been hit by a cyberattack. IT systems in Europe and North America were affected, and orders and deliveries were restricted for some time; according to financial reports, delivery capacity at times fell to around 10 percent. In November TAKKT lowered its forecast for 2026, saying the attack had slowed orders, particularly in its North American foodservice business. The company has not said whether customer data was stolen.",
+   "status_note": "Confirmed by TAKKT in an ad hoc notice and its quarterly reporting; the delivery-capacity figure comes from financial news, and whether data was taken has not been disclosed.",
+   "sources": [
+    {
+     "name": "Deutsche Börse (EQS ad hoc)",
+     "url": "https://live.deutsche-boerse.com/nachrichten/EQS-Adhoc-TAKKT-AG-Cyberangriff-bei-TAKKT-AG-f5993ef8-4907-40f7-902e-2d830870eedb",
+     "kind": "official"
+    },
+    {
+     "name": "retail-news.de",
+     "url": "https://retail-news.de/takkt-cyberangriff-it-ausfaelle-europa-nordamerika-2026/",
+     "kind": "news"
+    },
+    {
+     "name": "retail-news.de (forecast cut)",
+     "url": "https://retail-news.de/takkt-senkt-jahresprognose-2026-nach-cyberangriff/",
+     "kind": "news"
+    },
+    {
+     "name": "Distribution Strategy",
+     "url": "https://distributionstrategy.com/2026/11/takkt-cuts-2026-forecast-after-cyberattack-slows-north-american-foodservice-orders/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "change": "Added",
+     "source": "https://live.deutsche-boerse.com/nachrichten/EQS-Adhoc-TAKKT-AG-Cyberangriff-bei-TAKKT-AG-f5993ef8-4907-40f7-902e-2d830870eedb"
+    }
+   ]
+  },
+  {
    "id": "paycenter-2026-12",
    "date": "2026-12-23",
    "first_seen": "2026-12-27",
