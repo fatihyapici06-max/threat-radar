@@ -24453,7 +24453,7 @@
    "id": "euronics-2026-12",
    "date": "2026-12-23",
    "first_seen": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-29",
    "org": "Euronics",
    "title": "Euronics reported to be affected by loyalty-card provider data leak",
    "country": "DE",
@@ -24487,6 +24487,11 @@
      "name": "Stuttgarter Zeitung",
      "url": "https://www.stuttgarter-zeitung.de/wirtschaft/kundenkarten-gehackt-obi-euronics-intersport-und-toom-von-cyber-angriff-betroffen-79893524.html",
      "kind": "news"
+    },
+    {
+     "name": "Lebensmittel Zeitung",
+     "url": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/it-sicherheit-datenklau-bei-loyalty-dienstleister-betrifft-grosse-haendler-195030",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-29",
@@ -24495,6 +24500,11 @@
      "date": "2026-12-25",
      "change": "Added",
      "source": "https://www.t-online.de/digital/aktuelles/id_101590788/cyber-angriff-datenleck-trifft-toom-obi-euronics-und-intersport.html"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "Further trade-press report (Lebensmittel Zeitung) on the loyalty-provider breach found; no Euronics statement yet",
+     "source": "https://www.lebensmittelzeitung.net/tech-logistik/nachrichten/it-sicherheit-datenklau-bei-loyalty-dienstleister-betrifft-grosse-haendler-195030"
     }
    ]
   },
@@ -24856,7 +24866,7 @@
    "id": "interhome-2026-12",
    "date": "2026-12-22",
    "first_seen": "2026-12-26",
-   "updated": "2026-12-26",
+   "updated": "2026-12-29",
    "org": "Interhome",
    "title": "Interhome: booking details of holiday-home customers reported stolen in cyberattack",
    "country": "CH",
@@ -24898,6 +24908,11 @@
      "name": "swissinfo.ch (Keystone-SDA)",
      "url": "https://www.swissinfo.ch/fre/la-liste-des-entreprises-pirat%c3%a9es-s%27allonge/92585192",
      "kind": "news"
+    },
+    {
+     "name": "Zonebourse (AWP)",
+     "url": "https://ch.zonebourse.com/actualite-bourse/interhome-victime-d-une-cyberattaque-ce7850d3d081f125",
+     "kind": "news"
     }
    ],
    "checked": "2026-12-29",
@@ -24906,6 +24921,11 @@
      "date": "2026-12-26",
      "change": "Added",
      "source": "https://www.blick.ch/fr/suisse/suisse-interhome-subit-une-cyberattaque-et-perd-des-donnees-clients/wdlyf64"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "Further news report (Zonebourse/AWP) found; no statement from Interhome yet",
+     "source": "https://ch.zonebourse.com/actualite-bourse/interhome-victime-d-une-cyberattaque-ce7850d3d081f125"
     }
    ]
   },
@@ -25652,6 +25672,101 @@
      "date": "2026-12-29",
      "change": "Added",
      "source": "https://www.aerotelegraph.com/sicherheit/it-ausfall-legt-flughafen-duesseldorf-lahm/3s7y161"
+    }
+   ]
+  },
+  {
+   "id": "mistral-vibe-2026-12",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Mistral AI",
+   "title": "Mistral AI: intruder got into Vibe coding workspaces, users told to change their access keys",
+   "country": "FR",
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "data_types": [
+    "files and code in Vibe workspaces",
+    "access keys and passwords stored in workspaces"
+   ],
+   "summary": "The French AI company Mistral AI, known for its chatbot Le Chat, told some users of its coding assistant Vibe that an outsider got into Vibe workspaces in early November 2026. Mistral says it does not know exactly what was copied and has since strengthened the platform. Users were asked to change passwords, access keys and other credentials they had stored or used in their Vibe workspaces. The number of affected users has not been published.",
+   "status_note": "Confirmed by Mistral AI in messages to users (reported by AFP and others). What data was copied is not known.",
+   "advice": [
+    "If you use Mistral Vibe, replace any access keys, tokens or passwords you used or stored in your workspaces.",
+    "Check your other accounts and cloud services for logins or activity you don't recognise.",
+    "Be careful with emails claiming to come from Mistral that ask you to log in – open the website yourself."
+   ],
+   "sources": [
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/",
+     "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "ActuIA",
+     "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    }
+   ]
+  },
+  {
+   "id": "mistral-2026-05",
+   "date": "2026-05-12",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Mistral AI",
+   "title": "Mistral AI: software packages hit in TanStack supply-chain attack, hackers threaten to leak files",
+   "country": "FR",
+   "sector": "Software",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "TeamPCP",
+   "summary": "In May 2026 Mistral AI said some of its software development kit (SDK) packages were affected by a wider supply-chain attack that started at the open-source project TanStack, and published a security advisory for developers. A group calling itself TeamPCP claimed it had stolen Mistral files, including source code, and threatened to publish them. Mistral confirmed a breach but did not say what data was involved. Customer chat data was not reported to be affected.",
+   "status_note": "Mistral confirmed being affected and published an advisory; the extent of the claimed data theft was not confirmed.",
+   "sources": [
+    {
+     "name": "Mistral AI (security advisory MAI-2026-002)",
+     "url": "https://docs.mistral.ai/resources/security-advisories/mai-2026-002",
+     "kind": "official"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://techradar.com/pro/security/hackers-threaten-to-leak-mistral-files-online-ai-giant-confirms-breach-but-not-what-data-is-involved",
+     "kind": "news"
+    },
+    {
+     "name": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/05/18/mistral-ai-touchee-par-une-cyberattaque-visant-son-code-source/",
+     "kind": "news"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/05/tanstack-supply-chain-attack-hits-two.html?m=1",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://docs.mistral.ai/resources/security-advisories/mai-2026-002"
     }
    ]
   }

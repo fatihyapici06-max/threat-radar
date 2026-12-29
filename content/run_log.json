@@ -2942,6 +2942,41 @@
     "Scam alerts: none added. Verbraucherzentrale page 'Hotel oder Ferienunterkunft gebucht? Betrugsversuche bei WhatsApp' (node 127848) is already covered by trivago-whatsapp-2026-12 and its date was not visible; borncity 'AOK und SumUp: Phishing-Welle ins neue Jahr' has no visible date (possibly January 2026).",
     "Weekly intro and summaries not changed this run (earlier Monday/Tuesday runs handled them)."
    ]
+  },
+  {
+   "at": "2026-12-29T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 62,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 0
+   },
+   "new": [
+    "mistral-vibe-2026-12"
+   ],
+   "updated": [
+    "interhome-2026-12",
+    "euronics-2026-12"
+   ],
+   "backfilled": [
+    "mistral-2026-05"
+   ],
+   "second_sources": 2,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "New: Mistral AI Vibe workspace intrusion (early November, disclosed to users ~27 Dec; AFP via La Libre, BleepingComputer, ActuIA) added as confirmed. Backfilled Mistral's May 2026 TanStack supply-chain incident (official advisory MAI-2026-002, TechRadar) – neither Mistral case was in the tracker. Scope judgement: Mistral treated as a widely known European AI brand with many DACH users; please confirm.",
+    "Discovery (last 72 h): dated Swiss/German searches (28/29 Dec), EQS/Medienmitteilung, watson/20min/netzwoche/inside-it, Gemeinden/Kliniken/Hochschulen, Austria (derStandard, ORF), FR/IT and outage searches returned only tracked or older cases (Vodafone pre-Christmas = vodafonethree-2026-12, Fnac Darty, Nexi, Doppelmayr, Kelag, Interdiscount, THE LÄND shop = Dec 2025).",
+    "Not added – date not visible in snippets: Apfelkiste.ch (Swiss online shop, 19,000 customers informed, Blick); Visionapartments (Swiss serviced apartments, Beobachter: attack not disclosed to customers); Universität Bremen cyberattack notice (uni-bremen.de); ÖAW notice on external provider incident (still undated). Please check if any is from 2026.",
+    "Scam alerts: none added. Hotelplan fake-refund mail warnings are from September 2026 (older than 60 days); Migros fake food-box mail also September. No dated official DACH warning from the last days found in snippets – weekly target of 3 alerts not reached by this run.",
+    "Second sources: searched again for tedox-2026-04 and galliker-2026-12 – no second source in results. Interhome and Euronics still lack own statements (status left 'reported')."
+   ]
   }
  ]
 }
