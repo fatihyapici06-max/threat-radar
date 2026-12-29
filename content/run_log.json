@@ -2907,6 +2907,41 @@
     "Scam alerts: none added. Basel-Stadt finance department warning about fake e-mails on tax payments and reminders (bs.ch, nau.ch, swissinfo) appears to date from autumn 2026 (swissinfo article id much older than December items) – likely past the 60-day window, so not added. No new BACS weekly review visible in search results.",
     "Follow-ups: none due. Dead links: none in link_report.json. History backfill (March 2026) not advanced this run. German translations: none missing. Weekly intro: not due (Tuesday)."
    ]
+  },
+  {
+   "at": "2026-12-29T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 36,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 3
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 0
+   },
+   "new": [
+    "fpoe-newsletter-2026-12",
+    "afd-bundestagsfraktion-2026-12",
+    "duesseldorf-airport-outage-2026-12"
+   ],
+   "updated": [
+    "cleverreach-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "New: FPÖ (AT) newsletter provider hack (~200,000 subscribers per Salzburg24; ORF, derStandard, APA) and AfD-Bundestagsfraktion mailing-list warning (dpa, 26 Dec) added as confirmed (the parties themselves informed). Only MS-Aktuell links the AfD case to CleverReach; the FPÖ provider is not named in snippets – please check whether it is CleverReach too. FPÖ date (28 Dec) estimated from derStandard article id.",
+    "New: Düsseldorf Airport IT outage on 21 Dec (flights halted, arrivals diverted) plus baggage-system failure on 26 Dec added as type outage; no sign of a cyberattack in reports. Exact duration not visible in snippets.",
+    "Update pass: no new statements found for Interhome, Euronics, Roche or Yodeck (left unchanged). Second sources and follow-ups not retried this run (earlier runs today found nothing).",
+    "Not added (scope/thin): Unicoop Etruria (IT regional supermarket chain, 22 Dec); Rogers (CA); Crédit Mutuel Arkéa still awaiting owner decision (see earlier runs).",
+    "Scam alerts: none added. Verbraucherzentrale page 'Hotel oder Ferienunterkunft gebucht? Betrugsversuche bei WhatsApp' (node 127848) is already covered by trivago-whatsapp-2026-12 and its date was not visible; borncity 'AOK und SumUp: Phishing-Welle ins neue Jahr' has no visible date (possibly January 2026).",
+    "Weekly intro and summaries not changed this run (earlier Monday/Tuesday runs handled them)."
+   ]
   }
  ]
 }

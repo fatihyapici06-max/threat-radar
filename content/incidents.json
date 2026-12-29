@@ -24321,7 +24321,7 @@
    "id": "cleverreach-2026-12",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
-   "updated": "2026-12-25",
+   "updated": "2026-12-29",
    "org": "CleverReach",
    "title": "CleverReach: attackers accessed customer data at German newsletter service",
    "country": "DE",
@@ -24368,14 +24368,24 @@
      "name": "wortfilter",
      "url": "https://wortfilter.de/cleverreach-datenleck/",
      "kind": "news"
+    },
+    {
+     "name": "MS-Aktuell",
+     "url": "https://ms-aktuell.de/welt/afd-datenleck-cleverreach-26-12-2026/",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-29",
    "history": [
     {
      "date": "2026-12-25",
      "change": "Added",
      "source": "https://borncity.com/blog/2026/12/24/sicherheitsvorfall-bei-cleverreach-mit-datenabfluss/"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "The AfD group in the Bundestag warned its newsletter recipients on 26 December; one report links this to CleverReach. Austria's FPÖ also reported a hacker attack on its newsletter provider (provider not named).",
+     "source": "https://ms-aktuell.de/welt/afd-datenleck-cleverreach-26-12-2026/"
     }
    ]
   },
@@ -25464,6 +25474,184 @@
      "date": "2026-12-28",
      "change": "Added",
      "source": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact"
+    }
+   ]
+  },
+  {
+   "id": "fpoe-newsletter-2026-12",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "FPÖ",
+   "title": "FPÖ: newsletter subscriber data exposed in hacker attack on a service provider",
+   "country": "AT",
+   "place": {
+    "name": "Wien",
+    "lat": 48.2082,
+    "lon": 16.3738
+   },
+   "sector": "Politics",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "records": 200000,
+   "records_basis": "estimated by Salzburg24",
+   "data_types": [
+    "names",
+    "emails"
+   ],
+   "summary": "The Austrian Freedom Party (FPÖ) said it was indirectly affected by a hacker attack on an external service provider it uses for its newsletter. According to Austrian media, the newsletter has about 200,000 subscribers whose contact details may have been taken. The party's own systems were not reported to be affected. Shortly before, the AfD parliamentary group in Germany issued a similar warning after an incident at a newsletter mailing provider.",
+   "status_note": "Confirmed by the FPÖ according to ORF, derStandard and APA reports; which provider was hit and exactly which data was taken were not clear in the reports.",
+   "advice": [
+    "Newsletter subscribers: be careful with emails in the FPÖ's name that ask for donations, logins or personal details.",
+    "Do not open attachments or links in unexpected political emails – go to the party's website yourself.",
+    "Watch out for more spam and phishing to the email address you used for the newsletter."
+   ],
+   "sources": [
+    {
+     "name": "ORF",
+     "url": "https://orf.at/stories/3452142/",
+     "kind": "news"
+    },
+    {
+     "name": "derStandard",
+     "url": "https://www.derstandard.at/story/3000000356004/fpoe-wurde-indirekt-opfer-von-hacker-angriff",
+     "kind": "news"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/fpoe-wird-indirekt-opfer-von-hackern-was-200000-newsletter-abonnenten-jetzt-wissen-muessen-art-349135",
+     "kind": "news"
+    },
+    {
+     "name": "Vol.at (APA)",
+     "url": "https://www.vol.at/fpoe-wurde-indirekt-opfer-von-hackerangriff/11702231",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://orf.at/stories/3452142/"
+    }
+   ]
+  },
+  {
+   "id": "afd-bundestagsfraktion-2026-12",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "AfD-Bundestagsfraktion",
+   "title": "AfD parliamentary group warns its mailing list may be affected by a data leak at a newsletter provider",
+   "country": "DE",
+   "place": {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "sector": "Politics",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails"
+   ],
+   "summary": "The AfD group in the German Bundestag warned recipients of its email newsletter that their data may have been affected by a security gap at an external mailing service provider. According to dpa, the group itself informed recipients; one report names the German newsletter service CleverReach, which had reported a data breach shortly before Christmas. How many recipients are affected was not published. People on the list may receive fake emails that use their real name and address.",
+   "status_note": "The warning comes from the AfD group itself (via dpa); whether data was actually taken and how many people are affected has not been confirmed. The link to CleverReach comes from one news report.",
+   "advice": [
+    "If you receive the AfD group's newsletter, be careful with emails in its name that ask for money, logins or personal details.",
+    "Do not click links in unexpected newsletter emails – open the website yourself.",
+    "Expect more phishing to the email address you used for the newsletter."
+   ],
+   "sources": [
+    {
+     "name": "Tagesspiegel (dpa)",
+     "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-sicherheitslucke-bei-einem-versanddienstleister-afd-mailverteiler-moglicherweise-von-datenleck-betroffen-16453681.html",
+     "kind": "news"
+    },
+    {
+     "name": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/politik/bundestagsfraktion-betroffen-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-79896120.html",
+     "kind": "news"
+    },
+    {
+     "name": "Nordkurier",
+     "url": "https://www.nordkurier.de/politik/wer-auf-dem-afd-mailverteiler-steht-koennte-jetzt-ins-visier-von-betruegern-geraten-5111075",
+     "kind": "news"
+    },
+    {
+     "name": "MS-Aktuell",
+     "url": "https://ms-aktuell.de/welt/afd-datenleck-cleverreach-26-12-2026/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-sicherheitslucke-bei-einem-versanddienstleister-afd-mailverteiler-moglicherweise-von-datenleck-betroffen-16453681.html"
+    }
+   ]
+  },
+  {
+   "id": "duesseldorf-airport-outage-2026-12",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Düsseldorf Airport",
+   "title": "Düsseldorf Airport: IT failure halts flights, arrivals diverted",
+   "country": "DE",
+   "place": {
+    "name": "Düsseldorf",
+    "lat": 51.2277,
+    "lon": 6.7735
+   },
+   "sector": "Aviation",
+   "type": "outage",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "An IT failure at Düsseldorf Airport on 21 December 2026 temporarily stopped flight operations; incoming flights were diverted to Cologne/Bonn and other airports, and one plane returned to Warsaw. Check-in and boarding had to be done partly by hand, causing long queues at the start of the Christmas holidays. A few days later, on 26 December, a fault in the baggage system again caused long waits, and some passengers had to fly without their suitcases.",
+   "status_note": "Reports describe technical IT and baggage-system failures; there is no indication in the reports that a cyberattack was behind them.",
+   "sources": [
+    {
+     "name": "aeroTELEGRAPH",
+     "url": "https://www.aerotelegraph.com/sicherheit/it-ausfall-legt-flughafen-duesseldorf-lahm/3s7y161",
+     "kind": "news"
+    },
+    {
+     "name": "airliners.de",
+     "url": "https://www.airliners.de/it-ausfall-flughafen-duesseldorf-flugbetrieb/92441",
+     "kind": "news"
+    },
+    {
+     "name": "AeroCorner",
+     "url": "https://aerocorner.com/news/duesseldorf-airport-it-outage-shutdown-december-21/",
+     "kind": "news"
+    },
+    {
+     "name": "Düsseldorf Airport – Störung Gepäckanlage",
+     "url": "https://www.dus.com/de-de/konzern/presse/medieninformationen/stoerung-gepaeckanlage",
+     "kind": "official"
+    },
+    {
+     "name": "Tagesspiegel (dpa)",
+     "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-technische-storung-wartechaos-am-dusseldorfer-flughafen-gepackaufgabe-gestort-16453386.html",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://www.aerotelegraph.com/sicherheit/it-ausfall-legt-flughafen-duesseldorf-lahm/3s7y161"
     }
    ]
   }
