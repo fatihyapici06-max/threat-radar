@@ -2879,6 +2879,34 @@
     "HIBP: no listing found for Yazio, Konami or other recent e-mail breaches (no Name guessed). Mozilla Monitor lists a 'NIUS' breach, probably the 2025 leak, so nius-2026-12 left without hibp.",
     "Scam alerts: no new official DACH warning with a clear recent date found this run (Watchlist Internet, Verbraucherzentrale, BACS, Kantonspolizei searches); 8 alerts already added this week."
    ]
+  },
+  {
+   "at": "2026-12-29T04:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 0
+   },
+   "new": [],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Discovery (last 72 h): dated Swiss/German searches (28/29 Dec), EQS/Medienmitteilung, watson/netzwoche/inside-it, Kliniken/Gemeinden/Stadtwerke/Universitäten, Austria (derStandard, Kelag, Doppelmayr, Uni Wien), Liechtenstein, FR/IT searches and outage searches returned only tracked cases or older/out-of-scope ones (Leroy Merlin FR, Mondo Convenienza/Unieuro IT, Chick-fil-A, Navia). No new incident added.",
+    "matrix42-2026-12: a headline on austrianownews.com says the attack on the University of Vienna's IT provider 'exposed user data' (possibly passwords); not confirmed by the university in snippets, so the entry was not changed – please check zid.univie.ac.at for an update.",
+    "Update pass: no new statements found for Roche, Interhome or DEUTZ SerDia (checked set). Second sources: searched again for oomnium-2026-09, inp-schweiz-2026-03 and galliker-2026-12 – only the original articles or ransomware tracker sites (not used) in results.",
+    "Scam alerts: none added. Basel-Stadt finance department warning about fake e-mails on tax payments and reminders (bs.ch, nau.ch, swissinfo) appears to date from autumn 2026 (swissinfo article id much older than December items) – likely past the 60-day window, so not added. No new BACS weekly review visible in search results.",
+    "Follow-ups: none due. Dead links: none in link_report.json. History backfill (March 2026) not advanced this run. German translations: none missing. Weekly intro: not due (Tuesday)."
+   ]
   }
  ]
 }
