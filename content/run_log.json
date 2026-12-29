@@ -2977,6 +2977,40 @@
     "Scam alerts: none added. Hotelplan fake-refund mail warnings are from September 2026 (older than 60 days); Migros fake food-box mail also September. No dated official DACH warning from the last days found in snippets – weekly target of 3 alerts not reached by this run.",
     "Second sources: searched again for tedox-2026-04 and galliker-2026-12 – no second source in results. Interhome and Euronics still lack own statements (status left 'reported')."
    ]
+  },
+  {
+   "at": "2026-12-29T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 38,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 3
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 1
+   },
+   "new": [
+    "datasport-2026-12",
+    "lausanne-city-2026-12",
+    "le-temps-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "country:ch"
+   ],
+   "problems": [
+    "New: Datasport (CH race registration service; official notice on datasport.com, SRF, Keystone-SDA: >1 million profiles, first reports ~100,000) – date 24 Dec estimated from 20min article order, exact data types not visible in snippets (entered as names, contact details, registration details); HQ entered as Zollikofen – please check. Earlier runs had missed it although it sits on the 20min ticker.",
+    "New: City of Lausanne cyberattack (website and Velobox down, crisis unit; RTS, Le Matin, watson) and Le Temps reader data theft (attack on Sunday 27 Dec; names, emails, subscription types per Blick) – Lausanne date 28 Dec estimated. Wasp group claims data from Lausanne (unverified).",
+    "Not added (scope/sources): Fronius (AT) listed by Wasp ransomware group – only leak-site trackers (dexpose, breachnews), no reputable news coverage; French Interior Ministry new attack on a messaging system (24 Dec, France24/La Libre) – no number of people affected, outside scope unless owner wants French government cases; Suez (FR) water customer portals offline after cyberattack – only weak sources (slice42, mediaterranee).",
+    "Update pass, second sources and follow-ups not repeated this run (earlier runs today found no new statements for Interhome, Euronics, Roche, Yodeck; tedox-2026-04 and galliker-2026-12 still single-source). No dead links listed. HIBP: no new listings checked for the three new entries (none expected yet).",
+    "Scam alerts: none added – no dated official DACH warning from the last days found in snippets; weekly target of 3 alerts still not met."
+   ]
   }
  ]
 }

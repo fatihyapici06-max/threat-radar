@@ -25769,6 +25769,185 @@
      "source": "https://docs.mistral.ai/resources/security-advisories/mai-2026-002"
     }
    ]
+  },
+  {
+   "id": "datasport-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Datasport",
+   "title": "Datasport: hackers copy profiles of participants in Swiss running and sports events",
+   "country": "CH",
+   "place": {
+    "name": "Zollikofen",
+    "lat": 46.9989,
+    "lon": 7.4583
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "records": 1000000,
+   "records_basis": "estimated by Keystone-SDA",
+   "data_types": [
+    "names",
+    "contact details",
+    "event registration details"
+   ],
+   "summary": "Datasport, which runs registrations and timing for many popular Swiss running, cycling and ski events, has confirmed a cyberattack in which participant data was copied. First reports spoke of about 100,000 registrations; according to the Keystone-SDA news agency the attackers took more than one million participant profiles. Datasport has published a notice about the attack on its website. It is the second data theft at the company after a similar incident in early 2024.",
+   "status_note": "Attack and data theft confirmed by Datasport; the figure of over one million profiles comes from news agency reporting.",
+   "advice": [
+    "If you have ever registered for a race through Datasport, expect phishing emails or SMS that mention a race, a start number or a refund – don't click links in them.",
+    "Datasport and race organisers do not ask for card details or passwords by email; log in only via datasport.com typed in yourself.",
+    "If you used your Datasport password elsewhere, change it there."
+   ],
+   "sources": [
+    {
+     "name": "Datasport (notice on the cyberattack)",
+     "url": "https://datasport.com/de/cyberangriff",
+     "kind": "official"
+    },
+    {
+     "name": "SWI swissinfo.ch (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/ger/hacker-stehlen-%C3%BCber-eine-million-daten-bei-datasport/92608016",
+     "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-stehlen-ueber-eine-million-daten-bei-datasport",
+     "kind": "news"
+    },
+    {
+     "name": "20 minutes",
+     "url": "https://www.20min.ch/fr/story/cyberattaques-datasport-les-donnees-de-100-000-personnes-volees-103690284",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://datasport.com/de/cyberangriff"
+    }
+   ]
+  },
+  {
+   "id": "lausanne-city-2026-12",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "City of Lausanne",
+   "title": "City of Lausanne hit by cyberattack: website and Velobox bike lockers down",
+   "country": "CH",
+   "place": {
+    "name": "Lausanne",
+    "lat": 46.5197,
+    "lon": 6.6323
+   },
+   "sector": "Government",
+   "type": "ransomware",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": "Wasp",
+   "summary": "The City of Lausanne confirmed a cyberattack at the end of December 2026 and set up a crisis unit. The city's website lausanne.ch became unreachable and the Velobox secure bike lockers stopped working. The attackers say they hold data from the city; a ransomware group called Wasp lists Lausanne among its victims. The city has not confirmed that data was stolen.",
+   "status_note": "Attack confirmed by the city; the data-theft claim comes from the attackers and is unverified.",
+   "advice": [
+    "Be wary of emails or letters that claim to come from the City of Lausanne and ask for payments or personal details – check by phone with the city.",
+    "If you need city services while the website is down, use the city's phone lines or counters."
+   ],
+   "sources": [
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-et-le-temps-vises-par-une-cyberattaque-29460689.html",
+     "kind": "news"
+    },
+    {
+     "name": "Le Matin",
+     "url": "https://lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989",
+     "kind": "news"
+    },
+    {
+     "name": "watson.ch",
+     "url": "https://watson.ch/fr/suisse/vaud/526093714-le-site-de-la-ville-de-lausanne-pirate-par-des-hackers",
+     "kind": "news"
+    },
+    {
+     "name": "La Côte",
+     "url": "https://www.lacote.ch/vaud/ailleurs-dans-le-canton/lausanne-commune/la-ville-de-lausanne-visee-par-une-attaque-informatique-1527039",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-et-le-temps-vises-par-une-cyberattaque-29460689.html"
+    }
+   ]
+  },
+  {
+   "id": "le-temps-2026-12",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Le Temps",
+   "title": "Le Temps: names and email addresses of readers stolen in cyberattack",
+   "country": "CH",
+   "place": {
+    "name": "Genf",
+    "lat": 46.2044,
+    "lon": 6.1432
+   },
+   "sector": "Media",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 85,
+   "actor": null,
+   "data_types": [
+    "names",
+    "emails",
+    "subscription type"
+   ],
+   "summary": "The Swiss French-language daily Le Temps confirmed that its website was attacked on Sunday, 27 December 2026. According to Blick and other outlets, the attackers took readers' first and last names, email addresses and the type of subscription. Le Temps has not published how many readers are affected; passwords and payment details are not mentioned as stolen.",
+   "status_note": "Confirmed by Le Temps; number of affected readers not published.",
+   "advice": [
+    "Expect phishing emails that use your name and mention your Le Temps subscription – don't click links asking you to renew or pay.",
+    "Log in to your Le Temps account only via letemps.ch typed in yourself.",
+    "If you used your Le Temps password elsewhere, change it there to be safe."
+   ],
+   "sources": [
+    {
+     "name": "Blick Romandie",
+     "url": "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq",
+     "kind": "news"
+    },
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-et-le-temps-vises-par-une-cyberattaque-29460689.html",
+     "kind": "news"
+    },
+    {
+     "name": "watson.ch",
+     "url": "https://www.watson.ch/fr/suisse/medias/167593864-des-pirates-informatiques-s-en-prennent-au-temps",
+     "kind": "news"
+    },
+    {
+     "name": "Zonebourse (AWP)",
+     "url": "https://www.zonebourse.com/actualite-bourse/le-temps-victime-d-une-cyberattaque-dimanche-sur-son-site-ce7959dbd18cf722",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added",
+     "source": "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq"
+    }
+   ]
   }
  ]
 }
