@@ -3011,6 +3011,39 @@
     "Update pass, second sources and follow-ups not repeated this run (earlier runs today found no new statements for Interhome, Euronics, Roche, Yodeck; tedox-2026-04 and galliker-2026-12 still single-source). No dead links listed. HIBP: no new listings checked for the three new entries (none expected yet).",
     "Scam alerts: none added – no dated official DACH warning from the last days found in snippets; weekly target of 3 alerts still not met."
    ]
+  },
+  {
+   "at": "2026-12-29T20:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 5,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 9,
+    "new": 0
+   },
+   "new": [
+    "uni-wuerzburg-2026-12"
+   ],
+   "updated": [
+    "fenaco-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "New: University of Würzburg IT security incident (official update page, Fränkische Nachrichten, Schwäbische, wuerzburgerleben 18 Dec) – date 18 Dec estimated; whether data was taken is not stated in snippets.",
+    "Updated: fenaco-2026-12 – Landi now says unauthorised persons accessed data (SRF, Nau, blue News, ~28 Dec); 'email addresses of webshop customers' comes from a headtopics headline ('Landi-Webshop attackiert – Mailadressen abgegriffen'), not seen in Landi's own words – please check landi.ch for the official notice and the number affected.",
+    "Not added: Stadtwerke Achim (DE) – zfk/energie-und-management report a cyberattack delaying payments and The Gentlemen group claims it, but no date visible in snippets (could be before the 14-day window); Opper (FR press-subscription provider: Le Point, Charlie Hebdo) and Auchan leak items appear to be 2024 coverage; '53 million French' leak article (Futura) undated; Clinique Bizet Paris (regional clinic abroad, out of scope); SWMH and Stadtwerke Detmold are 2025 cases.",
+    "Update pass: no new statements found for Lausanne (city still has not confirmed data theft), Le Temps (no number of readers), Datasport, Interhome or Euronics – checked set. Second sources, follow-ups and history backfill (March 2026) not advanced this run (earlier runs today covered them).",
+    "Scam alerts: none added – searches (Watchlist Internet, Verbraucherzentrale, BACS, TWINT, police warnings) returned only undated items or waves already covered (fake police, ski passes, PayPal, Sparkasse). A Swiss police warning about fake police in video calls (polizeinews.ch, 7 Dec) was found but the issuing police corps was not visible. Weekly target of 3 alerts not met.",
+    "Weekly intro not due (Tuesday). No dead links. Summaries unchanged."
+   ]
   }
  ]
 }

@@ -4002,15 +4002,15 @@
    "id": "fenaco-2026-12",
    "date": "2026-12-11",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-29",
    "org": "Fenaco",
-   "title": "Fenaco (Landi, UFA, Melior) isolates systems after cyberattack",
+   "title": "Fenaco (Landi, UFA, Melior): attackers accessed customer data after cyberattack",
    "country": "CH",
    "sector": "Retail",
-   "type": "intrusion",
+   "type": "data_breach",
    "status": "confirmed",
    "confidence": 85,
-   "summary": "Agricultural cooperative group Fenaco, which owns Landi, UFA and Melior, says attackers got into IT systems in early December through publicly reachable web applications. It isolated the affected systems and took the UFA and Melior online shops and the Smartbeef and Smartpig tools offline; orders are taken by phone or email. Whether data was taken is still being investigated, and Fenaco says attack attempts are continuing.",
+   "summary": "Agricultural cooperative group Fenaco, which owns Landi, UFA and Melior, says attackers got into IT systems in early December through publicly reachable web applications. It isolated the affected systems and took the UFA and Melior online shops and the Smartbeef and Smartpig tools offline; orders are taken by phone or email. At the end of December Landi said that unauthorised persons had accessed data; according to news reports, email addresses of Landi webshop customers were taken. The number of customers affected has not been published.",
    "sources": [
     {
      "name": "BauernZeitung",
@@ -4026,14 +4026,44 @@
      "name": "ICTjournal",
      "url": "https://www.ictjournal.ch/news/2026-12-17/en-bref-omega-axpo-swica-nouvelle-serie-noire-sur-le-front-cyber-suisse",
      "kind": "news"
+    },
+    {
+     "name": "SRF",
+     "url": "https://srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-sicherheitsvorfall-bei-landi-hacker-gelangen-an-kundendaten",
+     "kind": "news"
+    },
+    {
+     "name": "Nau.ch",
+     "url": "https://www.nau.ch/news/wirtschaft/nach-cyberattacke-auf-landi-unbefugte-greifen-auf-daten-zu-67219922",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/en/news/following-a-cyberattack-on-landi-unauthorized-individuals-access-data-li.3733499",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-29",
    "place": {
     "name": "Bern",
     "lat": 46.948,
     "lon": 7.4474
-   }
+   },
+   "status_note": "Attack and access to data confirmed by Fenaco/Landi; the detail that email addresses of webshop customers were taken comes from news reports.",
+   "data_types": [
+    "emails"
+   ],
+   "advice": [
+    "Expect phishing emails in the name of Landi, UFA or Melior about orders, deliveries or vouchers – don't click links in them.",
+    "Log in to the Landi webshop only by typing landi.ch yourself, and change your password there if you reuse it elsewhere."
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Landi says unauthorised persons accessed data; reports say webshop customers' email addresses were taken (type intrusion → data breach)",
+     "source": "https://srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-sicherheitsvorfall-bei-landi-hacker-gelangen-an-kundendaten"
+    }
+   ]
   },
   {
    "id": "wilen-school-2026-12",
@@ -25946,6 +25976,61 @@
      "date": "2026-12-29",
      "change": "Added",
      "source": "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq"
+    }
+   ]
+  },
+  {
+   "id": "uni-wuerzburg-2026-12",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Universität Würzburg",
+   "title": "University of Würzburg: IT security incident takes systems offline, criminal police investigating",
+   "country": "DE",
+   "place": {
+    "name": "Würzburg",
+    "lat": 49.7913,
+    "lon": 9.9534
+   },
+   "sector": "Education",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "summary": "The Julius-Maximilians-Universität Würzburg reported an IT security incident in mid-December 2026 and took parts of its IT systems offline; the criminal police (Kripo) are investigating. Regional media describe it as a likely cyberattack. In a later update the university said that restoring its systems was still ongoing. It has not said whether data of students or staff was taken.",
+   "status_note": "Incident confirmed by the university; whether data was stolen has not been stated.",
+   "advice": [
+    "If you study or work at the university, follow only the university's official IT pages for instructions, for example on password changes.",
+    "Be careful with emails that refer to the incident and ask for your login or personal details."
+   ],
+   "sources": [
+    {
+     "name": "Universität Würzburg – update on the IT security incident",
+     "url": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/cyber-attack/",
+     "kind": "official"
+    },
+    {
+     "name": "Fränkische Nachrichten",
+     "url": "https://www.fnweb.de/rhein-main-neckar_artikel,-wuerzburg-uni-wuerzburg-meldet-vorfall-im-it-system-kripo-ermittelt-_arid,2419352.html",
+     "kind": "news"
+    },
+    {
+     "name": "Schwäbische Zeitung",
+     "url": "https://www.schwaebische.de/regional/bayern/uni-wuerzburg-wohl-ziel-von-cyber-angriff-5097041",
+     "kind": "news"
+    },
+    {
+     "name": "Würzburg erleben",
+     "url": "https://wuerzburgerleben.de/2026/12/18/it-sicherheitsvorfall-an-der-universitaet-wuerzburg/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
+     "change": "Added (discovery)",
+     "source": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/cyber-attack/"
     }
    ]
   }
