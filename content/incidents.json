@@ -2183,7 +2183,7 @@
     "lat": 47.3769,
     "lon": 8.5417
    },
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-26",
@@ -2494,14 +2494,14 @@
    "id": "orlen-2026-12",
    "date": "2026-12-17",
    "first_seen": "2026-12-20",
-   "updated": "2026-12-21",
+   "updated": "2026-12-30",
    "title": "Orlen fuel-station card payments disrupted by cyberattack",
    "country": "PL",
    "sector": "Energy",
    "type": "ransomware",
    "status": "confirmed",
    "confidence": 90,
-   "summary": "Polish energy group Orlen reported a major attack on its infrastructure on 17 December that disrupted fuel retail operations in several European countries and halted gas trading on the Polish Power Exchange. Poland's digital affairs minister later confirmed that ransomware was used. Orlen says its refineries kept running.",
+   "summary": "Polish energy group Orlen reported a major attack on its infrastructure on 17 December that disrupted fuel retail operations in several European countries and halted gas trading on the Polish Power Exchange. Poland's digital affairs minister later confirmed that ransomware was used. Orlen says its refineries kept running. On the same day the Polish energy company Tauron reported a security incident in its systems and warned customers that their personal data, including PESEL identity numbers, may have been stolen; it advised them to lock their PESEL number.",
    "sources": [
     {
      "name": "The Record",
@@ -2517,14 +2517,29 @@
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
      "kind": "news"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "kind": "news"
+    },
+    {
+     "name": "money.pl (Tauron)",
+     "url": "https://www.money.pl/gospodarka/wielki-wyciek-danych-tauron-pisze-do-klientow-co-moze-sie-stac-7364985477421472a.html",
+     "kind": "news"
     }
    ],
    "org": "Orlen",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
      "change": "ransomware confirmed by Poland's digital affairs minister; summary and sources updated"
+    },
+    {
+     "date": "2026-12-30",
+     "change": "Tauron, attacked the same day, warned customers that personal data including PESEL numbers may have been stolen",
+     "source": "https://www.money.pl/gospodarka/wielki-wyciek-danych-tauron-pisze-do-klientow-co-moze-sie-stac-7364985477421472a.html"
     }
    ]
   },
@@ -3117,7 +3132,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "place": {
     "name": "Dagmersellen",
     "lat": 47.2128,
@@ -4901,7 +4916,7 @@
    ],
    "first_seen": "2026-12-21",
    "updated": "2026-12-24",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "place": {
     "name": "Berlin",
     "lat": 52.52,
@@ -5882,7 +5897,7 @@
      "kind": "researcher"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -5954,7 +5969,7 @@
     }
    ],
    "org": "Roche",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -9298,7 +9313,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -11486,7 +11501,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -24615,7 +24630,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-25",
@@ -25036,7 +25051,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-26",
@@ -25492,7 +25507,7 @@
      "kind": "news"
     }
    ],
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-28",

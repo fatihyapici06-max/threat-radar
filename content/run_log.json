@@ -3044,6 +3044,39 @@
     "Scam alerts: none added – searches (Watchlist Internet, Verbraucherzentrale, BACS, TWINT, police warnings) returned only undated items or waves already covered (fake police, ski passes, PayPal, Sparkasse). A Swiss police warning about fake police in video calls (polizeinews.ch, 7 Dec) was found but the issuing police corps was not visible. Weekly target of 3 alerts not met.",
     "Weekly intro not due (Tuesday). No dead links. Summaries unchanged."
    ]
+  },
+  {
+   "at": "2026-12-30T00:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 96,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 11,
+    "new": 0
+   },
+   "new": [],
+   "updated": [
+    "orlen-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "No new incidents added: every organisation named in the mandatory, Swiss, German, Austrian and neighbour-country searches (Vodafone UK, Kelag, Doppelmayr, adesso, CleverReach, McDrogerie/benu, Visilab, Nonstop Gym, Interhome, Ti&m, Nexi, A2A-related Unieuro, Fnac Darty, TotalEnergies, Orlen, Douglas, JYSK, Sompo, Eurostar, Xbox) is already in the tracker.",
+    "Updated orlen-2026-12: Tauron (PL) was attacked the same day (17 Dec) and warned customers that personal data incl. PESEL numbers may have been stolen (BleepingComputer, money.pl). Not given its own entry because no number of affected people was found (neighbour-country rule needs 1 million+) – owner may decide to add a separate Tauron entry (Tauron has several million customers).",
+    "Not added, needs more information: AMS (Austrian employment service) published 'Information zu einem Sicherheitsvorfall bei einem SMS-Dienstleister' (ams.at, Dec 2026) – only the headline was visible in search results, no details or media coverage, so no entry with at least 2 sentences of facts could be written; please check ams.at/regionen/osterreichweit/news/2026/12/sicherheitsvorfallsms. Same for ÖAW (Austrian Academy of Sciences) notice on a cyber incident at an external provider affecting former staff (date unknown).",
+    "Not added (scope/unclear): A2A (IT, energy) customer website and MyA2A app offline after a cyberattack at Christmas – number of affected people unknown; Suez (FR) water customer portals offline (now also in Le Monde Informatique roundup) – no number of affected people; Rogers (CA) data breach of internet/TV customers 26 Dec – outside scope, no number; KIR (PL) e-signature service data theft – number unknown; Wittenberg (DE) IT attack disrupting phone/internet (Volksstimme) – date and victim unclear in snippets.",
+    "Outages: a Steam outage on Christmas Eve and a long ChatGPT/Codex incident (reported as about 20 hours, around 10 Dec) appeared in results, but the year (Steam) and exact date/duration (ChatGPT) could not be confirmed from snippets – not added.",
+    "Update pass: no new statements found for Interhome, Euronics, Roche, Yodeck, Nius, DEUTZ SerDia (checked set). Second sources: searched for tim-2026-12, galliker-2026-12, oomnium-2026-09, inp-schweiz-2026-03 – only leak-site trackers found, still single-source.",
+    "Scam alerts: none added – no new dated official DACH warning visible in snippets (BACS, Watchlist Internet, Verbraucherzentrale, cantonal police searched). Weekly target of 3 alerts not met.",
+    "History backfill (March 2026, 18 incidents) attempted, but monthly roundup snippets (computerweekly KW10–13, igorslab LeakWatch) do not name organisations; nothing added. Follow-ups and HIBP not done this run (time budget)."
+   ]
   }
  ]
 }
