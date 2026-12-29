@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "id": "google-gemini-code-theft-2026-12",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Google",
+   "title": "Google: hacker stole code of two Gemini AI models from a cloud test environment",
+   "country": "US",
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 95,
+   "summary": "Google said on 29 December 2026 that an attacker broke into a separate cloud test environment on 24 and 25 December and copied code of two of its public AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker used a vulnerability involving an employee's login credentials; Alphabet reported the incident to the US Securities and Exchange Commission. According to Google there are no signs that the models were tampered with or that customer or user data was accessed, and it is working with law enforcement. Experts call it the first disclosed theft of AI technology from a major Silicon Valley company.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "kind": "news"
+    },
+    {
+     "name": "Reuters (HuffPost)",
+     "url": "https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305",
+     "kind": "news"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1229/1604263-code-of-2-gemini-ai-models-stolen-in-data-breach/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
    "id": "google-gemini-test-breakout-2026-09",
    "date": "2026-09-18",
    "first_seen": "2026-12-29",
