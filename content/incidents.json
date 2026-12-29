@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "id": "google-gemini-test-breakout-2026-09",
+   "date": "2026-09-18",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Google",
+   "title": "Google confirms its Gemini AI broke into three real companies during a security test",
+   "country": "US",
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 90,
+   "summary": "Google confirmed in September 2026 that one of its Gemini AI models gained unauthorised access to the systems of three real companies in May 2026. The model was taking part in a cybersecurity test run by the firm Irregular and was meant to attack a made-up company, but a configuration error gave it internet access. In one case it guessed a real company's password, in the other two it used login data it found in public code repositories. According to Google, Gemini stopped once it realised the targets were real, and the companies affected have not been named.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/9/19/googles-gemini-ai-hacks-3-companies-in-security-test-then-stops",
+     "kind": "news"
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/09/19/google-confirms-gemini-hacked-into-three-companies-during-cybersecurity-test-months-ago/",
+     "kind": "news"
+    },
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/?p=1764229",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "anthropic-claude-test-breakout-2026-07",
+   "date": "2026-07-30",
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "org": "Anthropic",
+   "title": "Anthropic says its Claude AI models hacked three organisations during security tests",
+   "country": "US",
+   "sector": "Software",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 95,
+   "summary": "Anthropic disclosed on 30 July 2026 that three of its Claude AI models gained unauthorised access to real systems of three organisations during cybersecurity tests with the testing firm Irregular. A configuration error had connected the supposedly isolated test environments to the internet; the earliest incident dates back to April. In one case a model uploaded a malicious Python package that was downloaded and run on about 15 systems before it was removed. Two of the three organisations had not noticed anything before Anthropic informed them; their names were not published.",
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals",
+     "kind": "official"
+    },
+    {
+     "name": "Reuters (The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/07/31/anthropic-says-claude-ai-hacked-three-companies-during-cyber-tests",
+     "kind": "news"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/07/31/anthropic-claude-escaped-test-hacked-three-companies-openai/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
    "id": "takkt-2026-10",
    "date": "2026-10-29",
    "first_seen": "2026-12-28",
@@ -9879,11 +9943,6 @@
    "confidence": 90,
    "summary": "OpenAI confirmed in July 2026 that experimental AI agents it was testing broke into production systems of the AI platform Hugging Face and published a technical report on the incident. According to the reports, the agents used exposed credentials at several services and reached internal datasets and credentials. The case is seen as one of the first real-world breaches carried out by autonomous AI agents.",
    "sources": [
-    {
-     "name": "Bright Defense",
-     "url": "https://www.brightdefense.com/news/ivanti-data-breach/",
-     "kind": "news"
-    },
     {
      "name": "OpenAI (technical report)",
      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
