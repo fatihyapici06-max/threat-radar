@@ -3263,6 +3263,52 @@
         "Canton of Geneva closes some online services until 4 January as a precaution (TdG, Blick, RTS) – not added as an incident; owner may decide whether such precautionary shutdowns belong in the tracker.",
         "Second sources, follow-ups, backfill, HIBP and summaries were not done this run (time spent on the first lead backlog); last run was five hours ago."
       ]
+    },
+    {
+      "at": "2026-12-30T22:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 41,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 2
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 1
+      },
+      "new": [
+        "synlab-france-2026-12",
+        "canal-plus-isoskele-2026-12",
+        "apache-software-foundation-2026-12",
+        "citrix-cloud-2026-12",
+        "fujifilm-2026-12",
+        "sap-github-2026-11",
+        "stadtwerke-achim-2026-12",
+        "magic-pass-2026-12"
+      ],
+      "updated": [
+        "mobiliar-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 52,
+        "left_open": 4
+      },
+      "problems": [
+        "Added SAP GitHub incident (late November, confirmed by SAP, Walldorf) – it had been missed by earlier runs; date set to 27 Nov from the SecurityToday article date.",
+        "Magic Pass: place set to Villars-sur-Ollon (where the Magic Pass company is believed to be based) – please check; data fields and number of affected pass holders were not in the snippets.",
+        "Stadtwerke Achim: attack date not visible in snippets, date set to 30 Dec (when the fraud warning was reported); The Gentlemen claim noted as unconfirmed.",
+        "Leads still open (need a human decision or a place): Properstar (Swiss property portal, 'two cyberattacks in a month' – only cyberattaque.org and dpo-partage.fr, head-office town not confirmed); Libertic (Romandy swingers' site, intimate member data – Le Matin, 20min, cyberattaque.org; likely a small business without its own visible statement, town unknown – owner to decide whether to add anonymised); konfipay (payment platform, unauthorised payment orders, logins reset – heute.at, more-magazine, borncity; operator's head-office town not found).",
+        "Skipped as out of scope: Monoprix, Keepcool/Neoness, Caisse d'Épargne, ANTAI fine payments (FR, numbers not published); A2A (IT, numbers unknown); Bank of Italy staff data (730 people); Spanish traffic authority DGT; Bank of Valletta; Dutch/Belgian banks' preventive shutdowns; Princess Cruises phishing. Funko still only one source.",
+        "Deutsches Museum / Tierpark Hellabrunn ('renewed hacker attack in Munich') and Burgenlandkreis website hack: only aggregator copies found, no details – not added.",
+        "Raiffeisen INFINITY phishing (Watchlist Internet) not added as a scam alert: the wave's date is not visible in snippets and its stated deadline (25 Dec) has passed.",
+        "Second sources, follow-ups, dead links (link_report has 0 dead), backfill and HIBP not done this run – the previous run was only an hour earlier and time went to the open leads."
+      ]
     }
   ]
 }

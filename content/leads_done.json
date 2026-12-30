@@ -1718,5 +1718,265 @@
   "id": "90829bab6095",
   "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
   "date": "2026-12-30"
+ },
+ {
+  "id": "52ce6448e9bc",
+  "result": "added fujifilm-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cab788a64b2c",
+  "result": "skipped: opinion piece",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "07de1bf631bd",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ac2952550eed",
+  "result": "added sap-github-2026-11",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8f1173221171",
+  "result": "skipped: only aggregator copy found, no detail",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4e62bc7b932f",
+  "result": "skipped: Princess Cruises phishing, US brand little known in DACH",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "83c8f12c85d2",
+  "result": "skipped: French gym chains, out of scope (<1M, not known in DACH)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "92b2d5adaff4",
+  "result": "skipped: French bank alert, scope/details unclear",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e168197ff16e",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "76540923ee6f",
+  "result": "skipped: Monoprix, French retailer, number not published, not known in DACH",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c977bf10098d",
+  "result": "skipped: no details beyond aggregator copies",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "156fc1792fec",
+  "result": "skipped: French fine-payment service, suspected attack only",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "bef176d21380",
+  "result": "updated google-gemini-code-theft-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4a3cb9781f11",
+  "result": "skipped: French fine-payment service, suspected attack only",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c93a19735a56",
+  "result": "skipped: Spanish authority, outside scope rules",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6a4b13021575",
+  "result": "added stadtwerke-achim-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "64b480ccf30d",
+  "result": "added apache-software-foundation-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "950236b97de0",
+  "result": "skipped: French gym chain, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5cc95afda70f",
+  "result": "skipped: Italian utility, number affected unknown",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "efe7828ef2cb",
+  "result": "skipped: Maltese bank, outside scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7f7969552f0a",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "03a31f78aa1f",
+  "result": "skipped: Spanish authority, outside scope rules",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ee74134e15ed",
+  "result": "skipped: Spanish authority, outside scope rules",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ee7d28a4db51",
+  "result": "added citrix-cloud-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "992017c4168c",
+  "result": "skipped: local French parking-fine system",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d481da56662b",
+  "result": "skipped: Bank of Italy staff data (730 people), below scope threshold",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "62649324983c",
+  "result": "skipped: Bank of Italy staff data, below scope threshold",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "90390789b548",
+  "result": "skipped: Maltese bank, outside scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ecae6beff846",
+  "result": "skipped: French gym chain, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7df9544214d9",
+  "result": "skipped: Maltese bank, outside scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "411442184b07",
+  "result": "skipped: French gym chain, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ed66f95b4aa9",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f5510a080cbd",
+  "result": "skipped: Spanish authority, outside scope rules",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c60ea767ce7f",
+  "result": "updated google-gemini-code-theft-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "397410f42da2",
+  "result": "added apache-software-foundation-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1d3ec257d984",
+  "result": "skipped: Monoprix, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ca0a9db42c7f",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7831b2deea97",
+  "result": "skipped: Monoprix, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4b21146470c2",
+  "result": "added apache-software-foundation-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c124b3796a40",
+  "result": "skipped: Bank of Italy staff data, below scope threshold",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "881443c361a0",
+  "result": "skipped: Funko, still only one source",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0e1b78ea01e1",
+  "result": "skipped: service provider of the city of Minden, no detail found to match or add",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f0ffc965c3c5",
+  "result": "skipped: Spanish authority, outside scope rules",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "523a74cdceab",
+  "result": "added synlab-france-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cb9b0cd96ffa",
+  "result": "skipped: preventive shutdown of Dutch banks, no attack or big outage",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "05b9460ac559",
+  "result": "skipped: Italian utility, number affected unknown",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5699a250408e",
+  "result": "updated hanseatic-bank-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dccdf919e69e",
+  "result": "skipped: Monoprix, out of scope",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "55fa26e6da0a",
+  "result": "skipped: Bank of Italy staff data, below scope threshold",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a0c4ef20176d",
+  "result": "skipped: Samsung semiconductor claim covered by samsung-sec-2026-11 / no new facts",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4a9d701301a9",
+  "result": "skipped: preventive shutdown of Belgian banks, no attack or big outage",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6da85b7c80fd",
+  "result": "added canal-plus-isoskele-2026-12",
+  "date": "2026-12-30"
  }
 ]

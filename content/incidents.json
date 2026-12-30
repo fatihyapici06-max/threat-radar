@@ -1,6 +1,427 @@
 {
   "items": [
     {
+      "id": "magic-pass-2026-12",
+      "date": "2026-12-30",
+      "org": "Magic Pass",
+      "title": "Magic Pass confirms cyberattack: data of ski pass customers affected",
+      "country": "CH",
+      "place": {
+        "name": "Villars-sur-Ollon",
+        "lat": 46.2989,
+        "lon": 7.0547
+      },
+      "sector": "Other",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "customer data (details not published)"
+      ],
+      "summary": "Magic Pass, the season ski pass valid at dozens of resorts mainly in western Switzerland, says it was hit by a cyberattack in which customer data was affected. The company informed the public on 30 December 2026, in the middle of the ski season. Which data fields were taken and how many pass holders are affected was not clear from the first reports.",
+      "status_note": "Confirmed by Magic Pass according to the news agency report carried by watson, cash and nau.ch; details of the data not yet published.",
+      "advice": [
+        "Be wary of e-mails or texts about your Magic Pass that ask you to pay, renew or enter card details via a link – open the official Magic Pass website or app yourself.",
+        "Watch for a message from Magic Pass explaining which of your data was affected.",
+        "If you reuse your Magic Pass account password elsewhere, change it there too."
+      ],
+      "sources": [
+        {
+          "name": "watson",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen",
+          "kind": "news"
+        },
+        {
+          "name": "cash.ch",
+          "url": "https://www.cash.ch/news/magic-pass-von-cyberangriff-betroffen-995606",
+          "kind": "news"
+        },
+        {
+          "name": "nau.ch",
+          "url": "https://www.nau.ch/news/schweiz/magic-pass-gehackt-kundendaten-betroffen-67220288",
+          "kind": "news"
+        },
+        {
+          "name": "Blick (fr)",
+          "url": "https://www.blick.ch/fr/suisse/ski-des-donnees-de-clients-magic-pass-ont-ete-piratees/cw6fvk5",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen"
+        }
+      ]
+    },
+    {
+      "id": "stadtwerke-achim-2026-12",
+      "date": "2026-12-30",
+      "org": "Stadtwerke Achim",
+      "title": "Stadtwerke Achim hit by cyberattack: customer portal down, customers warned of bank-data fraud",
+      "country": "DE",
+      "place": {
+        "name": "Achim",
+        "lat": 53.0139,
+        "lon": 9.0261
+      },
+      "sector": "Energy",
+      "type": "ransomware",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": "The Gentlemen (claimed)",
+      "data_types": [
+        "customer data (details not published)",
+        "bank details (possibly)"
+      ],
+      "summary": "The municipal utility Stadtwerke Achim near Bremen confirmed a cyberattack that paralysed IT systems, including the customer portal and e-mail, and delayed payments. Energy supply was not affected. The utility warns customers about fraud attempts using bank details, and the ransomware group The Gentlemen claims to be behind the attack.",
+      "status_note": "Attack confirmed by the utility; the claim by The Gentlemen and the exact data taken are not confirmed. The date shown is when reports appeared; the attack itself may have started earlier.",
+      "advice": [
+        "Be wary of calls, letters or e-mails in the name of Stadtwerke Achim that ask you to confirm or change bank details.",
+        "Check your account for direct debits you do not recognise; you can have unauthorised SEPA direct debits refunded by your bank within eight weeks.",
+        "Contact the utility only via the phone numbers on your bill or its official website."
+      ],
+      "sources": [
+        {
+          "name": "Stadtwerke Achim",
+          "url": "https://www.stadtwerke-achim.de/de/Unternehmen/Aktuelles/Wichtige-News/",
+          "kind": "official"
+        },
+        {
+          "name": "ZfK",
+          "url": "https://www.zfk.de/digitalisierung/it/cyberangriff-auf-stadtwerke-achim-energieversorgung-sicher",
+          "kind": "news"
+        },
+        {
+          "name": "Weser-Kurier",
+          "url": "https://www.weser-kurier.de/landkreis-verden/stadt-achim/cyberangriff-auf-achimer-stadtwerke-it-systeme-lahmgelegt-doc88feidafgmdhl0xoarw",
+          "kind": "news"
+        },
+        {
+          "name": "buten un binnen",
+          "url": "https://www.butenunbinnen.de/nachrichten/cyberangriff-achim-stadtwerke-100.html",
+          "kind": "news"
+        },
+        {
+          "name": "energie & management",
+          "url": "https://www.energie-und-management.de/nachrichten/detail/cyberangriff-verzoegert-zahlungen-bei-den-stadtwerken-achim-385393",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.stadtwerke-achim.de/de/Unternehmen/Aktuelles/Wichtige-News/"
+        }
+      ]
+    },
+    {
+      "id": "sap-github-2026-11",
+      "date": "2026-11-27",
+      "org": "SAP",
+      "title": "SAP confirms security incident: attackers used stolen tokens to copy and alter code on GitHub",
+      "country": "DE",
+      "place": {
+        "name": "Walldorf",
+        "lat": 49.3064,
+        "lon": 8.6428
+      },
+      "sector": "Software",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "summary": "SAP, the Walldorf-based business software company, confirmed a security incident in its GitHub developer environment at the end of November 2026. According to reports, attackers used stolen employee access tokens to copy source code and make changes to code in SAP's GitHub repositories; SAP locked down access as an emergency measure. SAP has not said whether customers need to act, and security experts advised applying SAP's December patches.",
+      "status_note": "Incident confirmed by SAP; extent of code changes and any customer impact not published.",
+      "sources": [
+        {
+          "name": "Netzwoche",
+          "url": "https://www.netzwoche.ch/news/2026-11-30/sap-meldet-sicherheitsvorfall-in-seiner-github-umgebung",
+          "kind": "news"
+        },
+        {
+          "name": "SecurityToday",
+          "url": "https://www.securitytoday.de/2026/11/27/sap-zieht-nach-angriff-die-notbremse-bei-github/",
+          "kind": "news"
+        },
+        {
+          "name": "Cybersecurity Dive",
+          "url": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
+          "kind": "news"
+        },
+        {
+          "name": "ERP Today",
+          "url": "https://erp.today/sap-december-2026-patch-day-github-incident/",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.netzwoche.ch/news/2026-11-30/sap-meldet-sicherheitsvorfall-in-seiner-github-umgebung"
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-2026-12",
+      "date": "2026-12-30",
+      "org": "Fujifilm",
+      "title": "Fujifilm: group CLIMAX INC claims attack and threatens to leak 17.5 GB",
+      "country": "JP",
+      "sector": "Manufacturing",
+      "type": "ransomware",
+      "status": "claimed",
+      "confidence": 30,
+      "actor": "CLIMAX INC",
+      "summary": "A ransomware group calling itself CLIMAX INC claims it attacked the Japanese imaging and healthcare group Fujifilm and threatens to publish 17.5 GB of stolen data. Fujifilm has not commented publicly on the claim in the sources seen. What the data contains and whether customers are affected is unknown.",
+      "status_note": "Claim by the attackers only, reported by Escudo Digital and DeXpose; not confirmed by Fujifilm.",
+      "sources": [
+        {
+          "name": "Escudo Digital",
+          "url": "https://www.escudodigital.com/en/cybersecurity/climax-inc-claims-cyberattack-on-fujifilm-and-threatens-to-leak-175-gb-of-stolen-data.html",
+          "kind": "news"
+        },
+        {
+          "name": "DeXpose",
+          "url": "https://www.dexpose.io/climax-ransomware-group-targets-fujifilm-in-japan/",
+          "kind": "researcher"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.escudodigital.com/en/cybersecurity/climax-inc-claims-cyberattack-on-fujifilm-and-threatens-to-leak-175-gb-of-stolen-data.html"
+        }
+      ]
+    },
+    {
+      "id": "citrix-cloud-2026-12",
+      "date": "2026-12-29",
+      "org": "Citrix",
+      "title": "Citrix confirms cloud breach: customer data and access keys stolen via known flaw",
+      "country": "US",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "data_types": [
+        "business customer data",
+        "API keys and access tokens",
+        "device management data"
+      ],
+      "summary": "Citrix confirmed that attackers broke into its cloud-hosted Endpoint Management service, which companies use to manage staff phones and laptops, by exploiting a known flaw in an Apache component. Customer data, device information and access credentials such as API keys and tokens were taken. Citrix has told customers to replace those keys and tokens. Private users are not directly affected, but companies using the service should act.",
+      "status_note": "Confirmed by Citrix; number of affected business customers not published.",
+      "advice": [
+        "If your company uses Citrix Endpoint Management in the cloud, replace all API keys, tokens and passwords linked to it as Citrix recommends.",
+        "Check device management logs for unknown changes since early December."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "kind": "news"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+          "kind": "news"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "kind": "news"
+        },
+        {
+          "name": "CSO Online",
+          "url": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+        }
+      ]
+    },
+    {
+      "id": "apache-software-foundation-2026-12",
+      "date": "2026-12-29",
+      "org": "Apache Software Foundation",
+      "title": "Apache Software Foundation confirms break-in via public Syncope demo and resets credentials",
+      "country": "US",
+      "sector": "Software",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "summary": "The Apache Software Foundation, which runs many widely used open-source projects, disclosed that attackers broke in through a public demo installation of its Apache Syncope identity software. From there they reached internal backups and access credentials, and the foundation reset credentials as a precaution. There is no sign so far that published Apache software was altered.",
+      "status_note": "Confirmed by the foundation's own disclosure; no report of tampered software releases in the sources seen.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+          "kind": "news"
+        },
+        {
+          "name": "Cloud Security Alliance",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-asf-syncope-demo-breach-cve-2026-149407-20/",
+          "kind": "researcher"
+        },
+        {
+          "name": "Brandefense",
+          "url": "https://brandefense.io/security-news/apache-syncope-demo-intrusion",
+          "kind": "researcher"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        }
+      ]
+    },
+    {
+      "id": "canal-plus-isoskele-2026-12",
+      "date": "2026-12-29",
+      "org": "Canal+",
+      "title": "Canal+ warns subscribers: contact details stolen at marketing supplier Isoskèle",
+      "country": "FR",
+      "sector": "Media",
+      "type": "supply_chain",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "names",
+        "postal addresses",
+        "phone numbers"
+      ],
+      "summary": "Pay-TV group Canal+ has told subscribers that their names, postal addresses and phone numbers may have been exposed in a cyberattack on Isoskèle, a marketing subsidiary of La Poste that works for Canal+. French prosecutors have opened an investigation into the attack. Canal+ says no bank details or passwords were involved; how many subscribers are affected has not been published.",
+      "status_note": "Confirmed by Canal+ in messages to subscribers; number affected not published.",
+      "advice": [
+        "Be wary of calls or texts claiming to be from Canal+ that ask you to update payment details or renew your subscription.",
+        "Log in only by typing the Canal+ address yourself or using the official app.",
+        "Hang up on callers who ask for bank details and call Canal+ customer service back on the official number."
+      ],
+      "sources": [
+        {
+          "name": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+          "kind": "news"
+        },
+        {
+          "name": "La Revue du Digital",
+          "url": "https://www.larevuedudigital.com/canal-victime-dune-fuite-de-donnees-chez-isoskele-filiale-marketing-de-la-poste/",
+          "kind": "news"
+        },
+        {
+          "name": "Selectra",
+          "url": "https://selectra.info/telecom/actualites/marche/canal-plus-2026-fuite-donnees-abonnes",
+          "kind": "news"
+        },
+        {
+          "name": "CableReview",
+          "url": "https://www.cablereview.fr/actualites/canal-plus-alerte-abonnes-fuite-donnees-isoskele/",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees"
+        }
+      ]
+    },
+    {
+      "id": "synlab-france-2026-12",
+      "date": "2026-12-29",
+      "org": "Synlab",
+      "title": "Synlab France warns patients after cyberattack: health and bank data stolen",
+      "country": "FR",
+      "sector": "Healthcare",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "names",
+        "contact details",
+        "health data",
+        "social security numbers",
+        "bank details"
+      ],
+      "summary": "The French arm of the Munich-based laboratory group Synlab has warned patients that attackers broke into an old support platform and stole personal data. According to French breach trackers, the stolen data includes health information, social security numbers and in some cases bank details. Synlab has not published how many patients are affected.",
+      "status_note": "Confirmed by Synlab France's notice to patients as reported by several outlets; number of people affected not published.",
+      "advice": [
+        "Be wary of calls, texts or emails that mention your lab tests or ask for payment – Synlab will not ask for bank or card details this way.",
+        "Check your bank statements for unknown direct debits and report them to your bank.",
+        "If you were a Synlab patient in France, watch for letters or emails from Synlab explaining which of your data was affected."
+      ],
+      "sources": [
+        {
+          "name": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/",
+          "kind": "news"
+        },
+        {
+          "name": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/synlab-piratage-laboratoires-donnees-sante-securite-sociale-my9tcm322wqp2b0s47p",
+          "kind": "researcher"
+        },
+        {
+          "name": "iPhonote",
+          "url": "https://www.iphonote.com/actu/392095/synlab-fuite-donnees-sante-patients",
+          "kind": "news"
+        },
+        {
+          "name": "Fuites Infos",
+          "url": "https://fuitesinfos.fr/article/2026-12-29-synlab-france",
+          "kind": "news"
+        }
+      ],
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/"
+        }
+      ]
+    },
+    {
       "id": "mieterverband-2026-12",
       "date": "2026-12-30",
       "first_seen": "2026-12-30",
@@ -151,7 +572,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "google-gemini-test-breakout-2026-09",
@@ -4999,7 +5420,7 @@
       ],
       "first_seen": "2026-12-21",
       "updated": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "place": {
         "name": "München",
         "lat": 48.1351,
