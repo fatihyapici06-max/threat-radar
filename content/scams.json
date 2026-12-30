@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "id": "refurbed-fake-sites-2026-12",
+   "date": "2026-12-24",
+   "title": "Fake refurbed websites try to steal payment details",
+   "channel": "Fake websites, e-mails and ads",
+   "impersonates": "refurbed",
+   "related": null,
+   "countries": [
+    "AT",
+    "DE",
+    "CH"
+   ],
+   "looks_like": "A website that looks like the refurbed shop for refurbished phones and laptops offers devices at very low prices, or an e-mail asks you to confirm an order or payment there. When you check out, the fake site collects your card or payment details; no device is ever delivered.",
+   "do": [
+    "Type the shop address yourself or use the official app instead of clicking links in e-mails, ads or messages.",
+    "Be wary of prices far below what refurbed or other shops usually charge, and check the web address carefully before paying.",
+    "If you entered card details on a suspicious site, call your bank or card issuer at once to block the card and report it to the police."
+   ],
+   "basis": "Warning from the online retailer refurbed about fake websites that try to capture payment data, reported by t-online and it-boltwise around Christmas 2026.",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101593538/phishing-attacken-online-haendler-refurbed-warnt-vor-betrugsmasche.html"
+    },
+    {
+     "name": "it-boltwise",
+     "url": "https://www.it-boltwise.de/refurbed-warnt-vor-gefaelschten-websites-die-zahlungsdaten-abgreifen-sollen.html"
+    },
+    {
+     "name": "Joyn newstime",
+     "url": "https://newstime.joyn.de/themen/wirtschaft/gefaelschte-refurbed-seiten-warnsignale-237936"
+    }
+   ]
+  },
+  {
    "id": "fake-skipass-shops-2026-12",
    "date": "2026-12-26",
    "title": "Fake online shops sell cheap ski passes that never arrive",

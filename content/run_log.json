@@ -3140,6 +3140,37 @@
     "Scam alerts: none added – no dated official DACH warning visible in snippets (BACS, Watchlist Internet, Verbraucherzentrale, cantonal police searched). Weekly target of 3 alerts not met.",
     "Second sources, follow-ups, dead links: nothing due (all single-source entries rechecked today, no follow-ups due, link_report has no dead links). HIBP: no breach page found for Yazio, HelloFresh, Datasport or Le Temps. March 2026 (18 incidents) remains the lowest month; monthly roundups do not show names in snippets."
    ]
+  },
+  {
+   "at": "2026-12-30T12:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 52,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [
+    "refurbed-fake-sites-2026-12"
+   ],
+   "summaries": [],
+   "problems": [
+    "No new incidents in the last 72 hours: every organisation named in the mandatory, Swiss, German, Austrian, French and Italian searches (Galaxus, IKEA, Interdiscount, adesso, Kelag, FPÖ, Vodafone, DHL, Roche, McDrogerie/benu, toom/Euronics/Intersport, HelloFresh, Ti&m, TPG, Ochsner, SIG, Fnac Darty/Unieuro, Nexi, TotalEnergies, Sompo, fotocommunity, webgo) is already in the tracker. Last run was four hours ago.",
+    "Scam alert refurbed-fake-sites-2026-12: date set to 24 Dec as an estimate (t-online article number lies between items from 22 and 27 Dec); source is the company's own warning via t-online/it-boltwise, no official authority page found. refurbed not added to brands.json because its official domains could not be confirmed on the company's own website without opening it.",
+    "Not added (scope, owner may decide): A2A (Italian energy utility) took its website and MyA2A app offline at Christmas after an attempted cyberattack (cybersecurity360.it, punto-informatico.it, startupitalia.eu) – Italy is a neighbour country but no number of affected people is given; Rogers (Canadian telecom) second customer data breach of 2026 disclosed ~26 Dec (bleepingcomputer, securityweek) – outside scope, no 10 million figure.",
+    "Backfill candidates, details missing in snippets: Delius Klasing (DE publisher) 'data protection incident' (heise.de/-11282033, probably late April/May 2026 judging by the heise article number) – only the headline is visible, so not enough for an entry; Eckert & Ziegler (Berlin isotope maker, listed) EQS ad-hoc on a cyberattack, with follow-up news 24 Jun and 14 Jul 2026 (investmentweek) – the date of the ad-hoc itself could not be fixed from snippets; please check https://www.boerse-online.de/dpa-afx/eqs-adhoc-eckert-ziegler-von-cyberangriff-betroffen-deutsch-427307.html.",
+    "Still undated: Wittenberg IT attack (Volksstimme, telephony and internet disrupted, later restored) – no date in snippets; Kantonspolizei Zürich warning 'Vorsicht: Falsche E-Mails im Namen der Kantonspolizei Zürich' (zh.ch, 2026) – no date visible, so not added as a scam alert.",
+    "Update pass: no new statements found for Roche, Interhome, Euronics, FBI, Nius; second sources, follow-ups and dead links had nothing due (rechecked by earlier runs today, link_report has no dead links). HIBP: nothing new found."
+   ]
   }
  ]
 }
