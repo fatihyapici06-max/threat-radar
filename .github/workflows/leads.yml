@@ -4,6 +4,11 @@ name: Collect news leads
 on:
   schedule:
     - cron: "11,41 * * * *"
+  # GitHub's timer is unreliable (it can skip for hours), so also refresh after every
+  # agent commit; the agent runs hourly, so the list is at most about an hour old.
+  push:
+    branches: [main]
+    paths: ["content/incidents.json"]
   workflow_dispatch:
 permissions:
   contents: write
