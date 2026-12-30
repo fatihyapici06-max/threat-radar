@@ -2268,5 +2268,85 @@
   "id": "13ebc3cfaf48",
   "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
   "date": "2026-12-30"
+ },
+ {
+  "id": "fbc6aa76238a",
+  "result": "skipped: FR bank, possible IBAN leak; no confirmation or number of affected people found in search",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2290ebe35794",
+  "result": "skipped: outside DACH, US regional health system below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "002212d23666",
+  "result": "skipped: outside DACH, local US court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "52040b2921d7",
+  "result": "skipped: outside DACH, local US court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ffd546a4b5af",
+  "result": "skipped: opinion/general article",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9299a10cfea8",
+  "result": "skipped: general article, no specific incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "74e77c282fbf",
+  "result": "skipped: general article, no specific incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3aac74154cad",
+  "result": "skipped: government warning, no specific incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0a461577c850",
+  "result": "skipped: victim not identifiable from search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "87f8bc6d7236",
+  "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4dd0d44b8f7c",
+  "result": "skipped: follow-up on existing assemblee-nationale-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "586f995c32dc",
+  "result": "added coinbase-au10tix-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b8c20a818b3d",
+  "result": "skipped: outside DACH, US tax service below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a1b05f2b6bf1",
+  "result": "skipped: outside DACH, US regional retailer",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8a598860a0d3",
+  "result": "skipped: outside DACH, West African development bank",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a0e03b22c0af",
+  "result": "skipped: outside DACH, Singapore lottery operator below 10 million",
+  "date": "2026-12-31"
  }
 ]

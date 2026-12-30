@@ -920,7 +920,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-27",
@@ -6594,7 +6594,7 @@
         }
       ],
       "org": "Roche",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-21",
@@ -12041,7 +12041,7 @@
       ],
       "first_seen": "2026-12-21",
       "updated": "2026-12-26",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "place": {
         "name": "Hildesheim",
         "lat": 52.1508,
@@ -12136,7 +12136,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-21",
@@ -25295,7 +25295,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-25",
@@ -25716,7 +25716,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-26",
@@ -27025,7 +27025,7 @@
       ],
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-30",
@@ -27210,7 +27210,7 @@
       ],
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-30",
@@ -27367,7 +27367,7 @@
       ],
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-30",
@@ -27417,6 +27417,62 @@
           "date": "2026-12-30",
           "change": "Added",
           "source": "https://6ix.com/news/statement-regarding-cyber-security-incident"
+        }
+      ]
+    },
+    {
+      "id": "coinbase-au10tix-2026-12",
+      "date": "2026-12-18",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Coinbase",
+      "title": "Coinbase: ID verification provider AU10TIX breached, customers' ID numbers and links to ID photos exposed",
+      "country": "US",
+      "sector": "Finance",
+      "type": "supply_chain",
+      "status": "confirmed",
+      "confidence": 85,
+      "data_types": [
+        "names",
+        "ID document numbers",
+        "links to ID document photos",
+        "identity verification data"
+      ],
+      "summary": "The crypto exchange Coinbase disclosed in December 2026 that its former identity-verification provider AU10TIX had been broken into, and that verification data of some Coinbase customers was exposed, including ID document numbers and links to photos of ID documents. According to reports, the unauthorised access was discovered on 25 November 2026. Coinbase says it has stopped working with AU10TIX. How many customers are affected has not been published; Coinbase has many customers in Germany, Austria and Switzerland.",
+      "status_note": "Breach at the vendor confirmed by Coinbase; number of affected customers not published. Separate from the Coinbase Christmas Day exploit (coinbase-2026-12).",
+      "advice": [
+        "Be suspicious of calls, emails or SMS claiming to be from Coinbase support – Coinbase will never ask you to move crypto to a 'safe wallet' or to share your password or codes.",
+        "Because ID details may be in criminals' hands, watch for loans, accounts or contracts opened in your name, and report any misuse of your ID to the police.",
+        "Keep two-factor authentication switched on for your Coinbase account, preferably with an authenticator app or security key."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+          "kind": "news"
+        },
+        {
+          "name": "Malwarebytes",
+          "url": "https://malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+          "kind": "news"
+        },
+        {
+          "name": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/data-breaches/news-coinbase-au10tix-id-data-breach/",
+          "kind": "news"
+        },
+        {
+          "name": "it-daily.net",
+          "url": "https://www.it-daily.net/shortnews/coinbase-ausweisdaten-abgeflossen",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
         }
       ]
     }

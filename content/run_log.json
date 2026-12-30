@@ -3346,6 +3346,41 @@
         "Many Google-News leads on existing incidents (Google Gemini, Xchanging Italy, Nexi, Assemblée nationale, Cadastre, Hanseatic Bank, Fronius, Mieterverband, Sachsen-Anhalt) were marked as follow-ups; no new facts were visible in search snippets, so the entries were not changed.",
         "Scam warnings, follow-ups, dead links (0 dead), HIBP and summaries not done this run – the previous run was an hour earlier."
       ]
+    },
+    {
+      "at": "2026-12-31T00:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 46,
+      "coverage": {
+        "checked": 6,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 12,
+        "new": 0
+      },
+      "new": [
+        "coinbase-au10tix-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 16,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead left open: 'Attacco hacker al Consorzio Cse: sospesi i servizi bancari online' (Techprincess, 30 Dec) – an Italian banking IT consortium; no second source or number of affected bank customers found in search results, so the 1-million neighbour-country rule cannot be checked yet. Recheck next run (possibly linked to Xchanging Italy).",
+        "Coinbase/AU10TIX added as a separate entry from the Christmas Day exploit; the number of affected customers is not visible in snippets, and whether other AU10TIX clients were hit is unknown.",
+        "Second sources: searched Gauting, BRK Essen auf Rädern, tedox and INP Schweiz again – nothing new in results; they stay single-source.",
+        "Update pass (Euronics, Roche, Interhome, Xchanging Italy): no new facts in search results; statuses unchanged, 'checked' set.",
+        "Scam warnings: no new dated official warning found (Watchlist Internet, Verbraucherzentrale, Kantonspolizei searches only returned older pages or already-tracked fake-police waves). A Basel-Stadt police warning about fraudulent calls in the Basel region (bs.ch, 2026) appeared but its date was not visible – check whether it is new.",
+        "Backfill (March 2026, 18 incidents): searches found only tracked cases or thin single-blog items (In4MD Service GmbH SAP provider incident, borncity 22 Mar – too little information for an entry). Untereisesheim municipality darknet leak still undated. No follow-ups due (all 30–365-day entries checked within 60 days); no dead links."
+      ]
     }
   ]
 }
