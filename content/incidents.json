@@ -26186,6 +26186,60 @@
      "source": "https://www.butenunbinnen.de/nachrichten/tkms-hacker-bremen-100.html"
     }
    ]
+  },
+  {
+   "id": "lot-polish-airlines-2026-12",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "org": "LOT Polish Airlines",
+   "title": "LOT Polish Airlines: passenger data taken in cyberattack on claims-handling provider",
+   "country": "PL",
+   "sector": "Aviation",
+   "type": "supply_chain",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "passenger complaint and claim records"
+   ],
+   "summary": "Polish Aviation Group (PGL), the owner of LOT Polish Airlines, said on 12 December 2026 that an outside company handling LOT passengers' complaints and compensation claims had been hit by a cyberattack and that part of the data was taken. LOT flies to many airports in Switzerland, Germany and Austria, so passengers from here who filed a complaint or claim with LOT may be affected. The number of passengers affected and the exact data fields have not been published. LOT was one of several European airlines that reported customer data breaches in December 2026, alongside Ryanair, Jet2 and Wizz Air.",
+   "status_note": "Confirmed by Polish Aviation Group (as reported by Reuters via The Star, money.pl and The Record); the number of affected passengers is not known.",
+   "advice": [
+    "If you filed a complaint or compensation claim with LOT, be careful with emails, SMS or calls about refunds or compensation – open the LOT website yourself instead of using links.",
+    "LOT will never ask for card details or passwords to pay out compensation; do not give them to anyone who contacts you.",
+    "Watch your bank account for unknown payments if you gave bank details for a claim."
+   ],
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says",
+     "kind": "news"
+    },
+    {
+     "name": "money.pl",
+     "url": "https://www.money.pl/mobility/pgl-cyberatak-na-systemy-reklamacyjne-lot-u-pobrano-czesc-danych-7360829333613024a.html",
+     "kind": "news"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/poland-airline-cyberattack-europe",
+     "kind": "news"
+    },
+    {
+     "name": "Aviation24.be",
+     "url": "https://www.aviation24.be/airlines/lot-polish-airlines/lot-polish-airlines-reports-data-breach-at-claims-supplier/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-30",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "change": "Added",
+     "source": "https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"
+    }
+   ]
   }
  ]
 }

@@ -3108,6 +3108,38 @@
     "Scam alerts: none added again – official warnings found (Kantonspolizei Basel-Stadt 'Warnung vor betrügerischen Anrufen in der Region Basel' 2026, Watchlist Internet fake Post invoice with QR code, Blick 'Bund warnt … QR-Code im Briefkasten') had no visible date in search snippets, so they could not be dated as new waves. Weekly target of 3 alerts not met; owner may want to allow opening official warning pages.",
     "Update pass, second sources, follow-ups: all due entries were already rechecked today by the 00:04 run; no follow-ups due; no dead links. HIBP: no breach page found for Yazio, Konami, Yodobashi or Trezor."
    ]
+  },
+  {
+   "at": "2026-12-30T08:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 104,
+   "coverage": {
+    "checked": 7,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "lot-polish-airlines-2026-12"
+   ],
+   "updated": [],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "Added LOT Polish Airlines (claims-handling provider breach, confirmed by Polish Aviation Group on 12 Dec) – missed by earlier runs; number of affected passengers unknown, so no social draft.",
+    "No other new incidents: every organisation found in the mandatory, Swiss, German, Austrian, French, Italian, Spanish, Dutch and Polish searches (Kelag, Vodafone, adesso, Matrix42/Uni Wien, RailAway, Visilab, Interhome, Euronics/toom/Intersport, Nius, Roche, Zermatt Bergbahnen, Läderach, Feldschlösschen, Nestlé, Yazio, KIR, JYSK, Douglas, VodafoneZiggo) is already in the tracker. Update pass: no new statements from Roche, Interhome, Euronics or Nius.",
+    "Backfill candidate needs owner input: Pocket Bitcoin (Swiss bitcoin app) disclosed on 31 Aug 2026 that an August breach exposed data of 5,411 customers, 291 of them linked to bitcoin addresses (pocketbitcoin.com/blog/posts/security-incident-update, crypto.news, BTC-Echo). Not added because the town of the head office (required for the map) could not be confirmed from search snippets.",
+    "Not added (date or scope unclear): Untereisesheim (DE) municipal data on darknet incl. ID copies (kommunal.de, it-daily) – attack appears to date from October 2025; Stadtwerke Neumünster IT espionage attempts (zfk.de) – no date; Stadt Beckum server temporarily switched off (beckum.de, Jan–Mar 2026) – no details; Wittenberg IT attack (Volksstimme) – still no date; French Interior Ministry new cyberattack (24 Dec) and Fédération Wallonie-Bruxelles major incident (27 Dec) – neighbour countries without a number of people affected; Bluesky outage 28 Dec – thousands of users only; androidheadlines 'YouTube had one of the largest outages of 2026' (Dec) – date of the outage unclear.",
+    "Tauron (PL) still only mentioned inside orlen-2026-12 – owner may decide on a separate entry (see 00:04 run).",
+    "Scam alerts: none added – no dated official DACH warning visible in snippets (BACS, Watchlist Internet, Verbraucherzentrale, cantonal police searched). Weekly target of 3 alerts not met.",
+    "Second sources, follow-ups, dead links: nothing due (all single-source entries rechecked today, no follow-ups due, link_report has no dead links). HIBP: no breach page found for Yazio, HelloFresh, Datasport or Le Temps. March 2026 (18 incidents) remains the lowest month; monthly roundups do not show names in snippets."
+   ]
   }
  ]
 }
