@@ -1,6 +1,7 @@
 # Interface text for tools, guides, status pages, weekly briefings and alerts.
 X = {
 "en": {
+ "feed_all": "Incidents and scam warnings", "feed_ch": "Incidents in Switzerland", "feed_desc": "New cyber attacks, data breaches and scam warnings – explained simply, with what to do.",
  "nav_scam": "Scam check", "nav_risk": "Risk check", "nav_alerts": "Alerts", "nav_guides": "Guides", "nav_status": "Down or hacked?", "nav_weekly": "Weekly briefing",
  "tools_h": "Free tools",
  "t_scam": "Is this message a scam?", "t_scam_d": "Paste a text or email and see the warning signs.",
@@ -30,6 +31,7 @@ X = {
  "more_guides": "More guides", "all_weekly": "All weekly briefings",
 },
 "de": {
+ "feed_all": "Vorfälle und Betrugswarnungen", "feed_ch": "Vorfälle in der Schweiz", "feed_desc": "Neue Cyberangriffe, Datenlecks und Betrugswarnungen – einfach erklärt, mit Tipps, was zu tun ist.",
  "nav_scam": "Betrugs-Check", "nav_risk": "Risiko-Check", "nav_alerts": "Alarme", "nav_guides": "Ratgeber", "nav_status": "Ausfall oder Hack?", "nav_weekly": "Wochenbericht",
  "tools_h": "Kostenlose Werkzeuge",
  "t_scam": "Ist diese Nachricht Betrug?", "t_scam_d": "SMS oder E-Mail einfügen und Warnzeichen sehen.",
@@ -59,6 +61,7 @@ X = {
  "more_guides": "Weitere Ratgeber", "all_weekly": "Alle Wochenberichte",
 },
 "fr": {
+ "feed_all": "Incidents et alertes arnaques", "feed_ch": "Incidents en Suisse", "feed_desc": "Nouvelles cyberattaques, fuites de données et alertes arnaques – expliquées simplement.",
  "nav_scam": "Vérifier un message", "nav_risk": "Bilan de risque", "nav_alerts": "Alertes", "nav_guides": "Guides", "nav_status": "Panne ou piratage ?", "nav_weekly": "Bilan hebdo",
  "tools_h": "Outils gratuits",
  "t_scam": "Ce message est-il une arnaque ?", "t_scam_d": "Collez un SMS ou un e-mail et voyez les signaux d'alerte.",
@@ -88,6 +91,7 @@ X = {
  "more_guides": "Autres guides", "all_weekly": "Tous les bilans hebdo",
 },
 "it": {
+ "feed_all": "Incidenti e avvisi truffe", "feed_ch": "Incidenti in Svizzera", "feed_desc": "Nuovi attacchi informatici, fughe di dati e avvisi di truffe – spiegati in modo semplice.",
  "nav_scam": "Verifica messaggio", "nav_risk": "Controllo rischi", "nav_alerts": "Avvisi", "nav_guides": "Guide", "nav_status": "Guasto o hack?", "nav_weekly": "Bollettino settimanale",
  "tools_h": "Strumenti gratuiti",
  "t_scam": "Questo messaggio è una truffa?", "t_scam_d": "Incollate un SMS o un'e-mail e vedete i segnali d'allarme.",

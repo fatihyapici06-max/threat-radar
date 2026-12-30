@@ -177,7 +177,7 @@ def head(ed, file_rel, title, desc, alternates, og_type="website", extra=""):
     return f"""<!DOCTYPE html><html lang="{ed.lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{e(canon)}">{alt}{ver}
+<link rel="canonical" href="{e(canon)}">{alt}{ver}{feed_link(ed)}
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canon)}"><meta property="og:image" content="{BASE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{p}assets/style.css?v={_v("style.css")}">
@@ -219,7 +219,7 @@ def footer(ed, file_rel):
     L = ed.L
     return f"""<footer class="foot"><div class="wrap foot-in">
 <div><b data-brand>{e(BRAND)}</b> · {e(L['foot1'])}<br>{e(L['foot2'])}</div>
-<div class="links"><a href="{p}{ed.root}guides/">{e(L['nav_guides'])}</a><a href="{p}{ed.root}weekly/">{e(L['weekly_label'])}</a><a href="{p}{ed.root}about.html">{e(L['about'])}</a><a href="{p}{ed.root}contact.html">{e(L['contact'])}</a><a href="{p}{lroot(ed)}privacy.html">{e(L['privacy'])}</a><a href="{p}{lroot(ed)}impressum.html">{e(L['imprint'])}</a><a href="{p}{lroot(ed)}terms.html">{e(L['ai_terms'])}</a></div>
+<div class="links"><a href="{p}{ed.root}guides/">{e(L['nav_guides'])}</a><a href="{p}{ed.root}weekly/">{e(L['weekly_label'])}</a><a href="{p}{ed.root}about.html">{e(L['about'])}</a><a href="{p}{ed.root}contact.html">{e(L['contact'])}</a><a href="{p}{lroot(ed)}privacy.html">{e(L['privacy'])}</a><a href="{p}{lroot(ed)}impressum.html">{e(L['imprint'])}</a><a href="{p}{lroot(ed)}terms.html">{e(L['ai_terms'])}</a><a href="{p}{feed_root(ed)}feed.xml">RSS</a></div>
 </div></footer>
 <script src="{p}assets/site.js?v={_v("site.js")}"></script>"""
 
@@ -303,6 +303,58 @@ def newsletter_on():
     cfg = (ROOT / "site" / "assets" / "site-config.js").read_text() if (ROOT / "site" / "assets" / "site-config.js").exists() else ""
     return bool(re.search(r'newsletterAction:\s*"https://', cfg))
 EMAIL_PH = {"de": "name@beispiel.ch", "en": "name@example.com", "fr": "nom@exemple.ch", "it": "nome@esempio.ch"}
+
+def feed_root(ed):
+    """Feeds exist for the visible editions; hidden ones point to the English feed."""
+    return EN_ROOT if ed.lang in HIDDEN_LANGS else ed.root
+
+
+def feed_link(ed):
+    return f'<link rel="alternate" type="application/rss+xml" title="{e(BRAND)}" href="{BASE}/{feed_root(ed)}feed.xml">'
+
+
+def build_feeds(eds, items, scams):
+    """RSS 2.0 feeds: newest incidents and scam warnings per visible language, plus a Swiss-only feed.
+    Only title, a short summary and the link – the full page stays on the site."""
+    from email.utils import format_datetime
+    def rfc(iso):
+        return format_datetime(dt.datetime.fromisoformat(iso[:10]).replace(hour=6, tzinfo=dt.timezone.utc))
+    def short(t, n=300):
+        t = re.sub(r"\s+", " ", t or "").strip()
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + " …"
+    for l, ed in eds.items():
+        if l in HIDDEN_LANGS:
+            continue
+        L = ed.L
+        inc = [x for x in items[l] if x.get("tr")]
+        def entries(lst, with_scams):
+            rows = []
+            for x in lst:
+                when = x.get("first_seen") or x["date"]
+                rows.append((when, x["title"], short(x.get("summary")), pretty(ed.url(f"incident/{x['id']}.html")), x["id"]))
+            if with_scams:
+                for w in scams[l]:
+                    desc = w.get("looks_like")
+                    desc = desc[0] if isinstance(desc, list) and desc else desc if isinstance(desc, str) else w.get("channel", "")
+                    rows.append((w["date"], w["title"], short(desc), pretty(ed.url("warnings.html")) + "#" + w["id"], "warning-" + w["id"]))
+            rows.sort(key=lambda r: r[0], reverse=True)
+            return rows[:50]
+        for name, rows, title in (
+            ("feed.xml", entries(inc, True), f"{BRAND} – {L['feed_all']}"),
+            ("feed-ch.xml", entries([x for x in inc if x["country"] == "CH"], False), f"{BRAND} – {L['feed_ch']}"),
+        ):
+            self_url = f"{BASE}/{ed.root}{name}"
+            body = "".join(
+                f"<item><title>{e(t)}</title><link>{e(u)}</link><guid isPermaLink=\"false\">{e(g)}</guid>"
+                f"<pubDate>{rfc(w)}</pubDate><description>{e(d)}</description></item>\n" for w, t, d, u, g in rows)
+            out(ed.root + name, f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>{e(title)}</title><link>{e(pretty(ed.url("index.html")))}</link><description>{e(L["feed_desc"])}</description>
+<language>{"de-CH" if l == "de" else l}</language><atom:link href="{e(self_url)}" rel="self" type="application/rss+xml"/>
+<lastBuildDate>{format_datetime(dt.datetime.now(dt.timezone.utc))}</lastBuildDate>
+{body}</channel></rss>
+''')
+
 def retired_redirects():
     """301s for pages that once existed (removed incidents, old languages, old weekly pages),
     so Google and old links land on a useful page instead of a 404."""
@@ -1022,6 +1074,7 @@ def main():
         sm.append(f"<url><loc>{e(pretty(u))}</loc><lastmod>{d}</lastmod>" + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{e(pretty(v))}"/>' for l, v in a.items()) + "</url>")
     sm.append("</urlset>\n")
     out("sitemap.xml", "\n".join(sm))
+    build_feeds(eds, items, scams)
     out("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /data/\n\nSitemap: {BASE}/sitemap.xml\n")
     # llms.txt: short guide for AI assistants and answer engines (what the site is, where the main pages are)
     de = eds["de"]
