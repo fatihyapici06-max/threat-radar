@@ -81,9 +81,18 @@ jobs:
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: python scripts/notify.py
+      # One short summary post on X per run with new cases (no link; see scripts/post_x.py)
+      - name: Post summary to X
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: python scripts/post_x.py
       - name: Save alert state
+        if: always()
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
-          git add content/notify_state.json
+          git add content/notify_state.json content/x_state.json 2>/dev/null || git add content/notify_state.json
           git diff --cached --quiet || (git commit -m "alerts: update state [skip ci]" && git pull --rebase && git push)
