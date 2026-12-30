@@ -3171,6 +3171,39 @@
     "Still undated: Wittenberg IT attack (Volksstimme, telephony and internet disrupted, later restored) – no date in snippets; Kantonspolizei Zürich warning 'Vorsicht: Falsche E-Mails im Namen der Kantonspolizei Zürich' (zh.ch, 2026) – no date visible, so not added as a scam alert.",
     "Update pass: no new statements found for Roche, Interhome, Euronics, FBI, Nius; second sources, follow-ups and dead links had nothing due (rechecked by earlier runs today, link_report has no dead links). HIBP: nothing new found."
    ]
+  },
+  {
+   "at": "2026-12-30T16:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 44,
+   "coverage": {
+    "checked": 6,
+    "missing_found": 1
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [
+    "hanseatic-bank-2026-12"
+   ],
+   "updated": [
+    "mobiliar-2026-12"
+   ],
+   "backfilled": [],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [
+    "country:ch"
+   ],
+   "problems": [
+    "Added Hanseatic Bank (Hamburg): confirmed cyber incident with customer data affected, online banking and app offline since about 24 Dec – missed by earlier runs. Date set to 24 Dec from source slugs (ms-aktuell 24-12, borncity 25 Dec); data fields and number of customers not visible in snippets, so data_types is generic and no hibp.",
+    "Updated Mobiliar: on 30 Dec the company raised the number of affected customers from more than 10,000 to almost 700,000 (cash.ch, Blick, watson, blue News). Which data fields were taken is not visible in snippets – please check the Mobiliar press release and refine data_types/advice if needed.",
+    "Not added: 'Citrix Cloud breach exposes customer data and device management keys' (sqmagazine.co.uk only, no date and no second source found) – left out until a reputable outlet or Citrix confirms.",
+    "No new official scam alerts with a clear date found this run (Watchlist Internet, Verbraucherzentrale, BACS searches returned only older items). Last run was four hours ago."
+   ]
   }
  ]
 }

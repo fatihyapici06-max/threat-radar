@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "id": "hanseatic-bank-2026-12",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "org": "Hanseatic Bank",
+   "title": "Hanseatic Bank confirms cyber incident: customer data affected, online banking and app offline",
+   "country": "DE",
+   "place": {
+    "name": "Hamburg",
+    "lat": 53.5511,
+    "lon": 9.9937
+   },
+   "sector": "Finance",
+   "type": "intrusion",
+   "status": "confirmed",
+   "confidence": 80,
+   "actor": null,
+   "data_types": [
+    "customer data (details not published)"
+   ],
+   "summary": "Hamburg-based Hanseatic Bank, known for its credit cards, confirmed a cyber incident around Christmas 2026 in which customer data was affected, and informed customers by letter. The bank took its online banking and app offline over the holidays and has not said when they will return. Which data was taken and how many customers are affected has not been published.",
+   "status_note": "Confirmed by the bank according to several outlets; data fields and number of affected customers not published.",
+   "advice": [
+    "Check your card and account statements and report any payment you do not recognise to the bank immediately.",
+    "Be wary of calls, texts or emails in Hanseatic Bank's name that ask for TANs, passwords or card details – the bank will not ask for these.",
+    "Use only the official app or type the bank's address yourself once online banking is back."
+   ],
+   "sources": [
+    {
+     "name": "teltarif.de",
+     "url": "https://www.teltarif.de/hanseatic-bank-cyberangriff-kundendaten-online-banking-app/news/108833.html",
+     "kind": "news"
+    },
+    {
+     "name": "Caschys Blog",
+     "url": "https://stadt-bremerhaven.de/hanseatic-bank-bestaetigt-cyber-vorfall-kundendaten-betroffen/",
+     "kind": "news"
+    },
+    {
+     "name": "Borns IT- und Windows-Blog",
+     "url": "https://borncity.com/blog/2026/12/25/update-zu-vorfaellen-bei-hanseatic-bank-easybank-und-mehr/",
+     "kind": "news"
+    },
+    {
+     "name": "IT Finanzmagazin",
+     "url": "https://www.it-finanzmagazin.de/hanseatic-bank-onlinebanking-app-ausfall-256517/",
+     "kind": "news"
+    },
+    {
+     "name": "MS-Aktuell",
+     "url": "https://ms-aktuell.de/welt/hanseatic-bank-app-24-12-2026/",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-30",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "change": "Added",
+     "source": "https://www.teltarif.de/hanseatic-bank-cyberangriff-kundendaten-online-banking-app/news/108833.html"
+    }
+   ]
+  },
+  {
    "id": "google-gemini-code-theft-2026-12",
    "date": "2026-12-29",
    "first_seen": "2026-12-29",
@@ -5531,25 +5595,26 @@
    "id": "mobiliar-2026-12",
    "date": "2026-12-07",
    "first_seen": "2026-12-21",
-   "updated": "2026-12-21",
+   "updated": "2026-12-30",
    "org": "Mobiliar",
-   "title": "Mobiliar: data of more than 10,000 policyholders accessed; portal and app blocked",
+   "title": "Mobiliar: cyberattack affects almost 700,000 customers; portal and app blocked",
    "country": "CH",
    "sector": "Insurance",
    "type": "data_breach",
    "status": "confirmed",
-   "confidence": 85,
+   "confidence": 90,
    "actor": null,
-   "records": 10000,
+   "records": 700000,
    "records_basis": "confirmed",
    "data_types": [
     "customer identification data"
    ],
-   "summary": "Swiss insurer Mobiliar detected unusual access to a system interface it uses to identify customers early in the week of 7 December. Attackers reached data of more than 10,000 policyholders; whether data actually left the company is still being investigated. Mobiliar blocked its customer portal and the 'Meine Mobiliar' app as a precaution and is informing the customers identified so far.",
-   "status_note": "Confirmed by Mobiliar; 'more than 10,000' is the company's figure.",
+   "summary": "Swiss insurer Mobiliar detected unusual access to a system interface it uses to identify customers early in the week of 7 December and blocked its customer portal and the 'Meine Mobiliar' app. At first the company spoke of more than 10,000 affected policyholders. On 30 December Mobiliar said the attack is much larger: data of almost 700,000 customers is affected. Mobiliar is informing the people concerned.",
+   "status_note": "Confirmed by Mobiliar; 'almost 700,000' is the company's figure from 30 December, replacing its earlier 'more than 10,000'. Which data fields were taken has not been detailed in the reports.",
    "advice": [
     "Use phone (Mobi24) or your local agency while the portal and app are blocked.",
-    "Expect phishing claiming the portal is back – open the app or website yourself instead of using links."
+    "Expect phishing claiming the portal is back – open the app or website yourself instead of using links.",
+    "Be suspicious of calls, letters or emails that quote your policy details and ask for payments or bank details – check them with Mobiliar using the contact details on your policy."
    ],
    "sources": [
     {
@@ -5561,14 +5626,41 @@
      "name": "netzwoche",
      "url": "https://www.netzwoche.ch/news/2026-12-11/mobiliar-sperrt-kundenportal-und-app-nach-cyberangriff",
      "kind": "news"
+    },
+    {
+     "name": "cash.ch",
+     "url": "https://www.cash.ch/news/top-news/mobiliar-knapp-700000-kunden-von-cyberattacke-betroffen-995538",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/schweiz/cyberattacke-auf-mobiliar-daten-von-700000-kunden-betroffen/f2944t7",
+     "kind": "news"
+    },
+    {
+     "name": "watson",
+     "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-auf-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen",
+     "kind": "news"
+    },
+    {
+     "name": "blue News",
+     "url": "https://www.bluewin.ch/de/digital/mobiliar-knapp-700-000-kunden-von-cyberattacke-betroffen-li.3734668",
+     "kind": "news"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "place": {
     "name": "Bern",
     "lat": 46.948,
     "lon": 7.4474
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-30",
+     "change": "Mobiliar raised the number of affected customers from more than 10,000 to almost 700,000",
+     "source": "https://www.cash.ch/news/top-news/mobiliar-knapp-700000-kunden-von-cyberattacke-betroffen-995538"
+    }
+   ]
   },
   {
    "id": "avant-2026-12",
