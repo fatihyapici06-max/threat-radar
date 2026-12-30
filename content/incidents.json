@@ -26139,6 +26139,53 @@
      "source": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/cyber-attack/"
     }
    ]
+  },
+  {
+   "id": "atlas-elektronik-2026-07",
+   "date": "2026-07-01",
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "org": "Atlas Elektronik (TKMS)",
+   "title": "Atlas Elektronik (TKMS): ransomware group The Gentlemen claims attack on Bremen defence firm",
+   "country": "DE",
+   "place": {
+    "name": "Bremen",
+    "lat": 53.0793,
+    "lon": 8.8017
+   },
+   "sector": "Manufacturing",
+   "type": "ransomware",
+   "status": "claimed",
+   "confidence": 45,
+   "actor": "The Gentlemen",
+   "records_basis": "claimed",
+   "summary": "The ransomware group The Gentlemen claims to have broken into Atlas Elektronik, the Bremen-based naval electronics and sonar maker belonging to thyssenkrupp Marine Systems (TKMS), and to have stolen about 1 terabyte of data. Radio Bremen reported that the defence company was attacked by hackers who are suspected to be Russian, and financial news sites covered the attack as a risk for TKMS shares. What exactly was taken and whether military or customer data are among it has not been made public. The attack fits a series of hacks on German defence suppliers in 2026.",
+   "status_note": "Claim by The Gentlemen, reported by several outlets (Radio Bremen, Börse Express, ComputerWeekly). No detailed statement by TKMS was found. The date is estimated from the ComputerWeekly roundup for calendar week 27 (29 June – 5 July 2026).",
+   "sources": [
+    {
+     "name": "buten un binnen (Radio Bremen)",
+     "url": "https://www.butenunbinnen.de/nachrichten/tkms-hacker-bremen-100.html",
+     "kind": "news"
+    },
+    {
+     "name": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/tkms-aktie-hackerangriff-auf-atlas-elektronik-923291",
+     "kind": "news"
+    },
+    {
+     "name": "ComputerWeekly (KW27 2026)",
+     "url": "https://www.computerweekly.com/de/news/366645396/Die-Cyberangriffe-der-KW27-2026-im-Ueberblick",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-30",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "change": "Added (history backfill)",
+     "source": "https://www.butenunbinnen.de/nachrichten/tkms-hacker-bremen-100.html"
+    }
+   ]
   }
  ]
 }

@@ -3077,6 +3077,37 @@
     "Scam alerts: none added – no new dated official DACH warning visible in snippets (BACS, Watchlist Internet, Verbraucherzentrale, cantonal police searched). Weekly target of 3 alerts not met.",
     "History backfill (March 2026, 18 incidents) attempted, but monthly roundup snippets (computerweekly KW10–13, igorslab LeakWatch) do not name organisations; nothing added. Follow-ups and HIBP not done this run (time budget)."
    ]
+  },
+  {
+   "at": "2026-12-30T04:04",
+   "by": "scheduled run (search results only, no page fetches)",
+   "searches": 88,
+   "coverage": {
+    "checked": 7,
+    "missing_found": 0
+   },
+   "mandatory": {
+    "searches": 12,
+    "new": 0
+   },
+   "new": [],
+   "updated": [],
+   "backfilled": [
+    "atlas-elektronik-2026-07"
+   ],
+   "second_sources": 0,
+   "followups": [],
+   "links_fixed": 0,
+   "scam_alerts": [],
+   "summaries": [],
+   "problems": [
+    "No new incidents in the last 72 hours found: every organisation named in the mandatory, Swiss, German, Austrian, French and Italian searches (Läderach, Valais/ZMLP, Moncucco, Kelag, FPÖ, VodafoneThree, CleverReach, adesso, Galaxus, IKEA, Interdiscount, Visilab, Fnac Darty/Unieuro, Nexi, Eurostar, Leclerc, Yazio, Konami) is already in the tracker. Last run was only four hours ago.",
+    "Not added (scope, owner may decide): CCIJP – French press-card commission, about 157,000 journalists' personal data stolen (AFP via dhnet/Euronews, 21–23 Dec; France below the 1 million threshold); Opper – French press-subscription provider used by Le Point and Charlie Hebdo, subscriber data exposed (~22 Dec, no number of people); Cdiscount and Mondo Convenienza still without numbers.",
+    "Not added, date unclear in snippets: Neuwoges (Neubrandenburg housing company, DE) – Nordkurier reports a hacker attack with data stolen and INC Ransom claim, but no date visible; WEMAG (DE) customer portal knocked offline by hackers (zfk.de) – no date; DKB online-bank disruption with computer-sabotage investigation (mobiflip) – no date, likely older.",
+    "Backfill: added Atlas Elektronik (TKMS) ransomware claim by The Gentlemen as 'claimed' with date estimated as 1 July 2026 from the ComputerWeekly KW27 roundup – exact date and any TKMS statement could not be confirmed from snippets; please check https://www.butenunbinnen.de/nachrichten/tkms-hacker-bremen-100.html. March 2026 (18 incidents) still lowest month; roundups found (privacyguides Mar 2026, computerweekly KW10–14) do not show names in snippets.",
+    "Scam alerts: none added again – official warnings found (Kantonspolizei Basel-Stadt 'Warnung vor betrügerischen Anrufen in der Region Basel' 2026, Watchlist Internet fake Post invoice with QR code, Blick 'Bund warnt … QR-Code im Briefkasten') had no visible date in search snippets, so they could not be dated as new waves. Weekly target of 3 alerts not met; owner may want to allow opening official warning pages.",
+    "Update pass, second sources, follow-ups: all due entries were already rechecked today by the 00:04 run; no follow-ups due; no dead links. HIBP: no breach page found for Yazio, Konami, Yodobashi or Trezor."
+   ]
   }
  ]
 }
