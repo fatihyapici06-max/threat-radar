@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "mieterverband-2026-12",
+   "date": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "org": "Mieterinnen- und Mieterverband",
+   "title": "Tenants' association Mieterverband: member and donor data, including IBANs, stolen",
+   "country": "CH",
+   "place": {
+    "name": "Zürich",
+    "lat": 47.3769,
+    "lon": 8.5417
+   },
+   "sector": "Other",
+   "type": "data_breach",
+   "status": "confirmed",
+   "confidence": 90,
+   "status_note": "Confirmed by the association; it reported the incident to the Federal Data Protection Commissioner (EDÖB). Exact number of people affected not published.",
+   "summary": "In the early hours of 30 December 2026, unknown attackers broke into the member management system of the Swiss tenants' association (Mieterinnen- und Mieterverband) and copied data of current and former members in German-speaking Switzerland and Romandy, as well as of donors. According to the association, names, postal and email addresses, phone numbers, membership numbers and status, and IBANs recorded since 2023 were taken; according to Swiss media hundreds of thousands of people are affected. Passwords of online member accounts, credit card data and data from tenancy law consultations were not affected. The association reported the attack to the Federal Data Protection Commissioner (EDÖB) and is examining legal steps.",
+   "data_types": [
+    "names",
+    "postal addresses",
+    "email addresses",
+    "phone numbers",
+    "membership number and status",
+    "IBAN (since 2023)"
+   ],
+   "advice": [
+    "Be careful with letters, emails, SMS or calls in the name of the Mieterverband, your landlord or your bank – especially requests to pay, confirm bank details or 'renew' a membership.",
+    "With name, address and IBAN, scammers can write very convincing fake invoices or direct debit requests: check every payment request against your own records and call the sender on a number you look up yourself.",
+    "Check your bank account for unknown direct debits (LSV/eBill) over the coming months and object to any you don't recognise.",
+    "Your IBAN alone does not let anyone take money from your account; still, never give e-banking codes or card details to callers."
+   ],
+   "sources": [
+    {
+     "name": "Tages-Anzeiger",
+     "url": "https://www.tagesanzeiger.ch/hackerangriffe-treffen-zahlreiche-schweizer-unternehmen-1-974523856363",
+     "kind": "news"
+    },
+    {
+     "name": "nau.ch (Keystone-SDA)",
+     "url": "https://www.nau.ch/news/schweiz/hacker-klauen-zahlungsdaten-beim-schweizer-mieterverband-67220257",
+     "kind": "news"
+    },
+    {
+     "name": "zentralplus",
+     "url": "https://www.zentralplus.ch/news/auch-mieterverband-meldet-cyberangriff-2922002/",
+     "kind": "news"
+    },
+    {
+     "name": "Blick",
+     "url": "https://www.blick.ch/schweiz/cyberangriff-auf-mieterverband-hacker-klauen-daten/s30v09j",
+     "kind": "news"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
    "id": "hanseatic-bank-2026-12",
    "date": "2026-12-24",
    "first_seen": "2026-12-30",
