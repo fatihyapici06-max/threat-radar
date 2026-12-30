@@ -176,42 +176,6 @@
       ]
     },
     {
-      "id": "fujifilm-2026-12",
-      "date": "2026-12-30",
-      "org": "Fujifilm",
-      "title": "Fujifilm: group CLIMAX INC claims attack and threatens to leak 17.5 GB",
-      "country": "JP",
-      "sector": "Manufacturing",
-      "type": "ransomware",
-      "status": "claimed",
-      "confidence": 30,
-      "actor": "CLIMAX INC",
-      "summary": "A ransomware group calling itself CLIMAX INC claims it attacked the Japanese imaging and healthcare group Fujifilm and threatens to publish 17.5 GB of stolen data. Fujifilm has not commented publicly on the claim in the sources seen. What the data contains and whether customers are affected is unknown.",
-      "status_note": "Claim by the attackers only, reported by Escudo Digital and DeXpose; not confirmed by Fujifilm.",
-      "sources": [
-        {
-          "name": "Escudo Digital",
-          "url": "https://www.escudodigital.com/en/cybersecurity/climax-inc-claims-cyberattack-on-fujifilm-and-threatens-to-leak-175-gb-of-stolen-data.html",
-          "kind": "news"
-        },
-        {
-          "name": "DeXpose",
-          "url": "https://www.dexpose.io/climax-ransomware-group-targets-fujifilm-in-japan/",
-          "kind": "researcher"
-        }
-      ],
-      "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
-      "checked": "2026-12-30",
-      "history": [
-        {
-          "date": "2026-12-30",
-          "change": "Added",
-          "source": "https://www.escudodigital.com/en/cybersecurity/climax-inc-claims-cyberattack-on-fujifilm-and-threatens-to-leak-175-gb-of-stolen-data.html"
-        }
-      ]
-    },
-    {
       "id": "citrix-cloud-2026-12",
       "date": "2026-12-29",
       "org": "Citrix",
@@ -27387,58 +27351,6 @@
           "date": "2026-12-30",
           "change": "Added",
           "source": "https://6ix.com/news/statement-regarding-cyber-security-incident"
-        }
-      ]
-    },
-    {
-      "id": "sharp-cocoro-2026-12",
-      "date": "2026-12-29",
-      "org": "Sharp",
-      "title": "Sharp: personal data of 198,466 people leaked from its COCORO STORE online shop",
-      "country": "JP",
-      "sector": "Retail",
-      "type": "data_breach",
-      "status": "confirmed",
-      "confidence": 90,
-      "records": 198466,
-      "records_basis": "confirmed",
-      "data_types": [
-        "names",
-        "postal addresses",
-        "emails",
-        "phone numbers"
-      ],
-      "summary": "The Japanese electronics maker Sharp disclosed on 29 December 2026 that attackers gained unauthorised access to application and survey forms of its official online shop COCORO STORE. According to the company, personal data of 198,466 people was leaked. Sharp apologised and paused parts of the shop. The shop serves mainly customers in Japan.",
-      "status_note": "Confirmed by Sharp in a notice on its corporate website; the data fields are as reported by news coverage of the notice.",
-      "advice": [
-        "If you have used Sharp's COCORO STORE or its campaigns, watch for phishing emails or calls about orders, prizes or campaigns.",
-        "Do not enter card details via links in such messages."
-      ],
-      "sources": [
-        {
-          "name": "Sharp notice",
-          "url": "https://corporate.jp.sharp/info/notices/261229-a.html",
-          "kind": "official"
-        },
-        {
-          "name": "News On Japan",
-          "url": "https://newsonjapan.com/article/151889.php",
-          "kind": "news"
-        },
-        {
-          "name": "SmartScope",
-          "url": "https://smartscope.blog/en/blog/cocoro-store-down-sharp-discloses-data-breach-affecting-2026/",
-          "kind": "news"
-        }
-      ],
-      "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
-      "checked": "2026-12-30",
-      "history": [
-        {
-          "date": "2026-12-30",
-          "change": "Added",
-          "source": "https://corporate.jp.sharp/info/notices/261229-a.html"
         }
       ]
     }

@@ -20,6 +20,12 @@ Never create, edit, rename or delete anything in `.github/workflows/`, `worker/`
    - **anywhere** with **10 million or more** people affected;
    - **big outages** of services many people here use (Cloudflare, Microsoft 365, AWS, Google, WhatsApp, TWINT…).
    Local cases elsewhere (a US county, a UK chain few people here know, a regional hospital abroad) are **not** added.
+   **The test for every case outside DACH:** can a reader in CH, DE or AT be affected – their data, their account,
+   a service or product they use here, or their employer's supplier? A famous name alone is not enough: an attack on a
+   shop, member portal or office that only serves another country is **not** added (e.g. Sharp's Japanese online shop,
+   a claim against Fujifilm in Japan, a French retailer without stores here). If unsure, skip it and record the lead as
+   `skipped: outside DACH, no DACH impact`. News leads from French- and Italian-language feeds often concern France or
+   Italy – apply the neighbouring-country rule (1 million or more affected) strictly.
 3. **Scam alerts: DACH only** – warnings that people in CH, DE or AT can actually receive.
 Every run: find new incidents, update existing ones, validate, commit. No human reviews
 your work before it goes live, so these rules are the review.
