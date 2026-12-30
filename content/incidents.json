@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "id": "gl-inet-goodcloud-2026-11",
+      "date": "2026-11-20",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "org": "GL.iNet",
+      "title": "GL.iNet confirms attackers abused its GoodCloud service to infect routers and KVM devices with malware",
+      "country": "HK",
+      "sector": "Telecom",
+      "type": "supply_chain",
+      "status": "confirmed",
+      "confidence": 90,
+      "summary": "GL.iNet, a maker of travel and home Wi-Fi routers and KVM remote-access devices that are also widely sold in Switzerland, Germany and Austria, said in a security notice on 20 November 2026 that attackers abused a flaw in its GoodCloud remote-management service. Through it they installed malware on customer routers and KVM devices that were linked to the cloud service. Security researchers also found older backdoors on some devices, and the company later admitted that its own staff had used remote shells on customer devices while responding to the breach. GL.iNet published a timeline and update on 4 December and released firmware updates.",
+      "status_note": "Confirmed by GL.iNet in its own security notice and timeline update; the number of infected devices has not been published.",
+      "advice": [
+        "If you own a GL.iNet router or KVM device, install the latest firmware from the official GL.iNet website or the device's admin page.",
+        "If you don't need remote access, switch off GoodCloud remote management in the device settings.",
+        "If your device was linked to GoodCloud, reset it to factory settings after updating and set a new, strong admin password.",
+        "Change passwords for accounts you used on networks behind the device if you notice anything unusual."
+      ],
+      "sources": [
+        {
+          "name": "GL.iNet security notice",
+          "url": "https://www.gl-inet.com/de-de/blogs/blog/glinet-security-notice-2026-11-20",
+          "kind": "official"
+        },
+        {
+          "name": "GL.iNet timeline and update",
+          "url": "https://www.gl-inet.com/de-de/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04",
+          "kind": "official"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices",
+          "kind": "news"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors",
+          "kind": "news"
+        },
+        {
+          "name": "BleepingComputer (follow-up)",
+          "url": "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+          "kind": "news"
+        },
+        {
+          "name": "Dr. Web Magazin",
+          "url": "https://www.drweb.de/glinet-router-kvm-schadsoftware-cloud/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added",
+          "source": "https://www.gl-inet.com/de-de/blogs/blog/glinet-security-notice-2026-11-20"
+        }
+      ]
+    },
+    {
       "id": "magic-pass-2026-12",
       "date": "2026-12-30",
       "org": "Magic Pass",
@@ -26652,6 +26713,11 @@
         {
           "name": "20 minutes",
           "url": "https://www.20min.ch/fr/story/cyberattaque-a-lausanne-des-donnees-personnelles-ont-bel-et-bien-ete-derobees-103694063",
+          "kind": "news"
+        },
+        {
+          "name": "swissinfo.ch",
+          "url": "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354",
           "kind": "news"
         }
       ],

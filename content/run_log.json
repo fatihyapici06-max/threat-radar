@@ -3309,6 +3309,43 @@
         "Raiffeisen INFINITY phishing (Watchlist Internet) not added as a scam alert: the wave's date is not visible in snippets and its stated deadline (25 Dec) has passed.",
         "Second sources, follow-ups, dead links (link_report has 0 dead), backfill and HIBP not done this run – the previous run was only an hour earlier and time went to the open leads."
       ]
+    },
+    {
+      "at": "2026-12-30T23:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 33,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 7,
+        "new": 0
+      },
+      "new": [
+        "gl-inet-goodcloud-2026-11"
+      ],
+      "updated": [
+        "lausanne-city-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 58,
+        "left_open": 0
+      },
+      "problems": [
+        "GL.iNet (router maker, Hong Kong) added for November: confirmed by its own security notice; country set to HK and sector Telecom – it is in scope because its routers are widely sold in DACH.",
+        "Second sources: searched for Galliker, ti&m, Gauting and BRK Essen auf Rädern – no second source found in the results; they stay single-source.",
+        "Leads marked as handled but still unresolved: Properstar (still only cyberattaque.org), Libertic (small business, owner to decide whether to add anonymised), Zoho (alleged attack, only FrenchBreaches), Funko (one source), Anthropic ('attack repelled', only cryptobriefing/TradingView, no impact).",
+        "Possible backfill gaps found but not added (dates not visible in snippets): Untereisesheim municipality data leak on the darknet (kommunal.de, it-daily 'Ausweiskopien'), Delius Klasing publishing house data protection incident (heise). Next run should search them by month.",
+        "Many Google-News leads on existing incidents (Google Gemini, Xchanging Italy, Nexi, Assemblée nationale, Cadastre, Hanseatic Bank, Fronius, Mieterverband, Sachsen-Anhalt) were marked as follow-ups; no new facts were visible in search snippets, so the entries were not changed.",
+        "Scam warnings, follow-ups, dead links (0 dead), HIBP and summaries not done this run – the previous run was an hour earlier."
+      ]
     }
   ]
 }
