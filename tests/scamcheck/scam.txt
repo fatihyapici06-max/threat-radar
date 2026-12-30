@@ -157,3 +157,5 @@ country=DE|Guten Tag, hier ist die Kriminalpolizei. In Ihrer Straße wurden Einb
 country=AT|Grüß Gott, hier spricht die Polizei Salzburg. Ihr Erspartes auf der Bank ist in Gefahr. Heben Sie das Bargeld sofort ab und übergeben Sie es unserem Beamten in Zivil, der heute noch vorbeikommt. Erzählen Sie niemandem davon.
 country=AT|refurbed Weihnachtsaktion: iPhone 15 Pro generalüberholt nur 189 EUR! Nur heute, solange Vorrat reicht. Jetzt bestellen und mit Karte bezahlen: refurbed-outlet-deals.shop
 country=DE|Ihre refurbed-Bestellung konnte nicht abgeschlossen werden. Bitte bestätigen Sie Ihre Zahlungsdaten innerhalb von 24 Stunden, sonst wird die Bestellung storniert: refurbed-zahlung-bestaetigen.info
+country=DE|Zahlungserinnerung Zahnärztliche Behandlung vom 14.11.2026: offener Betrag 386,40 EUR. Bitte überweisen Sie innerhalb von 5 Tagen auf unser neues Konto, sonst wird ein Inkassoverfahren eingeleitet: zahnabrechnung-zahlung.info
+country=DE|Ihre Zahnarztrechnung ist überfällig. Wegen einer Umstellung beim Abrechnungszentrum bitte jetzt online bezahlen, um Mahngebühren zu vermeiden: dzr-rechnung-online.top

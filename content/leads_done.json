@@ -1,1 +1,1722 @@
-[]
+[
+ {
+  "id": "23fcf8d348d8",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5d312378a8b2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8a0f411fd520",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e49c2d12cc9e",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "221714a95733",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "32ab8f78cff8",
+  "result": "updated deloitte-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ce7b8592e8b0",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6e1914265c62",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8c924200ec37",
+  "result": "added xchanging-italy-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b45cab001450",
+  "result": "added xchanging-italy-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "45766eae9ec9",
+  "result": "added sachsen-anhalt-lvermgeo-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a6c9ed4d3cee",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7bf631c39720",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3738b2a91f4c",
+  "result": "added xchanging-italy-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6d8c875fd1db",
+  "result": "added xchanging-italy-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f0bf121b5719",
+  "result": "added xchanging-italy-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "524090201a9c",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a7acf6bfcce7",
+  "result": "added sachsen-anhalt-lvermgeo-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2548055ec7fb",
+  "result": "added sachsen-anhalt-lvermgeo-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "fcc25fe06568",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "123e5cf35bdc",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5b227603fb18",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "31b6c0b5d838",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e95cd7609a18",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9e93ec560f35",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7d112a08c924",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "125d54641e36",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d6955c79839f",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "94621966383c",
+  "result": "added sachsen-anhalt-lvermgeo-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3325576e0423",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "195e061c1e64",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "83a9505c9ccc",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5a37c85fb632",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b12a5e9ace1b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "aa0977abc8ba",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "21276a4ec7b0",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2ac4dd36e77a",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "527ad3dcf0bc",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1f820b28b6c6",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "296e7d42bf5c",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f9de97e1dccb",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c1ee4f417d11",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3a23d4c066bc",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "085f29df5c20",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "38095a523a1b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "35d48050995d",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9ccc07e5d78a",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f25dae50b3d8",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f7016e0a0679",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a8bb8e0de16b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4ae17a8d829e",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "870d1a8a20d4",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7f23400b676b",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c1cfb5bb6487",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7abea98e8f95",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3e44ac98c358",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f39357e5fe3d",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "37caec4fda57",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c39139b54696",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "202b8cf5425f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f95cabdb2ee8",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0329c5b1fd17",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b07d4532a3a9",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ef84755eb4cb",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6be1b5f27412",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b80f46cb001a",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4197a0549cff",
+  "result": "skipped: already tracked (mieterverband-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4c9c7664e02f",
+  "result": "skipped: already tracked (coinbase-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5bc69a55ebe2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2ec4b8c2bd00",
+  "result": "skipped: already tracked (coinbase-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9f3ec6a67d65",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "176806272dfa",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "68d288c5b3df",
+  "result": "skipped: already tracked (mieterverband-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4acc71010b54",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "751180310293",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8ad6fadc65fd",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e9c672b76973",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a324959689d3",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e719ebb7c4c7",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3a240d7a0cc8",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "73f0447af33f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "24ae7fdd9fc5",
+  "result": "skipped: already tracked (mieterverband-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3f1a224e236d",
+  "result": "added gauting-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3eb054e2d58d",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "59f9400fd3e2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3ce4fbeef2b0",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "53be582ebc06",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7358185ade59",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9d67cda9f1c3",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "52db1a38a30b",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "fe2aa3f97130",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8c8c8065b527",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "de3a63e92d0c",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "666195e0b94b",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dca7d2bd333b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8ff4f8498b97",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "af4daa969ef7",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "74bf8fec99d1",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "aa72451066a5",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9281fe76ebb7",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "225cbac5c41b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3af8d870dc2b",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f003e8215652",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ed4b49e375a7",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "691db02b565f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b41e33f11539",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "25f54b9bed5f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4896c62f51d2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "74fffbd568ae",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6ff01073275e",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0585ca7a10b5",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3c2b3ae2c49b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c8e80bc2f258",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5fc8053a3345",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "65d83b3bb325",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d178e0e10621",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "bce5818ff3f1",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d27fa5cf3588",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "356b71288240",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "43bb5c59f924",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c2eb03811c6a",
+  "result": "added fronius-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "187606f0c43d",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7ee64875a23e",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4df745c6e687",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ead65102ebe3",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5aba8aee52a5",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3c1e4075c00a",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e8181f4080a0",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a136114771a5",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "def2c4a624de",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "be37907d3ad9",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "590ad9a32ed5",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a624bb771e5b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "fe2a43fd5df6",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4f23e4286e90",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2bb2b72c8bb6",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c4906e53ed7e",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "aa4423d84b6f",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a060353feac8",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "caef8058f8c0",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "beb2cb72bb7f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "460aadaf629e",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6d243eb21cf9",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f16544978bf9",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7882391998fe",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "495d1f91ffb2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2b220056903b",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3ace10e842ab",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "eb74741fb5de",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "532c8ec96069",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "02802ac03893",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7bff74ace3b2",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "006ff467e1f0",
+  "result": "updated cleverreach-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cac61deaa7a4",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "697a747b23e7",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "207583f55c86",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "63866d4e9162",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "79003cb33c03",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b3ef6959c9a3",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e2034d0e1645",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b74816a904d9",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "bb862bc439fa",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "569e53aff157",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "fe073a3cf7d6",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d96331578422",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "53f3d36b3c20",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a2ff472c9ae3",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4f5be1bcfe53",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "93333ccec790",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "71980e3053ed",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ce39c80297e9",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8c613e8acd7d",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5f73d619f9f0",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "899adbcd67e4",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "adab62807b69",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ba02db5506b7",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "917335e204b8",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "296756c390be",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2c4cff134392",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1170315ee7bf",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f2335b16d885",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2621fdd48b09",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "999fb3558568",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "79542db24ff1",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ed4e7fbc53ec",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "39b18f548877",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8674cfda73b9",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dde923ef361e",
+  "result": "updated cleverreach-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d0d8c5cb8067",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9e46a2de25a9",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "09f2bf2518d2",
+  "result": "added cadastre-france-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b7def58ac3c6",
+  "result": "updated abz-dental-billing-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5348c0ad4b7f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5a1fa59d444f",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6a986b0eeb31",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "66d65584af92",
+  "result": "updated cleverreach-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d453220799f0",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dea2a8905a8d",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "92a37fa3c9ca",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "930826ab999f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3f467273e07d",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "6153e94ab3e6",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2dacb1f8da2d",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2a67ee51e813",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3acdd03b767f",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ba5c9be8d32d",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dea0f474d511",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "507fbec8675f",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "df506cc033b3",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "fca6094d4f26",
+  "result": "updated mobiliar-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8f1a951175be",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cfacc867e230",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1d151351e1d2",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2236e5d9d86d",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "160aae2fb394",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "81ca4e42f179",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7d3e583b23ee",
+  "result": "added th-rosenheim-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d9554f9caca9",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ce9b24dbaccd",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d22f73fb8779",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "862282b01446",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b84b54091135",
+  "result": "updated toom-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "293e01c72172",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c3e6f3651877",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f32fa0d99000",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "72fac56a833d",
+  "result": "updated abz-dental-billing-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "97c0890e3e2f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "83c5065eaacb",
+  "result": "skipped: already tracked (coinbase-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "77c1c9cca963",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dd8d1d4c2a10",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0783a4a97d16",
+  "result": "updated lausanne-city-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ab70cdec541b",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "72441a46d0f5",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1403ed5a39f7",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a78e6df57ab7",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "91ff0a171e59",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cf80fead9a50",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "42b25e2b74b9",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "70ff60337d84",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2948e36e8e4f",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e7a5ad406e61",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "17d1dbaa26b2",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "61dd6b9e4671",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1a5090969f62",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1048a5bde784",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "42432f875b47",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9def82c123d1",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "038c62733324",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d4b6813a61da",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8173ebd0f858",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f79f50e77959",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2dc1b7aa8327",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "340d7beb0e2d",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0d402ec694ad",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1a4d4b7f6906",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7152d72bd24e",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "cdf24a85ecba",
+  "result": "added cadastre-france-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e08d6ac573f9",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c3a0ad0bbf91",
+  "result": "added cadastre-france-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e63b9224b080",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2c8ddf84ac2b",
+  "result": "added sharp-cocoro-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d812b354ca4b",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2b677b7ef1cc",
+  "result": "added rs-group-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "88f71b09cb0b",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0559c851bfca",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d32bcb43bbd5",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1a4f1d16e7ee",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0d4eb7928588",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "bd31dbeab929",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5f3344f1ae35",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7965717dd6ed",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d2f11a57d461",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ce28a2778fa2",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "57d6844ac65b",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a94238cf9e24",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "bd7b3e28fcba",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0b47996edf6a",
+  "result": "added brk-essen-auf-raedern-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "468ed9284511",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "af79751fc547",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d11cd170a031",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5c3c92d35240",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d3966606eaeb",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "eee3b69dea96",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8e667aa395e0",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "43b61777d298",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "08a643a0fcb9",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "dd89ab7a668a",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3b18c663af47",
+  "result": "added cadastre-france-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4ecac5e0b42d",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c3ac0698adfb",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5574c608f7d5",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "22c565c0a9ca",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "4bc8d01a5c45",
+  "result": "updated phoenix-contact-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "e63dc6f0ac58",
+  "result": "updated munichre-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "780da89325a2",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "320226862f62",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "3a7cec8b2e63",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a14a93964fbb",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7414ab28868a",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "26d503c27120",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ca2ddc9b37e2",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9797e0d3d138",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b251a5f72304",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ddc24c43eb1a",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c06f2a3c6561",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "00013ed14dc4",
+  "result": "added assemblee-nationale-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "808d84c0ab44",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c95b7d344fce",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "84e07265230c",
+  "result": "skipped: already tracked (vodafonethree-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "57b413f52d52",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d2c81bacbf78",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "8c74189b9b07",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "45925b6a69d2",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d54f1f1063d0",
+  "result": "updated springer-nature-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ffc05f694172",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "87e857f45c0a",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "a7f0d9c9d13e",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "80349278fe9b",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "141aed663563",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "d3887fbc5418",
+  "result": "skipped: already tracked (hanseatic-bank-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f69df4e18916",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "ff692fee2f03",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "936c7cf8c957",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c6cbc2a7f748",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "7889cc290a7a",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "1a5fd38e0d04",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "133af8a3d3a1",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "71fab3d73f98",
+  "result": "updated cleverreach-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "431f20d99c75",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c796761b0a91",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "b66a9ae1ebb8",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "034f1b368487",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "230d4cb91991",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "02a9bc435306",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "aff66485f60e",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "163f1e1cfa7f",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0436e71534d3",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "c9a619d593aa",
+  "result": "updated cleverreach-2026-12",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "9faa3d017af8",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "2895e0c32818",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "f9addba93179",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "0209e7c34d35",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "5f01138ebb90",
+  "result": "skipped: out of scope, general/opinion piece or not a new incident",
+  "date": "2026-12-30"
+ },
+ {
+  "id": "90829bab6095",
+  "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
+  "date": "2026-12-30"
+ }
+]
