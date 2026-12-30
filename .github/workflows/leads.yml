@@ -1,0 +1,26 @@
+# Every 30 minutes: read news feeds and store headlines that look like cyber incidents in
+# content/leads.json. The research agent checks these first on its next run (AGENT.md).
+name: Collect news leads
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: leads
+  cancel-in-progress: false
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scripts/fetch_leads.py
+      - name: Save leads
+        run: |
+          git config user.name "leads-bot"; git config user.email "leads-bot@users.noreply.github.com"
+          git add content/leads.json
+          git diff --cached --quiet || (git commit -m "leads: update [skip ci]" && (git push || (git pull --rebase -X theirs && git push)))

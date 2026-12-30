@@ -41,8 +41,22 @@ Rough time budget per run: 40% new incidents, 25% history backfill, 20% rechecks
 links), 15% scam alerts and writing (summaries, social drafts, run log). Stop a step when its share is used up and
 continue next run – except steps 1–3, which always run.
 
-1. **Read** `content/incidents.json`, `content/scams.json`, `content/corrections.md`, `content/link_report.json`.
+1. **Read** `content/incidents.json`, `content/scams.json`, `content/corrections.md`, `content/link_report.json`,
+   `content/leads.json` and `content/leads_done.json`.
 2. **Corrections** (section 5) first.
+2a. **News leads (every run, right after corrections – always runs):** `content/leads.json` holds headlines that a
+   feed reader collected from Swiss, German, Austrian and international news in the last 7 days (refreshed every
+   30 minutes). Handle every lead whose `id` is not in `content/leads_done.json`, newest first:
+   - Decide from the headline whether it is a cyber incident in scope (see Scope). Opinion pieces, general
+     statistics, court cases about old attacks, product news and duplicates of incidents already in
+     `content/incidents.json` are not new incidents – but a lead about an existing entry is a follow-up: update it.
+   - For a new in-scope incident: WebSearch the organisation plus the key words of the headline, take the real
+     article URLs from the search results as sources (never the `news.google.com` lead link), find a second source
+     or the organisation's own statement, and add it with the usual rules (status, anonymised claims, own summary,
+     advice).
+   - Record every handled lead in `content/leads_done.json` as `{"id": "…", "result": "added <incident id>" |
+     "updated <incident id>" | "skipped: <short reason>", "date": "YYYY-MM-DD"}`. Leads that need more time can stay
+     open for the next run. Keep at most the last 1000 entries.
 3. **Update pass** (last 30 days): for every `claimed`, `reported` or `unverified` entry, search for news. If the
    victim confirmed or denied, or numbers changed, update `status`, `confidence`, `summary`, `updated`, add the
    source and a `history` entry.
