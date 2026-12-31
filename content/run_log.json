@@ -3491,6 +3491,38 @@
         "Sotheby's CuckLeaks claim: still only on breach blogs, not added.",
         "Scam warnings: no new dated official warning found in search results; no alert added (last alert 26 Dec)."
       ]
+    },
+    {
+      "at": "2026-12-31T05:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 71,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 9,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "AMS (Austrian public employment service) published an official notice in December 2026 about a security incident at an SMS service provider (ams.at/regionen/osterreichweit/news/2026/12/sicherheitsvorfallsms), but search snippets show no details (what data, how many people, date) and no news coverage was found – not added; owner may want to check the notice.",
+        "History backfill March 2026 (18 incidents): borncity reports a security incident at SAP service provider In4MD Service GmbH (22 March 2026), but snippets give no details beyond the headline – not added. Weekly overviews (computerweekly KW10–13, igorslab LeakWatch KW9–12) list March incidents but their contents are not visible without opening the pages.",
+        "Second sources still missing for 7 single-source entries (inp-schweiz, tedox, oomnium, galliker, tim, gauting, brk-essen-auf-raedern): searches only returned the existing source.",
+        "Scam warnings: no new dated official warning found in search results (Polizei, Kantonspolizei, Watchlist Internet, Verbraucherzentrale); no alert added. Basel-Stadt warns of fake tax-payment e-mails (bs.ch, 2026) but the date is not visible – not added.",
+        "YouTube: androidheadlines (December 2026 URL) says YouTube had 'one of the largest outages of 2026', but no date or details in snippets – not added."
+      ]
     }
   ]
 }
