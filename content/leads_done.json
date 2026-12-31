@@ -3598,5 +3598,175 @@
   "id": "afeca1bf2e61",
   "result": "skipped: general warning from China, not an incident",
   "date": "2026-12-31"
+ },
+ {
+  "id": "ada59c393668",
+  "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e021a2ec4df8",
+  "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f2b4a533f98a",
+  "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ad89a0e60710",
+  "result": "skipped: interview about assemblee-nationale-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "27eb20d7e640",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fac38b67908c",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a112d4f4cd7a",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "84256290dcff",
+  "result": "skipped: duplicate of dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "378bc904e30e",
+  "result": "skipped: duplicate of dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d909b19ff3cb",
+  "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ee8ee8403755",
+  "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "641d2015504d",
+  "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "29f63ccac385",
+  "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9662d2c7daf4",
+  "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "47cf3ac0323a",
+  "result": "skipped: outside DACH, no DACH impact (French property manager)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f9d36b825fdd",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9d5a298acb5a",
+  "result": "skipped: duplicate of anthropic-2026-12 / Rome local site outside scope",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6e97be668ce4",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9b33a635103d",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bd698eeaa24f",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dc3f64dfa782",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d25154b666d0",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bdfc3afc4dc7",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9d73c833089e",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "480a64617668",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "53483faaccc0",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5e2b2ec5a288",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c0be76a7ced9",
+  "result": "skipped: outside DACH, no DACH impact (Turin museums)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2e86487d068b",
+  "result": "skipped: outside DACH, no DACH impact (Rome transport website)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4067dec9e22e",
+  "result": "skipped: outside DACH, no DACH impact (US state courts)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4199dca4b540",
+  "result": "skipped: outside DACH, no DACH impact (US state agency)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "15f750dd6d9b",
+  "result": "skipped: outside DACH, under 10 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8d0bc11eb8da",
+  "result": "skipped: covered by woolworths-2026-12 (sales-loss figure already added)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "34ad5839348a",
+  "result": "skipped: overview article, no new incident",
+  "date": "2026-12-31"
  }
 ]

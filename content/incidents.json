@@ -25734,17 +25734,27 @@
           "name": "wortfilter",
           "url": "https://wortfilter.de/intersport-datenleck/",
           "kind": "news"
+        },
+        {
+          "name": "FashionUnited",
+          "url": "https://fashionunited.de/nachrichten/business/cyberangriff-trifft-kundenprogramme-von-modepark-rother-adler-und-intersport/2026122969948",
+          "kind": "news"
         }
       ],
       "first_seen": "2026-12-25",
-      "updated": "2026-12-25",
-      "checked": "2026-12-25",
+      "updated": "2026-12-31",
+      "checked": "2026-12-31",
       "actor": null,
       "history": [
         {
           "date": "2026-12-25",
           "change": "Added",
           "source": "https://www.mobiflip.de/cyberangriff-auf-intersport-kundendaten-kopiert-bonusprogramm-gesperrt/"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "FashionUnited reported that the same wave also hit the customer programmes of Modepark Röther and Adler",
+          "source": "https://fashionunited.de/nachrichten/business/cyberangriff-trifft-kundenprogramme-von-modepark-rother-adler-und-intersport/2026122969948"
         }
       ]
     },
@@ -28403,6 +28413,56 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4"
+        }
+      ]
+    },
+    {
+      "id": "modepark-roether-2026-12",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Modepark Röther",
+      "title": "Modepark Röther: customer programme reported hit by attack on loyalty service provider, Adler also affected",
+      "country": "DE",
+      "place": {
+        "name": "Markt Erlbach",
+        "lat": 49.4936,
+        "lon": 10.6536
+      },
+      "sector": "Retail",
+      "type": "supply_chain",
+      "status": "reported",
+      "confidence": 65,
+      "data_types": [
+        "names",
+        "loyalty programme data"
+      ],
+      "summary": "According to the trade outlets Textilwirtschaft and FashionUnited, the customer loyalty programmes of fashion retailer Modepark Röther and its sister chain Adler were affected by a cyberattack at the end of December 2026. The reports place the case in the series of attacks on an external loyalty-programme provider that had already hit toom, Intersport, OBI and Euronics; Textilwirtschaft also names Outletcity Metzingen among those affected. Which customer data was taken and how many customers are concerned has not been published.",
+      "status_note": "Reported by two trade outlets; no statement from Modepark Röther or Adler found yet. The type of data is assumed from the other cases at the same provider.",
+      "advice": [
+        "If you have a Modepark Röther or Adler customer card, expect fake emails or texts about points, vouchers or your card – open the retailer's app or website yourself instead of clicking links.",
+        "Never give passwords, card numbers or payment details in reply to an unexpected message.",
+        "If you used the same password for the customer account elsewhere, change it there too."
+      ],
+      "sources": [
+        {
+          "name": "FashionUnited",
+          "url": "https://fashionunited.de/nachrichten/business/cyberangriff-trifft-kundenprogramme-von-modepark-rother-adler-und-intersport/2026122969948",
+          "kind": "news"
+        },
+        {
+          "name": "Textilwirtschaft",
+          "url": "https://www.textilwirtschaft.de/data-markets/schon-wieder-ein-cyber-angriff-modepark-roether-und-intersport-betroffen-681419",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "actor": null,
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://fashionunited.de/nachrichten/business/cyberangriff-trifft-kundenprogramme-von-modepark-rother-adler-und-intersport/2026122969948"
         }
       ]
     }

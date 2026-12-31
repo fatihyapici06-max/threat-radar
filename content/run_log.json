@@ -3821,6 +3821,42 @@
         "No new scam alert this run (one added in the 11:01 run); GMX callback-phishing warning seen only at Mimikama, not an official source.",
         "History backfill, HIBP and summaries not advanced this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T13:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 36,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 10,
+        "new": 0
+      },
+      "new": [
+        "modepark-roether-2026-12"
+      ],
+      "updated": [
+        "intersport-de-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 34,
+        "left_open": 4
+      },
+      "problems": [
+        "Modepark Röther/Adler added as 'reported' (Textilwirtschaft, FashionUnited); no company statement found. Outletcity Metzingen is named only by Textilwirtschaft, so it is mentioned in that entry but has no entry of its own yet. Head office place (Markt Erlbach) set from memory – owner may want to check.",
+        "CSE (Italy): news leads say home banking of about 200 banks is switched off again for about 85 hours until 4 January, but no article URL for this appeared in search results; 4 leads left open and cse-consorzio-2026-12 not changed.",
+        "ÖAW notice about a cyber incident at an external service provider (former staff): still no date visible in search results – not added.",
+        "No new scam alert this run (several added this week; no new official warning found).",
+        "Second sources, follow-ups, dead links, history backfill, HIBP and summaries not advanced this run (hourly runs)."
+      ]
     }
   ]
 }
