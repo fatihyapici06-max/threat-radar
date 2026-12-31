@@ -4221,6 +4221,41 @@
         "AOK scam alert: the AOK warning page and the borncity report carry no date visible in search results; dated 31 December 2026. The SumUp part of the borncity wave (aimed at merchants) was not added as a separate alert.",
         "No summary, weekly intro, HIBP, second-source, follow-up or backfill work this run (hourly runs, New Year's Eve)."
       ]
+    },
+    {
+      "at": "2027-01-01T00:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 44,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [
+        "month:2026-12"
+      ],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No unhandled news leads (feed last refreshed 2026-12-31T21:31 UTC); discovery and mandatory searches found no new in-scope incident in the first hour of 2027.",
+        "French Interior Ministry: Belgian outlets (La Libre, DH, 24 December 2026) report a new cyberattack, with work phones switched off as a precaution – skipped as outside DACH with no DACH impact and no number of people affected; owner may decide otherwise.",
+        "Untereisesheim (Baden-Württemberg): kommunal.de and it-daily report municipal data incl. ID copies on the darknet, but no date is visible in search results – not added; candidate for history backfill once dated.",
+        "Borncity 'Digitale Grossstörung: Claude, WhatsApp, Zoom und Apple Pay zeitgleich aus' – date still not visible in search results, not recorded as an outage.",
+        "Second sources: searches for Gauting, BRK Essen auf Rädern and Galliker found no further source; still single-source.",
+        "No follow-up, HIBP, backfill or scam-alert work this run (hourly runs, New Year)."
+      ]
     }
   ]
 }
