@@ -952,6 +952,34 @@
           "url": "https://www.t-online.de/digital/aktuelles/id_101597206/zahnarztrechnung-verbraucherschuetzer-warnen-vor-betrug.html"
         }
       ]
+    },
+    {
+      "id": "bacs-fake-invoice-malware-2026-12",
+      "date": "2026-12-29",
+      "title": "Fake invoice emails with links that install malware",
+      "channel": "Email",
+      "impersonates": "Companies and suppliers (invoices)",
+      "related": null,
+      "countries": [
+        "CH"
+      ],
+      "looks_like": "An email says an invoice or payment reminder is waiting for you and asks you to open it via a link. The link downloads a file that installs malware on your computer, which can steal passwords and online banking logins.",
+      "do": [
+        "Do not click links in unexpected invoice emails – check with the company by phone or through your customer account.",
+        "Never open downloaded files with endings such as .zip, .js, .vbs or .exe from such emails.",
+        "If you opened the file, disconnect the computer from the internet, have it checked and change your passwords from another device."
+      ],
+      "basis": "Official warning from the Swiss Federal Office for Cybersecurity (BACS), weekly review 52/2026.",
+      "sources": [
+        {
+          "name": "BACS",
+          "url": "https://www.bacs.admin.ch/de/26w52-de"
+        },
+        {
+          "name": "watson",
+          "url": "https://www.watson.ch/schweiz/digital/534270110-bund-warnt-cyberkriminelle-verbreiten-schadsoftware-ueber-rechnungs-links"
+        }
+      ]
     }
   ]
 }

@@ -297,7 +297,7 @@
       "type": "data_breach",
       "status": "confirmed",
       "confidence": 85,
-      "summary": "France's Interior Minister Laurent Nuñez announced on 31 December 2026 that the online service of France Titres (formerly ANTS) used to process driving licence applications was suspended as a precaution after a suspected intrusion into its systems. Later the same day the Interior Ministry confirmed that personal data may have been stolen, and the France Titres platform that also handles identity cards and passports was taken offline. A hacker claims to have taken about 120 million records linked to driving licences, according to the French breach trackers Cyberattaque.org and FrenchBreaches; the authorities have not confirmed which data was taken or how much. It is the latest in a series of attacks on French public services at the end of 2026, and comes after a confirmed France Titres breach in April 2026.",
+      "summary": "On 31 December 2026 France's Interior Ministry suspended the France Titres (formerly ANTS) online services for driving licences, identity cards and passports after an intrusion, and confirmed that personal data may have been stolen. A hacker claims to have taken about 120 million records linked to driving licences, according to the French breach trackers Cyberattaque.org and FrenchBreaches; this is not confirmed. After a series of attacks on French public services in December, the ministry closed all its public websites for three days for checks, and investigators are examining whether one person is behind several attacks.",
       "status_note": "The intrusion, the suspension of the platform and the possible theft of personal data are confirmed by the French Interior Ministry; the figure of about 120 million records is only claimed by a hacker.",
       "advice": [
         "If you have a pending ID card, passport or driving licence application in France, expect delays and only use the official France Titres website once it is back online.",
@@ -341,8 +341,13 @@
           "kind": "news"
         },
         {
-          "name": "Selectronic",
-          "url": "https://www.selectronic.fr/web/france-titres-vol-donnees-confirme/",
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
+          "kind": "news"
+        },
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
           "kind": "news"
         }
       ],
@@ -362,6 +367,11 @@
           "date": "2026-12-31",
           "change": "Interior Ministry confirmed that personal data may have been stolen; the France Titres platform for ID cards and passports was also suspended",
           "source": "https://www.selectronic.fr/web/france-titres-vol-donnees-confirme/"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Interior Ministry closes all its public websites for three days; investigators examine a common author behind several attacks",
+          "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
         }
       ],
       "records": 120000000,
@@ -377,21 +387,25 @@
       "first_seen": "2026-12-31",
       "updated": "2026-12-31",
       "org": "A2A",
-      "title": "A2A: Italian energy supplier's website, customer area and MyA2A app offline for a week after cyberattack",
+      "title": "A2A: Italian energy supplier confirms theft of customer data after cyberattack that took website and MyA2A app offline",
       "country": "IT",
       "sector": "Energy",
-      "type": "disruption",
+      "type": "data_breach",
       "status": "confirmed",
-      "confidence": 80,
-      "summary": "Italian energy and utility group A2A, one of the largest suppliers in northern Italy, took its website, online customer area and MyA2A app offline on Christmas Day 2026 after a cyberattack. A week later, at the end of December, the services were still unavailable, so customers could not view bills or submit meter readings online. A2A says it is checking whether customer data was affected and that the investigation is still ongoing. Electricity and gas supply was not reported to be affected.",
-      "status_note": "The attack and the shutdown of online services are confirmed by A2A according to Italian media; whether customer data was stolen is still being investigated.",
+      "confidence": 85,
+      "summary": "Italian energy and utility group A2A, one of the largest suppliers in northern Italy, took its website, online customer area and MyA2A app offline on Christmas Day 2026 after a cyberattack. On 31 December A2A confirmed that customers' personal data had been taken, including names, email addresses, phone numbers and login details for the customer area and app; according to Punto Informatico, bank details are also affected. The website and app were still unavailable at the end of December. Electricity and gas supply was not reported to be affected.",
+      "status_note": "The attack and the theft of customer data are confirmed by A2A according to Italian media; that bank details are among the stolen data is reported by Punto Informatico. The number of customers affected has not been published.",
       "advice": [
-        "If you are an A2A customer, be careful with emails, texts or calls about unpaid bills or meter readings that ask you to pay or log in via a link.",
-        "Pay bills only through channels you already know, and check that bank details have not 'changed'.",
-        "Once the MyA2A app is back, change your password if you use it elsewhere too."
+        "If you are an A2A customer, change your MyA2A password once the app is back, and change it everywhere else you used the same password.",
+        "Be careful with emails, texts or calls about unpaid bills, refunds or meter readings that ask you to pay or log in via a link – criminals now have customers' contact details.",
+        "Check your bank account for direct debits or payments you do not recognise and tell your bank straight away if you see any."
       ],
       "data_types": [
-        "customer data possibly affected (under investigation)"
+        "names",
+        "emails",
+        "phone numbers",
+        "login details for the customer area and app",
+        "bank details"
       ],
       "sources": [
         {
@@ -418,6 +432,26 @@
           "name": "StartupItalia",
           "url": "https://startupitalia.eu/tech/cybersecurity/attacco-hacker-a2a-sito-app-mya2a-down/",
           "kind": "news"
+        },
+        {
+          "name": "Fanpage",
+          "url": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/",
+          "kind": "news"
+        },
+        {
+          "name": "Punto Informatico",
+          "url": "https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/",
+          "kind": "news"
+        },
+        {
+          "name": "Giornale di Brescia",
+          "url": "https://www.giornaledibrescia.it/cronaca/a2a-sito-app-attacco-informatico-dati-personali-sottratti-n555hwrl",
+          "kind": "news"
+        },
+        {
+          "name": "QuiBrescia",
+          "url": "https://www.quibrescia.it/cronaca/2026/12/31/attacco-ad-a2a-sottratti-dati-dei-clienti-sito-e-app-ancora-bloccati/858045/",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -426,6 +460,11 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.punto-informatico.it/a2a-offline-attacco/"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "A2A confirms theft of customer data (names, emails, phone numbers, login details); type changed to data breach",
+          "source": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/"
         }
       ]
     },
@@ -28681,13 +28720,23 @@
       "sector": "Politics",
       "type": "disruption",
       "status": "reported",
-      "confidence": 60,
+      "confidence": 70,
       "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. According to the report, the step was taken to protect the parliament's systems while the incident is examined. Which services are affected for how long, who is behind the attack and whether any data was taken has not been published.",
-      "status_note": "Reported by the Tagesspiegel; no statement from the Landtag itself found in search results yet. Whether data was taken is not known.",
+      "status_note": "Reported by the Tagesspiegel and by the news agency dpa (also published by Handelsblatt and DIE ZEIT) as a suspected cyberattack; no statement from the Landtag itself found in search results yet. Whether data was taken is not known.",
       "sources": [
         {
           "name": "Tagesspiegel",
           "url": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html",
+          "kind": "news"
+        },
+        {
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-moglicher-hackerangriff-mutmasslicher-cyberangriff-auf-brandenburger-landtag-16471875.html",
+          "kind": "news"
+        },
+        {
+          "name": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
           "kind": "news"
         }
       ],
@@ -28697,6 +28746,11 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Second independent source added: dpa reports a suspected cyberattack on the Brandenburg state parliament",
+          "source": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
         }
       ]
     },
@@ -28766,6 +28820,167 @@
           "date": "2026-04-30",
           "change": "Paris prosecutor announced the arrest of a suspect",
           "source": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-04/2026-04-30%20-%20CP%20interpellation%20fuite%20de%20donn%C3%A9es%20ANTS.pdf"
+        }
+      ]
+    },
+    {
+      "id": "homey-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Homey",
+      "title": "Homey: smart home company warns customers their details may have been exposed through an AI support tool",
+      "country": "NL",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "data_types": [
+        "contact details"
+      ],
+      "summary": "Homey, the maker of the Homey smart home hub that is widely used in Germany, Austria and Switzerland, has informed customers that their details may have been exposed in a data breach. According to German tech blogs, unknown parties got in through Pluno, an AI-based software that Homey uses for customer support. Homey has not published how many customers are affected or exactly which details were taken.",
+      "status_note": "Homey's warning to customers is confirmed by its own notice in the Homey community forum; the route via the support software Pluno is reported by Caschys Blog and Blogspan. Number of people affected and exact data not published.",
+      "advice": [
+        "If you have a Homey account, expect emails that look like Homey support – open the Homey app or website yourself instead of clicking links.",
+        "Change your Homey password if you used it anywhere else, and turn on two-factor authentication where available.",
+        "Never give a support agent your password or a login code."
+      ],
+      "sources": [
+        {
+          "name": "Homey Community Forum",
+          "url": "https://community.homey.app/t/data-breach-your-details-may-have-been-exposed/164337",
+          "kind": "official"
+        },
+        {
+          "name": "Caschys Blog",
+          "url": "https://stadt-bremerhaven.de/homey-unbekannte-greifen-daten-ab/",
+          "kind": "news"
+        },
+        {
+          "name": "Blogspan",
+          "url": "https://www.blogspan.net/homey-datenleck-pluno-ki-support/",
+          "kind": "news"
+        },
+        {
+          "name": "Cybersixt",
+          "url": "https://cybersixt.com/originals/homey-pluno-data-breach",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://stadt-bremerhaven.de/homey-unbekannte-greifen-daten-ab/"
+        }
+      ]
+    },
+    {
+      "id": "regione-toscana-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Regione Toscana",
+      "title": "Regione Toscana: cyberattack disrupts regional IT systems and health services in Tuscany",
+      "country": "IT",
+      "sector": "Government",
+      "type": "disruption",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "The Italian region of Tuscany said on 31 December 2026 that disruptions to its digital infrastructure were caused by a cyberattack. Regional services and parts of the health service, which serves about 3.7 million residents, were affected, and security procedures were started. The region warned people to watch out for suspicious emails and text messages. It has not said whether personal or health data was stolen.",
+      "status_note": "The attack and the disruptions are confirmed by the Region of Tuscany, according to Italian media. Whether data was taken is not known.",
+      "advice": [
+        "If you live in Tuscany or use its health services, expect delays in bookings and online services and call your provider if an appointment is urgent.",
+        "Ignore emails and texts about your health records, bookings or payments that ask you to click a link – the region itself has warned about such messages.",
+        "Never enter your health insurance card number or SPID login after following a link in a message."
+      ],
+      "sources": [
+        {
+          "name": "La Nazione",
+          "url": "https://www.lanazione.it/cronaca/attacco-informatico-regione-toscana-ygcdd78i",
+          "kind": "news"
+        },
+        {
+          "name": "Firenze Post",
+          "url": "https://www.firenzepost.it/2026/12/31/regione-toscana-attacco-hacker-disservizi-informatici-anche-nella-sanita/",
+          "kind": "news"
+        },
+        {
+          "name": "MeteoWeb",
+          "url": "https://www.meteoweb.eu/2026/12/attacco-hacker-alla-regione-toscana-disservizi-anche-nella-sanita-scattano-le-procedure-di-sicurezza/1002021934/",
+          "kind": "news"
+        },
+        {
+          "name": "Gazzetta di Siena",
+          "url": "https://www.gazzettadisiena.it/attacco-informatico-in-toscana-colpite-regione-e-sanita/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.lanazione.it/cronaca/attacco-informatico-regione-toscana-ygcdd78i"
+        }
+      ]
+    },
+    {
+      "id": "konsumentenschutz-2026-12",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Stiftung für Konsumentenschutz",
+      "title": "Stiftung für Konsumentenschutz: unauthorised access to newsletter system, foundation warns of spam and phishing",
+      "country": "CH",
+      "place": {
+        "name": "Bern",
+        "lat": 46.948,
+        "lon": 7.4474
+      },
+      "sector": "Other",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "data_types": [
+        "emails"
+      ],
+      "summary": "The Swiss consumer protection foundation Stiftung für Konsumentenschutz reported a data leak in its newsletter system at the end of December 2026: unauthorised parties gained access to the system of its newsletter provider. The foundation warns that recipients may now get spam and phishing emails that use its name. It has not published how many subscribers are affected.",
+      "status_note": "Confirmed by the foundation itself, which published a warning about spam and phishing in its name; reported by watson, Nau.ch and zentralplus.",
+      "advice": [
+        "If you receive the Konsumentenschutz newsletter, be suspicious of emails in its name that ask you to click a link, pay something or enter personal details.",
+        "Check the sender address carefully and visit konsumentenschutz.ch yourself instead of using links in the email.",
+        "Delete suspicious messages and do not reply to them."
+      ],
+      "sources": [
+        {
+          "name": "Stiftung für Konsumentenschutz",
+          "url": "https://www.konsumentenschutz.ch/themen/datenschutz/vorsicht-spam-und-phishing-im-namen-vom-konsumentenschutz/",
+          "kind": "official"
+        },
+        {
+          "name": "watson",
+          "url": "https://www.watson.ch/schweiz/digital/377824613-stiftung-fuer-konsumentenschutz-datenleck-im-newsletter-system",
+          "kind": "news"
+        },
+        {
+          "name": "Nau.ch",
+          "url": "https://www.nau.ch/news/schweiz/stiftung-fur-konsumentenschutz-datenleck-im-newsletter-system-67219988",
+          "kind": "news"
+        },
+        {
+          "name": "zentralplus",
+          "url": "https://www.zentralplus.ch/news/konsumentenschutz-daten-gestohlen-2921668/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.watson.ch/schweiz/digital/377824613-stiftung-fuer-konsumentenschutz-datenleck-im-newsletter-system"
         }
       ]
     }

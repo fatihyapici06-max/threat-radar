@@ -161,3 +161,5 @@ country=DE|Zahlungserinnerung Zahnärztliche Behandlung vom 14.11.2026: offener 
 country=DE|Ihre Zahnarztrechnung ist überfällig. Wegen einer Umstellung beim Abrechnungszentrum bitte jetzt online bezahlen, um Mahngebühren zu vermeiden: dzr-rechnung-online.top
 country=AT|Raiffeisen: Ihre Datenüberprüfung für INFINITY ist noch nicht abgeschlossen. Bitte bestätigen Sie Ihre Daten bis morgen, sonst wird Ihr Online-Banking gesperrt: raiffeisen-infinity-pruefung.info
 country=AT|Wichtige Mitteilung Ihrer Raiffeisenbank: Schliessen Sie die INFINITY Datenverifizierung innerhalb von 24 Stunden ab, um eine Sperre Ihres Kontos zu vermeiden: rb-infinity-verifizierung.top
+country=CH|Ihre Rechnung Nr. 2026-4471 ist überfällig. Bitte laden Sie die Rechnung hier herunter und begleichen Sie den Betrag innerhalb von 3 Tagen, um Mahngebühren zu vermeiden: rechnung-download-portal.top
+country=CH|Letzte Mahnung: Ihre Rechnung ist seit 14 Tagen offen. Laden Sie die Rechnung (ZIP) jetzt herunter und bezahlen Sie heute, sonst wird Ihr Konto gesperrt und ein Inkasso eingeleitet: http://rechnung-download-portal.top/rechnung.zip

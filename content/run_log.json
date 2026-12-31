@@ -4110,6 +4110,50 @@
         "Mecklenburg-Vorpommern hospital ('erneut Cyberangriff auf Krankenhaus', Ärzteblatt; Nordkurier 'Schwerwiegende Datenpanne') still without a visible date – backfill candidate.",
         "No new dated official scam warning found (Watchlist Internet, Verbraucherzentrale searches); no scam alert, social draft, summary or HIBP change this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T21:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 34,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 1
+      },
+      "new": [
+        "homey-2026-12",
+        "regione-toscana-2026-12",
+        "konsumentenschutz-2026-12"
+      ],
+      "updated": [
+        "landtag-brandenburg-2026-12",
+        "france-titres-permis-2026-12",
+        "a2a-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 1,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [
+        "bacs-fake-invoice-malware-2026-12"
+      ],
+      "summaries": [],
+      "leads": {
+        "handled": 44,
+        "left_open": 0
+      },
+      "problems": [
+        "Homey: exact data types and number of affected customers not visible in search results – entry says 'contact details'; please check Homey's forum notice and adjust if needed.",
+        "Stiftung für Konsumentenschutz: publication date not visible in search results – dated 29 December 2026 (around the time of the Nau.ch/watson reports); please correct if wrong. Whether it is linked to the CleverReach breach is not known.",
+        "Assemblée nationale: Le Monde reports visitor data may be compromised but no data on MPs stolen – no article URL in search results, entry not changed.",
+        "SP Schweiz: Nau.ch reports an SP email address was misused to send dubious crypto emails – single source, not added.",
+        "France Titres: HuffPost headline speaks of 'millions' of stolen records; no article URL found – figure not added.",
+        "No summary, weekly intro, HIBP or follow-up work this run (hourly runs).",
+        "Scam checker: one BACS fake-invoice example was rated only 'mid' (noted in checker_suggestions.md); high-risk share is now 70.1%, just above the 70% threshold – the next weak example will fail the test until the rules are improved (owner decision)."
+      ]
     }
   ]
 }
