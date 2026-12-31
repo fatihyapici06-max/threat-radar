@@ -3768,5 +3768,200 @@
   "id": "34ad5839348a",
   "result": "skipped: overview article, no new incident",
   "date": "2026-12-31"
+ },
+ {
+  "id": "ed26692ef2ce",
+  "result": "skipped: Mazda (Japan) – staff and dealer/partner login data only, no customer data, no DACH impact shown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a1e0fd73874a",
+  "result": "skipped: outside DACH (FR), small number affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fc025e12c37d",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6b928f0508e4",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "36808c4bab2b",
+  "result": "skipped: outside DACH (US), under 10 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "edafd805b20b",
+  "result": "updated dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "145c26f3b8b0",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "664d4d08ddcf",
+  "result": "skipped: advice article about existing cleverreach-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "109791e955cd",
+  "result": "skipped: outside DACH (IT), local transport website, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e9a0d37c7a73",
+  "result": "updated woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0b4df49a3e7e",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "474e6c4eedbd",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bf6e8adf7e47",
+  "result": "updated magic-pass-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9090ddfa89c2",
+  "result": "skipped: outside DACH (ES), no numbers, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ae58d805fadf",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "164c10bea521",
+  "result": "skipped: outside DACH (SG), no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dd7e37510534",
+  "result": "updated tui-airways-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "02bd898428bf",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "55266b8f4add",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dff6f5ade241",
+  "result": "skipped: outside DACH (US), under 10 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "536c55c06be2",
+  "result": "updated dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ff672b3af0f0",
+  "result": "skipped: overview article on bank attacks already tracked",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b93f1eac7a26",
+  "result": "skipped: statistics",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c0697b3c5295",
+  "result": "updated assemblee-nationale-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "beffa54be516",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f0fa330121c2",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6b20a0a154e6",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b848ae7a7223",
+  "result": "updated dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "905448b8b8c9",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "eae7af82e327",
+  "result": "updated anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7589dd08aa8b",
+  "result": "updated cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6eea67ac4556",
+  "result": "updated mieterverband-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "99c2dbf8450d",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7674ecf729c5",
+  "result": "updated anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "35e65f4745cf",
+  "result": "skipped: no article URL found in search results; likely consequence of cleverreach-2026-12 – recheck next run",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7f9d25736a3d",
+  "result": "skipped: feature article about existing tl-lausanne-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ad5fa46ed0f0",
+  "result": "updated woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bea1e5578fb1",
+  "result": "skipped: explainer article, no new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2e1d345221b4",
+  "result": "skipped: outside DACH (ES), no DACH impact",
+  "date": "2026-12-31"
  }
 ]

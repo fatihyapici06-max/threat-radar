@@ -61,14 +61,14 @@
       "sector": "Education",
       "type": "data_breach",
       "status": "claimed",
-      "confidence": 35,
+      "confidence": 50,
       "actor": null,
       "records": 2000000,
       "records_basis": "claimed",
       "data_types": [
         "applicant records"
       ],
-      "summary": "A hacker claims to have taken about 2 million records from Parcoursup, the French national platform through which school leavers apply for university places, and to have published them, according to the French breach trackers Cyberattaque.org and FrenchBreaches. FrenchBreaches links the claim to the same person suspected of the recent data theft from the French land registry. In the reports found, the French higher-education ministry had not yet commented, so the claim and the number are not confirmed.",
+      "summary": "A hacker claims to have taken about 2 million records from Parcoursup, the French national platform through which school leavers apply for university places, and to have published them, according to the French breach trackers Cyberattaque.org and FrenchBreaches. Franceinfo reports that the Parcoursup website was unavailable and that the claim comes from the same cybercriminal behind the recent attack on the French National Assembly's website. The tech news site Next says it analysed about 300 MB of data that were published. The French higher-education ministry had not confirmed the theft or the number in the reports found, so both remain claims.",
       "status_note": "Claimed by the attacker and reported by several French outlets; not confirmed by Parcoursup or the ministry.",
       "advice": [
         "If you or your child applied through Parcoursup, be wary of emails, texts or calls about your application, grants or housing that ask you to log in or pay.",
@@ -89,6 +89,16 @@
           "name": "iPhonote",
           "url": "https://www.iphonote.com/actu/392130/parcoursup-site-pirate-donnees",
           "kind": "news"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html",
+          "kind": "news"
+        },
+        {
+          "name": "Next",
+          "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -97,6 +107,11 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Franceinfo links the claim to the hacker behind the National Assembly attack; Next analysed about 300 MB of published data",
+          "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html"
         }
       ]
     },
@@ -1075,7 +1090,7 @@
       "id": "mieterverband-2026-12",
       "date": "2026-12-30",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "org": "Mieterinnen- und Mieterverband",
       "title": "Tenants' association Mieterverband: member and donor data, including IBANs, stolen",
       "country": "CH",
@@ -1124,9 +1139,36 @@
           "name": "Blick",
           "url": "https://www.blick.ch/schweiz/cyberangriff-auf-mieterverband-hacker-klauen-daten/s30v09j",
           "kind": "news"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/cyber/l-asloca-victime-d-une-cyberattaque-des-donnees-de-membres-derobees-en-suisse-alemanique-et-romande",
+          "kind": "news"
+        },
+        {
+          "name": "watson (fr)",
+          "url": "https://www.watson.ch/fr/suisse/cybercrime/457656553-des-pirates-informatiques-derobent-des-donnees-a-l-asloca",
+          "kind": "news"
+        },
+        {
+          "name": "Ticinonline",
+          "url": "https://www.tio.ch/svizzera/cronaca/1971192/svizzera-dati-informazioni-inquilini-attacco-associazione-soci",
+          "kind": "news"
+        },
+        {
+          "name": "Mieterverband (statement)",
+          "url": "https://www.mieterverband.ch/news/cyberangriff-beim-mieterinnen-und-mieterverband-deutschschweiz/",
+          "kind": "official"
         }
       ],
-      "checked": "2026-12-30"
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Association's own statement and French- and Italian-language coverage (ASLOCA, Associazione inquilini) added",
+          "source": "https://www.mieterverband.ch/news/cyberangriff-beim-mieterinnen-und-mieterverband-deutschschweiz/"
+        }
+      ]
     },
     {
       "id": "hanseatic-bank-2026-12",
@@ -28324,7 +28366,7 @@
       "type": "disruption",
       "status": "reported",
       "confidence": 70,
-      "summary": "CSE (Consorzio Servizi Bancari), a Bologna-based consortium that runs IT systems for a number of Italian banks, was hit by a cyberattack over Christmas 2026. As a precaution, online banking and banking apps of affiliated banks were switched off; customers of Banca Generali, among others, could not log in for several days. Quotidiano Nazionale puts the number of online banking customers cut off at about 5 million. Whether customer data was stolen has not been officially stated.",
+      "summary": "CSE (Consorzio Servizi Bancari), a Bologna-based consortium that runs IT systems for a number of Italian banks, was hit by a cyberattack over Christmas 2026. As a precaution, online banking and banking apps of affiliated banks were switched off; customers of Banca Generali, among others, could not log in for several days. On 31 December Italian media reported that CSE is switching off home banking and apps of about 200 banks again for about 85 hours, until 4 January 2027, as a preventive measure; Quotidiano Nazionale and other outlets put the number of customers cut off at about 5 million. Whether customer data was stolen has not been officially stated.",
       "status_note": "Reported by several Italian outlets; the figure of 5 million customers is an estimate by Quotidiano Nazionale. No official statement from CSE on data theft found.",
       "advice": [
         "If you bank with an Italian bank that uses CSE, such as Banca Generali, keep some cash and a second payment card ready until online banking works again.",
@@ -28356,6 +28398,21 @@
           "name": "Fanpage",
           "url": "https://www.fanpage.it/innovazione/tecnologia/banca-generali-down-da-quattro-giorni-molti-clienti-non-riescono-a-entrare-nellapp/",
           "kind": "news"
+        },
+        {
+          "name": "Economy Magazine",
+          "url": "https://www.economymagazine.it/banche-lallarme-hacker-ferma-lhome-banking-sospesi-i-servizi-di-5-milioni-di-utenti-per-85-ore/",
+          "kind": "news"
+        },
+        {
+          "name": "StartupItalia",
+          "url": "https://startupitalia.eu/tech/banche-home-banking-sospeso-a-capodanno-per-gli-attacchi-hacker/",
+          "kind": "news"
+        },
+        {
+          "name": "Matrice Digitale",
+          "url": "https://www.matricedigitale.it/2026/12/31/attacco-hacker-banche-italiane-cse-home-banking/",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -28364,6 +28421,11 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Home banking and apps of about 200 banks switched off again for about 85 hours until 4 January 2027",
+          "source": "https://www.economymagazine.it/banche-lallarme-hacker-ferma-lhome-banking-sospesi-i-servizi-di-5-milioni-di-utenti-per-85-ore/"
         }
       ]
     },

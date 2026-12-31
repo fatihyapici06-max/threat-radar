@@ -3857,6 +3857,41 @@
         "No new scam alert this run (several added this week; no new official warning found).",
         "Second sources, follow-ups, dead links, history backfill, HIBP and summaries not advanced this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T14:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 34,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "parcoursup-2026-12",
+        "cse-consorzio-2026-12",
+        "mieterverband-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 39,
+        "left_open": 0
+      },
+      "problems": [
+        "Mazda (Japan) disclosed on 30 December that up to 10,831 staff, dealer and partner login records may have leaked (no customer data) – skipped as no DACH impact shown; owner may decide otherwise.",
+        "SWR lead 'Cyberangriff auf Karlsruher Firmen – Tausende E-Mail-Adressen gestohlen': no article URL found in search results; marked skipped, possibly linked to CleverReach.",
+        "No new scam alert this run (no new dated official warning found beyond those already added this week).",
+        "Second sources, follow-ups, history backfill, HIBP and summaries not advanced this run (hourly runs)."
+      ]
     }
   ]
 }
