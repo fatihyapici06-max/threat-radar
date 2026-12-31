@@ -1,185 +1,5 @@
 [
   {
-    "id": "5b227603fb18",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "31b6c0b5d838",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e95cd7609a18",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9e93ec560f35",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7d112a08c924",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "125d54641e36",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d6955c79839f",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "94621966383c",
-    "result": "added sachsen-anhalt-lvermgeo-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3325576e0423",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "195e061c1e64",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "83a9505c9ccc",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5a37c85fb632",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b12a5e9ace1b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "aa0977abc8ba",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "21276a4ec7b0",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2ac4dd36e77a",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "527ad3dcf0bc",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1f820b28b6c6",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "296e7d42bf5c",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f9de97e1dccb",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c1ee4f417d11",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3a23d4c066bc",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "085f29df5c20",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "38095a523a1b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "35d48050995d",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9ccc07e5d78a",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f25dae50b3d8",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f7016e0a0679",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a8bb8e0de16b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4ae17a8d829e",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "870d1a8a20d4",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7f23400b676b",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c1cfb5bb6487",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7abea98e8f95",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3e44ac98c358",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f39357e5fe3d",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "37caec4fda57",
     "result": "skipped: already tracked (hanseatic-bank-2026-12)",
     "date": "2026-12-30"
@@ -3746,7 +3566,7 @@
   },
   {
     "id": "dd7e37510534",
-    "result": "updated tui-airways-2026-12",
+    "result": "skipped: duplicate of tui-airways-2026-12",
     "date": "2026-12-31"
   },
   {
@@ -4997,6 +4817,186 @@
   {
     "id": "4305ae0138c1",
     "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2b5cacc8676f",
+    "result": "skipped: duplicate of tui-airways-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "6f615792687b",
+    "result": "skipped: no confirmed Datadog breach found in search results",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "ef42f966efd4",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "e2ab6bc3bfed",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "a0087c23c7b1",
+    "result": "skipped: duplicate of 37signals-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "fdcb3530be48",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d3146e3fa1da",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "b50403b098d4",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "84d39ff02f94",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "9ac1bb2a00fd",
+    "result": "added movemix-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "171a42a71b44",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "3dfdcfd108dd",
+    "result": "skipped: duplicate of a2a-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "bb09d16c1a30",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d24063bcef7d",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "39cac0f70984",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "69977aef9512",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "385ebb480457",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "a828c226a3e1",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2704fd048a52",
+    "result": "added movemix-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "6810aa9c13f0",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "9df80ad209fe",
+    "result": "skipped: outside DACH, UK private hospitals, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "f20ce732fdd1",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "02850b7fd441",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "c20df5ec706b",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "3df5a55ad53a",
+    "result": "skipped: outside DACH (South Tyrol, Italy), website defacement without DACH impact",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "90e2e4418ff0",
+    "result": "skipped: duplicate of mobiliar-2026-12 (700,000 already recorded)",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "02a36c9f1ea6",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "23af03796d20",
+    "result": "skipped: duplicate of parcoursup-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "389121b8adf4",
+    "result": "skipped: old news (14 December attribution of UK energy attack), outside DACH",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "cdb2cf8fb63a",
+    "result": "skipped: duplicate of woolworths-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "c7eea52ba870",
+    "result": "skipped: duplicate of cucinelli-2026-12 (ransom demand already recorded)",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "432580a5cce4",
+    "result": "skipped: duplicate of parcoursup-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "85030a25ccbb",
+    "result": "skipped: general article on European banks closing online access; Austrian case already in easybank-bawag-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "a7baf982171f",
+    "result": "skipped: duplicate of anthropic-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "a1d04b4e9bda",
+    "result": "skipped: outside DACH, local Italian transport service",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d94da7de9537",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
     "date": "2026-12-31"
   }
 ]

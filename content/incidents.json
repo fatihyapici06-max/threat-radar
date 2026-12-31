@@ -28983,6 +28983,54 @@
           "source": "https://www.watson.ch/schweiz/digital/377824613-stiftung-fuer-konsumentenschutz-datenleck-im-newsletter-system"
         }
       ]
+    },
+    {
+      "id": "movemix-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "movemix (HAVAG)",
+      "title": "movemix (HAVAG): email addresses of app users taken in attack on Halle transport company's service provider",
+      "country": "DE",
+      "place": {
+        "name": "Halle (Saale)",
+        "lat": 51.4825,
+        "lon": 11.9697
+      },
+      "sector": "Transport",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "data_types": [
+        "emails"
+      ],
+      "summary": "Unknown attackers gained access to systems of a service provider that works for HAVAG, the public transport company of Halle (Saale), and took email addresses of users of the mobility app movemix. According to the notice to users, passwords were not affected. HAVAG warns users to expect phishing emails that may look like messages from movemix or HAVAG. How many users are affected has not been published.",
+      "status_note": "Confirmed in a notice from HAVAG/movemix to users, as reported by dubisthalle.de, HalleSpektrum and the Mitteldeutsche Zeitung; number of affected users not published.",
+      "advice": [
+        "If you use movemix, be suspicious of emails in the name of movemix or HAVAG that ask you to log in, pay or confirm data.",
+        "Open the movemix app or the HAVAG website yourself instead of clicking links in emails.",
+        "If you used your movemix password elsewhere, changing it there is a sensible precaution."
+      ],
+      "sources": [
+        {
+          "name": "dubisthalle.de",
+          "url": "https://dubisthalle.de/phishing-warnung-fuer-movemix-nach-cyberangriff-unbekannte-erbeuten-e-mail-adressen-bei-havag-partner-passwoerter-bleiben-laut-mitteilung-unberuehrt/",
+          "kind": "news"
+        },
+        {
+          "name": "HalleSpektrum",
+          "url": "https://hallespektrum.de/aktuelles/datenpanne-bei-havag-dienstleister-e-mail-adressen-von-app-nutzern-abgerufen/481436/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://hallespektrum.de/aktuelles/datenpanne-bei-havag-dienstleister-e-mail-adressen-von-app-nutzern-abgerufen/481436/"
+        }
+      ]
     }
   ]
 }

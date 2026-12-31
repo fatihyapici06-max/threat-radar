@@ -4154,6 +4154,39 @@
         "No summary, weekly intro, HIBP or follow-up work this run (hourly runs).",
         "Scam checker: one BACS fake-invoice example was rated only 'mid' (noted in checker_suggestions.md); high-risk share is now 70.1%, just above the 70% threshold – the next weak example will fail the test until the rules are improved (owner decision)."
       ]
+    },
+    {
+      "at": "2026-12-31T22:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 22,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [
+        "movemix-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 36,
+        "left_open": 0
+      },
+      "problems": [
+        "movemix (HAVAG): HAVAG's own notice was not visible in search results (only a havag.com page without a title) – entry rests on dubisthalle.de and HalleSpektrum; please add the official notice if available.",
+        "Datadog: Invezz headline speaks of a 'reported data leak' and share drop, but no breach report or company statement was found in search results – not added.",
+        "Borncity news 'AOK und SumUp: Cyber-Betrüger starten mit Phishing-Welle ins neue Jahr' – date not visible in search results, so no scam alert added; candidate for the next run.",
+        "No summary, weekly intro, HIBP, second-source or follow-up work this run (hourly runs, New Year's Eve)."
+      ]
     }
   ]
 }
