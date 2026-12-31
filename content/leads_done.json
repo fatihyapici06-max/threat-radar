@@ -2823,5 +2823,85 @@
   "id": "6dd173a46a0c",
   "result": "skipped: Anthropic says it stopped an attack; no victim or incident details found in search",
   "date": "2026-12-31"
+ },
+ {
+  "id": "5aa14a64d6a4",
+  "result": "skipped: outside DACH, no DACH impact (US hospital system, under 10 million)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b8a492604381",
+  "result": "skipped: outside DACH, no DACH impact (US hospital system, under 10 million)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0994655c9ea7",
+  "result": "skipped: already covered by woolworths-2026-12 (online shopping outage into 2027 already in entry)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "66eb94bfaae9",
+  "result": "skipped: already covered by woolworths-2026-12 (online shopping outage into 2027 already in entry)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "00f30871ce5d",
+  "result": "skipped: already covered by woolworths-2026-12 (lost-sales estimate added earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "30ba3e94c015",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "232323924e63",
+  "result": "skipped: commentary; incident already covered by google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b1e6116d349c",
+  "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b405067743a8",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ea0ce97d51ef",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "76b237f86763",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "eadd26189be7",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "906e500a5d6c",
+  "result": "skipped: outside DACH, no DACH impact (law-firm notice, US)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "093c5a963b65",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "044faa7a2634",
+  "result": "skipped: outside DACH, no DACH impact (law-firm notice, US)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b168cb77e153",
+  "result": "skipped: duplicate of citrix-cloud-2026-12",
+  "date": "2026-12-31"
  }
 ]

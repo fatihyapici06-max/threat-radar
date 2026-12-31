@@ -3592,6 +3592,37 @@
         "Scam warnings: no new dated official warning found in search results (Watchlist Internet, Verbraucherzentrale, Kantonspolizei, Polizei); no alert added. Last alert is from 26 December, so the target of 3 per week was missed this week.",
         "Second sources, follow-ups and history backfill not advanced this run (run focused on leads and discovery; several runs already covered today)."
       ]
+    },
+    {
+      "at": "2026-12-31T07:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 7,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 16,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead 'Cyber-Angriff: Pfronten Tourismus ruft zur Vorsicht auf' (Allgäuer Zeitung, 31 Dec): no article URL or second source found in search results, only the news.google.com link – left open for the next run; owner may want to check.",
+        "Scam warnings: AOK refund phishing (e.g. 'Rückerstattung 478,90 Euro') and SumUp phishing appear in borncity, t-online and ad-hoc-news results plus an AOK warning page, but snippets show no date, so it is unclear whether this is a current wave – no alert added. No other new dated official warning found; last alert still 26 December.",
+        "Second sources: retried Gauting, BRK Essen auf Rädern and Galliker – no further source in search results; all 7 single-source confirmed entries already checked today.",
+        "Follow-ups, history backfill and HIBP not advanced this run (several runs already today; discovery found nothing new)."
+      ]
     }
   ]
 }
