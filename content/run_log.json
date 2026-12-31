@@ -3892,6 +3892,45 @@
         "No new scam alert this run (no new dated official warning found beyond those already added this week).",
         "Second sources, follow-ups, history backfill, HIBP and summaries not advanced this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T15:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 29,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 7,
+        "new": 0
+      },
+      "new": [
+        "landtag-brandenburg-2026-12"
+      ],
+      "updated": [
+        "france-titres-permis-2026-12"
+      ],
+      "backfilled": [
+        "france-titres-ants-2026-04"
+      ],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 11,
+        "left_open": 0
+      },
+      "problems": [
+        "Landtag Brandenburg added as 'reported' with a single source (Tagesspiegel); no statement from the Landtag found in search results – needs a second source next run.",
+        "France Titres: claim of about 120 million driving-licence records (and possibly health data) comes only from the hacker via Cyberattaque.org/FrenchBreaches – kept as a claim inside the confirmed intrusion entry.",
+        "Backfilled the April 2026 France Titres (ANTS) breach (11.7 million accounts), which was missing; data types taken from general reporting – owner may want to check.",
+        "No new scam alert this run (no new dated official warning found).",
+        "No social draft this run: no new confirmed DACH breach.",
+        "Second sources, follow-ups, HIBP and summaries not advanced this run (hourly runs)."
+      ]
     }
   ]
 }

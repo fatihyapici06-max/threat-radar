@@ -3963,5 +3963,60 @@
   "id": "2e1d345221b4",
   "result": "skipped: outside DACH (ES), no DACH impact",
   "date": "2026-12-31"
+ },
+ {
+  "id": "865873d5c130",
+  "result": "skipped: follow-up to lausanne-city-2026-12, no new facts beyond website still offline",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a090eaab03b6",
+  "result": "skipped: duplicate of fronius-2026-12 (Wasp listing already recorded)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6282e8d8fcf7",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "02e038f3ff91",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f69ec299b584",
+  "result": "added landtag-brandenburg-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "67611bb13211",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "01268393c015",
+  "result": "skipped: duplicate of 37signals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0354a671e3dc",
+  "result": "skipped: outside DACH, no DACH impact (Banque Populaire professional clients via provider iPaidThat)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "196aa76eb61c",
+  "result": "skipped: outside DACH, no DACH impact (Taiwan MyData, about 458,000 households)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c245d0184c87",
+  "result": "skipped: duplicate of dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "16e258315d25",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
  }
 ]

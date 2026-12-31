@@ -222,8 +222,8 @@
       "type": "intrusion",
       "status": "confirmed",
       "confidence": 80,
-      "summary": "France's Interior Minister Laurent Nuñez announced on 31 December 2026 that the online service of France Titres (formerly ANTS) used to process driving licence applications was suspended as a precaution after a suspected intrusion into its systems. The service handles driving licence applications for people across France. According to the minister, checks are under way before the service goes back online; whether personal data was taken has not been said. It is the latest in a series of attacks on French public services at the end of 2026.",
-      "status_note": "Suspension and suspected intrusion confirmed by the French Interior Minister; whether data was stolen is not yet known.",
+      "summary": "France's Interior Minister Laurent Nuñez announced on 31 December 2026 that the online service of France Titres (formerly ANTS) used to process driving licence applications was suspended as a precaution after a suspected intrusion into its systems. The same day, a hacker claimed to have taken about 120 million records linked to driving licences, according to the French breach trackers Cyberattaque.org and FrenchBreaches; FrenchBreaches says health-related information from licence files may be among them. The authorities have not confirmed that any data was stolen or the number, so these remain claims. It is the latest in a series of attacks on French public services at the end of 2026, and comes after a confirmed France Titres breach in April 2026.",
+      "status_note": "Suspension and suspected intrusion confirmed by the French Interior Minister; the theft of about 120 million records is only claimed by a hacker and not confirmed.",
       "advice": [
         "If you have a pending driving licence application in France, expect delays and only use the official France Titres website once it is back online.",
         "Be wary of emails or texts about your driving licence or 'France Titres' asking you to pay a fee or confirm your details via a link."
@@ -248,6 +248,21 @@
           "name": "ICI",
           "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-intrusion-6626586",
           "kind": "news"
+        },
+        {
+          "name": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/",
+          "kind": "news"
+        },
+        {
+          "name": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he",
+          "kind": "researcher"
+        },
+        {
+          "name": "KultureGeek",
+          "url": "https://kulturegeek.fr/news-367092/france-titres-ants-pirate-site-permis-conduire-suspendu",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -256,7 +271,18 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "A hacker claimed to have taken about 120 million records linked to driving licences; not confirmed by the authorities.",
+          "source": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/"
         }
+      ],
+      "records": 120000000,
+      "records_basis": "claimed",
+      "data_types": [
+        "driving licence records",
+        "health-related information (claimed)"
       ]
     },
     {
@@ -28525,6 +28551,110 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://fashionunited.de/nachrichten/business/cyberangriff-trifft-kundenprogramme-von-modepark-rother-adler-und-intersport/2026122969948"
+        }
+      ]
+    },
+    {
+      "id": "landtag-brandenburg-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Landtag Brandenburg",
+      "title": "Landtag Brandenburg: state parliament switches off part of its online services after New Year's Eve cyberattack",
+      "country": "DE",
+      "place": {
+        "name": "Potsdam",
+        "lat": 52.3906,
+        "lon": 13.0645
+      },
+      "sector": "Politics",
+      "type": "disruption",
+      "status": "reported",
+      "confidence": 60,
+      "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. According to the report, the step was taken to protect the parliament's systems while the incident is examined. Which services are affected for how long, who is behind the attack and whether any data was taken has not been published.",
+      "status_note": "Reported by the Tagesspiegel; no statement from the Landtag itself found in search results yet. Whether data was taken is not known.",
+      "sources": [
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html"
+        }
+      ]
+    },
+    {
+      "id": "france-titres-ants-2026-04",
+      "date": "2026-04-21",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "France Titres (ANTS)",
+      "title": "France Titres (ANTS): data of about 11.7 million accounts stolen from French ID document portal",
+      "country": "FR",
+      "sector": "Government",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 90,
+      "records": 11700000,
+      "records_basis": "confirmed",
+      "data_types": [
+        "names",
+        "email addresses",
+        "dates of birth",
+        "postal addresses",
+        "phone numbers"
+      ],
+      "summary": "In April 2026 France Titres, the French agency formerly called ANTS that handles ID cards, passports, driving licences and vehicle registration online, confirmed a security incident after a hacker offered up to 19 million records for sale. The French Interior Ministry later said that about 11.7 million accounts were affected. In late April the Paris prosecutor announced that a suspect had been arrested. People with a France Titres account were warned to expect fraud attempts using their personal details.",
+      "status_note": "Breach confirmed by the French government; the 11.7 million accounts figure comes from the Interior Ministry, the higher figure of 19 million from the hacker.",
+      "advice": [
+        "If you have a France Titres (ANTS) account, be wary of emails, texts or calls about your ID card, passport, driving licence or car registration that ask you to pay or confirm details via a link.",
+        "Only use the official France Titres website by typing its address yourself, and change your password there if you used it elsewhere.",
+        "Watch for unusual requests from people who seem to know your name, address and date of birth – that knowledge alone does not prove they are genuine."
+      ],
+      "sources": [
+        {
+          "name": "info.gouv.fr",
+          "url": "https://www.info.gouv.fr/actualite/france-titres-le-point-sur-l-incident-de-securite",
+          "kind": "official"
+        },
+        {
+          "name": "La Gazette France",
+          "url": "https://www.lagazettefrance.fr/article/fuite-de-donnees-a-l-ants-pres-de-12-millions-de-comptes-concernes-annonce-l-interieur",
+          "kind": "news"
+        },
+        {
+          "name": "Acteurs publics",
+          "url": "https://acteurspublics.fr/articles/11-7-millions-de-comptes-concernes-par-la-fuite-de-donnees-a-lants/",
+          "kind": "news"
+        },
+        {
+          "name": "Tribunal judiciaire de Paris",
+          "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-04/2026-04-30%20-%20CP%20interpellation%20fuite%20de%20donn%C3%A9es%20ANTS.pdf",
+          "kind": "official"
+        },
+        {
+          "name": "The Local France",
+          "url": "https://www.thelocal.fr/20260421/warning-over-cyber-attack-on-french-governments-ants-platform",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.info.gouv.fr/actualite/france-titres-le-point-sur-l-incident-de-securite"
+        },
+        {
+          "date": "2026-04-30",
+          "change": "Paris prosecutor announced the arrest of a suspect",
+          "source": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-04/2026-04-30%20-%20CP%20interpellation%20fuite%20de%20donn%C3%A9es%20ANTS.pdf"
         }
       ]
     }
