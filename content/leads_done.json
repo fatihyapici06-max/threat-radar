@@ -3458,5 +3458,145 @@
   "id": "15b874bb7d6b",
   "result": "skipped: already covered by france-titres-permis-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "b7d480a099ce",
+  "result": "skipped: covered by cleverreach-2026-12 (IHK Nürnberg as one more affected customer, no searchable article URL)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "65246914944f",
+  "result": "skipped: already covered by parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f4c8f4ee612e",
+  "result": "skipped: already covered by cadastre-france-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "296eeec68fcd",
+  "result": "skipped: already covered by anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b91a6912859b",
+  "result": "skipped: already covered by anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "443a4e4e06c4",
+  "result": "skipped: local Rome transport agency, below neighbouring-country threshold",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "be439d28d6f4",
+  "result": "skipped: French gym chains, number affected unknown (1 million rule)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "df4b454a85fa",
+  "result": "skipped: French gym chains, number affected unknown (1 million rule)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3f8b859a524d",
+  "result": "skipped: already covered by magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "02e62fb94e3b",
+  "result": "skipped: already covered by magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "86cb8396f37c",
+  "result": "skipped: already covered by magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "74d314608a3f",
+  "result": "skipped: already covered by magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7796d1b2ddf1",
+  "result": "skipped: already covered by woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c1e1946d853e",
+  "result": "skipped: already covered by woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "670a20914fa7",
+  "result": "added cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "af9dcea29b55",
+  "result": "added cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "33944d601161",
+  "result": "skipped: general article",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4c8eb6fcfcb3",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3683bfe67403",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d38ac5df9c9d",
+  "result": "added dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "73ad1a448047",
+  "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "369733eb1821",
+  "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "08cb01d2917c",
+  "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a24c5a1fae91",
+  "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7f7eec4541a7",
+  "result": "skipped: advice article",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "69eb732a8e84",
+  "result": "skipped: already covered by tui-airways-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4102d2c72b54",
+  "result": "skipped: Indian regulator exercise, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "afeca1bf2e61",
+  "result": "skipped: general warning from China, not an incident",
+  "date": "2026-12-31"
  }
 ]

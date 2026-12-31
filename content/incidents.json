@@ -3183,8 +3183,8 @@
       "status": "confirmed",
       "confidence": 80,
       "actor": null,
-      "summary": "Doppelmayr, the cable-car and ropeway maker based in Wolfurt (Vorarlberg), was hit by a cyberattack in the night from 15 to 16 December 2026. As a precaution the company separated internal systems from the internet and took its website offline. According to Doppelmayr, production, customer service and the emergency hotline kept working and lifts and cable cars it built for customers were not affected. Whether data was taken was still open.",
-      "status_note": "Confirmed by a Doppelmayr spokesperson to VOL.AT; type of attack and data impact not disclosed.",
+      "summary": "Doppelmayr, the cable-car and ropeway maker based in Wolfurt (Vorarlberg), was hit by a cyberattack in the night from 15 to 16 December 2026. As a precaution the company separated internal systems from the internet and took its website offline. According to Doppelmayr, production, customer service and the emergency hotline kept working and lifts and cable cars it built for customers were not affected. In a later update Doppelmayr said the attack had led to a data leak, according to APA reports carried by derStandard, OÖN and SN; which data and how many people are affected was not stated in those reports.",
+      "status_note": "Confirmed by a Doppelmayr spokesperson to VOL.AT; a later company update reported by APA says data was leaked, without details.",
       "sources": [
         {
           "name": "VOL.AT",
@@ -3195,17 +3195,48 @@
           "name": "VOL.AT (first report)",
           "url": "https://www.vol.at/cyberangriff-doppelmayr-website-vorsorglich-offline/11675627",
           "kind": "news"
+        },
+        {
+          "name": "derStandard",
+          "url": "https://www.derstandard.at/story/3000000355773/datenleck-nach-cyberangriff-auf-seilbahnhersteller-doppelmayr",
+          "kind": "news"
+        },
+        {
+          "name": "OÖ Nachrichten",
+          "url": "https://www.nachrichten.at/wirtschaft/cyberangriff-auf-doppelmayr-fuehrte-zu-datenleck;art15,4244438",
+          "kind": "news"
+        },
+        {
+          "name": "VOL.AT",
+          "url": "https://www.vol.at/nach-cyberangriff-doppelmayr-meldet-datenleck/11695769",
+          "kind": "news"
+        },
+        {
+          "name": "Salzburger Nachrichten",
+          "url": "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-doppelmayr-fuehrte-zu-datenleck-art-690984",
+          "kind": "news"
         }
       ],
       "first_seen": "2026-12-22",
-      "updated": "2026-12-22",
-      "checked": "2026-12-22",
+      "updated": "2026-12-31",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-22",
           "change": "Added",
           "source": "https://www.vol.at/unternehmen-berichten-von-mehr-cyberangriffen-nun-traf-es-doppelmayr/11675717"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Doppelmayr reports that the cyberattack led to a data leak",
+          "source": "https://www.derstandard.at/story/3000000355773/datenleck-nach-cyberangriff-auf-seilbahnhersteller-doppelmayr"
         }
+      ],
+      "data_types": [
+        "data (details not published)"
+      ],
+      "advice": [
+        "If you work with Doppelmayr as a customer, supplier or employee, be careful with unexpected emails or calls in its name, especially about payments or changed bank details."
       ]
     },
     {
@@ -28268,6 +28299,110 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.volksstimme.de/panorama/telefonie-und-internet-gestort-nach-it-angriff-in-wittenberg-4358944"
+        }
+      ]
+    },
+    {
+      "id": "cse-consorzio-2026-12",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "CSE Consorzio Servizi Bancari",
+      "title": "CSE: cyberattack on Italian banking IT consortium knocks out home banking and apps of several banks, including Banca Generali",
+      "country": "IT",
+      "sector": "Finance",
+      "type": "disruption",
+      "status": "reported",
+      "confidence": 70,
+      "summary": "CSE (Consorzio Servizi Bancari), a Bologna-based consortium that runs IT systems for a number of Italian banks, was hit by a cyberattack over Christmas 2026. As a precaution, online banking and banking apps of affiliated banks were switched off; customers of Banca Generali, among others, could not log in for several days. Quotidiano Nazionale puts the number of online banking customers cut off at about 5 million. Whether customer data was stolen has not been officially stated.",
+      "status_note": "Reported by several Italian outlets; the figure of 5 million customers is an estimate by Quotidiano Nazionale. No official statement from CSE on data theft found.",
+      "advice": [
+        "If you bank with an Italian bank that uses CSE, such as Banca Generali, keep some cash and a second payment card ready until online banking works again.",
+        "Be careful with texts, emails or calls that promise to 'restore' your bank access or ask you to confirm your details – banks never ask for codes or passwords this way.",
+        "Check your account statements once access is back and report any payment you do not recognise to your bank."
+      ],
+      "sources": [
+        {
+          "name": "Quotidiano Nazionale",
+          "url": "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+          "kind": "news"
+        },
+        {
+          "name": "Cybersecurity360",
+          "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti/",
+          "kind": "news"
+        },
+        {
+          "name": "Hardware Upgrade",
+          "url": "https://www.hwupgrade.it/news/sicurezza-software/attacco-al-consorzio-cse-stop-precauzionale-ad-app-e-home-banking_164160.html",
+          "kind": "news"
+        },
+        {
+          "name": "Primaonline",
+          "url": "https://primaonline.it/2026/12/30/492374/la-banca-e-chiusa-per-attacco-informatico",
+          "kind": "news"
+        },
+        {
+          "name": "Fanpage",
+          "url": "https://www.fanpage.it/innovazione/tecnologia/banca-generali-down-da-quattro-giorni-molti-clienti-non-riescono-a-entrare-nellapp/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+        }
+      ]
+    },
+    {
+      "id": "dgfip-portals-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "DGFiP (impots.gouv.fr)",
+      "title": "impots.gouv.fr: French tax portal and other DGFiP services offline from 31 December to 4 January as a security precaution",
+      "country": "FR",
+      "sector": "Government",
+      "type": "disruption",
+      "status": "confirmed",
+      "confidence": 85,
+      "summary": "France's public finance directorate DGFiP announced that its online portals, including the tax website impots.gouv.fr, are unavailable from 31 December 2026 to 4 January 2027; Next reports that services such as PayFiP and Ensap are also switched off. According to French media, the shutdown is a precaution to strengthen the security of public services after a series of cyberattacks on French administrations in December, including the theft of land registry data from a DGFiP service. It has not been said that the tax website itself was broken into. During this period people and businesses in France cannot log in, pay or file online.",
+      "status_note": "Shutdown confirmed by the DGFiP; French media describe it as a security measure after recent attacks. No intrusion into impots.gouv.fr itself has been confirmed.",
+      "advice": [
+        "If you pay tax in France, plan any payments or filings for after 4 January and do not use links in messages claiming to offer a workaround.",
+        "Be wary of emails or texts in the name of the French tax office ('impots.gouv', 'DGFiP') that ask you to pay or confirm bank details via a link – type impots.gouv.fr yourself."
+      ],
+      "sources": [
+        {
+          "name": "impots.gouv.fr (DGFiP)",
+          "url": "https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4",
+          "kind": "official"
+        },
+        {
+          "name": "Next",
+          "url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
+          "kind": "news"
+        },
+        {
+          "name": "ICI",
+          "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaques-le-site-des-impots-suspendu-jusqu-au-4-janvier-le-traitement-des-permis-de-conduire-egalement-touche-6626586",
+          "kind": "news"
+        },
+        {
+          "name": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/le-site-des-impots-inaccessible-quelques-heures-apres-les-avertissements-de-sebastien-lecornu/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4"
         }
       ]
     }

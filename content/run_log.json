@@ -3780,6 +3780,47 @@
         "Raiffeisen INFINITY phishing alert: Watchlist Internet warning date not visible in search results; the message used a 25 December deadline.",
         "Second sources, follow-ups, dead links, history backfill, HIBP and summaries not advanced this run (hourly runs; earlier runs today covered them)."
       ]
+    },
+    {
+      "at": "2026-12-31T12:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 52,
+      "coverage": {
+        "checked": 5,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 12,
+        "new": 0
+      },
+      "new": [
+        "cse-consorzio-2026-12",
+        "dgfip-portals-2026-12"
+      ],
+      "updated": [
+        "doppelmayr-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [
+        "doppelmayr-2026-12"
+      ],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 28,
+        "left_open": 0
+      },
+      "problems": [
+        "CSE (Italian banking IT consortium) added as 'reported': several Italian outlets, but no CSE statement found; 5 million customers is Quotidiano Nazionale's estimate. Was skipped earlier today for lack of a second source.",
+        "DGFiP/impots.gouv.fr shutdown 31 Dec–4 Jan added as a precautionary disruption; it is not confirmed that the tax site itself was attacked.",
+        "Untereisesheim (Heilbronn district) municipal data on the darknet: search results point to an attack in October 2025, before the tracker's start – not added; owner may decide if the 2026 publication deserves an entry.",
+        "ÖAW (Austrian Academy of Sciences) notice about a cyber incident at an external service provider affecting former staff: date not visible in search results – not added, recheck next run.",
+        "Second-source searches for gauting-2026-12 and brk-essen-auf-raedern-2026-12 found nothing new.",
+        "No new scam alert this run (one added in the 11:01 run); GMX callback-phishing warning seen only at Mimikama, not an official source.",
+        "History backfill, HIBP and summaries not advanced this run (hourly runs)."
+      ]
     }
   ]
 }
