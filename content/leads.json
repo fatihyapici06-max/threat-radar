@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T21:04+00:00",
+ "updated": "2026-12-31T21:31+00:00",
  "feeds": {
-  "Google News CH (de)": 59,
-  "Google News CH (fr)": 22,
+  "Google News CH (de)": "error: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+  "Google News CH (fr)": 27,
   "Google News CH (it)": 20,
-  "Google News DE": 31,
-  "Google News AT": 11,
-  "Google News world (en)": 25,
+  "Google News DE": 62,
+  "Google News AT": 18,
+  "Google News world (en)": "error: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
-  "BleepingComputer": 7
+  "BleepingComputer": 6
  },
  "items": [
   {
@@ -66,6 +66,15 @@
    "published": "2026-12-31T20:48+00:00",
    "found": "2026-12-31T21:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUtXT3lzWG9mekJaRFlXR3lKcGFyTmw0UDJiQ0ZYdUFNZ0F0cE4yWjczNUMxU1VnTWJQVEwtbnhSZ0FiZndoSmZrZzNpdjA2djQ2ck5yc3hPTEdPM2dPYnRtVVF6dXhMUU1weGFISk9Wa0tYdlBpdDVwTkhtYXFyX0kzYjlGU2xCV1d6WjlxSDBtZXJ6dFpKR01NZzVnT1JxbHpXdmJGVVl4MjlNNXdqT1BQeFFZWkVqT3lrTzhOWExmZ20yUlFFWA?oc=5"
+  },
+  {
+   "id": "9660d19885c7",
+   "title": "Cyberangriff: Land nimmt Bürgerportal vorsorglich vom Netz",
+   "outlet": "stol.it",
+   "feed": "Google News DE",
+   "published": "2026-12-31T20:45+00:00",
+   "found": "2026-12-31T21:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0QyRElqYkdrR0dLSUQyZzJScGhlWTFKRnYwVjNpMG5xbzRUQS1IWTlKZDRMTnNTQWtSREt1d2R1SmdHRXNBZEVMNGplU0ptSWx5aDRnQUdJNEdnTk1tWGRXSFZwT05IeTkyUlk0NGtUNE5HamFTWjV0N01IaXJmM2Y3UmNBZ1NEbVJMV005VjdSVjZoTVdjcTNR?oc=5"
   },
   {
    "id": "1efafad086fd",
@@ -732,6 +741,15 @@
    "published": "2026-12-31T17:37+00:00",
    "found": "2026-12-31T19:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFlDV2ZBQVZBNFJ1MjdmZmR6RXlqYTJJWV9fTTR3SEtKWWJGYlNtNHl4Q2xUd3JKa1dGRnZZeWk2dE9UdzRGaFJHZERDZGhzeHU0cm92YzhuS2JyV09zcGVOa3ktWVVXWVpsbzZxOWx6ZXNCbUhhbl84cTlCWGZUQi1mcTFOaU1pdUs5Wkt4dnduRGtWTWVyRE9ZaGRXcEtm?oc=5"
+  },
+  {
+   "id": "45ee32ddb9d0",
+   "title": "Disservizi sulle infrastrutture digitali regionali: è un attacco informatico",
+   "outlet": "Il Cittadino on line",
+   "feed": "Google News CH (it)",
+   "published": "2026-12-31T17:31+00:00",
+   "found": "2026-12-31T21:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUGRfSFBnODRUVm9qd01iQ09DUDI0SWVnMjQ2dTNhYnF3RHpLMXh4bU9Uc05HYy1sMWVFLTQyNEtMYl9jbXVvNkJGU2NqTktJdVVXdWdyV2Y5Ui1OTTBNaDZ4SHlsSHN5azdjS1kxenBVXzcyNUpiRWpGbGpBYjlGa0JqOE1wTG14UXJJODdiQjNfekY1T1ZvQVZ5ZkRRZ3RWdC1NNTM1bVpqazdqT3hSbWdSX19Da2xDZTdPMDMtNA?oc=5"
   },
   {
    "id": "b1615634484a",
@@ -2282,6 +2300,15 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmZqME9lc081cERTYjhxM2pXYlJEQXBuMmswXzRnVHhDTjBWajZmOUdYU0d4dmEtZ1c2cS1hcFlVY3VER09rMlBzZjdSeVRjZVBGQUc3QkxnTldsaWE3WjRFX1BXbW1MNmIyeDEwcF84Q2lGakFVOXNqYlotQlM4WjN1RlNiQjdJRVphalFZNDZVZmczYUVDMk4tOXFwbHdyeFNwMjRrbTNpSFN1NWZKVw?oc=5"
   },
   {
+   "id": "b04a8fd410e3",
+   "title": "Parcoursup visé par une cyberattaque : 2 millions de données diffusées",
+   "outlet": "Cyberattaque.org",
+   "feed": "Google News CH (fr)",
+   "published": "2026-12-31T12:28+00:00",
+   "found": "2026-12-31T21:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2w0NWFkX256WGI4c1BldmVyalhKVF94MzB2ZVhuMDdOeXpDSWFqdURkOWtVWWN6RTRDcFhkNWxDQmlVcXlYVS1UWnNKUUFLdlJxNGF3Yl9Oek9NeHZOQjQzS2F5VHM2NDRLRWNIRXBOX0E0clYyNWJ6bUNENExtb3c4VXZscTRweVVENGtvUHBsRWNZZzNiWnE4UmFacUY0bFh3?oc=5"
+  },
+  {
    "id": "02e038f3ff91",
    "title": "Parcoursup visé par une nouvelle cyberattaque : des données administratives dérobées, le site indisponible",
    "outlet": "Corse Matin",
@@ -2838,6 +2865,15 @@
    "published": "2026-12-31T10:36+00:00",
    "found": "2026-12-31T11:07+00:00",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXhkc0lEN3ZRWG1kOWdJaEc2N0lBOGNqVTc4c1lLeFBJajJGVXE5OXc5bkZiazBxVjllWTV6aDUzZnpqNnI3bmxyemlLUDBvMS1aOFpyTjRwMzhqeWlmYjRqZ1hDR01lSUE1OExFY19LblFCWTNLWVZnaDZraGVtNVdGN2FBeUZtQWtjWXVFZ0tYTjBVS1R4UlFxdE9KUVUtWEYxTg?oc=5"
+  },
+  {
+   "id": "35e65f4745cf",
+   "title": "Cyberangriff auf Karlsruher Firmen - Tausende E-Mail-Adressen wurden gestohlen",
+   "outlet": "SWR",
+   "feed": "Google News DE",
+   "published": "2026-12-31T10:33+00:00",
+   "found": "2026-12-31T21:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHRNWkRvczR1UjF3a0VKSkVjNldhYWNUbU5YQWR6T2V0eENlU0l1QWdPSU5uenVxT0g5bnlnVHBfMkdnLWFPUkdxT0xxYng5WTRiRURCc0I2U2lLdzJqM3VEUDNLUnpmalRhaUpaOFoxQUZTbzQzdDAzWEdjckRwc3pHTXU3aXlUMVJudnpHM3BwZXhkREVOaTBYYVpqMHFTODNhczFJMFpRVzdxN2JSZktyYTF4S21Ia2xvTjlZSFhWUmdHc3VIeVlNMk5SZE1HS2ZoXw?oc=5"
   },
   {
    "id": "c0be76a7ced9",
@@ -3576,42 +3612,6 @@
    "published": "2026-12-31T08:41+00:00",
    "found": "2026-12-31T09:06+00:00",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nMzNueldfZ2hKUUNsVnhHS0tGbndQSjg0d1RKRUVNcDR5TkRuakhXdXVjeGRMTElQcHZKX21qeXh1ODY4SWllX1BPY01YZHFNWGdqUE92aHcycU4zQ3MwN0p0X1gzb3htSjJkWDhfcmFJZDhMUjhTYQ?oc=5"
-  },
-  {
-   "id": "6eea67ac4556",
-   "title": "Gli hacker ‘scardinano’ il sito dell'Associazione inquilini",
-   "outlet": "laRegione",
-   "feed": "Google News CH (it)",
-   "published": "2026-12-31T08:41+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRUpaQVNrVE9jYWtlRU12cVFobEE0dDl1amQ0cEZQX2Y0RWxUX19OSnFBMDFKdWwwVkd4Z0p0UzBCM1VxV3R2Y25PVXFvWmdqUGZWN2RucFFxNEdqajhZUXlXNElkSWtnSEFGSlpRWFpDdWVKUDc3WU93elJfYmZZVHNHRUdNRGQxNU5SQ21UQTJjbHVrVkFhSXNZSmpDSjZRRnc?oc=5"
-  },
-  {
-   "id": "99c2dbf8450d",
-   "title": "Cyberattaques : le site des impôts suspendu jusqu’au 4 janvier, celui du traitement des permis de conduire également touché",
-   "outlet": "Libération",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T08:40+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOW9JTXZiTFc4R3RsVGQ4SkN4ZENScmRBaVp0SzNDNGtTSlNzVWtyX2FBTzVPbk8xTHcySlpaMG1PVGRYZUJUWjJzM1pwMzBFUC1qellMRUdwSG1WRUhVN2ZPN2M0b0d4YWRhYmFYMERkMVpYR0g5bERYSlY4ZERfZHBrZmhOQU5ZZDFJdnRYWmhOc0w1Rm5Qa2F5cTdPNndlN0steHlKRjVHWUw5TXgzQi1reHdjWC12dmFKUnVVcVBlNDJBRENybGJZSTVXaWd3OGxnNnY2V3V1UkNhZ2JfZmRzUXdTZU5ZR0NJdVBKVjFTM3JDUXZEVFpsZFpnbGZyZGNNX3AzaGhwdktTRTJZTFNPVlY?oc=5"
-  },
-  {
-   "id": "0632c463c557",
-   "title": "\"Nous avons eu une intrusion dans le système de France Titres\": le site de traitement des permis de conduire suspendu préventivement après une suspicion de cyberattaque",
-   "outlet": "BFM",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T08:38+00:00",
-   "found": "2026-12-31T09:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNU3hmcDd4aDA4b1p6V2U5S05ha3hxV2E3UFBrblgwSXZpQ05BbktIR2tkY2Q0b1V5TUdoSnVEbGhJZE90S05kMUFJMy01dXBIdndVanZhRnA5VExYc28tUGEyempxNzNkNnhaOXh3MGFVci1QQUZwa1Q5LS1yenZrOFlidmdqdWFlVzRzbzBjLW90R3hhbEdmaTZ0NWJKOC1BbUxQcHRCWmctTW9zamN1V1NueGJWTm02UFBYR2EzOUpCSWdRSllJRHM2cVRFZzN4bjMyU1N3dmlKWHVNRlFINGo5Vm04QlVzdzlDYi1RMjNHdGF4Q2tZVE5xMnZIN0ZIRlNla28xZVdQSGtYVi1RcUZYRkpQUlRQUlNYVkJHVGZvWGZ2Uk5ZSHYyQjl3WGNUenhLYWY1MTJZMnhDTHprYTBKSDNpWndFY2I0?oc=5"
-  },
-  {
-   "id": "222937ae5165",
-   "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, après une \"intrusion\"",
-   "outlet": "ici.fr",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T08:36+00:00",
-   "found": "2026-12-31T09:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY0Y0QWtJeDZ6ZE1EMVptNDQ5cGZXTF93cVV3c09DUzRpWlVBNTVaLVI0YXdGQUNORTJoZXdJTkN3WWhOZXg1NEVaSldpM1FLN3c2WWtkUVZadW8tXy1fTmxRYWZQazEyQUZNeHNXZ3phYTNrSXExdkNoc3ZqWU8ySkIyalFwV1JYMDdUWHZsLVVsOUNBWERRaXBqcHJFMFpaTzNydVcwc29oVExZTVlfREZkdW9BdjVzb0NIS0JlcDZGOVNaR1ZCQVp6UXVhXzVReWpuMWZuaUJrTHAwMmZOcVgwWDM1N3MtMUF3?oc=5"
   }
  ]
 }
