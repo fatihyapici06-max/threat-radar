@@ -4039,6 +4039,41 @@
         "Second sources still not found for galliker-2026-12, gauting-2026-12 and landtag-brandenburg-2026-12.",
         "No new official scam warning with a visible date found this run (Watchlist Internet, Verbraucherzentrale, BACS searches); no scam alert, social draft, summary or follow-up this run."
       ]
+    },
+    {
+      "at": "2026-12-31T19:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 33,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "france-titres-permis-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 41,
+        "left_open": 0
+      },
+      "problems": [
+        "France Titres: the Interior Ministry's confirmation of possible personal-data theft is seen in lead headlines (franceinfo, Le Monde, Europe 1), but the only new article URL in search results was selectronic.fr – please replace it with a major outlet or the ministry statement if possible.",
+        "Untereisesheim (municipality near Heilbronn, SafePay claim, ID copies on the darknet) still without a visible date in search results – backfill candidate.",
+        "Resamania/Fitness Park (FR gym software) member-data leak: lead from Fuites Infos today; earlier claim of 5.27 million records (August 2026) still unconfirmed – not added.",
+        "SUEZ (FR) reportedly notified customers and the CNIL; only FrenchBreaches as source and no number – not added.",
+        "Landtag Brandenburg still rests on one source (Tagesspiegel).",
+        "No new dated official scam warning found (Watchlist Internet, Verbraucherzentrale searches); no scam alert, social draft, summary, HIBP or follow-up this run (hourly runs)."
+      ]
     }
   ]
 }

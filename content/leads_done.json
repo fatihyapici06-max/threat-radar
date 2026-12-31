@@ -4623,5 +4623,210 @@
   "id": "93e9d0b77af6",
   "result": "skipped: already covered in xchanging-italy-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "e4fa6fa989be",
+  "result": "skipped: already covered in cucinelli-2026-12 (updated earlier today)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "309a9b725d59",
+  "result": "skipped: South Tyrol (IT) website defacement, outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1e3d3802400a",
+  "result": "skipped: hacker claims about unnamed ministries, no named incident; related to assemblee-nationale-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "05665c250f30",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "cbdb7815c767",
+  "result": "skipped: US settlement over PowerSchool, outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c9a9babcb2e1",
+  "result": "skipped: US immigration software, outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c507633636e7",
+  "result": "skipped: leak forum, not an organisation incident in scope",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6760b1227d39",
+  "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "549bdb2944df",
+  "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "45a3821e2a79",
+  "result": "skipped: Resamania/Fitness Park (FR) – number and date not confirmed in search results; noted as backfill candidate",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3462eb2ae175",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a8518d0f5706",
+  "result": "skipped: Assembly statement on assemblee-nationale-2026-12, article URL not in search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b69e7bf76e32",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "aebe36f64086",
+  "result": "skipped: LU state sites/Spuerkeess precautionary shutdown, fewer than 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "54a950c9f5c5",
+  "result": "skipped: already covered in cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bab1e7c9d130",
+  "result": "skipped: outside DACH, no DACH impact (US states)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ff65a8036954",
+  "result": "skipped: Régaz Bordeaux (FR), 50,000 affected, below threshold",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e44b4cca969a",
+  "result": "skipped: mikar – no article or organisation details found in search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5dec76cd8e2c",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f5e84db759f2",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "df39e4c03499",
+  "result": "skipped: already covered in parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "849a9458c1e3",
+  "result": "skipped: already covered in anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6f5f7b94e020",
+  "result": "skipped: Fédération Wallonie-Bruxelles (BE), no data compromised, fewer than 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0a079107618b",
+  "result": "skipped: crypto project hack, outside scope",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e6513777367e",
+  "result": "skipped: already covered in anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "91db96ff184a",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "296acffdef19",
+  "result": "skipped: SUEZ (FR) customer notice, single source (FrenchBreaches), number not known",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "90df6f85edec",
+  "result": "skipped: SUEZ (FR) customer notice, single source (FrenchBreaches), number not known",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b70de7e69de2",
+  "result": "skipped: interview, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "db1ef3399420",
+  "result": "skipped: already covered in assemblee-nationale-2026-12 (complaint and investigation)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e8dfdc11c8b6",
+  "result": "updated france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3b718b7fb063",
+  "result": "skipped: already covered in parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0880f623f839",
+  "result": "skipped: general government warning, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "625adb8ab913",
+  "result": "skipped: annual roundup, not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "25f9c8328f12",
+  "result": "skipped: outside DACH, no DACH impact (Singapore)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "21d8644ac652",
+  "result": "skipped: outside DACH, no DACH impact (Hong Kong, below 10 million)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ad723617c9c1",
+  "result": "skipped: Caisse d’Épargne regional IBAN exposure (FR), number not known, single lead",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "412691a06d1e",
+  "result": "skipped: Swedish company’s foreign subsidiary, outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e8b1c2a82f93",
+  "result": "skipped: already covered in a2a-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ff0ad78d5bcc",
+  "result": "skipped: already covered in zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "df4e9e79b47c",
+  "result": "skipped: already covered in woolworths-2026-12",
+  "date": "2026-12-31"
  }
 ]
