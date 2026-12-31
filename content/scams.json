@@ -980,6 +980,38 @@
           "url": "https://www.watson.ch/schweiz/digital/534270110-bund-warnt-cyberkriminelle-verbreiten-schadsoftware-ueber-rechnungs-links"
         }
       ]
+    },
+    {
+      "id": "aok-refund-phishing-2026-12",
+      "date": "2026-12-31",
+      "title": "Fake AOK messages promising a refund of health insurance contributions",
+      "channel": "Email and SMS",
+      "impersonates": "AOK",
+      "related": null,
+      "countries": [
+        "DE"
+      ],
+      "looks_like": "An email or text in the name of the German health insurer AOK says a refund of several hundred euros is waiting for you and must be confirmed via a link. The link leads to a fake AOK page that asks for your personal details, bank details or card data.",
+      "do": [
+        "Do not click the link – AOK does not announce refunds by email or SMS with a link to confirm them.",
+        "Check your messages by logging in to the 'Meine AOK' app or the AOK website yourself, or call your AOK office.",
+        "If you entered bank or card details, call your bank immediately to block the card and watch your account for unknown payments."
+      ],
+      "basis": "Official warning from AOK about fraud attempts in its name; borncity.com reports a new phishing wave at the turn of the year.",
+      "sources": [
+        {
+          "name": "AOK",
+          "url": "https://www.aok.de/pk/news/betrugsversuche-im-namen-der-aok/"
+        },
+        {
+          "name": "borncity",
+          "url": "https://borncity.com/news/aok-und-sumup-cyber-betrueger-starten-mit-phishing-welle-ins-neue-jahr/"
+        },
+        {
+          "name": "Verbraucherzentrale Phishing-Radar",
+          "url": "https://www.verbraucherzentrale.de/phishingradar/phishingradar-aktuelle-warnungen-6059"
+        }
+      ]
     }
   ]
 }

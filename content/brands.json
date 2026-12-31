@@ -1202,6 +1202,20 @@
    "countries": [
     "AT"
    ]
+  },
+  {
+   "brand": "AOK",
+   "names": [
+    "AOK",
+    "AOK Gesundheitskasse",
+    "Meine AOK"
+   ],
+   "domains": [
+    "aok.de"
+   ],
+   "countries": [
+    "DE"
+   ]
   }
  ]
 }

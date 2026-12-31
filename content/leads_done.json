@@ -1,145 +1,5 @@
 [
   {
-    "id": "37caec4fda57",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c39139b54696",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "202b8cf5425f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f95cabdb2ee8",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0329c5b1fd17",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b07d4532a3a9",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ef84755eb4cb",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6be1b5f27412",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b80f46cb001a",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4197a0549cff",
-    "result": "skipped: already tracked (mieterverband-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4c9c7664e02f",
-    "result": "skipped: already tracked (coinbase-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5bc69a55ebe2",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2ec4b8c2bd00",
-    "result": "skipped: already tracked (coinbase-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9f3ec6a67d65",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "176806272dfa",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "68d288c5b3df",
-    "result": "skipped: already tracked (mieterverband-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4acc71010b54",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "751180310293",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8ad6fadc65fd",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e9c672b76973",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a324959689d3",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e719ebb7c4c7",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3a240d7a0cc8",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "73f0447af33f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "24ae7fdd9fc5",
-    "result": "skipped: already tracked (mieterverband-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3f1a224e236d",
-    "result": "added gauting-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3eb054e2d58d",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "59f9400fd3e2",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "3ce4fbeef2b0",
     "result": "skipped: out of scope, general/opinion piece or not a new incident",
     "date": "2026-12-30"
@@ -4997,6 +4857,146 @@
   {
     "id": "d94da7de9537",
     "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "eff3e728cb08",
+    "result": "skipped: outside DACH, Bank of Italy staff data (730 people) at an Italian software provider",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "e675fba1ab9b",
+    "result": "skipped: outside DACH, Australian broker",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "8712de255353",
+    "result": "skipped: outside DACH, US state emergency declaration",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "e34447e07e84",
+    "result": "skipped: duplicate of tui-airways-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "723c343cb06e",
+    "result": "skipped: outside DACH, US local government",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "8a5ad95132ce",
+    "result": "skipped: outside DACH, US state agency",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "9660d19885c7",
+    "result": "skipped: outside DACH (South Tyrol, Italy), fewer than 1 million affected",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "1efafad086fd",
+    "result": "skipped: duplicate of apache-software-foundation-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "ae4854b2c992",
+    "result": "skipped: duplicate of gematik-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "578e2f88b9e5",
+    "result": "skipped: outside DACH, US hospital group",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "64b81575345a",
+    "result": "skipped: outside DACH, US state emergency order",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "360c41bf688b",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "f40fb80800fa",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "918f5232ca22",
+    "result": "skipped: outside DACH, US health system below 10 million affected",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "a6668cc568eb",
+    "result": "skipped: stock market news",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "b1eaef95bab2",
+    "result": "skipped: outside DACH, US health system below 10 million affected",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "9506922e2b4b",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "bf418db91470",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "4044ac5a921b",
+    "result": "skipped: outside DACH, US health system below 10 million affected",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "da6a4d3060f4",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "46b5c20575b5",
+    "result": "skipped: already covered in france-titres-permis-2026-12 (investigation into one hacker)",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d6f83ebbaa59",
+    "result": "skipped: opinion/expert piece",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "45ee32ddb9d0",
+    "result": "skipped: duplicate of regione-toscana-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "714dc8205b65",
+    "result": "skipped: duplicate of anthropic-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "65cadc53facc",
+    "result": "skipped: duplicate of cse-consorzio-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "e544eafa7666",
+    "result": "skipped: duplicate of zoho-2026-12",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "7f03bd8c2b5e",
+    "result": "skipped: duplicate of cucinelli-2026-12 (ransom demand already recorded)",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "4be70c16f8d3",
+    "result": "skipped: outside DACH, US health system below 10 million affected",
     "date": "2026-12-31"
   }
 ]
