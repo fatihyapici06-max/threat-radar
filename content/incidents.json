@@ -523,7 +523,7 @@
         "names",
         "contact details"
       ],
-      "summary": "Gematik, the national agency in Berlin responsible for Germany's health-data network (electronic patient record, e-prescription), reported unauthorised access to its internal IT systems on Christmas Eve 2026. According to specialist media, the attackers viewed and may have copied contact details of partners and business contacts. Reports do not mention patient data or the electronic patient record itself being affected. The number of people affected has not been published.",
+      "summary": "Gematik, the national agency in Berlin responsible for Germany's health-data network (electronic patient record, e-prescription), reported unauthorised access to its internal IT systems on Christmas Eve 2026. According to specialist media, the attackers viewed and may have copied contact details of partners and business contacts. According to Golem.de, there is no danger for patients: patient data and the electronic patient record itself were not affected. The number of people affected has not been published.",
       "status_note": "Reported by Gematik according to several outlets; details of the data and the number of people affected were not published.",
       "advice": [
         "If you work with Gematik as a partner or supplier, expect phishing emails or calls that use your name and refer to Gematik.",
@@ -544,6 +544,11 @@
           "name": "it-daily.net",
           "url": "https://www.it-daily.net/shortnews/datenabfluss-bei-der-gematik",
           "kind": "news"
+        },
+        {
+          "name": "Golem.de",
+          "url": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -552,6 +557,11 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.apotheke-adhoc.de/nachrichten/detail/e-health/gematik-hackerangriff-an-heiligabend/"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Golem.de added as a further source; it reports that patients are not affected",
+          "source": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html"
         }
       ]
     },
@@ -25075,9 +25085,14 @@
           "name": "it-daily",
           "url": "https://www.it-daily.net/shortnews/hacker-linke-landesverband",
           "kind": "news"
+        },
+        {
+          "name": "Nordkurier (dpa)",
+          "url": "https://www.nordkurier.de/regional/brandenburg/cyberkriminelle-greifen-linke-landesverband-an-5106113",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-24",

@@ -3931,6 +3931,43 @@
         "No social draft this run: no new confirmed DACH breach.",
         "Second sources, follow-ups, HIBP and summaries not advanced this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T16:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 36,
+      "coverage": {
+        "checked": 5,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "gematik-2026-12",
+        "die-linke-berlin-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 1,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 55,
+        "left_open": 1
+      },
+      "problems": [
+        "Parcoursup: BFM headline says the ministry states no candidate personal data is concerned and only the public information site is down until next week – the article URL did not appear in search results, so the entry was not changed; lead left open for the next run.",
+        "Ixina (FR kitchen retailer) breach and a Galeries Lafayette customer-data warning appeared only in single leads (FrenchBreaches, Escudo Digital); no second source or DACH impact found – skipped for now.",
+        "Landtag Brandenburg still rests on one source (Tagesspiegel); no second source or Landtag statement found in search results.",
+        "Second sources not found this run for gauting-2026-12, brk-essen-auf-raedern-2026-12, galliker-2026-12 and tim-2026-12.",
+        "Untereisesheim (municipality near Heilbronn, ID copies on the darknet) and Stadtwerke Karlsruhe attack seen in results without a visible date – candidates for the history backfill.",
+        "A Kantonspolizei Zürich warning about fake police emails (zh.ch, 2026) was found but its date was not visible – not added as a scam alert.",
+        "No new scam alert, social draft, HIBP, summaries or follow-ups this run (hourly runs; nothing new and confirmed in DACH)."
+      ]
     }
   ]
 }

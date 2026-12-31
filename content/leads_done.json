@@ -4018,5 +4018,280 @@
   "id": "16e258315d25",
   "result": "skipped: duplicate of france-titres-permis-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "713672ad6e85",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8ad8b7ad89aa",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1480c182f77e",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "788e898f299d",
+  "result": "skipped: duplicate of dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e1906dd238f9",
+  "result": "skipped: duplicate of dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2f71ab395d08",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5ea90728b192",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "417229db4bf4",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3434f1e06b96",
+  "result": "skipped: duplicate of france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b94c6bf6e032",
+  "result": "skipped: duplicate of woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "47cc30b0a149",
+  "result": "skipped: duplicate of woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9e69a21f74c3",
+  "result": "skipped: duplicate of woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a282706417a1",
+  "result": "skipped: duplicate of woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "60f3d417eebc",
+  "result": "skipped: outside DACH, no DACH impact (unnamed US industrial supplier)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3ea03d7dd16c",
+  "result": "updated gematik-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d20d4343fc2d",
+  "result": "updated gematik-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b7a32b840bb5",
+  "result": "skipped: general risk report",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ed750be3a136",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c952748cf0b4",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3addf004dda8",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b0854ef475da",
+  "result": "skipped: outside DACH, under 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "60e1ddaecf51",
+  "result": "skipped: outside DACH, under 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "49d94d8a828c",
+  "result": "skipped: outside DACH, under 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "60dc3ccd106d",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a242e1faefc1",
+  "result": "skipped: no second source found in search results (Ixina, FR); recheck later",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7334ce77b3b3",
+  "result": "skipped: no second source found in search results (Ixina, FR); recheck later",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ecd16245f16e",
+  "result": "skipped: advice article about cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5d30ae2b969d",
+  "result": "skipped: duplicate of cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1924a2c57bb4",
+  "result": "skipped: duplicate of cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6afe6bb81317",
+  "result": "skipped: duplicate of cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a5128f7481f8",
+  "result": "skipped: duplicate of cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "190e06144914",
+  "result": "skipped: duplicate of cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e4b4ac8c3c64",
+  "result": "skipped: duplicate of cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a07fe4d2b317",
+  "result": "skipped: duplicate of cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "796b0dcef9f8",
+  "result": "skipped: duplicate of cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c1581cf99067",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "957eb0813ce4",
+  "result": "skipped: opinion piece",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "cbec0320f838",
+  "result": "skipped: opinion piece",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "43aa8884d5af",
+  "result": "skipped: duplicate of a2a-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2787c7d635e4",
+  "result": "skipped: general statistics",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a005c9794ad4",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6f6b94aa4a42",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "cd654591224e",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f0afad0b36a2",
+  "result": "skipped: no matching December 2026 report found in search results (Galeries Lafayette, FR); recheck later",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fb01dc3d6fc9",
+  "result": "skipped: investment article",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "da0fc6ad7f49",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "afd53aa05ce4",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e13f6924f17a",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "96fef8f28fd5",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a671f1580dcb",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f2f637e3447f",
+  "result": "skipped: duplicate of salling-group-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4ce42dc4b2a2",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8d41dd9941d6",
+  "result": "skipped: duplicate of magic-pass-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c643632a9a32",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ced2afd83eb9",
+  "result": "skipped: duplicate of 37signals-2026-12",
+  "date": "2026-12-31"
  }
 ]
