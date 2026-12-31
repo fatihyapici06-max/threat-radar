@@ -2348,5 +2348,140 @@
   "id": "a0e03b22c0af",
   "result": "skipped: outside DACH, Singapore lottery operator below 10 million",
   "date": "2026-12-31"
+ },
+ {
+  "id": "10636321a9da",
+  "result": "skipped: general statistics, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9502ab73f90e",
+  "result": "skipped: outside DACH, US county court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "91db206400c1",
+  "result": "skipped: outside DACH, US county court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "95b688fe8cdf",
+  "result": "skipped: outside DACH, US county court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3d5067d09356",
+  "result": "skipped: outside DACH, US regional health provider",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "943ec58aeda8",
+  "result": "skipped: outside DACH, US state, below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fb2e31d95d00",
+  "result": "skipped: political reaction to existing incident google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6d82e092d926",
+  "result": "skipped: duplicate of cadastre-france-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "042228eaa092",
+  "result": "skipped: outside DACH, US local police",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ec917e4a126a",
+  "result": "skipped: outside DACH, US state system",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "603029a1ab92",
+  "result": "skipped: outside DACH, US regional hospital",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f32ef5174c87",
+  "result": "skipped: outside DACH, US regional hospital",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bbc36b8da1aa",
+  "result": "skipped: duplicate of rs-group-2026-12, implausible headline figure",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a776169279f7",
+  "result": "skipped: outside DACH, US hospital group below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2afac1524bd4",
+  "result": "skipped: outside DACH, US state court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3bdb60ee4162",
+  "result": "skipped: outside DACH, US utility software vendor",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "11f4ed562411",
+  "result": "skipped: outside DACH, no DACH impact (Spanish football federation)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "22d5aa0789fc",
+  "result": "skipped: arrest in Spanish DGT case, DGT out of scope",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7a583d9255e1",
+  "result": "skipped: opinion/prediction",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ad1b8eebba30",
+  "result": "skipped: attack attempts repelled, no impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f9e45eabb27f",
+  "result": "skipped: outside DACH, Canadian regional blood service",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0e740deed176",
+  "result": "skipped: duplicate of xchanging-italy-2026-12 (DXC unit)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ee17e7f23b2a",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "439cedacfcda",
+  "result": "skipped: outside DACH, Taiwan, number affected not shown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3383a904c431",
+  "result": "skipped: outside DACH, US tax service below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e8a8e3068406",
+  "result": "skipped: outside DACH, French retailer without DACH stores, number not published",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6d01ca9ebebd",
+  "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
  }
 ]

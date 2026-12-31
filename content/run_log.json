@@ -3381,6 +3381,40 @@
         "Scam warnings: no new dated official warning found (Watchlist Internet, Verbraucherzentrale, Kantonspolizei searches only returned older pages or already-tracked fake-police waves). A Basel-Stadt police warning about fraudulent calls in the Basel region (bs.ch, 2026) appeared but its date was not visible – check whether it is new.",
         "Backfill (March 2026, 18 incidents): searches found only tracked cases or thin single-blog items (In4MD Service GmbH SAP provider incident, borncity 22 Mar – too little information for an entry). Untereisesheim municipality darknet leak still undated. No follow-ups due (all 30–365-day entries checked within 60 days); no dead links."
       ]
+    },
+    {
+      "at": "2026-12-31T01:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 50,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 7,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 27,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead left open again: Consorzio Cse (Italian banking IT consortium, online banking suspended) – still no second source or number of affected customers; may be part of the Xchanging/DXC Italy case.",
+        "Tangerhütte (Sachsen-Anhalt): kommunal.de and diariobitcoin report the town took its digital town hall offline after a suspected AI-driven cyberattack ('first AI attack on a German municipality'), but no date is visible in the snippets – not added yet; next run should find the date (likely 2026).",
+        "Carrefour Belgium: loyalty programme hit in the Belgian attack wave around 20 Dec (also Argenta, bpost); Carrefour has no stores in DACH and the number of affected members was not in the snippets, so the 1-million neighbour rule could not be checked – owner may decide.",
+        "nau.ch reports Swiss gift cards ('Geschenkkarten gehen wohl erst 2027 wieder') unusable after a hacker attack, but the snippet does not name the retailer – possibly related to transa-2026-12; not linked.",
+        "Wittenberg: Volksstimme reports telephony and internet disruption after an IT attack in Wittenberg, later restored; date and affected organisation not visible in snippets – not added.",
+        "Scam warnings: only undated results (Serafe refund phishing, BKS Bank phishing, GMX callback mail) – no new dated official warning, so no alert added.",
+        "Second sources: searched Oomnium and Gauting again – no second source in results."
+      ]
     }
   ]
 }
