@@ -1,6 +1,65 @@
 {
   "items": [
     {
+      "id": "zoho-2026-12",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Zoho",
+      "title": "Zoho: customer records copied after attackers took over two employee accounts",
+      "country": "IN",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "names",
+        "email addresses",
+        "phone numbers",
+        "billing details"
+      ],
+      "summary": "Indian software company Zoho, whose office, CRM and accounting apps are used by many small businesses in Switzerland, Germany and Austria, confirmed at the end of December 2026 that attackers had tricked two employees and taken over their accounts. Through these staff accounts, customer records were copied, including names, e-mail addresses, phone numbers and billing or invoice details. How many customers are affected has not been published.",
+      "status_note": "Zoho's confirmation is reported by several outlets; the number of affected customers is not yet known. Some reports also mention passwords – this is not confirmed.",
+      "advice": [
+        "If your business uses Zoho, watch for a notice from Zoho and check which of your data was affected.",
+        "Be wary of e-mails or calls about invoices, payments or account problems in Zoho's name – log in by typing the address yourself instead of clicking links.",
+        "Change your Zoho password if you reuse it elsewhere, and turn on two-factor login for your account."
+      ],
+      "sources": [
+        {
+          "name": "Digit",
+          "url": "https://www.digit.in/news/general/zoho-data-breach-customer-names-phone-numbers-email-addresses-and-billing-details-potentially-exposed.html",
+          "kind": "news"
+        },
+        {
+          "name": "The Hawk",
+          "url": "https://www.thehawk.in/news/economy-and-business/zoho-confirms-customer-information-exposed-after-cyberattack-on-employee-accounts",
+          "kind": "news"
+        },
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/zoho-says-customer-billing-records-were-copied-through-a-staff-account/",
+          "kind": "news"
+        },
+        {
+          "name": "Sulat AI & Tech News",
+          "url": "https://news.sulat.com/2026/12/31/zoho-security-incident/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.thehawk.in/news/economy-and-business/zoho-confirms-customer-information-exposed-after-cyberattack-on-employee-accounts"
+        }
+      ]
+    },
+    {
       "id": "37signals-2026-12",
       "date": "2026-12-30",
       "first_seen": "2026-12-31",
@@ -6461,14 +6520,14 @@
       "id": "woolworths-2026-12",
       "date": "2026-12-04",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "title": "Woolworths: database of 14 million customers accessed",
       "country": "AU",
       "sector": "Retail",
       "type": "data_breach",
       "status": "confirmed",
       "confidence": 90,
-      "summary": "Australian supermarket group Woolworths disclosed in early December 2026 that criminals had accessed a customer database holding about 14 million records, including names, dates of birth, addresses and phone numbers. It came days after an earlier attack and led the company to suspend online shopping; its Everyday Rewards loyalty programme was also disrupted. Woolworths later confirmed that a sample of what appeared to be its customer data was offered online and warned customers about scams. Trade press reported that the company expects disruption into 2027 and costs of around AUD 180 million.",
+      "summary": "Australian supermarket group Woolworths disclosed in early December 2026 that criminals had accessed a customer database holding about 14 million records, including names, dates of birth, addresses and phone numbers. It came days after an earlier attack and led the company to suspend online shopping; its Everyday Rewards loyalty programme was also disrupted. Woolworths later confirmed that a sample of what appeared to be its customer data was offered online and warned customers about scams. Trade press reported that the company expects disruption into 2027 and costs of around AUD 180 million. At the end of December, Reuters and Australian financial media reported that lost sales from the attacks could add up to more than AUD 1 billion.",
       "sources": [
         {
           "name": "Insurance Journal (Bloomberg list)",
@@ -6504,6 +6563,16 @@
           "name": "Beinsure",
           "url": "https://beinsure.com/news/woolworths-cyberattacks-disrupt-operations-until-2027-costing-au180mn/",
           "kind": "news"
+        },
+        {
+          "name": "Market Index",
+          "url": "https://www.marketindex.com.au/news/woolworths-cyber-attack-could-cost-more-than-1-billion-in-sales-heres-what-it-means-for-earnings",
+          "kind": "news"
+        },
+        {
+          "name": "Karlobag.eu",
+          "url": "https://karlobag.eu/en/technology/woolworths-cyberattacks-potential-sales-losses-reach-a-1-1-billion-as-criminal-g-hi8jr/",
+          "kind": "news"
         }
       ],
       "org": "Woolworths",
@@ -6520,8 +6589,8 @@
       ],
       "records": 14000000,
       "records_basis": "confirmed",
-      "status_note": "Database access and the 14 million figure confirmed by Woolworths; cost and duration figures are as reported by trade press.",
-      "checked": "2026-12-23",
+      "status_note": "Database access and the 14 million figure confirmed by Woolworths; cost, lost-sales and duration figures are as reported by the media.",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-23",
@@ -6530,6 +6599,11 @@
         {
           "date": "2026-12-23",
           "change": "enriched: BleepingComputer, IBTimes and Beinsure added; data sample offered online, expected costs and advice added"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Lost-sales estimate of more than AUD 1 billion reported by financial media",
+          "source": "https://www.marketindex.com.au/news/woolworths-cyber-attack-could-cost-more-than-1-billion-in-sales-heres-what-it-means-for-earnings"
         }
       ]
     },

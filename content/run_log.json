@@ -3556,6 +3556,42 @@
         "Scam warnings: no new dated official warning found in search results; no alert added (last alert 26 Dec).",
         "Discovery after several runs today produced no further new DACH incidents; history backfill and second sources not advanced this run."
       ]
+    },
+    {
+      "at": "2026-12-31T06:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 47,
+      "coverage": {
+        "checked": 5,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 9,
+        "new": 0
+      },
+      "new": [
+        "zoho-2026-12"
+      ],
+      "updated": [
+        "woolworths-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 13,
+        "left_open": 0
+      },
+      "problems": [
+        "Zoho added as confirmed on the basis of several news reports of Zoho's confirmation; Zoho's own statement was not found in search results and the number of affected customers is unknown. Passwords mentioned by The Economic Times are not confirmed and were left out of data_types.",
+        "Woolworths: lost-sales estimate of more than AUD 1 billion (Reuters headline: USD 647 million) added from Market Index and Karlobag snippets; the Reuters article URL itself did not appear in search results.",
+        "Austrian Academy of Sciences (ÖAW) published a notice to former staff about a cyber incident at an external service provider (oeaw.ac.at), but snippets show no date, data types or numbers and no news coverage was found – not added; owner may want to check.",
+        "Scam warnings: no new dated official warning found in search results (Watchlist Internet, Verbraucherzentrale, Kantonspolizei, Polizei); no alert added. Last alert is from 26 December, so the target of 3 per week was missed this week.",
+        "Second sources, follow-ups and history backfill not advanced this run (run focused on leads and discovery; several runs already covered today)."
+      ]
     }
   ]
 }

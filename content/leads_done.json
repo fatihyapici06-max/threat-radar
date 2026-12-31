@@ -2758,5 +2758,70 @@
   "id": "b80793ae1582",
   "result": "skipped: general article about bank cyber risk, no specific incident found",
   "date": "2026-12-31"
+ },
+ {
+  "id": "836ced25a236",
+  "result": "updated woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3b20ff85efb6",
+  "result": "updated woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4cbf466c6089",
+  "result": "updated woolworths-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "95601e4772d8",
+  "result": "added zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "598c3e2ab228",
+  "result": "added zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "628fbe15930f",
+  "result": "added zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fb09e8f66fd7",
+  "result": "added zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6d1e75dde54b",
+  "result": "skipped: Mazda employee/partner data in Japan, no DACH impact; no December details found in search",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e7b48fe94ef4",
+  "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f86a31ac9403",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d9bf52d6161e",
+  "result": "skipped: general statistics about attacks in Italy",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b510efc8f41d",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident details found in search",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6dd173a46a0c",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident details found in search",
+  "date": "2026-12-31"
  }
 ]
