@@ -159,3 +159,5 @@ country=AT|refurbed Weihnachtsaktion: iPhone 15 Pro generalüberholt nur 189 EUR
 country=DE|Ihre refurbed-Bestellung konnte nicht abgeschlossen werden. Bitte bestätigen Sie Ihre Zahlungsdaten innerhalb von 24 Stunden, sonst wird die Bestellung storniert: refurbed-zahlung-bestaetigen.info
 country=DE|Zahlungserinnerung Zahnärztliche Behandlung vom 14.11.2026: offener Betrag 386,40 EUR. Bitte überweisen Sie innerhalb von 5 Tagen auf unser neues Konto, sonst wird ein Inkassoverfahren eingeleitet: zahnabrechnung-zahlung.info
 country=DE|Ihre Zahnarztrechnung ist überfällig. Wegen einer Umstellung beim Abrechnungszentrum bitte jetzt online bezahlen, um Mahngebühren zu vermeiden: dzr-rechnung-online.top
+country=AT|Raiffeisen: Ihre Datenüberprüfung für INFINITY ist noch nicht abgeschlossen. Bitte bestätigen Sie Ihre Daten bis morgen, sonst wird Ihr Online-Banking gesperrt: raiffeisen-infinity-pruefung.info
+country=AT|Wichtige Mitteilung Ihrer Raiffeisenbank: Schliessen Sie die INFINITY Datenverifizierung innerhalb von 24 Stunden ab, um eine Sperre Ihres Kontos zu vermeiden: rb-infinity-verifizierung.top

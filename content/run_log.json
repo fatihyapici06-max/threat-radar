@@ -3736,6 +3736,50 @@
         "Scam warnings: no new dated official warning found (Watchlist Internet, Verbraucherzentrale Phishing-Radar, cantonal police); last alert still 26 December.",
         "Update pass, second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
       ]
+    },
+    {
+      "at": "2026-12-31T11:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 30,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 1
+      },
+      "new": [
+        "tui-airways-2026-12",
+        "parcoursup-2026-12",
+        "plusnet-2026-12",
+        "anthropic-2026-12"
+      ],
+      "updated": [
+        "cucinelli-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [
+        "raiffeisen-infinity-phishing-2026-12"
+      ],
+      "summaries": [],
+      "leads": {
+        "handled": 45,
+        "left_open": 0
+      },
+      "problems": [
+        "TUI Airways (UK airline of German group TUI) added as a globally known brand with a DACH parent; reports concern UK customers only. Owner may want to confirm scope.",
+        "Parcoursup added as 'claimed' with name: reported by Cyberattaque.org, FrenchBreaches and iPhonote, but these may all go back to the attacker's own post. No ministry statement found.",
+        "Plusnet (Cologne) added as 'reported' (Borns IT-Blog, it-daily, SE Secure); no Plusnet statement found in search results and the number of affected customers is unknown.",
+        "Anthropic attempted-attack entry added (attack blocked, no data taken according to the company) because people search for it alongside the Google Gemini code theft.",
+        "France Titres: Le Dauphiné headline says the minister ruled out data theft, but no searchable URL for that article was found, so the entry was not changed.",
+        "Skipped without a second source: TDK claim (315 GB, Bosch/Continental named), Crypto.com service-provider leak, French pharmacy group (565,000 profiles, under the 1 million rule), Profimo (Poland).",
+        "Raiffeisen INFINITY phishing alert: Watchlist Internet warning date not visible in search results; the message used a 25 December deadline.",
+        "Second sources, follow-ups, dead links, history backfill, HIBP and summaries not advanced this run (hourly runs; earlier runs today covered them)."
+      ]
     }
   ]
 }

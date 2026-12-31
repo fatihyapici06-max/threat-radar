@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "raiffeisen-infinity-phishing-2026-12",
+      "date": "2026-12-31",
+      "title": "Fake Raiffeisen emails ask customers to 'complete a data check' for INFINITY",
+      "channel": "Email and SMS",
+      "impersonates": "Raiffeisen Bank (Austria)",
+      "related": null,
+      "countries": [
+        "AT"
+      ],
+      "looks_like": "A message in Raiffeisen's name says you must complete a data check for the new INFINITY online banking by a short deadline, otherwise your access will be blocked. The link leads to a fake login page that steals your online banking details.",
+      "do": [
+        "Do not click the link – open the Raiffeisen app or type the bank's address yourself to check for messages.",
+        "Raiffeisen never asks you to confirm your login or signature codes via a link in an email or text.",
+        "If you entered your details, call your bank straight away and have your online banking blocked."
+      ],
+      "basis": "Official warning from Watchlist Internet (Austria).",
+      "sources": [
+        {
+          "name": "Watchlist Internet",
+          "url": "https://www.watchlist-internet.at/phishing/raiffeisen-infinity-abschluss-der-datenueberpruefung-bis-25122026/"
+        },
+        {
+          "name": "Mimikama",
+          "url": "https://www.mimikama.org/warnradar/phishing-mail-im-namen-von-raiffeisen/"
+        }
+      ]
+    },
+    {
       "id": "refurbed-fake-sites-2026-12",
       "date": "2026-12-24",
       "title": "Fake refurbed websites try to steal payment details",

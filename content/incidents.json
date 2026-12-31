@@ -1,6 +1,201 @@
 {
   "items": [
     {
+      "id": "tui-airways-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "TUI Airways",
+      "title": "TUI Airways warns passengers that passport and bank details may have been accessed",
+      "country": "GB",
+      "sector": "Aviation",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "passport details",
+        "bank details"
+      ],
+      "summary": "TUI Airways, the British airline of the German travel group TUI, warned passengers on 31 December 2026 that their passport and bank details may have been accessed in a cyberattack. The airline has not published how many people are affected or how the attackers got in. TUI is one of the largest tour operators in Germany, Austria and Switzerland, but the reports so far concern customers of the UK airline.",
+      "status_note": "TUI Airways itself warned its customers; the number of people affected has not been published.",
+      "advice": [
+        "If you booked a TUI Airways flight, watch for a message from TUI and check your bank and card statements for unknown payments.",
+        "Be wary of calls, emails or texts that quote your booking or passport details and ask for payments or more documents.",
+        "If TUI tells you your passport details were taken, ask the passport office whether you should report it or replace the passport."
+      ],
+      "sources": [
+        {
+          "name": "The Independent (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/tui-airways-warns-passengers-passport-073709369.html",
+          "kind": "news"
+        },
+        {
+          "name": "Brit Brief",
+          "url": "https://britbrief.co.uk/tech/cybersecurity/tui-cyber-attack-bank-and-passport-details-accessed.html",
+          "kind": "news"
+        },
+        {
+          "name": "The Hack Academy",
+          "url": "https://thehackacademy.com/tui-airways-customer-data-warning.htm",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.yahoo.com/news/world/articles/tui-airways-warns-passengers-passport-073709369.html"
+        }
+      ]
+    },
+    {
+      "id": "parcoursup-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Parcoursup",
+      "title": "Parcoursup: hacker claims 2 million records from French university admissions platform",
+      "country": "FR",
+      "sector": "Education",
+      "type": "data_breach",
+      "status": "claimed",
+      "confidence": 35,
+      "actor": null,
+      "records": 2000000,
+      "records_basis": "claimed",
+      "data_types": [
+        "applicant records"
+      ],
+      "summary": "A hacker claims to have taken about 2 million records from Parcoursup, the French national platform through which school leavers apply for university places, and to have published them, according to the French breach trackers Cyberattaque.org and FrenchBreaches. FrenchBreaches links the claim to the same person suspected of the recent data theft from the French land registry. In the reports found, the French higher-education ministry had not yet commented, so the claim and the number are not confirmed.",
+      "status_note": "Claimed by the attacker and reported by several French outlets; not confirmed by Parcoursup or the ministry.",
+      "advice": [
+        "If you or your child applied through Parcoursup, be wary of emails, texts or calls about your application, grants or housing that ask you to log in or pay.",
+        "Only log in to Parcoursup by typing the official address yourself, and change your password if you used it elsewhere."
+      ],
+      "sources": [
+        {
+          "name": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/",
+          "kind": "news"
+        },
+        {
+          "name": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q",
+          "kind": "researcher"
+        },
+        {
+          "name": "iPhonote",
+          "url": "https://www.iphonote.com/actu/392130/parcoursup-site-pirate-donnees",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/"
+        }
+      ]
+    },
+    {
+      "id": "plusnet-2026-12",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Plusnet",
+      "title": "Plusnet: data of business customers stolen at German telecom provider",
+      "country": "DE",
+      "place": {
+        "name": "Köln",
+        "lat": 50.9375,
+        "lon": 6.9603
+      },
+      "sector": "Telecom",
+      "type": "data_breach",
+      "status": "reported",
+      "confidence": 70,
+      "actor": null,
+      "data_types": [
+        "customer data",
+        "login details"
+      ],
+      "summary": "Plusnet, a Cologne-based telecommunications provider for businesses, has been hit by a security incident in which customer data was taken, according to Borns IT-Blog, it-daily and other German outlets from 27 December 2026. The customer portal was taken offline and customers were advised to change their access details. Plusnet serves companies rather than private households; how many customers are affected and exactly which data was taken has not been published.",
+      "status_note": "Reported by several German outlets; no public statement from Plusnet with details was found in search results.",
+      "advice": [
+        "If your company is a Plusnet customer, change the passwords for the Plusnet portal and any service that used the same login.",
+        "Warn colleagues about emails or calls in Plusnet's name that ask for logins, payments or changes to bank details."
+      ],
+      "sources": [
+        {
+          "name": "Borns IT- und Windows-Blog",
+          "url": "https://borncity.com/blog/2026/12/27/sicherheitsvorfall-datenabfluss-bei-plusnet/",
+          "kind": "news"
+        },
+        {
+          "name": "it-daily",
+          "url": "https://www.it-daily.net/shortnews/plusnet-hacker-stehlen-daten",
+          "kind": "news"
+        },
+        {
+          "name": "SE Secure",
+          "url": "https://www.se-secure.de/news/28-12-2026-plusnet-cyberangriff-datendiebstahl.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://borncity.com/blog/2026/12/27/sicherheitsvorfall-datenabfluss-bei-plusnet/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Anthropic",
+      "title": "Anthropic says it stopped attempted attacks similar to the Google Gemini code theft",
+      "country": "US",
+      "sector": "Software",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "summary": "Anthropic, the US company behind the AI assistant Claude, said on 31 December 2026 that it had detected and blocked attempted attacks on its systems that resembled the attack in which code for two Google Gemini AI models was stolen. Chief executive Dario Amodei said customer data and the company's AI models were safe and announced further security improvements. No data theft from Anthropic has been reported.",
+      "status_note": "Attempted attack confirmed by Anthropic; the company says it was stopped and nothing was taken.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+          "kind": "news"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "kind": "news"
+        },
+        {
+          "name": "Daily Sabah",
+          "url": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+        }
+      ]
+    },
+    {
       "id": "france-titres-permis-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
@@ -4254,14 +4449,14 @@
       "id": "cucinelli-2026-12",
       "date": "2026-12-15",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "title": "Brunello Cucinelli investor-site server attacked; Emperador claims data",
       "country": "IT",
       "sector": "Retail",
       "type": "extortion",
       "status": "confirmed",
       "confidence": 80,
-      "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 that the server hosting its investor-relations website had been attacked, and said its business operations were not affected. The ransomware group Emperador claims it took job applications, shipping details and newsletter subscriber data and demanded payment; the same group also named the luxury brand Loro Piana. Cucinelli has not confirmed which data, if any, was taken or how many people are concerned. The company's share price fell sharply on the day the attack became known.",
+      "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 that the server hosting its investor-relations website had been attacked, and said its business operations were not affected. The ransomware group Emperador claims it took job applications, shipping details and newsletter subscriber data; the same group also named the luxury brand Loro Piana. On 31 December 2026 Cucinelli disclosed that it had received a payment demand together with a threat to publish stolen company data; according to Umbria 24 the group asked for about USD 300,000. Cucinelli has not confirmed which data, if any, was taken or how many people are concerned.",
       "sources": [
         {
           "name": "Insurance Journal (Bloomberg list)",
@@ -4282,6 +4477,16 @@
           "name": "Insurance Journal",
           "url": "https://www.insurancejournal.com/news/international/2026/12/17/896318.htm",
           "kind": "news"
+        },
+        {
+          "name": "Investing.com Italia",
+          "url": "https://it.investing.com/news/stock-market-news/brunello-cucinelli-colpita-da-richiesta-di-riscatto-dopo-un-attacco-informatico-3701088",
+          "kind": "news"
+        },
+        {
+          "name": "Umbria 24",
+          "url": "https://www.umbria24.it/cronaca/rivendicato-attacco-informatico-a-brunello-cucinelli-e-chiesto-riscatto-da-300mila-dollari/",
+          "kind": "news"
         }
       ],
       "org": "Brunello Cucinelli",
@@ -4296,11 +4501,16 @@
         "If you applied for a job at Brunello Cucinelli or subscribed to its newsletter, be wary of emails or calls that quote your application or order and ask for documents, payments or logins.",
         "Check any unexpected 'delivery problem' message about a Cucinelli order directly in your account or with customer service."
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-23",
           "change": "enriched: summary expanded, Emperador claim and data types recorded as claimed, advice and three sources added"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Cucinelli disclosed a payment demand and a threat to publish stolen company data; the group reportedly asked for about USD 300,000",
+          "source": "https://it.investing.com/news/stock-market-news/brunello-cucinelli-colpita-da-richiesta-di-riscatto-dopo-un-attacco-informatico-3701088"
         }
       ]
     },

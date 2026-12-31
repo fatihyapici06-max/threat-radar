@@ -3233,5 +3233,230 @@
   "id": "083b863b5f5b",
   "result": "skipped: outside DACH, no DACH impact (Maybank Singapore)",
   "date": "2026-12-31"
+ },
+ {
+  "id": "7e04c8021a3d",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "560153e01020",
+  "result": "skipped: same incident as mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0d5a844cc496",
+  "result": "added anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4827a1afb72f",
+  "result": "added anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b2e98a30e652",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c574cac8be15",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e3f3c31d6d31",
+  "result": "added anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "be1098205b8f",
+  "result": "skipped: already covered by 37signals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "adb7b727c58f",
+  "result": "skipped: already covered by 37signals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1939f5b4f4d4",
+  "result": "skipped: lawyer advice article on hanseatic-bank-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c6ccd1640431",
+  "result": "skipped: already covered by google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c2c6a3f5056d",
+  "result": "skipped: share-price follow-up on rs-group-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3d4ad76095a2",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "441120dc72fc",
+  "result": "skipped: single breach-tracker report, no second source found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0cca63921f6f",
+  "result": "skipped: already covered by linktree-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "92cd8653eba3",
+  "result": "skipped: already covered by linktree-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0632c463c557",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "541e5074d9a9",
+  "result": "skipped: French pharmacies, under 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "544515a9f6bb",
+  "result": "skipped: French pharmacies, under 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "de65c0f4b5b2",
+  "result": "skipped: single unconfirmed claim, no second source found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "518460bd2720",
+  "result": "skipped: not a specific in-scope incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dc5f78aadf89",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "42b3c801032d",
+  "result": "skipped: same incident as mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c47b3dfe28be",
+  "result": "skipped: not in scope",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b04a8fd410e3",
+  "result": "added parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "16fa9cde731e",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f30fa3515d98",
+  "result": "updated cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "66996ebb98b6",
+  "result": "added parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4ab9f7447225",
+  "result": "added anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3ecedd675286",
+  "result": "skipped: opinion piece",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1788312ce364",
+  "result": "skipped: already covered by fronius-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d3052a8e38ce",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c11cb41d886d",
+  "result": "skipped: already covered by cadastre-france-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6ed9abf448c7",
+  "result": "added parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a816d5edaba1",
+  "result": "added tui-airways-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "98be5993dfd7",
+  "result": "skipped: outside DACH, number affected unknown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f88e31fdec4d",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6fe0170371bd",
+  "result": "added anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5e3e4a220a0d",
+  "result": "skipped: already covered by magic-pass-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ed7258449695",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2b9882840316",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "293554351bb5",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "21c1712b0fd7",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "222937ae5165",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "15b874bb7d6b",
+  "result": "skipped: already covered by france-titres-permis-2026-12",
+  "date": "2026-12-31"
  }
 ]
