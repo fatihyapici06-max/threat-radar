@@ -3697,6 +3697,45 @@
         "Scam warnings: no new dated official warning found (Verbraucherzentrale Phishing-Radar, Watchlist Internet); last alert still 26 December.",
         "Second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
       ]
+    },
+    {
+      "at": "2026-12-31T10:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 44,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [
+        "france-titres-permis-2026-12",
+        "a2a-2026-12",
+        "virtual-regatta-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 25,
+        "left_open": 0
+      },
+      "problems": [
+        "France Titres (driving licence site) and A2A (Italian energy supplier) added under the neighbouring-country rule although no number of affected people is published: both are national/major consumer services in focus countries FR and IT. Owner may want to confirm.",
+        "Virtual Regatta (French online sailing game) added because it is played worldwide, including in DACH; number of affected players unknown.",
+        "Parcoursup: FrenchBreaches reports a claim of 2 million records; no second source in search results – not added (lead closed as skipped). Recheck if more outlets report it.",
+        "Unieuro Club (Italian retailer loyalty programme) data theft found in search results but not added: Italy-only retailer, number of affected members not published.",
+        "Untereisesheim (Landkreis Heilbronn): municipal data published on the darknet according to kommunal.de, staatsanzeiger.de and stimme.de, but search snippets give no date – could be from 2025. Not added; owner may want to check the date.",
+        "ASLOCA leads (Le Temps, Blick, watson, Léman Bleu) are the French-language reports on mieterverband-2026-12; no new facts in search snippets.",
+        "Scam warnings: no new dated official warning found (Watchlist Internet, Verbraucherzentrale Phishing-Radar, cantonal police); last alert still 26 December.",
+        "Update pass, second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
+      ]
     }
   ]
 }

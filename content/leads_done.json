@@ -2596,7 +2596,7 @@
  },
  {
   "id": "61465acba02c",
-  "result": "updated vodafonethree-2026-12",
+  "result": "skipped: already covered in vodafonethree-2026-12, no new facts",
   "date": "2026-12-31"
  },
  {
@@ -2761,17 +2761,17 @@
  },
  {
   "id": "836ced25a236",
-  "result": "updated woolworths-2026-12",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
   "date": "2026-12-31"
  },
  {
   "id": "3b20ff85efb6",
-  "result": "updated woolworths-2026-12",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
   "date": "2026-12-31"
  },
  {
   "id": "4cbf466c6089",
-  "result": "updated woolworths-2026-12",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
   "date": "2026-12-31"
  },
  {
@@ -3107,6 +3107,131 @@
  {
   "id": "d29c8eb9deee",
   "result": "skipped: already covered by cleverreach-2026-12 (GGZ Graz named)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2f4bc3b3642f",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "65582e2bbd77",
+  "result": "added france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e794868dbddf",
+  "result": "added virtual-regatta-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "115955e5b305",
+  "result": "skipped: feature story about existing tl-lausanne-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "25f32c8136e1",
+  "result": "skipped: single-source claim (Parcoursup, 2 million records), no second source found yet",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a2b2334abf97",
+  "result": "skipped: Anthropic says it fended off intrusion attempts; no incident affecting users",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c6c047818ae3",
+  "result": "skipped: already covered in mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2806e17cdf48",
+  "result": "skipped: general article on French government attack wave",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9f9683c440e8",
+  "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ccd22d6e99b8",
+  "result": "added a2a-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b5f5aa3879da",
+  "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2b5db7acd169",
+  "result": "skipped: outside DACH (NS supplier, Netherlands), no number near 1 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "57c89374776f",
+  "result": "skipped: already covered in magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6406e8d5a2a2",
+  "result": "skipped: already covered in mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d847523cd641",
+  "result": "skipped: already covered in mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "77877697d2a7",
+  "result": "skipped: already covered in mieterverband-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8c4349d286b7",
+  "result": "skipped: outside DACH, no DACH impact (Israel)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a2b740a1e3d9",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d5365c19ecbc",
+  "result": "skipped: already covered in woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "74b8506aa8f2",
+  "result": "skipped: general advice on hacked WhatsApp accounts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3126214266e8",
+  "result": "skipped: general article on attacks on French banks",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "388009f19524",
+  "result": "skipped: general article on French public services",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "821e1ef267b7",
+  "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bae608c8a931",
+  "result": "skipped: advice article about existing cadastre-france-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "083b863b5f5b",
+  "result": "skipped: outside DACH, no DACH impact (Maybank Singapore)",
   "date": "2026-12-31"
  }
 ]

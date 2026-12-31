@@ -1,6 +1,167 @@
 {
   "items": [
     {
+      "id": "france-titres-permis-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "France Titres (ANTS)",
+      "title": "France Titres: driving licence website taken offline after suspected intrusion",
+      "country": "FR",
+      "sector": "Government",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "France's Interior Minister Laurent Nuñez announced on 31 December 2026 that the online service of France Titres (formerly ANTS) used to process driving licence applications was suspended as a precaution after a suspected intrusion into its systems. The service handles driving licence applications for people across France. According to the minister, checks are under way before the service goes back online; whether personal data was taken has not been said. It is the latest in a series of attacks on French public services at the end of 2026.",
+      "status_note": "Suspension and suspected intrusion confirmed by the French Interior Minister; whether data was stolen is not yet known.",
+      "advice": [
+        "If you have a pending driving licence application in France, expect delays and only use the official France Titres website once it is back online.",
+        "Be wary of emails or texts about your driving licence or 'France Titres' asking you to pay a fee or confirm your details via a link."
+      ],
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html",
+          "kind": "news"
+        },
+        {
+          "name": "Europe 1",
+          "url": "https://www.europe1.fr/societe/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-1266499",
+          "kind": "news"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-traitement-des-permis-de-conduire-suspendu-par-prevention-apres-une-suspicion-de-cyberattaque-5c1893c0-04f3-11f2-9efb-48a3d252f214",
+          "kind": "news"
+        },
+        {
+          "name": "ICI",
+          "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-intrusion-6626586",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html"
+        }
+      ]
+    },
+    {
+      "id": "a2a-2026-12",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "A2A",
+      "title": "A2A: Italian energy supplier's website, customer area and MyA2A app offline for a week after cyberattack",
+      "country": "IT",
+      "sector": "Energy",
+      "type": "disruption",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "Italian energy and utility group A2A, one of the largest suppliers in northern Italy, took its website, online customer area and MyA2A app offline on Christmas Day 2026 after a cyberattack. A week later, at the end of December, the services were still unavailable, so customers could not view bills or submit meter readings online. A2A says it is checking whether customer data was affected and that the investigation is still ongoing. Electricity and gas supply was not reported to be affected.",
+      "status_note": "The attack and the shutdown of online services are confirmed by A2A according to Italian media; whether customer data was stolen is still being investigated.",
+      "advice": [
+        "If you are an A2A customer, be careful with emails, texts or calls about unpaid bills or meter readings that ask you to pay or log in via a link.",
+        "Pay bills only through channels you already know, and check that bank details have not 'changed'.",
+        "Once the MyA2A app is back, change your password if you use it elsewhere too."
+      ],
+      "data_types": [
+        "customer data possibly affected (under investigation)"
+      ],
+      "sources": [
+        {
+          "name": "QuiBrescia",
+          "url": "https://www.quibrescia.it/cronaca/2026/12/25/attacco-hacker-ad-a2a-inaccessibili-sito-area-clienti-e-app-mya2a/857297/",
+          "kind": "news"
+        },
+        {
+          "name": "QuiBrescia",
+          "url": "https://www.quibrescia.it/cronaca/2026/12/29/a2a-dopo-lattacco-hacker-verifiche-sui-dati-dei-clienti-indagini-ancora-in-corso/857651/",
+          "kind": "news"
+        },
+        {
+          "name": "Punto Informatico",
+          "url": "https://www.punto-informatico.it/a2a-offline-attacco/",
+          "kind": "news"
+        },
+        {
+          "name": "Cyber Security 360",
+          "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
+          "kind": "news"
+        },
+        {
+          "name": "StartupItalia",
+          "url": "https://startupitalia.eu/tech/cybersecurity/attacco-hacker-a2a-sito-app-mya2a-down/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.punto-informatico.it/a2a-offline-attacco/"
+        }
+      ]
+    },
+    {
+      "id": "virtual-regatta-2026-12",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Virtual Regatta",
+      "title": "Virtual Regatta: sailing game confirms cyberattack, players' personal data copied",
+      "country": "FR",
+      "sector": "Media",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "Virtual Regatta, the online sailing simulation game used as the official game of races such as the Vendée Globe and played by people around the world, has confirmed a cyberattack in which personal data of players was copied. The company informed players at the end of December 2026. A French breach-tracking site reports that private messages between players were also taken. How many accounts are affected has not been published.",
+      "status_note": "Cyberattack and data theft confirmed by Virtual Regatta according to several French outlets; exact data fields and number of players affected not published.",
+      "data_types": [
+        "player account data (details not fully published)",
+        "private messages (reported)"
+      ],
+      "advice": [
+        "If you play Virtual Regatta, change your password, and change it anywhere else you used the same one.",
+        "Be wary of emails in the name of Virtual Regatta or race organisers offering prizes, refunds or 'account checks' via a link.",
+        "Watch for a message from Virtual Regatta explaining which of your data was affected."
+      ],
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/voile/virtual-regatta/virtual-regatta-le-jeu-de-simulation-de-courses-au-large-de-voile-victime-dune-cyberattaque-plusieurs-donnees-de-joueurs-derobees-7a227c84-03a7-11f2-a857-f1736a6d7287",
+          "kind": "news"
+        },
+        {
+          "name": "ICI",
+          "url": "https://www.ici.fr/bretagne/finistere-29/quimper/virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-de-joueurs-ont-ete-copiees-3816672",
+          "kind": "news"
+        },
+        {
+          "name": "ActuNautique",
+          "url": "https://www.actunautique.com/2026/12/cyberattaque-virtual-regatta-confronte-a-une-fuite-de-donnees-personnelles.html",
+          "kind": "news"
+        },
+        {
+          "name": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct",
+          "kind": "researcher"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.ouest-france.fr/sport/voile/virtual-regatta/virtual-regatta-le-jeu-de-simulation-de-courses-au-large-de-voile-victime-dune-cyberattaque-plusieurs-donnees-de-joueurs-derobees-7a227c84-03a7-11f2-a857-f1736a6d7287"
+        }
+      ]
+    },
+    {
       "id": "linktree-2026-12",
       "date": "2026-12-27",
       "first_seen": "2026-12-31",
