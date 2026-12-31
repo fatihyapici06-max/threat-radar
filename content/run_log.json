@@ -4005,6 +4005,40 @@
         "No new scam alert this run (no new dated official warning found); no social draft (no new confirmed DACH breach).",
         "Second sources, follow-ups, HIBP and summaries not advanced this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T18:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 5,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [
+        "vail-resorts-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 25,
+        "left_open": 0
+      },
+      "problems": [
+        "Vail Resorts added as 'reported' (BleepingComputer: Inception leaked data of 8.9 million guests). No Vail statement or HIBP breach name found in search results – please check whether HIBP lists it and whether guests of Andermatt/Crans-Montana are affected.",
+        "Hanseatic Bank: Spiegel headline says problems persist after ten days, but the article URL did not appear in search results – entry not changed.",
+        "Lausanne 'countdown' lead (it-daily.net): still no article URL with details in search results – lausanne-city-2026-12 unchanged, lead closed.",
+        "Second sources still not found for galliker-2026-12, gauting-2026-12 and landtag-brandenburg-2026-12.",
+        "No new official scam warning with a visible date found this run (Watchlist Internet, Verbraucherzentrale, BACS searches); no scam alert, social draft, summary or follow-up this run."
+      ]
     }
   ]
 }

@@ -1,6 +1,65 @@
 {
   "items": [
     {
+      "id": "vail-resorts-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Vail Resorts",
+      "title": "Vail Resorts: extortion group leaks data of 8.9 million ski guests, including Epic Pass purchases",
+      "country": "US",
+      "sector": "Other",
+      "type": "data_breach",
+      "status": "reported",
+      "confidence": 65,
+      "actor": "Inception",
+      "records": 8900000,
+      "records_basis": "estimated by BleepingComputer",
+      "data_types": [
+        "names",
+        "email addresses",
+        "Epic Pass purchase details",
+        "partial payment card data"
+      ],
+      "summary": "Vail Resorts, the US ski company behind the Epic Pass that also runs the Swiss resorts Andermatt-Sedrun and Crans-Montana, is affected by a data leak that, according to BleepingComputer, exposed personal information of about 8.9 million guests. The extortion group Inception published the data; reports say it includes about 8.9 million unique email addresses, names, Epic Pass purchase details and partial payment card data. Vail Resorts has not published its own figures so far, and the reports do not say whether guests of its Swiss and Austrian partner resorts are among those affected.",
+      "status_note": "Data leak reported by BleepingComputer and other outlets; the 8.9 million figure counts unique email addresses in the leaked data. No official statement from Vail Resorts with numbers found yet.",
+      "advice": [
+        "If you have bought an Epic Pass or booked with a Vail Resorts ski area, be wary of emails that quote your pass or booking and ask you to log in or pay.",
+        "Change your Epic Pass / Vail Resorts account password, and change it everywhere else you used the same password.",
+        "Check your card statements for unknown payments; partial card numbers can make fake 'card security' calls more convincing."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+          "kind": "news"
+        },
+        {
+          "name": "Mezha",
+          "url": "https://mezha.net/eng/news/mezha-f3542f92218860fc3633204a_vail_resorts_data",
+          "kind": "news"
+        },
+        {
+          "name": "Unbiased Headlines",
+          "url": "https://unbiasedheadlines.com/article/vail-resorts-data-leak-includes-89-million-email-addresses-epic-pass-purchases",
+          "kind": "news"
+        },
+        {
+          "name": "Unofficial Networks",
+          "url": "https://unofficialnetworks.com/vail-resorts-cyberattack/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ]
+    },
+    {
       "id": "tui-airways-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",

@@ -4498,5 +4498,130 @@
   "id": "9b2e1cb95420",
   "result": "skipped: already covered in xchanging-italy-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "bb2054ac8d43",
+  "result": "skipped: already covered in apache-software-foundation-2026-12 (internal systems and backups already in summary)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "168075f2e29c",
+  "result": "skipped: outside DACH, no DACH impact (US state systems)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1368bcb41acc",
+  "result": "skipped: already covered in cucinelli-2026-12 (payment demand of 31 December)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "22d6f4cce212",
+  "result": "added vail-resorts-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "50c0541d7550",
+  "result": "skipped: follow-up on hanseatic-bank-2026-12, but the Spiegel article URL did not appear in search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "622ffa81b494",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2ba0530ae65a",
+  "result": "skipped: already covered in cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e83c02ca0552",
+  "result": "skipped: outside DACH, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1006f76339c5",
+  "result": "skipped: not an incident (advisory)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "56a0e7dff202",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a98e09c061a5",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6d6df9a36d2c",
+  "result": "skipped: no article URL with new facts in search results; lausanne-city-2026-12 unchanged",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "019609b79f3e",
+  "result": "skipped: already covered in parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ebe4d6b8ad40",
+  "result": "skipped: statistics, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f62eb0a7fd8c",
+  "result": "skipped: outside DACH, no DACH impact (US states)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e710e5b8bec1",
+  "result": "skipped: outside DACH, no DACH impact (US hospitals)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6c9ddb1908e6",
+  "result": "skipped: outside DACH, under 10 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2421c4eda7bb",
+  "result": "skipped: outside DACH, no DACH impact (US hospitals)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "86f5111d3292",
+  "result": "skipped: stock commentary; incident already in google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f5b43297eb9f",
+  "result": "skipped: outside DACH, US settlement",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6952518148a3",
+  "result": "skipped: already covered in cucinelli-2026-12 and xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "796df5c3891d",
+  "result": "skipped: outside DACH, no DACH impact (Indian bank)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "655de026c66b",
+  "result": "skipped: already covered in tui-airways-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fbab17c67f51",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "93e9d0b77af6",
+  "result": "skipped: already covered in xchanging-italy-2026-12",
+  "date": "2026-12-31"
  }
 ]
