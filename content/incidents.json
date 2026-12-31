@@ -1379,7 +1379,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-26",
@@ -5131,7 +5131,7 @@
       "id": "fbi-hr-2026-12",
       "date": "2026-12-10",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-21",
+      "updated": "2026-12-31",
       "title": "FBI HR system breach exposed data of over 100,000 people",
       "country": "US",
       "sector": "Government",
@@ -5154,6 +5154,16 @@
           "name": "Bitdefender",
           "url": "https://www.bitdefender.com/en-au/blog/hotforsecurity/fbi-jobs-portal-data-breach",
           "kind": "news"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+          "kind": "news"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+          "kind": "news"
         }
       ],
       "org": "FBI",
@@ -5172,7 +5182,7 @@
           "source": "https://www.bostonglobe.com/2026/12/10/business/fbi-hack-compromised-personal-information/"
         }
       ],
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "id": "rhb-2026-12",

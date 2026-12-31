@@ -2903,5 +2903,10 @@
   "id": "b168cb77e153",
   "result": "skipped: duplicate of citrix-cloud-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "2156b962d8f2",
+  "result": "skipped: no article URL or second source found in search results in two runs (only the news.google.com link)",
+  "date": "2026-12-31"
  }
 ]

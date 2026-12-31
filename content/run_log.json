@@ -3623,6 +3623,39 @@
         "Second sources: retried Gauting, BRK Essen auf Rädern and Galliker – no further source in search results; all 7 single-source confirmed entries already checked today.",
         "Follow-ups, history backfill and HIBP not advanced this run (several runs already today; discovery found nothing new)."
       ]
+    },
+    {
+      "at": "2026-12-31T08:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "fbi-hr-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 1,
+        "left_open": 0
+      },
+      "problems": [
+        "Lead 'Cyber-Angriff: Pfronten Tourismus ruft zur Vorsicht auf' (Allgäuer Zeitung, 31 Dec) closed as skipped: two runs found no article URL or second source in search results; owner may want to check the Allgäuer Zeitung article and add it by hand if relevant.",
+        "Scam warnings: no new dated official warning found (Verbraucherzentrale Phishing-Radar, Watchlist Internet, police). Mimikama reports a GMX phishing mail that pushes victims to call a fake hotline, but it is not an official warning and has no date in the snippet – not added. Last alert still 26 December.",
+        "Discovery: all incidents found in today's searches (Kelag, KFC Japan, Eurostar, adesso, toom/OBI, Moncucco, BDH-Klinik Greifswald) are already in the tracker. Yahoo Mail outage rechecked – Yahoo has still not published a cause.",
+        "Second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
+      ]
     }
   ]
 }
