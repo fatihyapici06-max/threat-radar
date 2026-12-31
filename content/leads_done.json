@@ -2678,5 +2678,85 @@
   "id": "b838eec647f3",
   "result": "skipped: Italian banking IT consortium, number affected unknown and no second source after three runs",
   "date": "2026-12-31"
+ },
+ {
+  "id": "a1377862f06b",
+  "result": "skipped: unsuccessful hacking attempts, no affected users; related to google-gemini-code-theft-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e4271e200840",
+  "result": "skipped: unsuccessful hacking attempts, no affected users; duplicate lead",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "32a3f47d0553",
+  "result": "skipped: unsuccessful hacking attempts, no affected users; duplicate lead",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e5f8e37ff448",
+  "result": "skipped: general outlook piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c0530b23f2bc",
+  "result": "skipped: outside DACH, US school health provider",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7c488cc1c5cc",
+  "result": "skipped: duplicate of xchanging-italy-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "103669c7e21f",
+  "result": "skipped: outside DACH, Spanish federation licence system, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bf02b5eadeb2",
+  "result": "skipped: outside DACH, US hospital group under 10 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "601b576e19ea",
+  "result": "skipped: outside DACH, US county",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6f77bd601fce",
+  "result": "skipped: outside DACH, local French parking service",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "50e3df2e2d70",
+  "result": "added 37signals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ed28296ada9a",
+  "result": "skipped: general outlook piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ba5ea83b149e",
+  "result": "skipped: Woolworths follow-up, AUD 1 billion figure not verifiable from search results (only AUD 180 million confirmed); recheck",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1be1c484b154",
+  "result": "skipped: duplicate of magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e7faa05dd761",
+  "result": "skipped: duplicate of assemblee-nationale-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b80793ae1582",
+  "result": "skipped: general article about bank cyber risk, no specific incident found",
+  "date": "2026-12-31"
  }
 ]

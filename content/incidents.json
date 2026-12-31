@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "id": "37signals-2026-12",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "37signals",
+      "title": "37signals (Basecamp, HEY): account details of about 76,000 accounts exposed",
+      "country": "US",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "records": 76000,
+      "records_basis": "confirmed",
+      "data_types": [
+        "account details",
+        "billing information"
+      ],
+      "summary": "37signals, the US company behind the project-management tool Basecamp and the e-mail service HEY, disclosed on 30 December 2026 that account details of about 76,000 customer accounts had been exposed. According to reports, an access key had been left in publicly visible program code for about a year, and billing details were among the exposed information. The company published a notice on its website; Basecamp and HEY are also used by many businesses and individuals in Switzerland, Germany and Austria.",
+      "status_note": "Confirmed by 37signals in its own notice; details of the exposed fields are as reported by the media.",
+      "advice": [
+        "If you use Basecamp or HEY, watch for a notice from 37signals and check which of your data was affected.",
+        "Be wary of e-mails about invoices, payments or account problems in the name of Basecamp or HEY – log in by typing the address yourself instead of clicking links.",
+        "Check your card or bank statements for unexpected charges and turn on two-factor login for your account."
+      ],
+      "sources": [
+        {
+          "name": "37signals (official notice)",
+          "url": "https://37signals.com/notice/2026-12-30",
+          "kind": "official"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+          "kind": "news"
+        },
+        {
+          "name": "Cybersixt",
+          "url": "https://cybersixt.com/originals/basecamp-hey-data-breach",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://37signals.com/notice/2026-12-30"
+        }
+      ]
+    },
+    {
       "id": "gl-inet-goodcloud-2026-11",
       "date": "2026-11-20",
       "first_seen": "2026-12-30",

@@ -3523,6 +3523,39 @@
         "Scam warnings: no new dated official warning found in search results (Polizei, Kantonspolizei, Watchlist Internet, Verbraucherzentrale); no alert added. Basel-Stadt warns of fake tax-payment e-mails (bs.ch, 2026) but the date is not visible – not added.",
         "YouTube: androidheadlines (December 2026 URL) says YouTube had 'one of the largest outages of 2026', but no date or details in snippets – not added."
       ]
+    },
+    {
+      "at": "2026-12-31T05:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "37signals-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 16,
+        "left_open": 0
+      },
+      "problems": [
+        "Woolworths: AFR headline says the attacks wiped out about AUD 1 billion in sales, but search snippets only confirm the AUD 180 million figure – entry not changed; recheck.",
+        "37signals (Basecamp, HEY) added from its official notice; exact exposed fields (billing details) are taken from media snippets, notice page not opened.",
+        "Scam warnings: no new dated official warning found in search results; no alert added (last alert 26 Dec).",
+        "Discovery after several runs today produced no further new DACH incidents; history backfill and second sources not advanced this run."
+      ]
     }
   ]
 }
