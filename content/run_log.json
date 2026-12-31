@@ -3968,6 +3968,43 @@
         "A Kantonspolizei Zürich warning about fake police emails (zh.ch, 2026) was found but its date was not visible – not added as a scam alert.",
         "No new scam alert, social draft, HIBP, summaries or follow-ups this run (hourly runs; nothing new and confirmed in DACH)."
       ]
+    },
+    {
+      "at": "2026-12-31T17:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 47,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "parcoursup-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 41,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead 'Cyberangriff auf Lausanne: Erpresser setzen Countdown' (it-daily.net): no article URL with the countdown details found in search results – lausanne-city-2026-12 not changed, lead left open.",
+        "France Titres: lead headlines conflict (Dauphiné: 'no data theft according to Laurent Nuñez'; Le Monde/La Nouvelle République: ministry investigating a 'characterised' data compromise); no article URLs in search results, so france-titres-permis-2026-12 was not changed – owner may want to check.",
+        "Backfill candidate: Xplor Resamania (gym management software used by Fitness Park, Gigafit, Magic Form) – about 5.27 million member records claimed in August 2026 (Cyberattaque.org, FrenchBreaches, Futura, Escudo Digital); exact date and confirmation not visible in search results, not added yet.",
+        "Properstar (real-estate portal, possibly Geneva-based) hack reported only by FrenchBreaches – no second source; if Swiss, it would be in scope.",
+        "Backfill candidates without a visible date: Untereisesheim municipality (ID copies on the darknet), LUP-Kliniken / another Mecklenburg-Vorpommern hospital attack (Ärzteblatt), Wein- und Ferienregion Bernkastel-Kues GmbH (borncity, 25 June 2026, single source).",
+        "Landtag Brandenburg still rests on one source (Tagesspiegel).",
+        "No new scam alert this run (no new dated official warning found); no social draft (no new confirmed DACH breach).",
+        "Second sources, follow-ups, HIBP and summaries not advanced this run (hourly runs)."
+      ]
     }
   ]
 }

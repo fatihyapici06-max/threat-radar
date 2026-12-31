@@ -56,20 +56,21 @@
       "first_seen": "2026-12-31",
       "updated": "2026-12-31",
       "org": "Parcoursup",
-      "title": "Parcoursup: hacker claims 2 million records from French university admissions platform",
+      "title": "Parcoursup: ministry says candidate data are safe after attack on information site; hacker claims 2 million records",
       "country": "FR",
       "sector": "Education",
       "type": "data_breach",
-      "status": "claimed",
-      "confidence": 50,
+      "status": "confirmed",
+      "confidence": 80,
       "actor": null,
       "records": 2000000,
       "records_basis": "claimed",
       "data_types": [
-        "applicant records"
+        "staff data",
+        "applicant records (claimed)"
       ],
-      "summary": "A hacker claims to have taken about 2 million records from Parcoursup, the French national platform through which school leavers apply for university places, and to have published them, according to the French breach trackers Cyberattaque.org and FrenchBreaches. Franceinfo reports that the Parcoursup website was unavailable and that the claim comes from the same cybercriminal behind the recent attack on the French National Assembly's website. The tech news site Next says it analysed about 300 MB of data that were published. The French higher-education ministry had not confirmed the theft or the number in the reports found, so both remain claims.",
-      "status_note": "Claimed by the attacker and reported by several French outlets; not confirmed by Parcoursup or the ministry.",
+      "summary": "The French higher-education ministry confirmed on 31 December 2026 that the public information website of Parcoursup, the national platform through which school leavers apply for university places, was hit by a cyberattack and will stay offline until next week. According to BFM TV, the ministry says no personal data of candidates is concerned; Le Parisien reports that data of staff was stolen, and Ouest-France says the ministry will file a criminal complaint. A hacker, said by franceinfo to be the same person behind the recent attack on the National Assembly's website, claims to have taken about 2 million records, and the tech site Next analysed about 300 MB of published data. The ministry's statement contradicts the claim that candidate files were taken, so the 2 million figure remains only a claim.",
+      "status_note": "Attack on the Parcoursup information website confirmed by the ministry, which says candidate data are not concerned; the theft of 2 million records is only claimed by the hacker.",
       "advice": [
         "If you or your child applied through Parcoursup, be wary of emails, texts or calls about your application, grants or housing that ask you to log in or pay.",
         "Only log in to Parcoursup by typing the official address yourself, and change your password if you used it elsewhere."
@@ -99,6 +100,16 @@
           "name": "Next",
           "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
           "kind": "news"
+        },
+        {
+          "name": "BFM TV (via Shango)",
+          "url": "https://www.shango.media/bfm-tv-aucune-donnee-personnelle-de-candidat-nest-concernee-victime-dune-cyberattaque-le-site-dinformation-publique-de-parcoursup-inaccessible-jusqua-la-semaine-prochaine-12196656",
+          "kind": "news"
+        },
+        {
+          "name": "Radio SCOOP",
+          "url": "https://www.radioscoop.com/infos/parcoursup-touche-par-une-cyberattaque-ce-que-l-on-sait-du-piratage_370985",
+          "kind": "news"
         }
       ],
       "checked": "2026-12-31",
@@ -112,6 +123,11 @@
           "date": "2026-12-31",
           "change": "Franceinfo links the claim to the hacker behind the National Assembly attack; Next analysed about 300 MB of published data",
           "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Ministry confirmed the attack on the Parcoursup information website and said candidate data are not concerned; status claimed → confirmed, the 2 million records stay a claim.",
+          "source": "https://www.shango.media/bfm-tv-aucune-donnee-personnelle-de-candidat-nest-concernee-victime-dune-cyberattaque-le-site-dinformation-publique-de-parcoursup-inaccessible-jusqua-la-semaine-prochaine-12196656"
         }
       ]
     },

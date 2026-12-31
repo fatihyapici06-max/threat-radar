@@ -4293,5 +4293,210 @@
   "id": "ced2afd83eb9",
   "result": "skipped: duplicate of 37signals-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "0177c6463d0d",
+  "result": "skipped: Luxembourg open-data portal offline; neighbouring country, under 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "938e34594c1b",
+  "result": "skipped: Luxembourg open-data portal offline; neighbouring country, under 1 million affected",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f88b55d39a87",
+  "result": "skipped: already covered in anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "624159656a5c",
+  "result": "skipped: French water-service customers, no figure of 1 million or more or DACH impact found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2874e347e53f",
+  "result": "skipped: outside DACH, no DACH impact (Ixina France)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a37680d72880",
+  "result": "skipped: French insurer Alptis, no figure of 1 million or more or DACH impact found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5f4cf7ac181c",
+  "result": "skipped: French insurer Alptis, no figure of 1 million or more or DACH impact found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7687e4ad7cc6",
+  "result": "skipped: French insurer Alptis, no figure of 1 million or more or DACH impact found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ec9fac528a3a",
+  "result": "skipped: French gym chain, details only from breach trackers; Xplor Resamania claim (Aug 2026) noted for backfill",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f2994d1a9542",
+  "result": "skipped: French gym chain, details only from breach trackers; Xplor Resamania claim (Aug 2026) noted for backfill",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "472edede4450",
+  "result": "skipped: general piece; shutdowns covered in dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2d8bf45803b0",
+  "result": "skipped: already covered in cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "47f470b4deef",
+  "result": "skipped: already covered in cucinelli-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "81528b5499d3",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e7198b2b3c74",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "05e4b3364b09",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "75db0d07d1bd",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ae971a4abe0f",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3e5e3a43275c",
+  "result": "skipped: already covered in france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "242b28602843",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d00b44ff7271",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e04e3d902b9f",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d3b9621c1a7c",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e52ebd39e329",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "be0bd4fea967",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3b5a1749dfcd",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "10c700cf311e",
+  "result": "updated parcoursup-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "df17793b1c77",
+  "result": "skipped: outside DACH, no DACH impact (Maybank)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "942e1c0e9eda",
+  "result": "skipped: general/statistics piece, not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "908c6715674a",
+  "result": "skipped: general/statistics piece, not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6a21be665d94",
+  "result": "skipped: general/statistics piece, not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a6d55e63658f",
+  "result": "skipped: already covered in zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4c2e16bbbfe6",
+  "result": "skipped: outside DACH, no DACH impact (Spanish football federation)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "530516208a2c",
+  "result": "skipped: already covered in dgfip-portals-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "aad124561c4b",
+  "result": "skipped: already covered in cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9c24916f8ff3",
+  "result": "skipped: already covered in cse-consorzio-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "95837030441b",
+  "result": "skipped: single breach-tracker report, no second source found",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0ae5cb5f81b1",
+  "result": "skipped: already covered in tui-airways-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bf721e019921",
+  "result": "skipped: already covered in mieterverband-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5fbff33e8f81",
+  "result": "skipped: court case, not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "9b2e1cb95420",
+  "result": "skipped: already covered in xchanging-italy-2026-12",
+  "date": "2026-12-31"
  }
 ]
