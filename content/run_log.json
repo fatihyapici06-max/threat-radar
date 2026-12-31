@@ -3415,6 +3415,50 @@
         "Scam warnings: only undated results (Serafe refund phishing, BKS Bank phishing, GMX callback mail) – no new dated official warning, so no alert added.",
         "Second sources: searched Oomnium and Gauting again – no second source in results."
       ]
+    },
+    {
+      "at": "2026-12-31T02:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 38,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 8,
+        "new": 0
+      },
+      "new": [
+        "tangerhuette-2026-10",
+        "wittenberg-net-2026-11"
+      ],
+      "updated": [
+        "vodafonethree-2026-12"
+      ],
+      "backfilled": [
+        "tangerhuette-2026-10",
+        "wittenberg-net-2026-11"
+      ],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 30,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead left open again: Consorzio Cse (Italian banking IT consortium, online banking suspended) – still no second source or customer number in search results.",
+        "Sotheby's: a new group 'CuckLeaks' claims to have leaked data of wealthy clients (FrenchBreaches, breachnews.com, mallory.ai) – no reputable outlet yet, so not added; recheck. Sotheby's has clients in Switzerland.",
+        "Tangerhütte added for October 2026 with date 13 Oct (date of the Kommunal-EDV report); the actual attack date is not visible in snippets. wittenberg-net added for 18 Nov 2026 (date of a specialist blog post); no provider statement found, so status 'reported'.",
+        "Untereisesheim: attack was in October 2025 (before the tracker's start), so not added; only later darknet publications might qualify.",
+        "THE LÄND shop (Baden-Württemberg) and Woom (Vienna) attacks appear to date from late 2025 – not added; owner may decide whether early-January 2026 reports count.",
+        "ÖAW (Austrian Academy of Sciences) published a notice on a data leak at an external provider affecting former staff; date and provider not visible in snippets – not added, recheck next run.",
+        "nau.ch gift-card article ('Geschenkkarten gehen wohl erst 2027 wieder') still unlinked – retailer not named in snippets; may relate to intersolve-2026-12 or transa-2026-12.",
+        "Second sources: searched Gauting again – only the municipality's Amtsblatt PDFs, no second source.",
+        "Scam warnings: no new dated official warning found in results; no alert added."
+      ]
     }
   ]
 }

@@ -2483,5 +2483,155 @@
   "id": "6d01ca9ebebd",
   "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "cce148d26a5b",
+  "result": "skipped: stock analysis, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a4508c00a018",
+  "result": "skipped: attack attempt repelled, no impact (already noted)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4fec6c61c64f",
+  "result": "skipped: outside DACH, US school district",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4df484eb2756",
+  "result": "skipped: outside DACH, US regional health provider below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "61654a3dc04e",
+  "result": "skipped: Sotheby's client-data claim (CuckLeaks) only on breach blogs, no reputable outlet yet – recheck",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "da04e782cb3b",
+  "result": "skipped: outside DACH, US regional health provider",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b5f544a2b01d",
+  "result": "skipped: outside DACH, US regional health provider below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f5819bc7439c",
+  "result": "skipped: ChatNode, single breach-blog source, no DACH impact shown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "563ac9ba5156",
+  "result": "skipped: ChatNode, single breach-blog source, no DACH impact shown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "af3abc964bc6",
+  "result": "skipped: outside DACH, US regional health provider below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "bcc4e80a191c",
+  "result": "skipped: outside DACH, US regional hospital",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d64e86bcb151",
+  "result": "skipped: outside DACH, US local utility",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d9a88b0d75bd",
+  "result": "skipped: duplicate of woolworths-2026-12 (financial impact only)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f76f4b9d0e70",
+  "result": "skipped: outside DACH, US regional health provider below 10 million",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "05468b4ef1e8",
+  "result": "skipped: outside DACH, French retailer, number not published",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dd775e0490a8",
+  "result": "skipped: outside DACH, small French school",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "1bd7585b6ae9",
+  "result": "skipped: small French business",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "00ba23ab79e8",
+  "result": "skipped: outside DACH, about 6,300 people, below neighbour-country threshold",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8a44625b03a0",
+  "result": "skipped: small French shop",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fc9030fd8df4",
+  "result": "skipped: outside DACH, US local utility",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7edd0935b9ce",
+  "result": "skipped: general statistics (ECB banking cyber incidents)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "252c4ea7788d",
+  "result": "skipped: opinion/preparedness, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "61465acba02c",
+  "result": "updated vodafonethree-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5c5e17e33f99",
+  "result": "skipped: duplicate of apache-software-foundation-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8ff11cb1ff6c",
+  "result": "skipped: outside DACH, US county court",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "354e6faed87a",
+  "result": "skipped: follow-up to assemblee-nationale-2026-12 about local French politicians, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "2469ff97f06e",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "03418851d9ee",
+  "result": "skipped: duplicate of xchanging-italy-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "253750e689e7",
+  "result": "skipped: duplicate of assemblee-nationale-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "930111fbdfef",
+  "result": "skipped: duplicate of lausanne-city-2026-12, no new facts",
+  "date": "2026-12-31"
  }
 ]

@@ -26045,9 +26045,9 @@
       "id": "vodafonethree-2026-12",
       "date": "2026-12-27",
       "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-31",
       "org": "VodafoneThree",
-      "title": "VodafoneThree: cyberattack gives access to limited details of fewer than 25,000 UK customers",
+      "title": "VodafoneThree: cyberattack exposes details of fewer than 25,000 UK customers, including some bank details",
       "country": "GB",
       "sector": "Telecom",
       "type": "data_breach",
@@ -26056,13 +26056,15 @@
       "records": 25000,
       "records_basis": "confirmed",
       "data_types": [
-        "limited customer details (not specified)"
+        "limited customer details (not specified)",
+        "bank details (some customers, per reports)"
       ],
-      "summary": "VodafoneThree, the UK mobile operator formed from the merger of Vodafone and Three, said on 27 December 2026 that it had been hit by a cyberattack in which attackers accessed limited information about some customers. According to reports, fewer than 25,000 UK customers are affected. The company has not said exactly which details were taken or how the attackers got in. Vodafone customers in Germany, Switzerland and Austria are not reported to be affected.",
-      "status_note": "Attack confirmed by the company; the figure of fewer than 25,000 customers is an upper limit given in reports.",
+      "summary": "VodafoneThree, the UK mobile operator formed from the merger of Vodafone and Three, said on 27 December 2026 that it had been hit by a cyberattack in which attackers accessed information about some customers. According to reports, fewer than 25,000 UK customers are affected, and for some of them bank details were among the exposed data. The company emailed affected customers a few days after detecting the attack; it has not said how the attackers got in. Vodafone customers in Germany, Switzerland and Austria are not reported to be affected.",
+      "status_note": "Attack confirmed by the company; the figure of fewer than 25,000 customers and the exposure of some bank details come from reports.",
       "advice": [
         "If you are a Vodafone or Three customer in the UK, watch for calls, texts or emails that mention your contract and ask for passwords, PINs or payment.",
-        "Never share one-time codes; contact the operator yourself through its app or the number on your bill."
+        "Never share one-time codes; contact the operator yourself through its app or the number on your bill.",
+        "Affected UK customers should check their bank statements for unfamiliar direct debits and report them to their bank."
       ],
       "sources": [
         {
@@ -26079,14 +26081,39 @@
           "name": "ms-aktuell",
           "url": "https://ms-aktuell.de/welt/vodafone-cyberangriff-27-12-2026/",
           "kind": "news"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+          "kind": "news"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://techradar.com/pro/vodafone-says-some-customer-details-exposed-in-hack-around-25-000-uk-users-affected-heres-what-we-know",
+          "kind": "news"
+        },
+        {
+          "name": "derStandard",
+          "url": "https://www.derstandard.at/story/3000000356012/vodafone-vor-weihnachten-von-cyberangriff-getroffen",
+          "kind": "news"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/digital/aktuelles/id_101595084/cyberangriff-auf-vodafone-datenleck-betrifft-kunden-in-grossbritannien.html",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-28",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-28",
           "change": "Added",
           "source": "https://www.yahoo.com/news/world/articles/vodafonethree-hit-cyberattack-uk-faces-180149036.html"
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Reports say bank details of some affected customers were exposed; title, summary and data types updated",
+          "source": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers"
         }
       ]
     },
@@ -27473,6 +27500,109 @@
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+        }
+      ]
+    },
+    {
+      "id": "tangerhuette-2026-10",
+      "date": "2026-10-13",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Stadt Tangerhütte",
+      "title": "Tangerhütte: town takes its online town hall offline after a suspected AI-driven cyberattack",
+      "country": "DE",
+      "place": {
+        "name": "Tangerhütte",
+        "lat": 52.4344,
+        "lon": 11.8072
+      },
+      "sector": "Government",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "The town of Tangerhütte in Saxony-Anhalt (district of Stendal) took its \"digital town hall\" web portal offline in October 2026 after it was attacked. The town and its IT service provider Innocon say the attack was largely carried out by AI software, and the town described it as the first AI-driven attack on a German municipality. According to the reports, the online services were unavailable for a while; whether residents' personal data was taken has not been reported.",
+      "status_note": "The attack and the shutdown of the portal come from the town and its IT provider via local and specialist press; the claim that it was AI-driven has not been independently checked, and the exact date of the attack is not given in the sources seen.",
+      "advice": [
+        "Use the town's online services only via the address you type in yourself, not via links in messages.",
+        "Be careful with letters or emails in the name of the town that ask for payments or personal data."
+      ],
+      "sources": [
+        {
+          "name": "Volksstimme",
+          "url": "https://www.volksstimme.de/lokal/tangerhuette/vorerst-offline-das-digitale-rathaus-in-tangerhutte-wurde-angegriffen-4320663",
+          "kind": "news"
+        },
+        {
+          "name": "Kommunal-EDV",
+          "url": "https://www.kommunal-edv.de/2026/10/13/tangerhuette-beansprucht-ersten-ki-gesteuerter-cyberangriff-auf-eine-deutsche-kommune-fuer-sich/",
+          "kind": "news"
+        },
+        {
+          "name": "KOMMUNAL",
+          "url": "https://kommunal.de/erster-ki-angriff-auf-deutsche-kommune-tangerhuette",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.kommunal-edv.de/2026/10/13/tangerhuette-beansprucht-ersten-ki-gesteuerter-cyberangriff-auf-eine-deutsche-kommune-fuer-sich/"
+        }
+      ]
+    },
+    {
+      "id": "wittenberg-net-2026-11",
+      "date": "2026-11-18",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "wittenberg-net",
+      "title": "wittenberg-net: IT attack disrupts telephone and internet services in Wittenberg",
+      "country": "DE",
+      "place": {
+        "name": "Lutherstadt Wittenberg",
+        "lat": 51.8666,
+        "lon": 12.6484
+      },
+      "sector": "Telecom",
+      "type": "disruption",
+      "status": "reported",
+      "confidence": 60,
+      "summary": "An IT attack on wittenberg-net, the local telecommunications and IT provider in Lutherstadt Wittenberg (Saxony-Anhalt), disrupted telephone and internet connections in the town in November 2026. According to the regional press, which relied on the dpa news agency, services were later restored. It has not been reported who was behind the attack or whether customer data was taken.",
+      "status_note": "Reported by the regional press and a specialist outlet; no detailed statement by the provider was found in the sources seen, and the exact date is approximate.",
+      "advice": [
+        "Be careful with calls or emails claiming to come from your internet provider that ask for passwords or payment.",
+        "If your connection fails again, check the provider's website or local news before calling numbers from messages."
+      ],
+      "sources": [
+        {
+          "name": "Volksstimme",
+          "url": "https://www.volksstimme.de/panorama/telefonie-und-internet-gestort-nach-it-angriff-in-wittenberg-4358944",
+          "kind": "news"
+        },
+        {
+          "name": "eGovernment",
+          "url": "https://www.egovernment.de/telefonie-und-internet-gestoert-nach-it-angriff-in-wittenberg-a-2412e904816488c7293fc1778d7f3fef/",
+          "kind": "news"
+        },
+        {
+          "name": "Kommunaler Notbetrieb",
+          "url": "https://kommunaler-notbetrieb.de/2026/11/18/it-dienstleister-wittenberg-net/",
+          "kind": "researcher"
+        },
+        {
+          "name": "Volksstimme",
+          "url": "https://www.volksstimme.de/panorama/nach-it-angriff-in-wittenberg-versorgung-wiederhergestellt-4358944",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.volksstimme.de/panorama/telefonie-und-internet-gestort-nach-it-angriff-in-wittenberg-4358944"
         }
       ]
     }
