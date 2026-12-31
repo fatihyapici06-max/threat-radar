@@ -4074,6 +4074,42 @@
         "Landtag Brandenburg still rests on one source (Tagesspiegel).",
         "No new dated official scam warning found (Watchlist Internet, Verbraucherzentrale searches); no scam alert, social draft, summary, HIBP or follow-up this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2026-12-31T20:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 24,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "totalenergies-be-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [
+        "totalenergies-be-2026-12"
+      ],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 11,
+        "left_open": 1
+      },
+      "problems": [
+        "Lead 'Cyberattaque du site de l'Assemblée nationale : des données personnelles de visiteurs potentiellement compromises' (Le Monde): no article URL in search results – assemblee-nationale-2026-12 not changed, lead left open.",
+        "French Interior Ministry: new attack on 24 December 2026 (work phones switched off as a precaution; La Libre/Belga, Generation NT, Econostrum) not added – neighbouring country without a number of people affected; owner may decide whether the French December wave should get its own entry.",
+        "ÖAW (Austrian Academy of Sciences) published an official notice to former staff about a data leak at an external service provider (oeaw.ac.at), but no date or details are visible in search results – not added yet; worth checking whether it is linked to the Matrix42 incident.",
+        "Mecklenburg-Vorpommern hospital ('erneut Cyberangriff auf Krankenhaus', Ärzteblatt; Nordkurier 'Schwerwiegende Datenpanne') still without a visible date – backfill candidate.",
+        "No new dated official scam warning found (Watchlist Internet, Verbraucherzentrale searches); no scam alert, social draft, summary or HIBP change this run (hourly runs)."
+      ]
     }
   ]
 }

@@ -4828,5 +4828,60 @@
   "id": "df4e9e79b47c",
   "result": "skipped: already covered in woolworths-2026-12",
   "date": "2026-12-31"
+ },
+ {
+  "id": "b1615634484a",
+  "result": "skipped: duplicate of cadastre-france-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4b87e2ba6325",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "dfd563aa1acb",
+  "result": "skipped: duplicate of anthropic-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b6890b780118",
+  "result": "skipped: follow-up to france-titres-permis-2026-12, no article URL in search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "aa15432d272b",
+  "result": "skipped: court case (ShinyHunters charges), not a new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8e5bf4ece056",
+  "result": "skipped: covered by dgfip-portals-2026-12 and france-titres-permis-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fd847bfda906",
+  "result": "skipped: outside DACH, no DACH impact (Belgian regional government, no data compromised)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ffc1ea308bce",
+  "result": "skipped: duplicate of xchanging-italy-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "450f3e716705",
+  "result": "skipped: general article, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "e0e19e9f86c9",
+  "result": "skipped: follow-up to france-titres-permis-2026-12, no article URL in search results",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a00a0c864b60",
+  "result": "skipped: duplicate of parcoursup-2026-12",
+  "date": "2026-12-31"
  }
 ]
