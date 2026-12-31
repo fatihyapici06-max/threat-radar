@@ -2633,5 +2633,50 @@
   "id": "930111fbdfef",
   "result": "skipped: duplicate of lausanne-city-2026-12, no new facts",
   "date": "2026-12-31"
+ },
+ {
+  "id": "307829aa9d74",
+  "result": "skipped: general outlook piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8483c0163ec5",
+  "result": "skipped: outside DACH, US university",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ed54f65e63f6",
+  "result": "skipped: commentary, no new incident with victims",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "3618caa8a75d",
+  "result": "skipped: attack prevented, no affected users reported; no new incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d1d26af9dc5a",
+  "result": "skipped: general government warning, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6bdcfdd54fb6",
+  "result": "skipped: outside DACH, US municipal utility",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6e25221610ce",
+  "result": "skipped: outside DACH, US regional hospital",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "fb616d414294",
+  "result": "skipped: outside DACH, Hong Kong broker",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b838eec647f3",
+  "result": "skipped: Italian banking IT consortium, number affected unknown and no second source after three runs",
+  "date": "2026-12-31"
  }
 ]

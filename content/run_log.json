@@ -3459,6 +3459,38 @@
         "Second sources: searched Gauting again – only the municipality's Amtsblatt PDFs, no second source.",
         "Scam warnings: no new dated official warning found in results; no alert added."
       ]
+    },
+    {
+      "at": "2026-12-31T04:05",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 41,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 9,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 9,
+        "left_open": 0
+      },
+      "problems": [
+        "ÖAW (Austrian Academy of Sciences): official notices say a cyberattack on an external payroll service provider exposed data of former staff (oeaw.ac.at, IMBA and GMI pages), but the provider's name and the date are not visible in search snippets – not added; owner may want to check whether it is a 2026 incident.",
+        "20min.ch ticker headline 'Hackerangriff auf Erotikplattform: Intime Daten könnten leaken' – platform not identifiable from snippets (the Pornhub/Mixpanel extortion found in searches dates from December 2025, before the tracker's start) – not added.",
+        "Consorzio Cse (Italian banking IT consortium) lead closed as skipped: still no customer number or second source.",
+        "Sotheby's CuckLeaks claim: still only on breach blogs, not added.",
+        "Scam warnings: no new dated official warning found in search results; no alert added (last alert 26 Dec)."
+      ]
     }
   ]
 }
