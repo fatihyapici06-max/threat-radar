@@ -3656,6 +3656,47 @@
         "Discovery: all incidents found in today's searches (Kelag, KFC Japan, Eurostar, adesso, toom/OBI, Moncucco, BDH-Klinik Greifswald) are already in the tracker. Yahoo Mail outage rechecked – Yahoo has still not published a cause.",
         "Second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
       ]
+    },
+    {
+      "at": "2026-12-31T09:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "gematik-2026-12",
+        "efteling-2026-12",
+        "linktree-2026-12"
+      ],
+      "updated": [
+        "nius-2026-12",
+        "deutz-serdia-2026-12",
+        "yodeck-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 40,
+        "left_open": 1
+      },
+      "problems": [
+        "Efteling (NL theme park) added because many visitors come from Germany; owner may want to confirm this fits the 'many DACH customers' rule.",
+        "Gematik: search snippets give only headlines; the exact data taken and whether Gematik itself issued a statement could not be read without opening pages – entry says 'reported by Gematik according to several outlets' with confidence 80.",
+        "Dr.Max online pharmacy breach (Romanian/Czech chain) skipped: no DACH presence and no number of affected people in search results.",
+        "Lead 'Major Cyberattack Costs Australia's Biggest Grocer $647M' left open (Woolworths follow-up; figure already handled in earlier runs).",
+        "Scam warnings: no new dated official warning found (Verbraucherzentrale Phishing-Radar, Watchlist Internet); last alert still 26 December.",
+        "Second sources, follow-ups, history backfill and HIBP not advanced this run (hourly runs; earlier runs today covered them)."
+      ]
     }
   ]
 }

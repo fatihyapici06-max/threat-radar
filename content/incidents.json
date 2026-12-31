@@ -1,6 +1,164 @@
 {
   "items": [
     {
+      "id": "linktree-2026-12",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Linktree",
+      "title": "Linktree warns users: contact details accessed through its Intercom support account",
+      "country": "AU",
+      "sector": "Software",
+      "type": "supply_chain",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "names",
+        "emails",
+        "contact details"
+      ],
+      "summary": "The link-in-bio service Linktree, used by millions of creators and businesses worldwide, has warned users that contact records were accessed through its account at the customer-support provider Intercom. According to reports, the access took place in July 2026, but Linktree was only told in December; the WordPress host Pressable was affected in the same way. Passwords are not reported to be affected. The number of affected users has not been published.",
+      "status_note": "Linktree informed users according to several outlets; the number of people affected was not published.",
+      "advice": [
+        "Be careful with emails claiming to come from Linktree or Intercom support, especially ones asking you to log in or verify your account.",
+        "Turn on two-factor authentication for your Linktree account."
+      ],
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/technology/cyber-security/linktree-and-pressable-say-contact-records-were-taken-through-intercom-in-july-and-they-were-only-told-in-december/",
+          "kind": "news"
+        },
+        {
+          "name": "Gadget Bond",
+          "url": "https://gadgetbond.com/intercom-data-breach-2026/",
+          "kind": "news"
+        },
+        {
+          "name": "Matthias Petrat",
+          "url": "https://www.matthias-petrat.com/datenleck-linktree-intercom/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://businessupturn.com/technology/cyber-security/linktree-and-pressable-say-contact-records-were-taken-through-intercom-in-july-and-they-were-only-told-in-december/"
+        }
+      ]
+    },
+    {
+      "id": "efteling-2026-12",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Efteling",
+      "title": "Efteling confirms hackers stole personal data of theme park visitors and employees",
+      "country": "NL",
+      "sector": "Other",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "data_types": [
+        "names",
+        "contact details"
+      ],
+      "summary": "The Dutch theme park Efteling, which is also popular with visitors from Germany, has confirmed that hackers broke into its systems around 21 December 2026 and stole personal data of visitors and employees. According to reports, financial data and passwords were not affected. Efteling has published information about the incident on its website; how many people are affected has not been published.",
+      "status_note": "Confirmed by Efteling; the exact data and number of people affected were not published.",
+      "advice": [
+        "If you have booked tickets or stays at Efteling, be careful with emails, SMS or calls in the park's name, especially about refunds, prizes or payments.",
+        "Do not enter card details via links in such messages – open the Efteling website or app yourself."
+      ],
+      "sources": [
+        {
+          "name": "Efteling",
+          "url": "https://www.efteling.com/nl/pers/belangrijke-informatie-over-een-data-incident/",
+          "kind": "official"
+        },
+        {
+          "name": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/2026/12/hackers-steal-personal-data-from-efteling-theme-park/",
+          "kind": "news"
+        },
+        {
+          "name": "Security.NL",
+          "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek,+persoonsgegevens+bezoekers+gestolen",
+          "kind": "news"
+        },
+        {
+          "name": "ITdaily",
+          "url": "https://itdaily.com/news/security/efteling-hack-visitor-data-stolen/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.efteling.com/nl/pers/belangrijke-informatie-over-een-data-incident/"
+        }
+      ]
+    },
+    {
+      "id": "gematik-2026-12",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "org": "Gematik",
+      "title": "Gematik: attackers accessed internal IT on Christmas Eve, partner contact details viewed",
+      "country": "DE",
+      "place": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "sector": "Healthcare",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "names",
+        "contact details"
+      ],
+      "summary": "Gematik, the national agency in Berlin responsible for Germany's health-data network (electronic patient record, e-prescription), reported unauthorised access to its internal IT systems on Christmas Eve 2026. According to specialist media, the attackers viewed and may have copied contact details of partners and business contacts. Reports do not mention patient data or the electronic patient record itself being affected. The number of people affected has not been published.",
+      "status_note": "Reported by Gematik according to several outlets; details of the data and the number of people affected were not published.",
+      "advice": [
+        "If you work with Gematik as a partner or supplier, expect phishing emails or calls that use your name and refer to Gematik.",
+        "Do not open attachments or links in unexpected messages claiming to come from Gematik; check them through a known contact."
+      ],
+      "sources": [
+        {
+          "name": "Apotheke Adhoc",
+          "url": "https://www.apotheke-adhoc.de/nachrichten/detail/e-health/gematik-hackerangriff-an-heiligabend/",
+          "kind": "news"
+        },
+        {
+          "name": "Caschys Blog",
+          "url": "https://stadt-bremerhaven.de/gematik-unbefugter-zugriff-auf-interne-it-kontaktdaten-eingesehen/",
+          "kind": "news"
+        },
+        {
+          "name": "it-daily.net",
+          "url": "https://www.it-daily.net/shortnews/datenabfluss-bei-der-gematik",
+          "kind": "news"
+        }
+      ],
+      "checked": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added",
+          "source": "https://www.apotheke-adhoc.de/nachrichten/detail/e-health/gematik-hackerangriff-an-heiligabend/"
+        }
+      ]
+    },
+    {
       "id": "zoho-2026-12",
       "date": "2026-12-30",
       "first_seen": "2026-12-31",
@@ -5614,7 +5772,7 @@
       ],
       "first_seen": "2026-12-21",
       "updated": "2026-12-24",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "place": {
         "name": "Berlin",
         "lat": 52.52,
@@ -6658,7 +6816,7 @@
           "kind": "researcher"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-21",
@@ -26345,7 +26503,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "history": [
         {
           "date": "2026-12-28",

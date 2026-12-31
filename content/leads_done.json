@@ -2908,5 +2908,205 @@
   "id": "2156b962d8f2",
   "result": "skipped: no article URL or second source found in search results in two runs (only the news.google.com link)",
   "date": "2026-12-31"
+ },
+ {
+  "id": "c7c1dc6d7b41",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "79b637fb20df",
+  "result": "added gematik-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "8a9b80be8f2b",
+  "result": "skipped: Dr.Max pharmacy chain (RO/CZ/SK/PL/IT), no DACH presence, number affected unknown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "603c4bc36b19",
+  "result": "skipped: Dr.Max pharmacy chain (RO/CZ/SK/PL/IT), no DACH presence, number affected unknown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "53db5cfd7c3a",
+  "result": "skipped: outside DACH, New Caledonia government",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "49b1f4ea2ef8",
+  "result": "added efteling-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "70c7c778e6d4",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "cc81d3654f54",
+  "result": "skipped: Luxembourg geoportal outage, under 1 million affected, no DACH impact",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f229c3425157",
+  "result": "skipped: advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "7c172b1a16f3",
+  "result": "skipped: duplicate of magic-pass-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5ed00fbd689e",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d122300a1911",
+  "result": "skipped: advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a2d1547452bc",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "0cc5760b2f53",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c200fd3ef710",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "707f7881898d",
+  "result": "skipped: already covered by woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "49d14429745b",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "19b8b35279f1",
+  "result": "skipped: Logitech/Clop incident dates from November 2025, before tracker period",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "304ee204531b",
+  "result": "skipped: duplicate of assemblee-nationale-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "ed88d377dc0a",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "28e87e58d57b",
+  "result": "skipped: outside DACH, US state courts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "df4e684abaf1",
+  "result": "skipped: outside DACH, US state courts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "163e9384ec46",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "5d8ff8122efe",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f657be9cb9c2",
+  "result": "skipped: duplicate of transa-2026-12, background piece",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "263f88293c88",
+  "result": "skipped: already covered by woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c05653d90413",
+  "result": "skipped: already covered by woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "b9ef54edf7c6",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "4e01ba46078d",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "233cae266c37",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "6e924a9fd008",
+  "result": "skipped: outside DACH, French retailer without stores here, number affected unknown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "c1301bd6a5ef",
+  "result": "added linktree-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "734d1c0140fb",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "cedb76c4c8d7",
+  "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d3c76d17d820",
+  "result": "skipped: already covered by woolworths-2026-12, no new facts",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "a7b25cd1f8dd",
+  "result": "skipped: duplicate of zoho-2026-12",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "577be7398109",
+  "result": "skipped: outside DACH, investing platform not named, no DACH impact shown",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d0994f710abd",
+  "result": "skipped: outside DACH, US college (law-firm notice)",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "f8fe3a9624e6",
+  "result": "skipped: government warning or advice piece, not an incident",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "d29c8eb9deee",
+  "result": "skipped: already covered by cleverreach-2026-12 (GGZ Graz named)",
+  "date": "2026-12-31"
  }
 ]
