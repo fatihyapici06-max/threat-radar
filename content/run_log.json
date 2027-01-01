@@ -4861,6 +4861,43 @@
         "ÖAW notice on a data leak at an external service provider is visible in search results but without date or details – not added; owner may want to check it (possibly linked to matrix42-2026-12).",
         "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T18:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "kuehne-nagel-2027-01",
+        "adecco-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 46,
+        "left_open": 0
+      },
+      "problems": [
+        "Kühne+Nagel added as reported: only nau.ch and finanzen.ch headlines (probably the same AWP wire) appeared in search results; no company statement, no details on data or shipments. Recheck next run and upgrade to confirmed once K+N comments.",
+        "Adecco (Zürich) was missing from the tracker although its 23 Dec 2026 investigation was reported by nau.ch, cash.ch and swissinfo. Added as confirmed based on the Belgian data leak (about 60,000 people, per Belgium Now); the Falcon group-wide claim is not confirmed. Whether Swiss/DACH candidates are affected is unknown – recheck.",
+        "Accor: a French leak blog (FrenchBreaches) says booking data was exposed; no corroboration in search results – not added, recheck.",
+        "Prada 8.7 million-row claim: still no article URL in search results – not added.",
+        "TUI: a stock blog headline says the hackers came in via a service provider; no article URL found – tui-airways-2026-12 not changed.",
+        "Lead entries for Michelin, Plaud, A2A, Cucinelli, Foxit and France Titres were follow-up headlines only; their search results gave no new facts, so those entries were left unchanged.",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json, ÖAW service-provider notice."
+      ]
     }
   ]
 }

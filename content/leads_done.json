@@ -1,235 +1,5 @@
 [
   {
-    "id": "2895e0c32818",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f9addba93179",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0209e7c34d35",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5f01138ebb90",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "90829bab6095",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "52ce6448e9bc",
-    "result": "added fujifilm-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cab788a64b2c",
-    "result": "skipped: opinion piece",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "07de1bf631bd",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ac2952550eed",
-    "result": "added sap-github-2026-11",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8f1173221171",
-    "result": "skipped: only aggregator copy found, no detail",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4e62bc7b932f",
-    "result": "skipped: Princess Cruises phishing, US brand little known in DACH",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "83c8f12c85d2",
-    "result": "skipped: French gym chains, out of scope (<1M, not known in DACH)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "92b2d5adaff4",
-    "result": "skipped: French bank alert, scope/details unclear",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e168197ff16e",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "76540923ee6f",
-    "result": "skipped: Monoprix, French retailer, number not published, not known in DACH",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c977bf10098d",
-    "result": "skipped: no details beyond aggregator copies",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "156fc1792fec",
-    "result": "skipped: French fine-payment service, suspected attack only",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bef176d21380",
-    "result": "updated google-gemini-code-theft-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4a3cb9781f11",
-    "result": "skipped: French fine-payment service, suspected attack only",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c93a19735a56",
-    "result": "skipped: Spanish authority, outside scope rules",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6a4b13021575",
-    "result": "added stadtwerke-achim-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "64b480ccf30d",
-    "result": "added apache-software-foundation-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "950236b97de0",
-    "result": "skipped: French gym chain, out of scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5cc95afda70f",
-    "result": "skipped: Italian utility, number affected unknown",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "efe7828ef2cb",
-    "result": "skipped: Maltese bank, outside scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7f7969552f0a",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "03a31f78aa1f",
-    "result": "skipped: Spanish authority, outside scope rules",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ee74134e15ed",
-    "result": "skipped: Spanish authority, outside scope rules",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ee7d28a4db51",
-    "result": "added citrix-cloud-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "992017c4168c",
-    "result": "skipped: local French parking-fine system",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d481da56662b",
-    "result": "skipped: Bank of Italy staff data (730 people), below scope threshold",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "62649324983c",
-    "result": "skipped: Bank of Italy staff data, below scope threshold",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "90390789b548",
-    "result": "skipped: Maltese bank, outside scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ecae6beff846",
-    "result": "skipped: French gym chain, out of scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7df9544214d9",
-    "result": "skipped: Maltese bank, outside scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "411442184b07",
-    "result": "skipped: French gym chain, out of scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ed66f95b4aa9",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f5510a080cbd",
-    "result": "skipped: Spanish authority, outside scope rules",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c60ea767ce7f",
-    "result": "updated google-gemini-code-theft-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "397410f42da2",
-    "result": "added apache-software-foundation-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1d3ec257d984",
-    "result": "skipped: Monoprix, out of scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ca0a9db42c7f",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7831b2deea97",
-    "result": "skipped: Monoprix, out of scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4b21146470c2",
-    "result": "added apache-software-foundation-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c124b3796a40",
-    "result": "skipped: Bank of Italy staff data, below scope threshold",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "881443c361a0",
-    "result": "skipped: Funko, still only one source",
-    "date": "2026-12-30"
-  },
-  {
     "id": "0e1b78ea01e1",
     "result": "skipped: service provider of the city of Minden, no detail found to match or add",
     "date": "2026-12-30"
@@ -4997,6 +4767,236 @@
   {
     "id": "93f692840975",
     "result": "skipped: outside DACH, no DACH impact (Bolzano municipal portal; South Tyrol scope still open for owner)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a071c37f2348",
+    "result": "skipped: US settlement, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5488dd1ecc2d",
+    "result": "added kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3d02ad03410b",
+    "result": "skipped: US state, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e8bf1f0d4963",
+    "result": "added kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "94c45a10c12d",
+    "result": "skipped: French motorway operator, supplier data only, no DACH impact shown",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7829ecd9e9d9",
+    "result": "skipped: US state, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ffb0f4e1c555",
+    "result": "skipped: single leak blog, no corroboration in search results (recheck)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "47e6831d2f6d",
+    "result": "skipped: follow-up headline on tracked michelin-2027-01, no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8333a4007473",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e7c33fd3af8a",
+    "result": "skipped: French motorway operator, supplier data only, no DACH impact shown",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "91f0035b3663",
+    "result": "skipped: Romanian retailer, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "58a432f031ed",
+    "result": "skipped: Romanian retailer, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2bae19f98609",
+    "result": "skipped: Romanian retailer, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7885b96f424a",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0bf8167b65f7",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "56be8dc07781",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "65a590165f85",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ccc1e29d523e",
+    "result": "skipped: feature about hacktivist, not a new incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8fa1777fd95e",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9815bcea8820",
+    "result": "skipped: disputed LockBit claim on Italian postal service, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3d0d7bad9b97",
+    "result": "skipped: follow-up headline on tracked plaud-2026-12, no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c21307ab319b",
+    "result": "updated michelin-2027-01 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0299e67d6131",
+    "result": "skipped: French accounting firm, 20,000 clients, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f75e980e011b",
+    "result": "updated plaud-2026-12 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cdf3112faf3d",
+    "result": "skipped: US feature, not an incident in scope",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "adf1b0316e86",
+    "result": "skipped: US court, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "53d1ff0316f7",
+    "result": "skipped: Turkey, under 10 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b24db3a38ae5",
+    "result": "skipped: small SaaS, no DACH impact shown",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "09af02ca073b",
+    "result": "skipped: no DACH impact shown",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "84e21a52b985",
+    "result": "skipped: Turkish platform, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "80b82a1414a6",
+    "result": "skipped: Prada 8.7M-row claim still without article URL in search results (recheck)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "69618bb400a3",
+    "result": "updated plaud-2026-12 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c066c96b53db",
+    "result": "skipped: US state, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8e691b73091c",
+    "result": "skipped: exploit-kit research, not an incident with a victim",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "813cb8db2eec",
+    "result": "skipped: US local, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "267a356ed1fd",
+    "result": "skipped: follow-up headline on tracked france-titres-permis-2026-12, no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0efd20c3815d",
+    "result": "skipped: follow-up headline on tracked a2a-2026-12, no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "22ea7b556011",
+    "result": "updated cucinelli-2026-12 (already tracked)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e7759525ed8f",
+    "result": "skipped: French town website, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d349f3dd9c77",
+    "result": "skipped: Irish bank, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7ad00a190a08",
+    "result": "skipped: Australia, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "04f1ad4d97cb",
+    "result": "skipped: market reaction to tracked google-gemini-code-theft-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "58ba150dfe9f",
+    "result": "skipped: US local, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "101059c78493",
+    "result": "skipped: follow-up headline on tracked foxit-2026-12, no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "719d0e95956b",
+    "result": "skipped: US hospital, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "448e44fa7be9",
+    "result": "skipped: TUI service-provider detail from one stock blog, no article URL in search results – tui-airways-2026-12 unchanged",
     "date": "2027-01-01"
   }
 ]

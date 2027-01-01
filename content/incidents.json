@@ -29539,6 +29539,112 @@
           "source": "https://cybersecuritynews.com/zapier-data-breach/"
         }
       ]
+    },
+    {
+      "id": "kuehne-nagel-2027-01",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Kühne+Nagel",
+      "title": "Kühne+Nagel: Swiss logistics group reported to be hit by a cyberattack",
+      "country": "CH",
+      "place": {
+        "name": "Schindellegi",
+        "lat": 47.1726,
+        "lon": 8.7136
+      },
+      "sector": "Logistics",
+      "type": "intrusion",
+      "status": "reported",
+      "confidence": 65,
+      "summary": "Kühne+Nagel, one of the world's largest logistics and freight companies, based in Schindellegi in the canton of Schwyz, has been hit by a cyberattack, according to Swiss financial news reports on 1 January 2027. French-language reports say an investigation is under way. It is not yet known which systems are affected, whether data was taken, whether shipments are delayed or who is behind the attack.",
+      "status_note": "Reported by Swiss financial news outlets; no statement from Kühne+Nagel was visible in search results yet. Impact on data and shipments is not known.",
+      "sources": [
+        {
+          "name": "nau.ch",
+          "url": "https://www.nau.ch/news/wirtschaft/kuhnenagel-von-cyberangriff-betroffen-67220730",
+          "kind": "news"
+        },
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne+nagel-von-cyberangriff-betroffen-1036858474",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after Swiss financial news reported the cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "adecco-2026-12",
+      "date": "2026-12-23",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Adecco",
+      "title": "Adecco investigates possible cyberattack after data leak in Belgium and hacker claims",
+      "country": "CH",
+      "place": {
+        "name": "Zürich",
+        "lat": 47.3769,
+        "lon": 8.5417
+      },
+      "sector": "Other",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": "Falcon (claimed)",
+      "records": 60000,
+      "records_basis": "confirmed",
+      "data_types": [
+        "names",
+        "contact details",
+        "bank account numbers"
+      ],
+      "summary": "The staffing group Adecco, based in Zürich, said on 23 December 2026 that it is investigating a possible cyberattack after a group calling itself Falcon claimed to have stolen data. Earlier in December, according to Belgian reports, Adecco confirmed a data leak at its Belgian business affecting about 60,000 people, including bank account numbers; Spanish outlet Escudo Digital also reports a breach in France. Adecco has not said whether job seekers or temporary workers in Switzerland, Germany or Austria are affected.",
+      "status_note": "The Belgian data leak is confirmed by Adecco according to Belgian reports; the group-wide attack claimed by Falcon is still being investigated and not confirmed.",
+      "advice": [
+        "If you are registered with Adecco, be wary of emails, SMS or calls that refer to Adecco and ask for bank details, ID documents or payments.",
+        "Check your bank statements for direct debits or transfers you do not recognise.",
+        "Never pay a fee to get a job offer – reputable staffing agencies do not ask candidates for money."
+      ],
+      "sources": [
+        {
+          "name": "nau.ch",
+          "url": "https://www.nau.ch/news/wirtschaft/adecco-untersucht-moglichen-cyberangriff-67218925",
+          "kind": "news"
+        },
+        {
+          "name": "cash.ch",
+          "url": "https://www.cash.ch/news/top-news/adecco-untersucht-moglichen-cyberangriff-994736",
+          "kind": "news"
+        },
+        {
+          "name": "swissinfo.ch",
+          "url": "https://www.swissinfo.ch/ita/adecco-forse-nel-mirino-di-attacco%3a-hacker-rivendicano-furto-dati/92590390",
+          "kind": "news"
+        },
+        {
+          "name": "Belgium Now",
+          "url": "https://belgium-now.com/2026/12/15/adecco-data-leak-60000-people-affected/",
+          "kind": "news"
+        },
+        {
+          "name": "Escudo Digital",
+          "url": "https://www.escudodigital.com/en/cybersecurity/adecco-investigates-falcon-cyberattack-following-data-breaches-in-france-and-belgium.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added during coverage check: Adecco investigation reported on 23 December 2026 was not yet in the tracker"
+        }
+      ]
     }
   ]
 }
