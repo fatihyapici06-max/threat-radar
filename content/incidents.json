@@ -29091,6 +29091,117 @@
           "source": "https://hallespektrum.de/aktuelles/datenpanne-bei-havag-dienstleister-e-mail-adressen-von-app-nutzern-abgerufen/481436/"
         }
       ]
+    },
+    {
+      "id": "foxit-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Foxit",
+      "title": "Foxit confirms coordinated cyberattack on its systems through a flaw in its business Admin Console",
+      "country": "US",
+      "sector": "Software",
+      "type": "vulnerability_exploitation",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "login credentials",
+        "customer account data"
+      ],
+      "summary": "Foxit, the maker of the widely used Foxit PDF Reader and PDF Editor, published a notice on 31 December 2026 saying its systems were hit by a coordinated cyberattack. According to the notice and reports on it, attackers used a security flaw in the cloud Admin Console, which companies use to manage their Foxit licences and users, and got access to credentials stored there. Foxit says it has fixed the flaw and is informing affected customers; how many customers are affected has not been published.",
+      "status_note": "The attack is confirmed by Foxit's own press release. The number of affected customers and the exact data concerned are not yet known.",
+      "advice": [
+        "If your company manages Foxit licences through the Foxit Admin Console, check the console's activity log and reset the passwords and access keys stored there.",
+        "If you have a Foxit account, change its password, especially if you use the same password elsewhere.",
+        "Be wary of e-mails about Foxit licences, invoices or security updates that ask you to log in or download something – only install updates from within the program or foxit.com."
+      ],
+      "sources": [
+        {
+          "name": "Foxit via Business Wire (French version)",
+          "url": "https://www.businesswire.com/news/home/20261231170538/fr?feedref=JjAwJuNHiystnCoBq_hl-V2wqxRmnpgZtOypyHtjMYiqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu4s9L7CzgBlYMXxVoyWhzlQ",
+          "kind": "official"
+        },
+        {
+          "name": "Archyde",
+          "url": "https://www.archyde.com/foxit-discloses-cyberattack-exploiting-vulnerability-access-credentials/",
+          "kind": "news"
+        },
+        {
+          "name": "Rescana",
+          "url": "https://www.rescana.com/post/foxit-admin-console-cross-tenant-message-bus-flaw-exposes-customer-notifications-review-activity-now",
+          "kind": "researcher"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.businesswire.com/news/home/20261231170538/fr?feedref=JjAwJuNHiystnCoBq_hl-V2wqxRmnpgZtOypyHtjMYiqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu4s9L7CzgBlYMXxVoyWhzlQ"
+        }
+      ]
+    },
+    {
+      "id": "plaud-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Plaud",
+      "title": "Plaud: intruder accessed customer voice recordings and AI transcripts",
+      "country": "SG",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "audio recordings",
+        "transcripts",
+        "AI summaries"
+      ],
+      "summary": "Plaud, which sells AI voice recorders and note-taking apps that are also popular in Switzerland, Germany and Austria, has told customers that an intruder got into its cloud storage and accessed customer recordings and the transcripts its AI made from them. Reports say the stored files were held in Plaud's Amazon cloud storage and that the company took about 16 days to inform customers. How many users and recordings are affected has not been published.",
+      "status_note": "The break-in and access to recordings and transcripts are confirmed by Plaud, according to several reports; the number of affected users is not known.",
+      "advice": [
+        "If you use a Plaud device or app, look for a message from Plaud and check in your account which recordings you stored in the cloud.",
+        "Think about what was said in your recordings – if they contained bank details, passwords or health information, change those passwords and warn the people concerned.",
+        "Change your Plaud password and turn on two-factor login if available.",
+        "Be wary of messages that quote from your meetings or calls and ask for money or logins – they may use the stolen recordings."
+      ],
+      "sources": [
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/plaud-says-an-intruder-accessed-customer-recordings-and-ai-transcripts/",
+          "kind": "news"
+        },
+        {
+          "name": "Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/ai-start-plaud-runs-note-023300041.html",
+          "kind": "news"
+        },
+        {
+          "name": "MACCUS",
+          "url": "https://maccus.fr/en/plaud-breach/",
+          "kind": "news"
+        },
+        {
+          "name": "TechNewsReel",
+          "url": "https://technewsreel.com/software-and-development/plaud-ai-confirms-breach-of-aws-cloud-storage-exposing-user-recordings",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://startupfortune.com/plaud-says-an-intruder-accessed-customer-recordings-and-ai-transcripts/"
+        }
+      ]
     }
   ]
 }

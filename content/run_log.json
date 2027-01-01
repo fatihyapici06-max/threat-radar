@@ -4486,6 +4486,41 @@
         "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister'; Plaud (no statement or second source); Suez/French Interior Ministry scope decision.",
         "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, holiday; results stale)."
       ]
+    },
+    {
+      "at": "2027-01-01T07:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 21,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [
+        "foxit-2026-12",
+        "plaud-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 23,
+        "left_open": 0
+      },
+      "problems": [
+        "Plaud added as confirmed: several outlets (Startup Fortune, Yahoo News Singapore, MACCUS) report Plaud told customers an intruder accessed recordings and transcripts. Country set to SG based on the Yahoo Singapore report – owner may want to check Plaud's legal seat. Plaud's own support notice (support.plaud.ai, FR) was seen only as a title and is not cited.",
+        "Foxit added as confirmed from its own Business Wire press release (31 Dec 2026); the English release URL appeared only as http, so the https French version of the same release is cited.",
+        "derStandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' still shows only its headline in search results – not added (thin). woom press release still undated – needs a human look.",
+        "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister'; Suez/French Interior Ministry scope decision.",
+        "No official scam warnings, second sources, follow-ups, HIBP, summaries or social drafts this run (hourly runs; New Year's Day results mostly stale). Foxit and Plaud have no published victim counts, so no social drafts."
+      ]
     }
   ]
 }

@@ -1,120 +1,5 @@
 [
   {
-    "id": "7882391998fe",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "495d1f91ffb2",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2b220056903b",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3ace10e842ab",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "eb74741fb5de",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "532c8ec96069",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "02802ac03893",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7bff74ace3b2",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "006ff467e1f0",
-    "result": "updated cleverreach-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cac61deaa7a4",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "697a747b23e7",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "207583f55c86",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "63866d4e9162",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "79003cb33c03",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b3ef6959c9a3",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e2034d0e1645",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b74816a904d9",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bb862bc439fa",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "569e53aff157",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fe073a3cf7d6",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d96331578422",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "53f3d36b3c20",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a2ff472c9ae3",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "4f5be1bcfe53",
     "result": "skipped: out of scope, general/opinion piece or not a new incident",
     "date": "2026-12-30"
@@ -4997,6 +4882,121 @@
   {
     "id": "db7ee9aea5d0",
     "result": "skipped: no reputable outlet reports a new Stryker demand; existing entry stryker-2026-03",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ab9445dc792a",
+    "result": "skipped: already tracked (france-titres-permis-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9c0594137775",
+    "result": "skipped: outside DACH, no DACH impact (US hospital)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "61d8435cae50",
+    "result": "added foxit-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "424bbf6a1d13",
+    "result": "added foxit-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f56ff89f9ad2",
+    "result": "added foxit-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d1b29db182f5",
+    "result": "skipped: outside DACH, no DACH impact (Korean university)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1920bc02dceb",
+    "result": "skipped: general statistics",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4fb8c0781db1",
+    "result": "skipped: no incident found for this headline (general ransomware article)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "443fbb272066",
+    "result": "skipped: already tracked (xchanging-italy-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4dfd34c5bb43",
+    "result": "skipped: already tracked (xchanging-italy-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "074fd24c4098",
+    "result": "added plaud-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cbff8257eb14",
+    "result": "skipped: French city website defacement, under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b0c33a603c50",
+    "result": "skipped: French city website defacement, under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7d38ac74899a",
+    "result": "skipped: weekly roundup; FBI breach already tracked (fbi-hr-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "01d3a88dc14d",
+    "result": "skipped: weekly roundup; FBI breach already tracked (fbi-hr-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6b80b9776655",
+    "result": "skipped: already tracked (france-titres-permis-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d832d4655258",
+    "result": "skipped: outside DACH, no DACH impact (Alberta government)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0ea8ae057ca8",
+    "result": "skipped: outside DACH, no DACH impact (US utility)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "43967a231b04",
+    "result": "skipped: general policy news",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "29f36d165ed9",
+    "result": "skipped: outside DACH, no DACH impact (US county court)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c78eb4f9fa6a",
+    "result": "skipped: outside DACH, no DACH impact (US county court)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "37403704513e",
+    "result": "skipped: already tracked (zoho-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0f9ea4b94755",
+    "result": "skipped: attribution already covered in parcoursup-2026-12 / france-titres-permis-2026-12",
     "date": "2027-01-01"
   }
 ]
