@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T02:05+00:00",
+ "updated": "2027-01-01T02:06+00:00",
  "feeds": {
   "Google News CH (de)": 59,
-  "Google News CH (fr)": 28,
-  "Google News CH (it)": "error: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+  "Google News CH (fr)": 30,
+  "Google News CH (it)": 32,
   "Google News DE": 31,
   "Google News AT": 12,
   "Google News world (en)": 6,
@@ -39,6 +39,15 @@
    "published": "2027-01-01T00:43+00:00",
    "found": "2027-01-01T02:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNUp4c25mdkVhbjhPc0pMTXhmQ1ljS2prcjZyTEJPaW9HVzZBMUljb19FY0hhTmRUd3NsZXdXcU1BSS1nT1YtV1VjLVJkeHcxeTYyNS0wX3lpNms3UGExUXVTTTlLVWktb0ltM3dDMERUWUFLMm1KQ0d2MUxrOU80Wi1Xd0Z2Q05EN1MwUXBaRHE4dl9fVHM3YjRZejNNLVBaSzk1WldEUEFHazA0aS1lZHNMMWVlWDYzeUVYb2NCeGxMYy14Y2Z3aWlNclZJa19H?oc=5"
+  },
+  {
+   "id": "db7ee9aea5d0",
+   "title": "Des pirates réclament 15 millions de dollars à Stryker, un géant qui équipe les hôpitaux français",
+   "outlet": "FrenchBreaches",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T00:40+00:00",
+   "found": "2027-01-01T02:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdThxdnN3U0hsd2R0OE1pcGs1UmV5RkllYmhpMDZBMDB4ZmlwRHZuaXZGYXk3cU5aN1I3eEQ5blRLdkhHczNaM1RfNWpQOUtDem5TSllweHhWWjhfcjdQUDRpbnBGSU9mLUx4MnJlUVFWYjJKZVV5X3ZuazkyMUt1Y05haUFlc0RudS1MVWotMEdaczdfQmc?oc=5"
   },
   {
    "id": "724dbb064f57",
@@ -3603,15 +3612,6 @@
    "published": "2026-12-31T09:58+00:00",
    "found": "2026-12-31T10:07+00:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTzdQQ2JKWDBpRTJIOUp0a1k5NEFua2gyZVNraFVUNkw2RGt6WUJTdEZDa0QwTGo4Q2MxSUFibk1ESUdvNm01T2dEOXNlSDNUS2xQQllvcGFxNVNPZzNZUmwtYS1GTjVaVndfQkVqQjVlaFFXVlVDU2hyc3hUQk1kclIyQWl2RHdkeFJsSXY4azRub1prNWhfUnZzS0RHR0VnbUM5QlY4UkxLdElhUEFaWDZwXzV6SUVUeUhz?oc=5"
-  },
-  {
-   "id": "29f63ccac385",
-   "title": "Brunello Cucinelli oggetto di una richiesta di riscatto dopo un attacco informatico",
-   "outlet": "MarketScreener Italia",
-   "feed": "Google News CH (it)",
-   "published": "2026-12-31T09:57+00:00",
-   "found": "2026-12-31T11:07+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmtHdkMxUlBEcVpJUElGM2pHR0VfR3V2NEx1SDdJZ0ZsWWxuLUFyWFlPWENzZXpybGhWaS1ScEhNUzhlMUJiQXh4azRFenNUSTVkTjd1SmZIMUlnSHB5b0dDQnRkZmwwTjJ2TDhoa2g4bnRQTDFOQ2JhQVVTcTZhc3h2UHI1MUpwWXZoSGtMQ3hSc21ORUFoYUo5WWs2RDItQjBZam1LcTNJb2lqQXJZLTRJTU5sVFp0bEFkUnNITkMxRFZFa2NTQmcyd2syYlhRT1NwOA?oc=5"
   }
  ]
 }
