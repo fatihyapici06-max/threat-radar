@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "michelin-2027-01",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Michelin",
+      "title": "Michelin confirms cybersecurity incident affecting part of its information systems",
+      "country": "FR",
+      "sector": "Manufacturing",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 85,
+      "summary": "French tyre maker Michelin announced on 1 January 2027 that it is dealing with a cybersecurity incident affecting part of its information systems. The company said it isolated the affected systems and took protective measures, which according to reports may disrupt some of its operations for a while. Michelin has not said who is behind the attack, whether data was taken or whether its plants are affected. Michelin has large sites in Germany and sells tyres across Switzerland, Germany and Austria.",
+      "status_note": "Confirmed by Michelin in a press release. Whether data was taken and how long operations are affected is not yet known.",
+      "sources": [
+        {
+          "name": "Michelin (GlobeNewswire press release)",
+          "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+          "kind": "official"
+        },
+        {
+          "name": "Michelin (GlobeNewswire, French)",
+          "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/fr/michelin-information-relative-%C3%A0-un-incident-de-cybers%C3%A9curit%C3%A9.html",
+          "kind": "official"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/michelin-information-concerning-cybersecurity-incident-141500376.html",
+          "kind": "news"
+        },
+        {
+          "name": "Daily Economic",
+          "url": "https://cn.dailyeconomic.com/en/2027/01/01/michelin-suffers-cybersecurity-incident-protective-measures-may-disrupt-some-operations.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+        }
+      ]
+    },
+    {
       "id": "staatsbad-nenndorf-2027-01",
       "date": "2027-01-01",
       "first_seen": "2027-01-01",
@@ -28977,9 +29022,9 @@
       "id": "landtag-brandenburg-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "org": "Landtag Brandenburg",
-      "title": "Landtag Brandenburg: state parliament switches off part of its online services after New Year's Eve cyberattack",
+      "title": "Landtag Brandenburg and other German state parliaments: online services switched off after suspected cyberattack on an IT service provider",
       "country": "DE",
       "place": {
         "name": "Potsdam",
@@ -28990,8 +29035,8 @@
       "type": "disruption",
       "status": "reported",
       "confidence": 70,
-      "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. According to the report, the step was taken to protect the parliament's systems while the incident is examined. Which services are affected for how long, who is behind the attack and whether any data was taken has not been published.",
-      "status_note": "Reported by the Tagesspiegel and by the news agency dpa (also published by Handelsblatt and DIE ZEIT) as a suspected cyberattack; no statement from the Landtag itself found in search results yet. Whether data was taken is not known.",
+      "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. On 1 January 2027 heise and derStandard reported that several German state parliaments are affected, and the taz reported that the attack may have hit an IT service provider that works for the parliaments. Which parliaments and services are affected for how long, who is behind the attack and whether any data was taken has not been published.",
+      "status_note": "Reported by the Tagesspiegel, dpa, heise, derStandard and the taz as a suspected cyberattack; no statement from the parliaments or the service provider found in search results yet. Whether data was taken is not known.",
       "sources": [
         {
           "name": "Tagesspiegel",
@@ -29007,6 +29052,21 @@
           "name": "Handelsblatt (dpa)",
           "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
           "kind": "news"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html",
+          "kind": "news"
+        },
+        {
+          "name": "derStandard",
+          "url": "https://www.derstandard.at/story/3000000356546/mutma223licher-cyberangriff-auf-mehrere-deutsche-landtage",
+          "kind": "news"
+        },
+        {
+          "name": "taz",
+          "url": "https://taz.de/Moeglicher-Angriff-auf-Dienstleister/!6242661/",
+          "kind": "news"
         }
       ],
       "checked": "2027-01-01",
@@ -29020,6 +29080,11 @@
           "date": "2026-12-31",
           "change": "Second independent source added: dpa reports a suspected cyberattack on the Brandenburg state parliament",
           "source": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "heise and derStandard report that several German state parliaments are affected; the taz reports a possible attack on an IT service provider",
+          "source": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
         }
       ]
     },

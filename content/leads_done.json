@@ -1,130 +1,5 @@
 [
   {
-    "id": "ca2ddc9b37e2",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9797e0d3d138",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b251a5f72304",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ddc24c43eb1a",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c06f2a3c6561",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "00013ed14dc4",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "808d84c0ab44",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c95b7d344fce",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "84e07265230c",
-    "result": "skipped: already tracked (vodafonethree-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "57b413f52d52",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d2c81bacbf78",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8c74189b9b07",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "45925b6a69d2",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d54f1f1063d0",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ffc05f694172",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "87e857f45c0a",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a7f0d9c9d13e",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "80349278fe9b",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "141aed663563",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d3887fbc5418",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f69df4e18916",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ff692fee2f03",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "936c7cf8c957",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c6cbc2a7f748",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7889cc290a7a",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "1a5fd38e0d04",
     "result": "skipped: out of scope, general/opinion piece or not a new incident",
     "date": "2026-12-30"
@@ -4997,6 +4872,131 @@
   {
     "id": "fab6fb867d2d",
     "result": "skipped: preventive shutdown, covered by cse-consorzio-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "74763dba7d35",
+    "result": "added michelin-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "108af0402c02",
+    "result": "updated landtag-brandenburg-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "10b327a04e5d",
+    "result": "skipped: follow-up to a2a-2026-12, no Reuters URL in search results to add",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "66fdae6129cc",
+    "result": "skipped: already tracked as a2a-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d37ac5ba5a21",
+    "result": "skipped: follow-up to tui-airways-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2cc0332f9c8e",
+    "result": "skipped: outside DACH, French e-invoicing provider, no number affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fd74f922116f",
+    "result": "skipped: outside DACH, Dutch case under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5c97bc8a3d81",
+    "result": "skipped: general news roundup",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9f4c4807cd56",
+    "result": "skipped: outside DACH, Italian tour operator Alpitour, no number affected – noted for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0cc1447aa64d",
+    "result": "skipped: profile of French hacker, related cases outside scope",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ffbdab843294",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e4ca9088f678",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "490d9928eaa4",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8f2b82bb50d0",
+    "result": "skipped: outside DACH, Paris hotel supplier",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "392d1ba4d995",
+    "result": "skipped: outside DACH, Belgian case under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c54e3d9727d1",
+    "result": "skipped: settlement of old US case, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "943084007af5",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano) – noted for owner earlier",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "df3a756623dc",
+    "result": "skipped: general article, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "093c8079e94b",
+    "result": "skipped: outside DACH, US state emergency declaration",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "388f9ddfbff0",
+    "result": "skipped: outside DACH, no number of affected people (Skello)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ab0a4cc57e33",
+    "result": "skipped: outside DACH, Irish bank without DACH customers",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "51d1361ed9ba",
+    "result": "skipped: general article, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "43b61777d298",
+    "result": "skipped: already tracked as phoenix-contact-2026-12, source not reputable enough for new figure",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c044a2021bec",
+    "result": "skipped: already tracked as zapier-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bd1d082856d3",
+    "result": "skipped: already tracked as google-gemini-code-theft-2026-12 and anthropic-2026-12",
     "date": "2027-01-01"
   }
 ]

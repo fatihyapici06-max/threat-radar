@@ -4792,6 +4792,43 @@
         "Dated searches for 1 Jan 2027 (DE, CH, AT, FR, EQS) and Phishing-Radar/Watchlist searches returned only tracked cases or undated items.",
         "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T16:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "michelin-2027-01"
+      ],
+      "updated": [
+        "landtag-brandenburg-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 25,
+        "left_open": 0
+      },
+      "problems": [
+        "Michelin added as confirmed from its own press release (GlobeNewswire); that operations may be disrupted comes from news reports. Whether data was taken or German plants are affected is not known – recheck.",
+        "Landtage: several German state parliaments reportedly affected via an IT service provider; which parliaments, and the provider's name (some outlets mention 'Glomas'), not confirmed in reputable search results – not named on the site. Consider separate entries once parliaments confirm.",
+        "Alpitour (Italy's largest tour operator) confirmed a booking-data breach and customers get fake hotel WhatsApp messages; no number affected and no DACH impact in search results – not added. Owner: decide scope (Italian-speaking Swiss customers?).",
+        "ÖAW (Austrian Academy of Sciences) published a notice about a data leak at an external service provider affecting former staff; date and details not visible in search results – not added, recheck (possibly linked to matrix42-2026-12).",
+        "A2A: Reuters headline says the attack was 'AI-assisted'; no Reuters URL in search results – entry not changed.",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }
