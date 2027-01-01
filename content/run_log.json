@@ -4967,6 +4967,43 @@
         "Second sources still missing for the 7 single-source confirmed entries (Staatsbad Nenndorf, Gauting, BRK Essen auf Rädern, Galliker etc.) – not rechecked this run.",
         "Still open for a human from earlier runs: Landtage IT provider name (Glomas), Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, ÖAW external-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, Prada claim, Accor claim, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T21:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 17,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 2,
+        "new": 0
+      },
+      "new": [
+        "ministere-logement-2027-01"
+      ],
+      "updated": [
+        "kuehne-nagel-2027-01"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 36,
+        "left_open": 2
+      },
+      "problems": [
+        "Kühne+Nagel upgraded to confirmed on the strength of SRF's report that the company itself announced the attack; the company's own notice still did not appear in search results – owner may want to check.",
+        "GoldSilberShop.de (German precious-metals dealer): Stuttgarter Nachrichten / Schwarzwälder Bote report customer data stolen, but both belong to the same publishing group and no company statement was found – lead left open, recheck next run.",
+        "Bayerischer Rundfunk AI platform (AIditor) reportedly shut down after a cyberattack: only deskmodder.de ('Exklusiv') and a blog repeating it – not added, lead left open.",
+        "Poste Italiane: Fanpage and FrenchBreaches report a group claiming theft of customer data, but no number of affected people; Italy-only service – skipped under the scope rules, owner may decide otherwise.",
+        "Accor: hotel booking data leak still only on leak blogs (FrenchBreaches, Fuites Infos) – not added.",
+        "Short run: mandatory searches, second sources, follow-ups and backfill were largely covered by the three earlier runs today and not repeated in full."
+      ]
     }
   ]
 }

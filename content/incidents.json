@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "id": "ministere-logement-2027-01",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "French Ministry of Housing",
+      "title": "French Ministry of Housing: hackers claim to have stolen data on 13.3 million people",
+      "country": "FR",
+      "sector": "Government",
+      "type": "data_breach",
+      "status": "claimed",
+      "confidence": 35,
+      "records": 13300000,
+      "records_basis": "claimed",
+      "data_types": [
+        "names",
+        "addresses",
+        "income details"
+      ],
+      "summary": "Hackers claim to have broken into a website of the French Ministry of Housing and to hold data on about 13.3 million people, according to Ouest-France and French specialist sites on 1 January 2027. The seller says the data includes applicants' addresses and income details and is offering it for sale. It comes days after claimed attacks on other French state websites, including the tax and land-registry services. The ministry has not confirmed a breach or the number of people affected.",
+      "status_note": "Claim reported by Ouest-France and specialist sites; no confirmation from the ministry yet.",
+      "advice": [
+        "If you applied for housing or housing support in France, be wary of letters, emails, texts or calls that mention your application and ask for payment or personal data.",
+        "Check the status of any application only by logging in to the official service yourself, never through a link in a message.",
+        "Never pay a 'fee' to speed up a housing application – official services do not ask for this by phone or text."
+      ],
+      "sources": [
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/apres-le-fisc-des-hackers-revendiquent-le-piratage-massif-dun-site-du-ministere-du-logement-a021a936-a480-11f1-94d9-ff4da0548a19",
+          "kind": "news"
+        },
+        {
+          "name": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/",
+          "kind": "researcher"
+        },
+        {
+          "name": "Fuites Infos",
+          "url": "https://fuitesinfos.fr/article/2027-01-01-ministere-de-la-ville-et-du-logement",
+          "kind": "researcher"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.ouest-france.fr/societe/cyberattaque/apres-le-fisc-des-hackers-revendiquent-le-piratage-massif-dun-site-du-ministere-du-logement-a021a936-a480-11f1-94d9-ff4da0548a19"
+        }
+      ]
+    },
+    {
       "id": "michelin-2026-03",
       "date": "2026-03-11",
       "first_seen": "2027-01-01",
@@ -29644,7 +29696,7 @@
       "first_seen": "2027-01-01",
       "updated": "2027-01-01",
       "org": "Kühne+Nagel",
-      "title": "Kühne+Nagel: Swiss logistics group reported to be hit by a cyberattack",
+      "title": "Kühne+Nagel confirms cyberattack on the Swiss logistics group",
       "country": "CH",
       "place": {
         "name": "Schindellegi",
@@ -29653,11 +29705,16 @@
       },
       "sector": "Logistics",
       "type": "intrusion",
-      "status": "reported",
-      "confidence": 70,
-      "summary": "Kühne+Nagel, one of the world's largest logistics and freight companies, based in Schindellegi in the canton of Schwyz, has been hit by a cyberattack, according to Swiss financial news reports on 1 January 2027. French-language reports say an investigation is under way. It is not yet known which systems are affected, whether data was taken, whether shipments are delayed or who is behind the attack.",
-      "status_note": "Reported by several Swiss outlets (nau.ch, finanzen.ch, zentralplus); a finanzen.ch headline says the company itself reported the attack, but no statement from Kühne+Nagel was visible in search results yet. Impact on data and shipments is not known.",
+      "status": "confirmed",
+      "confidence": 80,
+      "summary": "Kühne+Nagel, one of the world's largest logistics and freight companies, based in Schindellegi in the canton of Schwyz, reported on 1 January 2027 that it had been hit by a cyberattack, according to SRF and other Swiss outlets. An investigation is under way. It is not yet known which systems are affected, whether customer or shipment data was taken, whether deliveries are delayed or who is behind the attack.",
+      "status_note": "SRF reports that the company itself announced the attack; the company's own statement was not visible in search results. Impact on data and shipments is not known.",
       "sources": [
+        {
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-logistikkonzern-kuehne-nagel-meldet-cyberangriff",
+          "kind": "news"
+        },
         {
           "name": "nau.ch",
           "url": "https://www.nau.ch/news/wirtschaft/kuhnenagel-von-cyberangriff-betroffen-67220730",
@@ -29677,6 +29734,11 @@
           "name": "finanzen.ch",
           "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne-+-nagel-aktie-logistikkonzern-meldet-cyberangriff-1036858474",
           "kind": "news"
+        },
+        {
+          "name": "cybersixt",
+          "url": "https://cybersixt.com/originals/kuehne-nagel-data-breach",
+          "kind": "researcher"
         }
       ],
       "checked": "2027-01-01",
@@ -29689,6 +29751,11 @@
           "date": "2027-01-01",
           "change": "Further Swiss report (zentralplus) added; a finanzen.ch headline says the group itself reported the attack",
           "source": "https://www.zentralplus.ch/news/cyberangriff-auf-kuehne-nagel-2922427/"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "status reported → confirmed: SRF reports that Kühne+Nagel itself announced the cyberattack",
+          "source": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-logistikkonzern-kuehne-nagel-meldet-cyberangriff"
         }
       ]
     },

@@ -1,185 +1,5 @@
 [
   {
-    "id": "55fa26e6da0a",
-    "result": "skipped: Bank of Italy staff data, below scope threshold",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a0c4ef20176d",
-    "result": "skipped: Samsung semiconductor claim covered by samsung-sec-2026-11 / no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4a9d701301a9",
-    "result": "skipped: preventive shutdown of Belgian banks, no attack or big outage",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6da85b7c80fd",
-    "result": "added canal-plus-isoskele-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "31e500348686",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b77b08608fa6",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a3094a916f46",
-    "result": "skipped: follow-up on existing magic-pass-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0d4f5dfdbf6a",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0558b9d907a8",
-    "result": "skipped: Spanish DGT arrest, outside scope",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9a5d027e0df7",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d8703fab1a7b",
-    "result": "skipped: follow-up on existing magic-pass-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "30b86a2de0ba",
-    "result": "added gl-inet-goodcloud-2026-11",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f04d13796124",
-    "result": "added gl-inet-goodcloud-2026-11",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "10bf53768ab9",
-    "result": "skipped: Anthropic says attack was repelled, no data or model access; single source",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2bde1d3cb57e",
-    "result": "skipped: Zoho alleged attack, only one source (FrenchBreaches), no confirmation",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4922ecec3671",
-    "result": "skipped: Zoho alleged attack, only one source (FrenchBreaches), no confirmation",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bacc2e1892d3",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "adeb8001505e",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "04c0f030f669",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "646974c27939",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fc22d8b6cba6",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b05e917a84c8",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ca2f0a9097b4",
-    "result": "skipped: Anthropic says attack was repelled, no data or model access; single source",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "121edd303b2b",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f2dfc00efdca",
-    "result": "skipped: New Caledonia government, below 1 million",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0b24c611d1b1",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d3520c1b30b0",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d77a16b7173e",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "170c8d577486",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2052de981829",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f883972aca4f",
-    "result": "skipped: US SSA precautionary disconnection, no DACH impact",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ffb24d3d5eae",
-    "result": "skipped: follow-up on existing fronius-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d36c8976879e",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "597e3e15cb30",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "92ae960d20ea",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0063e49d21e9",
-    "result": "skipped: Caisse d'Epargne/iPaidThat, FR, numbers not published",
-    "date": "2026-12-30"
-  },
-  {
     "id": "59e41a9e153c",
     "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
     "date": "2026-12-30"
@@ -4997,6 +4817,186 @@
   {
     "id": "35a6a7632df1",
     "result": "skipped: follow-up to a2a-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "66e4fdeb90cf",
+    "result": "added ministere-logement-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f46ec156ae85",
+    "result": "skipped: follow-up to landtag-brandenburg-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c8d3b1dc42b9",
+    "result": "skipped: covered by france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "187fddf1c9ee",
+    "result": "skipped: Italian banks precautionary stop, covered by cse-consorzio-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e67fcf03504d",
+    "result": "skipped: background on French state-site attacks, covered by existing entries",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ee43d6bbfbbb",
+    "result": "skipped: follow-up to hanseatic-bank-2026-12 (precautionary OLB app block), no article URL found",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "52acfac0c186",
+    "result": "skipped: covered by michelin-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "64a7cd4c603d",
+    "result": "skipped: Italian banks precautionary stop, covered by cse-consorzio-2026-12 / xchanging-italy-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3e30319bd701",
+    "result": "skipped: Bourges city website (FR), outside DACH, below 1 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "12acccdb52c0",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fb232bad1006",
+    "result": "skipped: Poste Italiane claim, number of affected unknown, Italy-only service – see run log",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8cdcbe8fbe06",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9c47afcaaf14",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ef3f1bb28cb6",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d3ced25252e3",
+    "result": "skipped: Accor claim only on leak blogs, no corroboration",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "08c71a8fabeb",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d26e8207b663",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c5bb29b7f289",
+    "result": "skipped: follow-up to landtag-brandenburg-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f16840137357",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "159560fc91a4",
+    "result": "skipped: follow-up to plaud-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ec3b5d3bce1f",
+    "result": "skipped: follow-up to regione-toscana-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fa9aab0e1949",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "533c4a2a76b8",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5256c6d68193",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8e3975dd8777",
+    "result": "skipped: opinion on google-gemini-code-theft-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c8ef0e79df81",
+    "result": "skipped: Poste Italiane claim, number of affected unknown, Italy-only service – see run log",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1f177d6a7923",
+    "result": "skipped: follow-up to plaud-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b91358627965",
+    "result": "skipped: follow-up to regione-toscana-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "831437cc3d9f",
+    "result": "skipped: Accor claim only on leak blogs, no corroboration",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9dfd0d829571",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f961f2c7864e",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4ef0e17cf3ff",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9064c45ec3ac",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a0beab489ac4",
+    "result": "skipped: follow-up to regione-toscana-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a99f4b7ab56a",
+    "result": "skipped: Bourges city website (FR), outside DACH, below 1 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "14e152366528",
+    "result": "skipped: Italian banks precautionary stop, covered by cse-consorzio-2026-12",
     "date": "2027-01-01"
   }
 ]
