@@ -1,40 +1,5 @@
 [
   {
-    "id": "0e1b78ea01e1",
-    "result": "skipped: service provider of the city of Minden, no detail found to match or add",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f0ffc965c3c5",
-    "result": "skipped: Spanish authority, outside scope rules",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "523a74cdceab",
-    "result": "added synlab-france-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cb9b0cd96ffa",
-    "result": "skipped: preventive shutdown of Dutch banks, no attack or big outage",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "05b9460ac559",
-    "result": "skipped: Italian utility, number affected unknown",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5699a250408e",
-    "result": "updated hanseatic-bank-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dccdf919e69e",
-    "result": "skipped: Monoprix, out of scope",
-    "date": "2026-12-30"
-  },
-  {
     "id": "55fa26e6da0a",
     "result": "skipped: Bank of Italy staff data, below scope threshold",
     "date": "2026-12-30"
@@ -4997,6 +4962,41 @@
   {
     "id": "448e44fa7be9",
     "result": "skipped: TUI service-provider detail from one stock blog, no article URL in search results – tui-airways-2026-12 unchanged",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e713ba6123d0",
+    "result": "skipped: follow-up to plaud-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e6ae68b0ce62",
+    "result": "skipped: explainer/opinion, no incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "edb8cbb5f0ee",
+    "result": "skipped: duplicate of cdu-2027-01, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "42440a3a0c20",
+    "result": "skipped: follow-up to cse-consorzio-2026-12, shutdown until 4 Jan already recorded",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "31a9f8e54420",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cba849fa7675",
+    "result": "skipped: duplicate of cdu-2027-01, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "35a6a7632df1",
+    "result": "skipped: follow-up to a2a-2026-12, no new facts",
     "date": "2027-01-01"
   }
 ]

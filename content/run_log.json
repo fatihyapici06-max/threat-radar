@@ -4898,6 +4898,37 @@
         "Lead entries for Michelin, Plaud, A2A, Cucinelli, Foxit and France Titres were follow-up headlines only; their search results gave no new facts, so those entries were left unchanged.",
         "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json, ÖAW service-provider notice."
       ]
+    },
+    {
+      "at": "2027-01-01T19:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 24,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 7,
+        "left_open": 0
+      },
+      "problems": [
+        "Kühne+Nagel: still no company statement in search results; ransomware trackers list a group named 'Coinbase Cartel' against Kühne+Nagel, but the listing date is unclear and no news outlet links it to this attack – actor not added, entry stays 'reported'.",
+        "Second sources still missing for Staatsbad Nenndorf, Gemeinde Gauting, BRK Essen auf Rädern and Galliker – searches returned no further reports.",
+        "Prada 8.7 million-row claim: still no article URL in search results – not added.",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, ÖAW external-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }
