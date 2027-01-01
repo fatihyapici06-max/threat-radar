@@ -4390,6 +4390,37 @@
         "Rechecked Datadog and Plaud: no official Datadog notice and no Plaud statement or second source in search results.",
         "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, New Year's Day; search results mostly stale)."
       ]
+    },
+    {
+      "at": "2027-01-01T04:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 22,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 2,
+        "left_open": 0
+      },
+      "problems": [
+        "Closed the two open FrenchBreaches leads: the Dutch 'one hack hits several giants' story matches only a year-end review (dutchnews.nl, '2026, year of the hack'), and searches show no reputable outlet reporting a new USD 15 million demand against Stryker.",
+        "Discovery, Swiss/Austrian/German dated searches and scam-warning searches found no new in-scope incident or official warning for 31 Dec 2026 / 1 Jan 2027; results were already tracked or from 2025.",
+        "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister' (only its title visible in search results, no news coverage); Plaud (no statement or second source found).",
+        "Month summary for 2027-01 not written yet (no January incidents so far). No follow-up, HIBP, backfill or second-source work this run (hourly runs)."
+      ]
     }
   ]
 }
