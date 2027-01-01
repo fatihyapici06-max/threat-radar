@@ -4758,6 +4758,40 @@
         "Zapier lead says the intrusion lasted almost four months; no search result confirmed that detail – entry not changed.",
         "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T15:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 21,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "staatsbad-nenndorf-2027-01"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 34,
+        "left_open": 0
+      },
+      "problems": [
+        "Staatsbad Nenndorf added as reported: only the Schaumburger Wochenblatt article URL appeared in search results; the Schaumburger Nachrichten report is known only from the news-feed headline and is not cited. Recheck for an operator statement and whether guest data was taken.",
+        "ShopWeDo (about 1.83 million e-mail addresses, per one French leak blog) could not be corroborated in search results – not added; recheck whether it meets the neighbouring-country rule.",
+        "Skello and Up Kalidea (French) breaches skipped: no number of affected people visible in search results to test the 1-million rule.",
+        "Dated searches for 1 Jan 2027 (DE, CH, AT, FR, EQS) and Phishing-Radar/Watchlist searches returned only tracked cases or undated items.",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }

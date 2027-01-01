@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "id": "staatsbad-nenndorf-2027-01",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Staatsbad Nenndorf",
+      "title": "Staatsbad Nenndorf: cyberattack cripples IT of the spa operator in Bad Nenndorf, bathing continues",
+      "country": "DE",
+      "place": {
+        "name": "Bad Nenndorf",
+        "lat": 52.3369,
+        "lon": 9.3792
+      },
+      "sector": "Healthcare",
+      "type": "intrusion",
+      "status": "reported",
+      "confidence": 55,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "summary": "The Niedersächsisches Staatsbad Nenndorf, the state-owned operator of the thermal spa and health resort facilities in Bad Nenndorf (Lower Saxony), has been hit by a cyberattack, local newspapers reported on 1 January 2027. According to the reports, the attack crippled the company's IT systems, while bathing and spa operations continue. Investigations into the attack are under way. Who is behind it and whether personal data of guests or patients was taken has not been published.",
+      "status_note": "Reported by two local newspapers (Schaumburger Nachrichten and Schaumburger Wochenblatt); no statement by the operator appeared in search results. Whether data was stolen is not known.",
+      "sources": [
+        {
+          "name": "Schaumburger Wochenblatt",
+          "url": "https://www.schaumburger-wochenblatt.de/cyberangriff-auf-staatsbad-nenndorf-ermittlungen-laufen/cnt-id-ps-f9584fe5-16a8-44d2-96f1-87c7c8e1a504",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.schaumburger-wochenblatt.de/cyberangriff-auf-staatsbad-nenndorf-ermittlungen-laufen/cnt-id-ps-f9584fe5-16a8-44d2-96f1-87c7c8e1a504"
+        }
+      ]
+    },
+    {
       "id": "floin-2026-11",
       "date": "2026-11-11",
       "first_seen": "2027-01-01",

@@ -1,175 +1,5 @@
 [
   {
-    "id": "1a4f1d16e7ee",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0d4eb7928588",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bd31dbeab929",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5f3344f1ae35",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7965717dd6ed",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d2f11a57d461",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ce28a2778fa2",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "57d6844ac65b",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a94238cf9e24",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bd7b3e28fcba",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0b47996edf6a",
-    "result": "added brk-essen-auf-raedern-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "468ed9284511",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "af79751fc547",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d11cd170a031",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5c3c92d35240",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d3966606eaeb",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "eee3b69dea96",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8e667aa395e0",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "43b61777d298",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "08a643a0fcb9",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dd89ab7a668a",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3b18c663af47",
-    "result": "added cadastre-france-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4ecac5e0b42d",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c3ac0698adfb",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5574c608f7d5",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "22c565c0a9ca",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4bc8d01a5c45",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e63dc6f0ac58",
-    "result": "updated munichre-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "780da89325a2",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "320226862f62",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3a7cec8b2e63",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a14a93964fbb",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7414ab28868a",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "26d503c27120",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
     "id": "ca2ddc9b37e2",
     "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
     "date": "2026-12-30"
@@ -4997,6 +4827,176 @@
   {
     "id": "610fc7f3aba2",
     "result": "skipped: outside DACH, no DACH impact (US trucking firm)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "365bb78c6b18",
+    "result": "skipped: outside DACH, no DACH impact (Australian pharmacy chain, 4,300 customers)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b3d7e5bfea01",
+    "result": "skipped: already tracked as cdu-2027-01 and landtag-brandenburg-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "96f555ef0daa",
+    "result": "skipped: outside DACH, no DACH impact (US state emergency declaration)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "48f5c332f961",
+    "result": "skipped: already tracked as coinbase-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "06768f2eb81c",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "41fbed25684d",
+    "result": "skipped: outside DACH, no DACH impact (French city website)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c2cb29f707af",
+    "result": "skipped: already tracked as cdu-2027-01 and landtag-brandenburg-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "45c26efdf273",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "75a37655d63a",
+    "result": "skipped: already tracked as a2a-2026-12 and regione-toscana-2026-12; Roma Servizi per la Mobilità local Italian case",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "18c58f13799b",
+    "result": "skipped: outside DACH, under 1 million affected not shown (French works-council ticketing, no number in search results)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ed12c180ef83",
+    "result": "skipped: data-sharing practice, not a cyber incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "38fa3302e278",
+    "result": "skipped: outside DACH, no number of affected people in search results (French HR software)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3648a4eb0272",
+    "result": "skipped: duplicate of Skello lead 38fa3302e278",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c1f8e5acb22e",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "92e5ccaa6060",
+    "result": "skipped: publisher not identified in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "44870ec9cd7c",
+    "result": "skipped: preventive shutdown, covered by cse-consorzio-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c585b303bcee",
+    "result": "skipped: single French leak blog, ShopWeDo breach not found in other search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "abc05aeb9c8d",
+    "result": "skipped: outside DACH, no DACH impact (French city website)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5306910bbf56",
+    "result": "skipped: already tracked as landtag-brandenburg-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1267def6ea16",
+    "result": "skipped: already tracked as landtag-brandenburg-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d6990942e918",
+    "result": "skipped: outside DACH, no DACH impact (regional French water utility)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2aaf41a8df53",
+    "result": "skipped: duplicate of Eaux de l'Est lead d6990942e918",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "980caa107cdf",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cb18f70a8b20",
+    "result": "skipped: outside DACH, no DACH impact (US hospital)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a30b6e298879",
+    "result": "skipped: statistics article",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "53455d00ffcb",
+    "result": "skipped: outside DACH, no DACH impact (US court)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "dbbb41c6b1e5",
+    "result": "skipped: preventive shutdown, covered by cse-consorzio-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d6edb3f457c1",
+    "result": "skipped: outside DACH, no DACH impact (French city website)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ff72049680c3",
+    "result": "added staatsbad-nenndorf-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e5865ca0027d",
+    "result": "skipped: already tracked as mobiliar-2026-12 (700,000 customers already recorded)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a8bc00f533d2",
+    "result": "skipped: already tracked as regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6ced842187a9",
+    "result": "skipped: outside DACH, no DACH impact (US payment vendor)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2de073107765",
+    "result": "skipped: outside DACH, no DACH impact (US state agency vendor)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fab6fb867d2d",
+    "result": "skipped: preventive shutdown, covered by cse-consorzio-2026-12",
     "date": "2027-01-01"
   }
 ]
