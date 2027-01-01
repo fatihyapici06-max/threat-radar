@@ -4687,6 +4687,42 @@
         "Second sources still missing for tedox, galliker, gauting and brk-essen-auf-raedern (searches found only the existing source).",
         "Still open for a human from earlier runs: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T13:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "cdu-2027-01"
+      ],
+      "updated": [
+        "cucinelli-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 41,
+        "left_open": 0
+      },
+      "problems": [
+        "CDU attack on CDUplus added as confirmed from reports that the CDU itself announced it (t-online, AD HOC NEWS, Hasepost, Pfalz-Express); the CDU's own statement did not appear in search results and is not cited. An Apollo News headline quotes the message the attackers reportedly posted – not repeated on the site.",
+        "Basware (Finnish e-invoicing provider) breach: customers Peab, Ramirent, Europabank, JBC and JCDecaux confirmed an incident at their service provider in December 2026. No DACH company named in search results – not added. Owner: decide whether a supplier used by many DACH firms counts as in scope.",
+        "JÄGER magazine headline 'Cyberangriff: Daten von Nachsucheführern betroffen' (DE): affected organisation not visible in search results – not added; recheck later.",
+        "Italian bank emails telling customers a hacker took personal data (AgrigentoNotizie headline) could not be tied to CSE or a named bank – cse-consorzio-2026-12 left unchanged.",
+        "Still open from earlier runs: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }

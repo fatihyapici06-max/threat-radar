@@ -1,210 +1,5 @@
 [
   {
-    "id": "dea0f474d511",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "507fbec8675f",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "df506cc033b3",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fca6094d4f26",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8f1a951175be",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cfacc867e230",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1d151351e1d2",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2236e5d9d86d",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "160aae2fb394",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "81ca4e42f179",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7d3e583b23ee",
-    "result": "added th-rosenheim-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d9554f9caca9",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ce9b24dbaccd",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d22f73fb8779",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "862282b01446",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b84b54091135",
-    "result": "updated toom-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "293e01c72172",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c3e6f3651877",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f32fa0d99000",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "72fac56a833d",
-    "result": "updated abz-dental-billing-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "97c0890e3e2f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "83c5065eaacb",
-    "result": "skipped: already tracked (coinbase-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "77c1c9cca963",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dd8d1d4c2a10",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0783a4a97d16",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ab70cdec541b",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "72441a46d0f5",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1403ed5a39f7",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a78e6df57ab7",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "91ff0a171e59",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cf80fead9a50",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "42b25e2b74b9",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "70ff60337d84",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2948e36e8e4f",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e7a5ad406e61",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "17d1dbaa26b2",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "61dd6b9e4671",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1a5090969f62",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1048a5bde784",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "42432f875b47",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9def82c123d1",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
     "id": "038c62733324",
     "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
     "date": "2026-12-30"
@@ -4997,6 +4792,211 @@
   {
     "id": "e75fb594461e",
     "result": "skipped: already tracked (magic-pass-2026-12), no new facts in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a19c1c7bd47a",
+    "result": "added cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bf8283b81035",
+    "result": "added cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "57f579dcdbbe",
+    "result": "skipped: already tracked (a2a-2026-12), customer-data theft already recorded",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6d93b10a399b",
+    "result": "added cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "141890a7f159",
+    "result": "skipped: already tracked (regione-toscana-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "072ea7ea000c",
+    "result": "updated cucinelli-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a62a0d4f6b5e",
+    "result": "skipped: outside DACH, French municipality under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0c72a8cc83f9",
+    "result": "skipped: outside DACH, no DACH impact (French vape shop)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d4e25f6a5a72",
+    "result": "skipped: outside DACH, French municipality under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0789cd90d741",
+    "result": "skipped: already tracked (a2a-2026-12), customer-data theft already recorded",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d031f91a2586",
+    "result": "skipped: already tracked (cse-consorzio-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2dacb1f8da2d",
+    "result": "skipped: already tracked (mobiliar-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e64d120c8e62",
+    "result": "skipped: general article, no specific incident found",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "92d9cc15a7fc",
+    "result": "updated cucinelli-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a2925425865c",
+    "result": "skipped: related to cse-consorzio-2026-12; bank data-theft emails not confirmed in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7fd2f78d15fb",
+    "result": "skipped: not a cyber incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f15835b7363e",
+    "result": "skipped: outside DACH, no DACH impact (French vape shop)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fb5f6e2753cb",
+    "result": "skipped: outside DACH, no DACH impact (Seoul National University)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4668500006d0",
+    "result": "skipped: already tracked (zapier-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cd0932a3835e",
+    "result": "skipped: Basware supply-chain breach (JCDecaux France) – DACH impact unclear, left for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bf73231ddb21",
+    "result": "skipped: already tracked (usps-2026-12); Comcast outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d618211df3ec",
+    "result": "skipped: already tracked (zapier-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4b5c84fd5ed0",
+    "result": "skipped: already tracked (regione-toscana-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1fdcd4d26ac9",
+    "result": "skipped: outside DACH, French municipality under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f048c1721887",
+    "result": "skipped: outside DACH, French municipality under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3715131dc0dd",
+    "result": "skipped: already tracked (foxit-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3197f5592ddf",
+    "result": "skipped: already tracked (regione-toscana-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1a861a7dbdc3",
+    "result": "skipped: already tracked (foxit-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "643219a748e5",
+    "result": "skipped: already tracked (regione-toscana-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d6be26668daa",
+    "result": "skipped: explainer, no new incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "db1df1b3f587",
+    "result": "skipped: already tracked (plaud-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "cb89109b8e20",
+    "result": "skipped: outside DACH, no DACH impact (Seoul National University)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3572659f81e9",
+    "result": "skipped: outside DACH, French municipality under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "70c1a5fbd832",
+    "result": "skipped: background piece on older crypto theft, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2157cea8a5d0",
+    "result": "skipped: outside DACH, Trentino regional portal under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8733502b5a38",
+    "result": "skipped: crypto protocol theft, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "42049b0308bd",
+    "result": "skipped: malware in a fan-made game tool, no organisation breached",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6b494c0285d2",
+    "result": "skipped: South Tyrol provincial network, scope decision already with owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "11f62bc3021d",
+    "result": "skipped: already tracked (vail-resorts-2026-12)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b83f1193fe08",
+    "result": "skipped: single trade-magazine headline, affected organisation not named in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1c58954fd044",
+    "result": "skipped: outside DACH, under 1 million affected (already decided earlier)",
     "date": "2027-01-01"
   }
 ]

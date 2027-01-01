@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "cdu-2027-01",
+      "date": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "CDU",
+      "title": "CDU confirms hacker attack on its internal members' platform CDUplus",
+      "country": "DE",
+      "place": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "sector": "Politics",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 85,
+      "summary": "Germany's CDU party reported on 1 January 2027 that its internal online platform CDUplus, which members and party workers use to exchange information, had been attacked, apparently on New Year's Eve. The party took the portal offline as a precaution; according to reports, the attackers posted a message on the platform that was visible to users. The CDU has not said whether members' personal data was accessed or who is behind the attack.",
+      "status_note": "The attack was reported by the CDU itself. Whether personal data was taken is not known.",
+      "advice": [
+        "If you are a CDU member or use CDUplus, be wary of emails or messages that refer to the attack and ask you to log in, reset your password or open attachments.",
+        "If you used your CDUplus password for other accounts, change it there as well."
+      ],
+      "sources": [
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599378/an-silvester-cdu-plattform-wohl-gehackt.html",
+          "kind": "news"
+        },
+        {
+          "name": "AD HOC NEWS",
+          "url": "https://www.ad-hoc-news.de/politik/cduplus-partei-nimmt-internes-portal-nach-hackerangriff-offline/70716542",
+          "kind": "news"
+        },
+        {
+          "name": "Hasepost",
+          "url": "https://hasepost.de/cdu-plattform-nach-hackerangriff-offline-793173/",
+          "kind": "news"
+        },
+        {
+          "name": "Pfalz-Express",
+          "url": "https://www.pfalz-express.de/cdu-meldet-hackerangriff-auf-interne-plattform/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599378/an-silvester-cdu-plattform-wohl-gehackt.html"
+        }
+      ]
+    },
+    {
       "id": "datadog-2026-12",
       "date": "2026-12-31",
       "first_seen": "2027-01-01",
@@ -4738,14 +4792,14 @@
       "id": "cucinelli-2026-12",
       "date": "2026-12-15",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "title": "Brunello Cucinelli investor-site server attacked; Emperador claims data",
       "country": "IT",
       "sector": "Retail",
       "type": "extortion",
       "status": "confirmed",
       "confidence": 80,
-      "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 that the server hosting its investor-relations website had been attacked, and said its business operations were not affected. The ransomware group Emperador claims it took job applications, shipping details and newsletter subscriber data; the same group also named the luxury brand Loro Piana. On 31 December 2026 Cucinelli disclosed that it had received a payment demand together with a threat to publish stolen company data; according to Umbria 24 the group asked for about USD 300,000. Cucinelli has not confirmed which data, if any, was taken or how many people are concerned.",
+      "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 that the server hosting its investor-relations website had been attacked, and said its business operations were not affected. The ransomware group Emperador claims it took job applications, shipping details and newsletter subscriber data; the same group also named the luxury brand Loro Piana. On 31 December 2026 Cucinelli disclosed a new attack, the second in less than a month, together with a payment demand and a threat to publish stolen company data; according to Umbria 24 the group asked for about USD 300,000. ANSA reports no concrete impact on the business so far, while Umbria Economia reports that customer data was taken; Cucinelli has not said how many people are concerned.",
       "sources": [
         {
           "name": "Insurance Journal (Bloomberg list)",
@@ -4776,6 +4830,21 @@
           "name": "Umbria 24",
           "url": "https://www.umbria24.it/cronaca/rivendicato-attacco-informatico-a-brunello-cucinelli-e-chiesto-riscatto-da-300mila-dollari/",
           "kind": "news"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/umbria/notizie/2026/12/31/nuovo-attacco-informatico-a-cucinelli-finora-nessun-impatto-concreto_ac5ea7db-7347-4992-81df-01d0f1dc5325.html",
+          "kind": "news"
+        },
+        {
+          "name": "Milano Finanza",
+          "url": "https://www.milanofinanza.it/fashion/brunello-cucinelli-subisce-un-nuovo-attacco-informatico-202612311657197141",
+          "kind": "news"
+        },
+        {
+          "name": "Umbria Economia",
+          "url": "https://www.umbriaeconomia.it/nuovo-attacco-informatico-alla-brunello-cucinelli-sottratti-dati-di-clienti/",
+          "kind": "news"
         }
       ],
       "org": "Brunello Cucinelli",
@@ -4790,7 +4859,7 @@
         "If you applied for a job at Brunello Cucinelli or subscribed to its newsletter, be wary of emails or calls that quote your application or order and ask for documents, payments or logins.",
         "Check any unexpected 'delivery problem' message about a Cucinelli order directly in your account or with customer service."
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-23",
@@ -4800,6 +4869,11 @@
           "date": "2026-12-31",
           "change": "Cucinelli disclosed a payment demand and a threat to publish stolen company data; the group reportedly asked for about USD 300,000",
           "source": "https://it.investing.com/news/stock-market-news/brunello-cucinelli-colpita-da-richiesta-di-riscatto-dopo-un-attacco-informatico-3701088"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Italian media describe the 31 December disclosure as a second attack within a month; Umbria Economia reports that customer data was taken, ANSA reports no concrete impact so far",
+          "source": "https://www.ansa.it/umbria/notizie/2026/12/31/nuovo-attacco-informatico-a-cucinelli-finora-nessun-impatto-concreto_ac5ea7db-7347-4992-81df-01d0f1dc5325.html"
         }
       ]
     },
