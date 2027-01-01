@@ -4452,6 +4452,40 @@
         "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister' (title only in search results); Plaud (no statement or second source); Suez/French Interior Ministry scope decision (listed by earlier runs).",
         "No second sources, follow-ups, HIBP, summaries or scam alerts needed this run: all single-source entries and follow-up candidates were checked in the last two days; SumUp phishing still has no official dated warning."
       ]
+    },
+    {
+      "at": "2027-01-01T06:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 44,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "fronius-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 1,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "derStandard headline 'Cyberangriff auf IT-Dienstleister der Uni Wien' (story 3000000355836, late December 2026) is not in the tracker, but search results show only the headline – no details, no date, no second source or university statement. Not added (would be a thin entry). Recheck next run; possibly the same provider incident as the ÖAW notice 'Cybervorfall bei externem Dienstleister' for former staff, which also shows only its title.",
+        "woom (Vienna children's bike maker) published 'Cyberangriff bei woom' press releases (woom.com, vienna.at, trendingtopics) but the search results show no date; not in the tracker. Needs a human look to decide whether it falls in 2026 and should be backfilled.",
+        "Other discovery hits (Eckert & Ziegler, Marinomed, STEICO, SWMH, Serafe phishing) are from 2025 or earlier or already covered; no new in-scope incident or official scam warning for 31 Dec 2026 / 1 Jan 2027.",
+        "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister'; Plaud (no statement or second source); Suez/French Interior Ministry scope decision.",
+        "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, holiday; results stale)."
+      ]
     }
   ]
 }

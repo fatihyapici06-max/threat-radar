@@ -28144,6 +28144,11 @@
       "status_note": "The attack and extortion attempt are confirmed by Fronius; the link to the Wasp group comes from its leak-site listing reported by security trackers.",
       "sources": [
         {
+          "name": "Fronius (company statement)",
+          "url": "https://www.fronius.com/de/cybersecurity/laufende-eindaemmungsarbeiten-nach-begrenzter-ransomware-attacke",
+          "kind": "official"
+        },
+        {
           "name": "finanznachrichten.de",
           "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70487673-fronius-confirms-limited-ransomware-attack-and-extortion-attempt-451.htm",
           "kind": "news"
@@ -28157,16 +28162,26 @@
           "name": "GazeWire",
           "url": "https://gazewire.com/technology-innovation/cybersecurity/fronius-reports-targeted-ransomware-incident",
           "kind": "news"
+        },
+        {
+          "name": "pv magazine",
+          "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/",
+          "kind": "news"
         }
       ],
       "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
-      "checked": "2026-12-30",
+      "updated": "2027-01-01",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-30",
           "change": "Added",
           "source": "https://www.finanznachrichten.de/nachrichten-2026-12/70487673-fronius-confirms-limited-ransomware-attack-and-extortion-attempt-451.htm"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Added Fronius's own cybersecurity statement and a pv magazine report as sources",
+          "source": "https://www.fronius.com/de/cybersecurity/laufende-eindaemmungsarbeiten-nach-begrenzter-ransomware-attacke"
         }
       ]
     },
