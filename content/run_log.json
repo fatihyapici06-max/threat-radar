@@ -4421,6 +4421,37 @@
         "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister' (only its title visible in search results, no news coverage); Plaud (no statement or second source found).",
         "Month summary for 2027-01 not written yet (no January incidents so far). No follow-up, HIBP, backfill or second-source work this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2027-01-01T05:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No open news leads; dated searches for 31 Dec 2026 / 1 Jan 2027 (DE, CH incl. FR/IT, AT, FR) found no new in-scope incident – results were already tracked, older (e.g. Stadtwerke Detmold, Nov 2025) or precautions (Geneva switching off online services over the holidays).",
+        "March 2026 backfill (18 incidents, oldest month under 40): snippet-only searches (computerweekly KW10–13 roundups, municipalities, hospitals, Austria) showed no new dated DACH incident; the Uniklinik patient-data story matches unimed-2026-05 and the Landratsamt Ludwigsburg attack appears to be from 2023. Backfill of March likely needs a run that may open the roundup pages.",
+        "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister' (title only in search results); Plaud (no statement or second source); Suez/French Interior Ministry scope decision (listed by earlier runs).",
+        "No second sources, follow-ups, HIBP, summaries or scam alerts needed this run: all single-source entries and follow-up candidates were checked in the last two days; SumUp phishing still has no official dated warning."
+      ]
     }
   ]
 }
