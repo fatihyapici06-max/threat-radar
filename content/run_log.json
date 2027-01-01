@@ -5004,6 +5004,44 @@
         "Accor: hotel booking data leak still only on leak blogs (FrenchBreaches, Fuites Infos) – not added.",
         "Short run: mandatory searches, second sources, follow-ups and backfill were largely covered by the three earlier runs today and not repeated in full."
       ]
+    },
+    {
+      "at": "2027-01-01T22:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 3
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 2
+      },
+      "new": [
+        "signal-iduna-2026-12",
+        "basel-stadt-geoblocking-2026-12",
+        "kanton-solothurn-festtage-2026-12"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 22,
+        "left_open": 0
+      },
+      "problems": [
+        "Precautionary holiday shutdowns added (Signal Iduna, Basel-Stadt, Solothurn) with the usual 'no attack known' note. Exact announcement dates were not visible in search results; dates set to 22/23 December 2026 from the article sequence – owner may want to check. Aargau and Basel-Landschaft took similar steps (mentioned in the summaries) but have no entries of their own.",
+        "Deutsche Rentenversicherung Nord published notices on 22 and 29 December that its websites were temporarily unreachable; the reason was not visible in search results – not added.",
+        "GoldSilberShop.de: still only Stuttgarter Nachrichten / Schwarzwälder Bote (same publishing group); goldsilbershop.de has an FAQ page titled 'wichtige Sicherheitsinformationen', but its content could not be seen without opening it – lead closed as skipped, owner may want to check the page and add the entry.",
+        "Bayerischer Rundfunk (AIditor AI platform): still only deskmodder.de ('Exklusiv') and blogspan.net repeating it – not added.",
+        "Sellsy (French CRM, confirmed attack, platform down four days, bank details of customers reportedly exposed): skipped as France-only; owner may decide otherwise if it has DACH customers.",
+        "Short run: second sources, follow-ups, backfill, HIBP and summaries not done this run; no new official scam waves found (Serafe refund phishing results are from May 2026).",
+        "Still open for a human from earlier runs: Landtage IT provider name, Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, ÖAW external-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json, Rockstar Games DACH-impact decision."
+      ]
     }
   ]
 }

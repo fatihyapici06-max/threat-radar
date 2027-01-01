@@ -1,115 +1,5 @@
 [
   {
-    "id": "59e41a9e153c",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "87fabfe92444",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bb890b687ae2",
-    "result": "skipped: Properstar, still only cyberattaque.org, no second source found",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3148946772ce",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a7c77a81fc92",
-    "result": "skipped: follow-up on existing sachsen-anhalt-lvermgeo-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9d4f552e268d",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c865be61003f",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9881fd5c51e8",
-    "result": "skipped: Bank of Valletta, outside DACH, no DACH impact",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0cc0205036ad",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b316b0ccabce",
-    "result": "skipped: Belgian travel agency supplier, numbers below threshold",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ecbff95db504",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f5758d0ee85c",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fea3c8472034",
-    "result": "skipped: follow-up on existing nexi-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8ee105deecea",
-    "result": "skipped: follow-up on existing mieterverband-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "250577beb2f1",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c180b872f6c0",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4046470cfe51",
-    "result": "skipped: follow-up on existing assemblee-nationale-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7bf42864375c",
-    "result": "skipped: Libertic, small business, owner decision pending (see run log)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6f50bd9b7bf4",
-    "result": "skipped: Libertic, small business, owner decision pending (see run log)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "37a4d31eafd0",
-    "result": "skipped: follow-up on existing hanseatic-bank-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4cd36f90eac9",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f0803a7e1853",
-    "result": "skipped: Funko, still only one source",
-    "date": "2026-12-30"
-  },
-  {
     "id": "82e7e0bcf9e1",
     "result": "skipped: outside DACH, no DACH impact (local case abroad)",
     "date": "2026-12-30"
@@ -4997,6 +4887,116 @@
   {
     "id": "14e152366528",
     "result": "skipped: Italian banks precautionary stop, covered by cse-consorzio-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8b1b4de9055d",
+    "result": "skipped: Sellsy (French CRM for SMEs), outside DACH, no known DACH impact or 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "71c8eec9c297",
+    "result": "skipped: general roundup, no single incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "33aaa0b7e978",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "39bf95c27f0c",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8e7afe74103a",
+    "result": "skipped: Sellsy (French CRM for SMEs), outside DACH, no known DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c3d5c97f55eb",
+    "result": "skipped: Alpitour WhatsApp scam, Italy-only – scope decision already open for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "932ba617a408",
+    "result": "skipped: survey/advice article, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b7ce5d5ba56c",
+    "result": "skipped: Sellsy (French CRM for SMEs), outside DACH, no known DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b31ace972f0b",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d80b11bddcf0",
+    "result": "skipped: duplicate of ministere-logement-2027-01, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bd665b7af756",
+    "result": "skipped: follow-up to landtag-brandenburg-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bee355761291",
+    "result": "skipped: duplicate of ministere-logement-2027-01, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b39b425fd955",
+    "result": "skipped: follow-up to a2a-2026-12, already confirmed data theft",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "eadcbee01c3a",
+    "result": "skipped: follow-up to foxit-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2e08daf2aa17",
+    "result": "skipped: Bayerischer Rundfunk claim only on deskmodder.de and a blog repeating it – see run log",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9fc43bd37c59",
+    "result": "skipped: follow-up to regione-toscana-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0dfce64af620",
+    "result": "skipped: follow-up to plaud-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7fcfff8d8772",
+    "result": "skipped: follow-up to plaud-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "29d053e5c679",
+    "result": "skipped: duplicate of michelin-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "22aae95f3c56",
+    "result": "skipped: GoldSilberShop.de, only one publishing group reports it, no company statement found – see run log",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6987ed42cb9f",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bacc2e1892d3",
+    "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
     "date": "2027-01-01"
   }
 ]

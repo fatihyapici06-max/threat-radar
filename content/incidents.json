@@ -1,6 +1,168 @@
 {
   "items": [
     {
+      "id": "kanton-solothurn-festtage-2026-12",
+      "date": "2026-12-23",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Kanton Solothurn",
+      "title": "Kanton Solothurn temporarily restricts several online services over the holidays as a security precaution",
+      "country": "CH",
+      "place": {
+        "name": "Solothurn",
+        "lat": 47.2088,
+        "lon": 7.5323
+      },
+      "sector": "Government",
+      "type": "disruption",
+      "status": "confirmed",
+      "confidence": 90,
+      "summary": "The canton of Solothurn announced that it is temporarily restricting several of its online services over Christmas and New Year; according to reports, 11 services are affected and some can no longer be reached from abroad. The canton says this is a precaution against cyberattacks during the holidays, when the authorities warn of more attacks, including ones carried out with AI tools. Neighbouring cantons such as Basel-Stadt and, according to the Aargauer Zeitung, Aargau took similar measures. No attack on the canton's systems has been reported.",
+      "status_note": "Precautionary restriction announced by the canton itself; not the result of a known attack.",
+      "advice": [
+        "Plan any online business with the canton of Solothurn for after the holidays, or contact the office by phone if it is urgent.",
+        "Be careful with emails or texts claiming to come from the canton that refer to the restrictions and ask for personal data or payments."
+      ],
+      "sources": [
+        {
+          "name": "Kanton Solothurn",
+          "url": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/temporaere-einschraenkung-einzelner-online-dienste/",
+          "kind": "official"
+        },
+        {
+          "name": "Solothurner Zeitung",
+          "url": "https://www.solothurnerzeitung.ch/solothurn/kanton-solothurn/solothurn-stellt-ueber-die-festtage-online-dienste-ein-ld.4289864",
+          "kind": "news"
+        },
+        {
+          "name": "Swissinfo (Keystone-SDA)",
+          "url": "https://www.swissinfo.ch/ger/kanton-solothurn-schr%C3%A4nkt-online-dienste-tempor%C3%A4r-ein/92589298",
+          "kind": "news"
+        },
+        {
+          "name": "Aargauer Zeitung",
+          "url": "https://www.aargauerzeitung.ch/aargau/kanton-aargau/aargau-schraenkt-online-dienste-ueber-die-festtage-ein-ld.4289881",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/temporaere-einschraenkung-einzelner-online-dienste/"
+        }
+      ]
+    },
+    {
+      "id": "basel-stadt-geoblocking-2026-12",
+      "date": "2026-12-22",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Kanton Basel-Stadt",
+      "title": "Kanton Basel-Stadt blocks access to its online services from abroad over the holidays to guard against cyberattacks",
+      "country": "CH",
+      "place": {
+        "name": "Basel",
+        "lat": 47.5596,
+        "lon": 7.5886
+      },
+      "sector": "Government",
+      "type": "disruption",
+      "status": "confirmed",
+      "confidence": 90,
+      "summary": "The canton of Basel-Stadt announced that over the Christmas and New Year holidays its online services can only be reached from Switzerland; access from abroad is blocked. The canton describes this as a protective measure against cyberattacks, which the Swiss authorities expect to increase over the holidays, partly driven by AI tools. According to 20 Minuten, Basel-Landschaft and Solothurn took similar steps, and Swissinfo reports that the University of Basel also restricted online access. People spending the holidays abroad cannot use the canton's online counters until the restriction ends.",
+      "status_note": "Precautionary measure announced by the canton itself; no attack on the canton's systems has been reported.",
+      "advice": [
+        "If you are abroad over the holidays and need a Basel-Stadt online service, wait until the restriction ends or contact the office by phone.",
+        "Do not use VPN offers or links in messages that promise to bypass the block – go to bs.ch yourself."
+      ],
+      "sources": [
+        {
+          "name": "Kanton Basel-Stadt",
+          "url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein",
+          "kind": "official"
+        },
+        {
+          "name": "20 Minuten",
+          "url": "https://www.20min.ch/story/schweizer-kantone-schotten-sich-ab-cyberangriffe-hacker-festtage-geoblocking-103690907",
+          "kind": "news"
+        },
+        {
+          "name": "Swissinfo (Keystone-SDA)",
+          "url": "https://www.swissinfo.ch/ger/kanton-basel-stadt-und-universit%c3%a4t-basel-beschr%c3%a4nken-online-zugriff/92582974",
+          "kind": "news"
+        },
+        {
+          "name": "Basler Zeitung",
+          "url": "https://www.bazonline.ch/basel-stadt-geoblocking-gegen-cyberangriffe-ueber-festtage1-331464460687",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein"
+        }
+      ]
+    },
+    {
+      "id": "signal-iduna-2026-12",
+      "date": "2026-12-23",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Signal Iduna",
+      "title": "Signal Iduna takes customer portal and app offline over the holidays as a precaution against AI-driven attacks",
+      "country": "DE",
+      "place": {
+        "name": "Dortmund",
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "sector": "Insurance",
+      "type": "disruption",
+      "status": "reported",
+      "confidence": 75,
+      "summary": "German insurer Signal Iduna switched off its online customer portal and its app over Christmas and New Year, according to Handelsblatt, Golem and Börsen-Zeitung. The reports say the services are to stay offline until 4 January 2027 and that the insurer took the step out of concern about attacks carried out with the help of AI tools, not because it had been broken into. During this time customers cannot use the portal or app to submit claims or documents and have to use other channels.",
+      "status_note": "Precautionary shutdown reported by several outlets; no attack on Signal Iduna and no data theft has been reported.",
+      "advice": [
+        "If you are a Signal Iduna customer, use phone, post or your agent for urgent matters until the portal is back, and do not follow links in messages offering a 'replacement' login.",
+        "Be wary of emails or texts in Signal Iduna's name that refer to the outage and ask you to log in or confirm personal details – open the insurer's website or app yourself."
+      ],
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-signal-iduna-kappt-kundenportale-aus-furcht-vor-cyber-angriff-ueber-die-feiertage/100279935.html",
+          "kind": "news"
+        },
+        {
+          "name": "Golem.de",
+          "url": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html",
+          "kind": "news"
+        },
+        {
+          "name": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/banken-finanzen/signal-iduna-schaltet-ueber-feiertage-kundenportal-ab",
+          "kind": "news"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101595166/hacker-angriffe-versicherer-schalten-online-services-ueber-feiertage-ab.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html"
+        }
+      ]
+    },
+    {
       "id": "ministere-logement-2027-01",
       "date": "2027-01-01",
       "first_seen": "2027-01-01",
