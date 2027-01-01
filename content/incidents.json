@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "id": "floin-2026-11",
+      "date": "2026-11-11",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Floin",
+      "title": "Floin: Liechtenstein crypto platform takes app and website offline after cyberattack, customer assets affected",
+      "country": "LI",
+      "place": {
+        "name": "Vaduz",
+        "lat": 47.141,
+        "lon": 9.5209
+      },
+      "sector": "Finance",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "crypto assets held on the platform"
+      ],
+      "summary": "Floin AG, a crypto trading platform based in Vaduz that holds an EU MiCA licence and also serves customers in Germany, Austria and Switzerland, took its app and web platform offline after a cyberattack; Inside Paradeplatz reported the attack on 11 November 2026. According to crypto news sites, attackers took crypto assets belonging to customers. Lawyers representing investors say Floin is now offering affected customers shares in the company instead of paying out their balances. Floin has not published how much was stolen or how many customers are affected.",
+      "status_note": "Floin itself announced the cyberattack and the shutdown of its platforms. The loss of customer assets and the offer of shares instead of payouts are reported by crypto news sites and lawyers' websites; the amount and number of customers have not been published.",
+      "advice": [
+        "If you have money or crypto at Floin, keep all account statements, emails and messages from Floin, and check in writing what exactly you are being offered before you accept shares instead of a payout.",
+        "Be very careful with calls or emails from supposed recovery services or lawyers who promise to get your crypto back for an upfront fee – this is a common follow-up scam.",
+        "You can ask the Liechtenstein Financial Market Authority (FMA) or a consumer advice centre for guidance before signing anything."
+      ],
+      "sources": [
+        {
+          "name": "Inside Paradeplatz",
+          "url": "https://insideparadeplatz.ch/2026/11/11/hacker-schlagen-bei-floin-zu-vaduz-schweigt/",
+          "kind": "news"
+        },
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/de/floin-cyberangriff-plattform-offline/",
+          "kind": "news"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/45492",
+          "kind": "news"
+        },
+        {
+          "name": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/de/exchanges/floin-gehackt-mica-kryptofirma-aus-vaduz-verliert-kundenvermogen/",
+          "kind": "news"
+        },
+        {
+          "name": "AD HOC NEWS",
+          "url": "https://www.ad-hoc-news.de/wissenschaft/floin-nach-cyberangriff-offline-app-und-webplattform-abgeschaltet/70439092",
+          "kind": "news"
+        },
+        {
+          "name": "anwalt.de (law firm article)",
+          "url": "https://www.anwalt.de/rechtstipps/floin-ag-nach-hackerangriff-aktien-statt-auszahlung-welche-ansprueche-haben-betroffene-anleger-296210.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://insideparadeplatz.ch/2026/11/11/hacker-schlagen-bei-floin-zu-vaduz-schweigt/"
+        }
+      ]
+    },
+    {
       "id": "cdu-2027-01",
       "date": "2027-01-01",
       "first_seen": "2027-01-01",
@@ -162,21 +233,22 @@
       "id": "tui-airways-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "org": "TUI Airways",
-      "title": "TUI Airways warns passengers that passport and bank details may have been accessed",
+      "title": "TUI warns customers that booking, passport and bank details may have been accessed – German customers affected too",
       "country": "GB",
       "sector": "Aviation",
       "type": "data_breach",
       "status": "confirmed",
-      "confidence": 80,
+      "confidence": 85,
       "actor": null,
       "data_types": [
         "passport details",
-        "bank details"
+        "bank details",
+        "booking and flight details"
       ],
-      "summary": "TUI Airways, the British airline of the German travel group TUI, warned passengers on 31 December 2026 that their passport and bank details may have been accessed in a cyberattack. The airline has not published how many people are affected or how the attackers got in. TUI is one of the largest tour operators in Germany, Austria and Switzerland, but the reports so far concern customers of the UK airline.",
-      "status_note": "TUI Airways itself warned its customers; the number of people affected has not been published.",
+      "summary": "TUI Airways, the British airline of the German travel group TUI, warned passengers on 31 December 2026 that their passport and bank details may have been accessed in a cyberattack. On 1 January 2027 German outlets reported that customers in Germany are affected too: according to these reports, unknown attackers accessed booking and flight data and bank account numbers (IBAN). TUI has not published how many people are affected or how the attackers got in. TUI is one of the largest tour operators in Germany, Austria and Switzerland.",
+      "status_note": "TUI itself warned its customers; that German customers are affected is reported by German outlets. The number of people affected has not been published.",
       "advice": [
         "If you booked a TUI Airways flight, watch for a message from TUI and check your bank and card statements for unknown payments.",
         "Be wary of calls, emails or texts that quote your booking or passport details and ask for payments or more documents.",
@@ -197,14 +269,34 @@
           "name": "The Hack Academy",
           "url": "https://thehackacademy.com/tui-airways-customer-data-warning.htm",
           "kind": "news"
+        },
+        {
+          "name": "Caschys Blog (stadt-bremerhaven.de)",
+          "url": "https://stadt-bremerhaven.de/tui-unbekannte-greifen-buchungs-und-passagierdaten-ab/",
+          "kind": "news"
+        },
+        {
+          "name": "blogspan.net",
+          "url": "https://www.blogspan.net/tui-datenleck-flugbuchungen-iban/",
+          "kind": "news"
+        },
+        {
+          "name": "news-eilmeldung.com",
+          "url": "https://www.news-eilmeldung.com/news/reiseveranstalter-tui-gibt-warnung-fuer-kunden-heraus/516711/",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.yahoo.com/news/world/articles/tui-airways-warns-passengers-passport-073709369.html"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "German outlets report that TUI customers in Germany are also affected; booking and flight data and IBANs named",
+          "source": "https://stadt-bremerhaven.de/tui-unbekannte-greifen-buchungs-und-passagierdaten-ab/"
         }
       ]
     },

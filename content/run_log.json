@@ -4723,6 +4723,41 @@
         "Italian bank emails telling customers a hacker took personal data (AgrigentoNotizie headline) could not be tied to CSE or a named bank – cse-consorzio-2026-12 left unchanged.",
         "Still open from earlier runs: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T14:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "floin-2026-11"
+      ],
+      "updated": [
+        "tui-airways-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 19,
+        "left_open": 0
+      },
+      "problems": [
+        "Floin (Vaduz, LI) added as confirmed: the platform's own announcement of the attack is cited via news reports (TokenPost, CryptoTicker), not directly. Loss of customer assets and the 'shares instead of payout' offer come from crypto news and a law-firm article (anwalt.de) – no amount or customer count published. Exact attack date unclear; entry dated by the Inside Paradeplatz report of 11 Nov 2026.",
+        "TUI German customers: reports from smaller German outlets (Caschys Blog, blogspan, news-eilmeldung); no TUI Deutschland statement found in search results.",
+        "Zapier lead says the intrusion lasted almost four months; no search result confirmed that detail – entry not changed.",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }

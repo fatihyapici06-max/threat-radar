@@ -1,100 +1,5 @@
 [
   {
-    "id": "038c62733324",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d4b6813a61da",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8173ebd0f858",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f79f50e77959",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2dc1b7aa8327",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "340d7beb0e2d",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0d402ec694ad",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1a4d4b7f6906",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7152d72bd24e",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "cdf24a85ecba",
-    "result": "added cadastre-france-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e08d6ac573f9",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c3a0ad0bbf91",
-    "result": "added cadastre-france-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e63b9224b080",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2c8ddf84ac2b",
-    "result": "added sharp-cocoro-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d812b354ca4b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2b677b7ef1cc",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "88f71b09cb0b",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0559c851bfca",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d32bcb43bbd5",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
     "id": "1a4f1d16e7ee",
     "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
     "date": "2026-12-30"
@@ -4997,6 +4902,101 @@
   {
     "id": "1c58954fd044",
     "result": "skipped: outside DACH, under 1 million affected (already decided earlier)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "28d301db9abe",
+    "result": "skipped: general article or call for testimonies, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "29e2431eccb3",
+    "result": "added floin-2026-11",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6dec9dea90bb",
+    "result": "skipped: already tracked as zapier-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1249f9af8373",
+    "result": "skipped: already tracked as a2a-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1be07afc60cb",
+    "result": "skipped: already tracked as zapier-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8fc02f8d6c18",
+    "result": "skipped: already tracked as a2a-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2caf36cbd7cc",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "90060c2530a2",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f76d048f2166",
+    "result": "skipped: already tracked as a2a-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6fb4c67a1a9f",
+    "result": "updated tui-airways-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "49b6d16270b2",
+    "result": "skipped: general article or call for testimonies, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3c452cc7c0d2",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b04554c1dd59",
+    "result": "skipped: vulnerability news, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4a4dc079db86",
+    "result": "skipped: already tracked as parcoursup-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ad8942c5f39f",
+    "result": "skipped: outside DACH, no DACH impact, under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b68e460ef631",
+    "result": "skipped: outside DACH, no DACH impact, under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1157dfe23668",
+    "result": "skipped: already tracked as france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "25df738698c8",
+    "result": "skipped: already tracked as cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "610fc7f3aba2",
+    "result": "skipped: outside DACH, no DACH impact (US trucking firm)",
     "date": "2027-01-01"
   }
 ]
