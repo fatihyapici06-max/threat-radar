@@ -4256,6 +4256,39 @@
         "Second sources: searches for Gauting, BRK Essen auf Rädern and Galliker found no further source; still single-source.",
         "No follow-up, HIBP, backfill or scam-alert work this run (hourly runs, New Year)."
       ]
+    },
+    {
+      "at": "2027-01-01T01:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 30,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No unhandled news leads (feed still at 2026-12-31T21:31 UTC; Google News CH-de and world feeds returned 429 errors on the last refresh).",
+        "Discovery and mandatory searches found no new in-scope incident; hits were already tracked (FPÖ newsletter, Kelag, adesso, Visilab, Moncucco, Alsbach-Hähnlein, toom/OBI, Yazio, mydealz) or old (Samsung Germany 2025, Boulanger 2024).",
+        "Rechecked Landtag Brandenburg (still no statement from the Landtag), Vail Resorts (no company statement with numbers; an untitled Maine AG listing appeared in results but could not be tied to Vail Resorts from the snippet, so not used) and movemix (HAVAG notice still not found).",
+        "Untereisesheim (kommunal.de, it-daily): still undated in search results – not added.",
+        "Italian retailers Unieuro and Mondo Convenienza (December 2026 breaches) skipped: outside DACH, no DACH stores.",
+        "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, New Year's night)."
+      ]
     }
   ]
 }
