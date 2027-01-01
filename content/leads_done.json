@@ -1,75 +1,5 @@
 [
   {
-    "id": "1a5fd38e0d04",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "133af8a3d3a1",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "71fab3d73f98",
-    "result": "updated cleverreach-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "431f20d99c75",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c796761b0a91",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b66a9ae1ebb8",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "034f1b368487",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "230d4cb91991",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "02a9bc435306",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "aff66485f60e",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "163f1e1cfa7f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0436e71534d3",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c9a619d593aa",
-    "result": "updated cleverreach-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9faa3d017af8",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
     "id": "2895e0c32818",
     "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
     "date": "2026-12-30"
@@ -4997,6 +4927,76 @@
   {
     "id": "bd1d082856d3",
     "result": "skipped: already tracked as google-gemini-code-theft-2026-12 and anthropic-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "32f965afca2e",
+    "result": "skipped: duplicate of assemblee-nationale-2026-12, no new facts",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6475cafb6235",
+    "result": "skipped: duplicate of nexi-2026-12 (42,000 transactions already recorded)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0ffb22597887",
+    "result": "skipped: annual roundup of French attacks, cases already tracked",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "19d422ae9327",
+    "result": "skipped: duplicate of cse-consorzio-2026-12 (shutdown until 4 January already recorded)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8cdfa3351d26",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12; provider name not confirmed in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c8ae848d3c75",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12; provider name not confirmed in search results",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0a5eb48163cb",
+    "result": "skipped: outside DACH, no DACH impact (website of the French city of Bourges)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bc6b7a832bb4",
+    "result": "skipped: duplicate of michelin-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9d9421c299e3",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5c6e98aaa861",
+    "result": "skipped: duplicate of landtag-brandenburg-2026-12 (heise already a source)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fc84ce9e1897",
+    "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a880f03ed15b",
+    "result": "skipped: duplicate of cdu-2027-01",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "43590ed6ba52",
+    "result": "skipped: Magic Pass already tracked (magic-pass-2026-12); Torino Musei outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "93f692840975",
+    "result": "skipped: outside DACH, no DACH impact (Bolzano municipal portal; South Tyrol scope still open for owner)",
     "date": "2027-01-01"
   }
 ]

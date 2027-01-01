@@ -4829,6 +4829,38 @@
         "A2A: Reuters headline says the attack was 'AI-assisted'; no Reuters URL in search results – entry not changed.",
         "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-01T17:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 25,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 14,
+        "left_open": 1
+      },
+      "problems": [
+        "Prada: a French headline says 8.7 million data rows were claimed in a hack; no article URL about this claim appeared in search results (only older Emperador-group claim pages) – lead left open, recheck next run.",
+        "Glomas named as the IT provider behind the German state-parliament incident only in news-feed headlines; no article URL in search results – provider still not named on landtag-brandenburg-2026-12.",
+        "Second sources still missing for Staatsbad Nenndorf, Gemeinde Gauting and BRK Essen auf Rädern – searches returned no further reports.",
+        "ÖAW notice on a data leak at an external service provider is visible in search results but without date or details – not added; owner may want to check it (possibly linked to matrix42-2026-12).",
+        "Still open for a human from earlier runs: Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }
