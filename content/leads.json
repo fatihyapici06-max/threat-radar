@@ -1,18 +1,27 @@
 {
- "updated": "2027-01-01T17:41+00:00",
+ "updated": "2027-01-01T18:05+00:00",
  "feeds": {
-  "Google News CH (de)": 46,
-  "Google News CH (fr)": 33,
-  "Google News CH (it)": 29,
-  "Google News DE": 12,
+  "Google News CH (de)": 47,
+  "Google News CH (fr)": 21,
+  "Google News CH (it)": 30,
+  "Google News DE": 10,
   "Google News AT": 3,
-  "Google News world (en)": 37,
+  "Google News world (en)": 20,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
-  "BleepingComputer": 5
+  "BleepingComputer": 6
  },
  "items": [
+  {
+   "id": "e713ba6123d0",
+   "title": "Plaud Data Breach Exposes Some Recordings, Transcripts, and AI Summaries",
+   "outlet": "The Mac Observer",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T17:48+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0xRYmhoN21VNTJmcUloYnBqUUdzVHpUUmZULWN2MWhYMTk2RlNyaEVhQXMtaTdjYWRIWEpaazBVUEJmS1ZrRlZQS1VSNXo0elZGQXVzeG5oN3RzTExfUUJiZndieHA4ajhJRHIySzFlYkpmNDNINThnb3NMWG9wR2xUWWUxYXd3MENJX0JZN21vX3JvbmlsT2tqWnZWSU9BTXB3eEtDTQ?oc=5"
+  },
   {
    "id": "a071c37f2348",
    "title": "PowerSchool Must Overhaul Security and Pay $1.2 Million in Student Data Breach",
@@ -30,6 +39,15 @@
    "published": "2027-01-01T17:33+00:00",
    "found": "2027-01-01T17:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWk5VeFlWTnNIaV8ydUNxYUtrNlZkVGtuRmxsM0VnTFYzNUF4U2t2djg2MTNKUWFqa0J2VEsxdnhyVnlMUXd2eS1fY0VESi1FLUdIZzZ3bzB6STgxQXlSS2ZoRWdNaFpCQ2dkWk5DUERfQS01Vkx1aDlfeFE4WHAwRHAyTV9SUFJQcjNLYW43WU9KcWR4M1l6N213ZnU2ZS1mRmk4S3pXdDhqODNzTklSWE5HTDVQcWdhQmZWb3ZuYVA?oc=5"
+  },
+  {
+   "id": "e6ae68b0ce62",
+   "title": "Impôts, Parcoursup, entreprises… Cinq minutes pour comprendre pourquoi les cyberattaques se multiplient autant",
+   "outlet": "Le Parisien",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T17:33+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQV0h2QTJGNW1WYk1KTDRYZVpiUk4wR3RKM3RYUUFrNXJBamFURXZsNi14bURXb3pZTGZxUl85MlRmbXRqMDVVUmRtNFo3WGNsSDhBcFdjTGVWTUJxYXRwNzFicFRnZUhHS2JWZi1EdHVPRWVrT1BQdFlLNFhPYUlLTkwzek10X1JnOTUyVUJJLW5YSFg5SW85TFl1Y3BxQkpEYUhUWnZwZWF4Wjh1VlZCX0p1cHhVaWhvSHYyeGo1aU1GZE1UY3kzMmY3bXRYQS1UU05jUjVHQmpWVWVfNWZuY21DdWNuYXVwNURLQUJwWENIdnZyMVg5SlZmVjdvNU1SUWpCdTN5WjFJeDU3ZXdhY3J6Yw?oc=5"
   },
   {
    "id": "3d02ad03410b",
@@ -66,6 +84,15 @@
    "published": "2027-01-01T17:18+00:00",
    "found": "2027-01-01T17:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFJfaXNZWUstQmw0Nzl0NEszMm55YWxIb1RacTd3ZHk5dGVMTTNoV0FNR1B1TjU5RWs3Znh4clM5M3VUbUJDWnhma0JMLWtWTVlRQXRMMEZZSW82R002WEdzeHhmWWw5UGUyY2FiRlNBWFBfckEyTERjVE8xcVNfVk5GMDRFU2J2Wks1REI0V2Nobmo5WGR6STN1Qzc4YmdCLTl1dA?oc=5"
+  },
+  {
+   "id": "edb8cbb5f0ee",
+   "title": "CDUplus nach mutmaßlichem Hackerangriff abgeschaltet",
+   "outlet": "KarloBag.eu",
+   "feed": "Google News DE",
+   "published": "2027-01-01T17:17+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXVudVVhdUlGdmM0dng1c2dBMjFvUjA0OFVKalNPR2ZsMlRHal9pWkNJNTFNX1NKS3drdzdqZllpdmhHTzdDMElQb0tTM0lTSXJ2Um9IemhYVUtrbWxibGdFWFBHU3llNks5M0xCOXAyMk5kUlpLU0FEMXZTbmI5OUlzLUNkaDNWcW5WaDd4bXZtd2I4ckhzVWVWelpaYjN6WUxfUE9mNC1DSFc0a1oxU3ZLei1tUzdp?oc=5"
   },
   {
    "id": "ffb0f4e1c555",
@@ -185,6 +212,15 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGxOQ3BaQjhvTmZuNEJNZWg0YUw0OTg4V0lwRms3VFRJTUJBbVIzTEdneUZ2VlRrS3FEaHlrMHBQRWZkdk5wQzRSN0Z3b1IxSjRSY1ZldTIzYmIxd0lMVUZXN2FpbGxDdUg5YnFzeTlvX2lCVTh2U0FXbFZNSmlwck5RdnhzS1hyVnRONmJZd3pfdW5QMXpTb0R5cFFKVFlQN2R2dktGMkVQNVZqRW9hajRwOWg?oc=5"
   },
   {
+   "id": "42440a3a0c20",
+   "title": "Italia, allarme hacker: banche bloccano home banking fino al 4 gennaio",
+   "outlet": "Euronews.com",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-01T16:56+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1lHYTVoS0pRT3h3SW1zc0gyTjVxYVdkZ1czRGlVYmZmVkxWd2Jaek5YRWs0dEtLTUQ0VXBvUEUyS3BqRjVkRGVGOUtadzRTTkl1eENZLURuXzA3OTVyeGF6SXVsbnNqYVg0WUkzMWtTR0NtVkdkZVVMd041ZkpJUC1ZNHB6MUQ1RzVqcVFnNkM2SjdjYThDWUxWVkdiaXh5dmpiR05jblRCRWtERVBrcTJVYzgzUUNnZ0haMWhxOGQxNHM?oc=5"
+  },
+  {
    "id": "9815bcea8820",
    "title": "LockBit rivendica un attacco a Poste Italiane, cosa c'è di vero",
    "outlet": "Pasquale Pillitteri",
@@ -219,6 +255,15 @@
    "published": "2027-01-01T16:40+00:00",
    "found": "2027-01-01T17:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1BWT1hObjJuSWZKUjZSeU5wVHpHMnJMd0FSSkxDaHRQeVNkblNnQ2p4dUszZTh5M1plTGpZSnRGSmRJNEFXUGp4NVhLb0FyaFJVOGhHbTI0NkY4bTU2QWtzOFdVaW9CMnlka1QtajJsYU9nR2xuMkZqSl9QTFhjZ3RtdzdJeTA?oc=5"
+  },
+  {
+   "id": "31a9f8e54420",
+   "title": "Kela data breach compromises information of 8,000 employees",
+   "outlet": "Helsinki Times",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T16:23+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5"
   },
   {
    "id": "f75e980e011b",
@@ -525,6 +570,15 @@
    "published": "2027-01-01T14:33+00:00",
    "found": "2027-01-01T15:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONl85c01GN3R1Qjg5NnJDRV9RdGNzcEVOUlNJQkVrNl9xVVJhVTd6OThzTnBZR1c1aEpzemJCOHBTendDUUc1S240bE11ZFNRUC1fd1VmTVQ5ODlVSFJ6WFlsYTRvNGl2bm9xWnNMMXNLUUpNVlhmVUx3R2Nyam9NQWtaTXcwVFBIalh6R1poY28td1A4RFRxRGhNM0wxNXFDSGR6S0JleFltaHNXOWdfSVU3QWZDc2hqTy0xb0h5SUhsa2JDc251M2JMcEU3SkkwMEpQcTlNYTlXV3lDQmc?oc=5"
+  },
+  {
+   "id": "cba849fa7675",
+   "title": "Plattform „CDU plus“ gehackt und mit Merz-Kritik übersät",
+   "outlet": "Lausitzer Rundschau",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-01T14:33+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTZ6amNvMmplZjZaSi15cEtBX3VrbVZGcmxYWFlLT3lsV3lBb3FnOEJ5RUhWdS1CWkZJMTlMQ19BS1IwczlKSWJfRkVHRVM1ZjNDbC1ibmppSWlNOEEtYnk4Z3pjeExWakhGS3publV2T0U0c3UzWGdCaTJxR0Q3dWVjcEs3QjZZal9IQ1ZOSkdKa29NQkV1ZGZKbWlqLW45Smtwd2JXVUpBeUxORGVXWV9TUUdHU0RTTkU2aHNwNnNGQU5QNEk3TGVHWEsxV0NnbFRqQW5tOTVtS0o2Y1lYZlV4MWQ1Zw?oc=5"
   },
   {
    "id": "22ea7b556011",
@@ -984,6 +1038,15 @@
    "published": "2027-01-01T12:43+00:00",
    "found": "2027-01-01T13:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanAtdmtLc1g3REVlNkNoQXVlTnJGUmh0NUJHU0c5NTV6eF9ad2tLQ0ZKNU0tQThIaFZ6QmROSF9NQXIydHZCOHZxeUw3X3l3WHhLaVh0TVA2RVZCTlRicjlXenN0MnNFclVLbWtEbzNHM2V1R3RYeFZ1dzdCVzFiak1Yd3pSSmlzOEpTYWs1X1lmNEhjQkE?oc=5"
+  },
+  {
+   "id": "35a6a7632df1",
+   "title": "Attacco informatico ad A2A, violati i dati di alcuni clienti",
+   "outlet": "ÈliveBrescia TV",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-01T12:41+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2ZSOHJCbUxLVUxyRzg5ejBCYnJQUTNBLTd4dTB1aFJTd2FZZThwQmlRSUJ1cjQzU0lETUNXQkJldlhQWTRRYWl1WnIwMmVpcVZ1bFhSWUlheXBSOVpFQkZPbVVOcE1mdTNoTTdUT2FtQmxwbEZpWk9Welg5UlpNMVpORGxHR0FJMkpZZWFiSTVHZ9IBmgFBVV95cUxPTzIxNjZsM29wQXNYbFRKR05lUVp5NzNLMnhDUEpSeTUxM3gwWUdpYlRNNjYzSlpaeXQyNGNQUVhhbDg0S0k0YUY4a0JKSHdUdGd6UkJNUDMxR2pHdDV6VzZJS0hBcmxpdlhQTlcyNnhkVGFzb09lMDI1Y3RMWXl6R29fOFJVQ0h1VkwyZlZNY2tDNnRLbWN1a253?oc=5"
   },
   {
    "id": "8fc02f8d6c18",
@@ -2100,6 +2163,15 @@
    "published": "2027-01-01T01:14+00:00",
    "found": "2027-01-01T14:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONWV4UzVlbkRrNlFtSmxEU00xcEtGYzVHVkIxNENlcnBDd29fWDdsV1p1SVlOdlRSV1FhSjQyZHp3aEZyR1lrOXhHWHBjM2RzU3lEZGxjUjBoNzdVemd4M2RwVTRaNXM5ZU5MbHVob0hlOEV2OUt6aGt5MEU3MWdFRTVzYjBzeERkMG5aVjRTVXJlcUVGSS0waVBUUTMxNGd6T0N3RnRIbUVsekp2aDRiVTIwc3VzNGkwTXBmYUp2dVJxbXRWVFM2VkQ0N1gxazZsbGNwTDV4azVaLTN1ZENwUXJmdU5NSFVDWTBR?oc=5"
+  },
+  {
+   "id": "90e2e4418ff0",
+   "title": "Hacker hatten Zugriff auf Daten von 700’000 Mobiliar-Kunden",
+   "outlet": "Zürioberland24: News vom Zürcher Oberland",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-01T01:10+00:00",
+   "found": "2027-01-01T18:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVYxTXRwUTlmS2hNZGV5UXZPaFhiaXVXVGhqRmNVVnF2amJ1YzZyUG1vZnZuUUFVVk5vcnRoSk5lU3o3TXhnaW10cGx3dnduWk1GbXdKWUQtUlVPMnFiM1FXdEc0TVhSV292dk1jRE5tUElNd2I3R3dsTUdpaDg5U3RrQ1FFOWRBblZtZnowaWxNNi1NbVNuOUtFWEVsZUJocVRjTmJqWHZ0Zw?oc=5"
   },
   {
    "id": "1c58954fd044",
@@ -3540,78 +3612,6 @@
    "published": "2026-12-31T17:05+00:00",
    "found": "2026-12-31T19:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWo5R3VkR0gwRWE3TXZMdW82X3JNODh0S1lIWXV3akhLU25Pajh5eGc2WkI3RHo3MUZFcEpabVNtVFRhM0k5VGMxek5mQWJGejZGWlhuUUdVYXFfeDhMN1E3XzZOUFJneGlUNTdJX0VzQzhldlRKZ3VEc0dfalpYSDA5bDRZaW11Zy1aQ1I5Z1hrd3pO?oc=5"
-  },
-  {
-   "id": "e8b1c2a82f93",
-   "title": "A2A down: sito e app offline da una settimana per l'attacco (update)",
-   "outlet": "Punto Informatico",
-   "feed": "Google News CH (it)",
-   "published": "2026-12-31T17:03+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVdPc256d3pZTnJwVmREQTZCNXUwZWxMdU9KYkVVVjQzNUtmVjZQcW9TcXQ0X1VGNmV6cEQ4dHRuMVVzcXl6eWZ1RWJQazVDS0FSTlFMaU4wZlduNXlGS2YxMmVMdDBGN3VIN09QcFNRYm5wdzdCZ2p0SllVYTFub3lhWE9lN19nRmFLVnNqaw?oc=5"
-  },
-  {
-   "id": "35e65f4745cf",
-   "title": "Cyberangriff auf Karlsruher Firmen - Tausende E-Mail-Adressen wurden gestohlen",
-   "outlet": "SWR",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T17:00+00:00",
-   "found": "2027-01-01T07:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHRNWkRvczR1UjF3a0VKSkVjNldhYWNUbU5YQWR6T2V0eENlU0l1QWdPSU5uenVxT0g5bnlnVHBfMkdnLWFPUkdxT0xxYng5WTRiRURCc0I2U2lLdzJqM3VEUDNLUnpmalRhaUpaOFoxQUZTbzQzdDAzWEdjckRwc3pHTXU3aXlUMVJudnpHM3BwZXhkREVOaTBYYVpqMHFTODNhczFJMFpRVzdxN2JSZktyYTF4S21Ia2xvTjlZSFhWUmdHc3VIeVlNMk5SZE1HS2ZoXw?oc=5"
-  },
-  {
-   "id": "4b15961106f4",
-   "title": "Cyberattack impacts DWR’s outdoor license system",
-   "outlet": "WRIC ABC 8News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T16:58+00:00",
-   "found": "2026-12-31T19:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ19KZ2xHRG5ac0xoT3hEYzJIZXdCYV9yeHZNVDNXVTFna1RlTjJmeHR0QUl0eXVxeHF3NTFVQldLYnFqWDl5VFd1dDRKMUVndmgwbEM5VWZLUzlxUlVXREt3N3FPWjNnRjFYNUdGX0U0WEZueV9WSnBzSm8zZlotSjhKS2puOFRXbHpyTjR2NmYzQdIBlwFBVV95cUxOcFR5NlhYYXB0cVBDZEtZb2RXeXA2T1Q0bldsTXM3aVpTZTRkdFNoVmxhZVkyUnRXbmJmZVRpRTNuZ01fVXZ5RnpUdGk0azFhUHZNSjBZRXFPYnJsbFlkeGhsUHdKMTlmUjA4ZHMtR041emVhZnJaWTRhc19Ta0EtN2w4elE4RnBZa1RBOFlfMElqbVpsbGxn?oc=5"
-  },
-  {
-   "id": "e4fa6fa989be",
-   "title": "Italy’s Brunello Cucinelli Reports Cyberattack, Receives Ransom Demand Over Stolen Data",
-   "outlet": "Arise News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T16:57+00:00",
-   "found": "2026-12-31T17:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenRmSXRZUTBWTC10Ri1qMElabVhJdlNCenpXMk9MeUowb0RhY3ZNRG4tdjVQaTh4VkgtTS1vMWlDc01va2o0aFZQYTd3bkQwWDFqTTJQZW9qQktaaGNhWEw0OHE2emtNX1ZsYm9qMDg0NUYzWVlPQjl4WTVZMDBNWkNDbGNpWGpZM2tfSXE0Qk1MU05MQUE0RV9HVEsyaXRQay05NU53aWxzaDg?oc=5"
-  },
-  {
-   "id": "309a9b725d59",
-   "title": "„Fuck Israel“ auf Landesportal: Wurde Südtirol erneut gehackt?",
-   "outlet": "Unsertirol24",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T16:54+00:00",
-   "found": "2026-12-31T17:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEh1UHdDajFQSWJNWFNDVlRuNWYwa2ItZzN1RExleFpHTWwyUjM3QzA1NGgxdmRmSERfWGdjQ09XQ2hjbUN4TkpMbTk5UVVwc1NOb3BsYWxzVXdaVnNpdTVUVk9HN3Z1RTBXdTl2MzNzU18wYUszNXI3WlRZbzJIYTA4aDgxTVo5eXRJMWVCbVI5WXJ0WFduVFhLTXhEUnBRSXc?oc=5"
-  },
-  {
-   "id": "3df5a55ad53a",
-   "title": "„Fuck Israel“ auf Landesportal: Wurde Südtirol erneut gehackt? +++ Neue Entwicklung +++",
-   "outlet": "Unsertirol24",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T16:54+00:00",
-   "found": "2026-12-31T20:08+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEh1UHdDajFQSWJNWFNDVlRuNWYwa2ItZzN1RExleFpHTWwyUjM3QzA1NGgxdmRmSERfWGdjQ09XQ2hjbUN4TkpMbTk5UVVwc1NOb3BsYWxzVXdaVnNpdTVUVk9HN3Z1RTBXdTl2MzNzU18wYUszNXI3WlRZbzJIYTA4aDgxTVo5eXRJMWVCbVI5WXJ0WFduVFhLTXhEUnBRSXc?oc=5"
-  },
-  {
-   "id": "1e3d3802400a",
-   "title": "INFO BFMTV. \"Nous sommes actuellement infiltrés dans deux grands ministères\": les révélations du hacker 0xRuby, qui revendique plusieurs cyberattaques",
-   "outlet": "BFM",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T16:51+00:00",
-   "found": "2026-12-31T17:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOZlpqT1Z4S3AtWEh1X0I0MzhqNUpWY0VMTE10THBOUXlHNXBCR1lsa0Y2UzBsVGlybC0yTDJpMWZhQ2FNM1N0Y053T0l1WnE3WXlDdEp0WWZUOExWRXBOdmV3cUlUNm0wanRjbmkyaF82dVRWOG5DMXFRN0RMZy12QWZaRWdlT091SVFiMzd6SHdLX0t2Wm4tenJrWHUtdU5HQkhueVM1aWhXZVVIU25wS2ttU01zUkRRMWg3REZwa2ZoeFc2TDZIYmlpTVVKY2VESnJpOXZCbVNIb012dzdsZExXSVpMLWtySGdCZWtyNlpPdU05QVBXREo5ZzFmYlhhRzhkbk9kdTV4ZTMtYTZDNjROcjIyOWR0U0tEdnUzMEMtdjFJR2s0NURRUlcyQjVrMGc?oc=5"
-  },
-  {
-   "id": "05665c250f30",
-   "title": "France suspends ID card and passport website after data breach",
-   "outlet": "Le Monde.fr",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T16:49+00:00",
-   "found": "2026-12-31T17:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2VuMTg0X0swZmNiSUpYX05pTGpXdzNYeDJkRkVpLTVTRDRaRHpia1BwczVOSmFwY0tXckNRU0VXeUJrZkl3NVZuMGM1bTBsRkZ0WWZDSFdJbVpuRk0zc25EWW9tUHlDSFlEcGRyMmZiak9wSlM4VlZmTndCSmRKeEpJd2RKdlRDMy1BRE9fN1p4MXdhNExQclVJeFd6NjFKLVBIM3NqbkxUZ0NoMHJsTm0yRXJWSDFTMDRKOUpsQjNta2FCT3BseERB?oc=5"
   }
  ]
 }
