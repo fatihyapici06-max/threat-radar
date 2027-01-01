@@ -1,10 +1,5 @@
 [
   {
-    "id": "3c1e4075c00a",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
     "id": "e8181f4080a0",
     "result": "skipped: already tracked (hanseatic-bank-2026-12)",
     "date": "2026-12-30"
@@ -4997,6 +4992,11 @@
   {
     "id": "c10fe9c42adc",
     "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4df745c6e687",
+    "result": "skipped: outside DACH, no DACH impact (Orlando Health, US regional hospital)",
     "date": "2027-01-01"
   }
 ]

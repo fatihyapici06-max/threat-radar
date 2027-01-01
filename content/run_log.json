@@ -4321,6 +4321,38 @@
         "SumUp phishing wave (borncity, mimikama): no official warning or date visible in search results – no scam alert added.",
         "Untereisesheim still undated in search results – not added. No follow-up, HIBP, backfill, summary or second-source work this run (hourly runs)."
       ]
+    },
+    {
+      "at": "2027-01-01T02:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 34,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 9,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 1,
+        "left_open": 0
+      },
+      "problems": [
+        "AMS (Arbeitsmarktservice Austria) published an official notice 'Information zu einem Sicherheitsvorfall bei einem SMS-Dienstleister' (ams.at, December 2026), but search results show only the title – no date, scope or data types, and no news coverage found. Not added yet; recheck next run or needs a human look at https://www.ams.at/regionen/osterreichweit/news/2026/12/sicherheitsvorfallsms.",
+        "Lead Orlando Health (US regional hospital) skipped: outside DACH.",
+        "Rechecked Roche (still only the group's claim, no Roche confirmation), Interhome, Euronics, Landtag Brandenburg: no new facts in search results. Second-source searches for Gauting, BRK Essen auf Rädern and Ti&m found no additional outlet.",
+        "SumUp phishing wave (borncity, mimikama) still has no official warning visible in search results – no scam alert added (same as previous run).",
+        "Backfill March 2026 (18 incidents): computerweekly KW11–KW13 roundups exist, but snippets name no incidents; WEMAG customer-portal attack (zfk) undated in results – not added. No follow-up candidates due (all checked within 60 days). No dead links. Friday – no weekly intro."
+      ]
     }
   ]
 }
