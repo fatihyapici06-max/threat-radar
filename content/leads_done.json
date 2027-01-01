@@ -1,210 +1,5 @@
 [
   {
-    "id": "3ce4fbeef2b0",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "53be582ebc06",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7358185ade59",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9d67cda9f1c3",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "52db1a38a30b",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fe2aa3f97130",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8c8c8065b527",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "de3a63e92d0c",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "666195e0b94b",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dca7d2bd333b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8ff4f8498b97",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "af4daa969ef7",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "74bf8fec99d1",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "aa72451066a5",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9281fe76ebb7",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "225cbac5c41b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3af8d870dc2b",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f003e8215652",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ed4b49e375a7",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "691db02b565f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b41e33f11539",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "25f54b9bed5f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4896c62f51d2",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "74fffbd568ae",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6ff01073275e",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "0585ca7a10b5",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3c2b3ae2c49b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c8e80bc2f258",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5fc8053a3345",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "65d83b3bb325",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d178e0e10621",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "bce5818ff3f1",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d27fa5cf3588",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "356b71288240",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "43bb5c59f924",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c2eb03811c6a",
-    "result": "added fronius-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "187606f0c43d",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "7ee64875a23e",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4df745c6e687",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ead65102ebe3",
-    "result": "added rs-group-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5aba8aee52a5",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "3c1e4075c00a",
     "result": "added assemblee-nationale-2026-12",
     "date": "2026-12-30"
@@ -4998,5 +4793,210 @@
     "id": "4be70c16f8d3",
     "result": "skipped: outside DACH, US health system below 10 million affected",
     "date": "2026-12-31"
+  },
+  {
+    "id": "811d3a94d474",
+    "result": "skipped: Plaud – no second source or company statement found in search results, one French blog only",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c2f39554c982",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "edfc347303fe",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c59c5e916e0e",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5f298f67efc0",
+    "result": "skipped: outside DACH, French municipal website",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "61050e250f03",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3c537cba53da",
+    "result": "skipped: outside DACH, Japanese hosting firm",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fac9a403c7cc",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "aee44e351d41",
+    "result": "skipped: outside DACH, Canadian provincial government",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "177ce68c0aa5",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "77684ac6898e",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "38c8e1203884",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "563a62e0c41a",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d18b03b14d4c",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fb1a9e507871",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bd33966a40b8",
+    "result": "skipped: outside DACH, UK private hospital group",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "28b6de9bb204",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0bcd64e1f931",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a3a77e6e2547",
+    "result": "skipped: outside DACH, French municipal website",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b41d375cc318",
+    "result": "skipped: duplicate of zoho-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d8c37dbcd0be",
+    "result": "skipped: outside DACH, Canadian public body",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6fc1d7a2fee4",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "69fa1b5c96ce",
+    "result": "skipped: duplicate of rs-group-2026-12 (same sales impact estimate)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "13d09393b8ae",
+    "result": "skipped: settlement of an old US case, outside DACH",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f3973e532aff",
+    "result": "skipped: opinion piece",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "842a28b54428",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a6759ada9812",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b6ba825cc813",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3372cc36e64a",
+    "result": "skipped: outside DACH, Australia",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e1850ccaf265",
+    "result": "skipped: outside DACH, Croatian banks below 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "46cbf483f65e",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "387473ea18dc",
+    "result": "skipped: outside DACH, Belgian public body, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ff56f335b3f6",
+    "result": "skipped: duplicate of zoho-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "133eef433375",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "afb25f447536",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c081f8e6a8ab",
+    "result": "skipped: roundup of French cases already tracked (France Titres, DGFiP, Assemblée nationale); Sephora France noted in run log problems",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2163ec3a9c31",
+    "result": "skipped: duplicate of cse-consorzio-2026-12 (shutdown until 4 January already recorded)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ff332debb510",
+    "result": "skipped: duplicate of france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "81fd2a235f31",
+    "result": "skipped: US lawsuit, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "dd5b6dc736b7",
+    "result": "skipped: Crypto.com – search results only show the 2025 Bloomberg report, no new incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c10fe9c42adc",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
   }
 ]

@@ -4289,6 +4289,38 @@
         "Italian retailers Unieuro and Mondo Convenienza (December 2026 breaches) skipped: outside DACH, no DACH stores.",
         "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, New Year's night)."
       ]
+    },
+    {
+      "at": "2027-01-01T02:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 21,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 41,
+        "left_open": 0
+      },
+      "problems": [
+        "Handled 41 news leads from the 00:04 UTC feed refresh: almost all US/Canadian local cases or duplicates of tracked entries (Zoho, France Titres, CSE, RS Group).",
+        "Sephora France: several French outlets (selectra.info, kulturegeek.fr, 28 December 2026) report that Sephora warned customers that addresses and dates of birth were exposed; no number published (lebigdata.fr mentions 3.7 million records for sale, but the date is not visible). Not added – neighbouring-country rule (1 million+) not shown and no sign of DACH customers affected; owner may decide otherwise.",
+        "Plaud (AI voice recorder, sold in DACH): one French blog (cyberattaque.org) reports compromised audio conversations; searches found no company statement or second source – not added, recheck next run.",
+        "SumUp phishing wave (borncity, mimikama): no official warning or date visible in search results – no scam alert added.",
+        "Untereisesheim still undated in search results – not added. No follow-up, HIBP, backfill, summary or second-source work this run (hourly runs)."
+      ]
     }
   ]
 }
