@@ -1,125 +1,5 @@
 [
   {
-    "id": "ba02db5506b7",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "917335e204b8",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "296756c390be",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2c4cff134392",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "1170315ee7bf",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "f2335b16d885",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2621fdd48b09",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "999fb3558568",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "79542db24ff1",
-    "result": "updated phoenix-contact-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ed4e7fbc53ec",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "39b18f548877",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8674cfda73b9",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dde923ef361e",
-    "result": "updated cleverreach-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d0d8c5cb8067",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "9e46a2de25a9",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "09f2bf2518d2",
-    "result": "added cadastre-france-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "b7def58ac3c6",
-    "result": "updated abz-dental-billing-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5348c0ad4b7f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5a1fa59d444f",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6a986b0eeb31",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "66d65584af92",
-    "result": "updated cleverreach-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d453220799f0",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "dea2a8905a8d",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "92a37fa3c9ca",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "930826ab999f",
     "result": "skipped: out of scope, general/opinion piece or not a new incident",
     "date": "2026-12-30"
@@ -4997,6 +4877,126 @@
   {
     "id": "2bcc12705ed2",
     "result": "skipped: outside DACH, no DACH impact (Chemist Warehouse, Australia)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "dc33e1dc987f",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "9a3da1e5de5b",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f9b3ece15590",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "92c12d33c8a9",
+    "result": "skipped: outside DACH, no DACH impact (Bourges city website, France)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f1987fab4e50",
+    "result": "skipped: duplicate of anthropic-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "b9061ff0e053",
+    "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "22d394f01ba9",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4a939c8b8f84",
+    "result": "added zapier-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0db3fa3df286",
+    "result": "skipped: outside DACH, no DACH impact (Bourges city website, France)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "da859ce01b59",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano/South Tyrol, Italy) – noted for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "608074b26556",
+    "result": "skipped: outside DACH, no DACH impact (Bourges city website, France)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0c81ee5e154b",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano/South Tyrol, Italy) – noted for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "232aa9279460",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano/South Tyrol, Italy) – noted for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "da5b6c3571d0",
+    "result": "skipped: duplicate of foxit-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3df68a1fd2e1",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano/South Tyrol, Italy) – noted for owner",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "0d2c518e6206",
+    "result": "skipped: outside DACH, no DACH impact (Chemist Warehouse, Australia)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2d919e6fde4a",
+    "result": "skipped: outside DACH, no DACH impact (Bourges city website, France)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fd31f4ad2049",
+    "result": "skipped: duplicate of French government site attacks already tracked",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5496a433e677",
+    "result": "skipped: outside DACH, no DACH impact (Bourges city website, France)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "683855a22c62",
+    "result": "skipped: crypto protocol hack, not a Coinbase breach; no DACH impact shown",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e1742a13a5c7",
+    "result": "added zapier-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "98d1dcce969f",
+    "result": "skipped: duplicate of existing A2A entry",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "c896ae27c43e",
+    "result": "skipped: duplicate of parcoursup-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f941501c2022",
+    "result": "updated regione-toscana-2026-12",
     "date": "2027-01-01"
   }
 ]

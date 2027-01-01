@@ -4586,6 +4586,42 @@
         "derStandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' still headline-only; woom press release still undated; AMS SMS-provider notice and Suez/French Interior Ministry scope decision still open for a human.",
         "No new official scam warnings found in search results for 1 Jan 2027; no second sources, follow-ups, HIBP, summaries or social drafts this run."
       ]
+    },
+    {
+      "at": "2027-01-01T10:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 21,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "zapier-2026-12"
+      ],
+      "updated": [
+        "regione-toscana-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 24,
+        "left_open": 0
+      },
+      "problems": [
+        "Zapier added as confirmed from reports on Zapier's customer notice (CyberSecurityNews, Gizmo Times, Threadlinqs); Zapier's own notice did not appear in search results and is not cited; no customer count published.",
+        "Province of Bolzano / South Tyrol (IT): cyberattack with pro-Palestinian slogans took the citizens' portal and online services offline (ANSA, Alto Adige, RaiNews, stol.it). Skipped under the neighbouring-country rule (about 530,000 residents, under 1 million), although the region is German-speaking and close to AT – owner may want to decide whether to include it.",
+        "Regione Toscana: the LaMMA weather service was reportedly also knocked offline (Il Tirreno headline), but no article URL appeared in search results, so it is not mentioned.",
+        "derStandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' still headline-only; woom press release still undated; Untereisesheim still undated; AMS SMS-provider notice and Suez/French Interior Ministry scope decision still open for a human.",
+        "No new official scam warnings, outages, second sources, follow-ups, HIBP matches, summaries or social drafts this run (New Year's Day results mostly stale)."
+      ]
     }
   ]
 }

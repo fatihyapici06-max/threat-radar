@@ -28945,7 +28945,7 @@
       "id": "regione-toscana-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "org": "Regione Toscana",
       "title": "Regione Toscana: cyberattack disrupts regional IT systems and health services in Tuscany",
       "country": "IT",
@@ -28980,14 +28980,24 @@
           "name": "Gazzetta di Siena",
           "url": "https://www.gazzettadisiena.it/attacco-informatico-in-toscana-colpite-regione-e-sanita/",
           "kind": "news"
+        },
+        {
+          "name": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/cyber-security/toscana-respinto-attacco-hacker-giani-al-lavoro-per-recuperare-i-dati/",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-31",
           "change": "Added",
           "source": "https://www.lanazione.it/cronaca/attacco-informatico-regione-toscana-ygcdd78i"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Corriere Comunicazioni reports that the attack was repelled and that regional president Eugenio Giani says work is under way to recover data; Italian media report disruptions continuing into 1 January 2027.",
+          "source": "https://www.corrierecomunicazioni.it/cyber-security/toscana-respinto-attacco-hacker-giani-al-lavoro-per-recuperare-i-dati/"
         }
       ]
     },
@@ -29205,6 +29215,59 @@
           "date": "2027-01-01",
           "change": "Added",
           "source": "https://startupfortune.com/plaud-says-an-intruder-accessed-customer-recordings-and-ai-transcripts/"
+        }
+      ]
+    },
+    {
+      "id": "zapier-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Zapier",
+      "title": "Zapier confirms data breach: customer records and credentials stored in automations exposed",
+      "country": "US",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "customer account data",
+        "automation (Zap) settings",
+        "login credentials and API keys entered in Zaps"
+      ],
+      "summary": "Zapier, the online service many companies use to connect apps and automate tasks, has told customers that an unauthorised person got into an internal data analysis tool (Looker) and could see customer records. According to reports on the disclosure, the exposed data also includes the settings of customers' automations (\"Zaps\"), including passwords, API keys and other credentials that users had typed into individual Zap steps – even for Zaps that had since been deleted. Zapier is asking customers to replace such credentials. How many customers are affected has not been published.",
+      "status_note": "The breach is confirmed by Zapier's notice to customers, as reported by several outlets. The number of affected customers is not known.",
+      "advice": [
+        "If you or your company use Zapier, check which passwords, API keys or access tokens were entered directly in Zap steps – also in old or deleted Zaps – and replace them in the connected services.",
+        "Change your Zapier password and turn on two-step login if you have not already done so.",
+        "Be wary of e-mails that claim to come from Zapier or from connected services and ask you to log in or confirm account details."
+      ],
+      "sources": [
+        {
+          "name": "CyberSecurityNews",
+          "url": "https://cybersecuritynews.com/zapier-data-breach/",
+          "kind": "news"
+        },
+        {
+          "name": "Gizmo Times",
+          "url": "https://www.gizmotimes.com/news/zapier-security-breach-workflow-credentials/61744",
+          "kind": "news"
+        },
+        {
+          "name": "Threadlinqs Intel",
+          "url": "https://intel.threadlinqs.com/threat/TL-2026-9227",
+          "kind": "researcher"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://cybersecuritynews.com/zapier-data-breach/"
         }
       ]
     }
