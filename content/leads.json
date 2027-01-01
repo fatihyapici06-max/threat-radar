@@ -1,18 +1,27 @@
 {
- "updated": "2027-01-01T23:05+00:00",
+ "updated": "2027-01-01T23:29+00:00",
  "feeds": {
-  "Google News CH (de)": 41,
-  "Google News CH (fr)": "error: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-  "Google News CH (it)": 39,
-  "Google News DE": 13,
+  "Google News CH (de)": 40,
+  "Google News CH (fr)": 21,
+  "Google News CH (it)": 40,
+  "Google News DE": 12,
   "Google News AT": 3,
-  "Google News world (en)": 24,
+  "Google News world (en)": 20,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 6
  },
  "items": [
+  {
+   "id": "a4683b9afa4d",
+   "title": "TANF benefits delayed by 1 day in Virginia following cyberattack",
+   "outlet": "13newsnow.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T23:10+00:00",
+   "found": "2027-01-01T23:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlotOXVaLXpuRFlVcXV4YTJCRUJ0QlM1cWRaTVBGSVUwTGZBQ09EV2F4NEdySkJYSVF0NTViQXRLU3lNQ2tSRk1LTWdIaktzdzhlQ1pwTnl3blhsSnU5Znl3THBHVTd3d3hjRWFvN3N4SEhyUHd0XzlaRFJOd3FCRFlBWGtreXBjMnI5U2hCb2VOWmxaN29hRFpUWXd4X3lBZHFwVVRQV0RXZHdQS0FHU0ttUjJ4RWhCeEwzU1B0ZkJ3WTV3Z3RKSkNIUDBtNU9vMG9NQnNXMWVWVzVaNnNGZk1pZHdaMWhrQmExNEpB?oc=5"
+  },
   {
    "id": "10952a0ab1b0",
    "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
@@ -75,6 +84,15 @@
    "published": "2027-01-01T21:40+00:00",
    "found": "2027-01-01T22:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmxvYmEzZVF3QmE0N3FnUWxJR2lrTVN6NWpNcUNYLXc0MGVOVjcwT08wb21YQlhmNVVSd25GMmg2TTNzMmFIbUt6N1NZdndvM21RSTJ4dHhPYTh1cElQSUZ1YVlkNm1JMElvQmh0T1JncnluZFQ1d0hTNVdpak9qYTVMbk1idGZqaHp5c1EwSFdodw?oc=5"
+  },
+  {
+   "id": "16deaa3ba807",
+   "title": "Le ministère du Logement aurait été piraté : les données de millions de Français potentiellement dérobées",
+   "outlet": "FrenchBreaches",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T21:35+00:00",
+   "found": "2027-01-01T23:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVBicnZFNEdfeFNQZXIyMEhpY3JVZElXbm94bTVFb0ZscEZIMkF1WENoV3gxam1nUVFfZFpMUW1rYWxuaHlLMlNsOE1jODdfbEVWR3FYaWJqeTJZbC1KVUQwZ1hhMzZ6dVp0ek9sVlVheV9yNFV1MnRqTTN3ZVVUWEVfU1h1QTFtSXZBMDZiclUtaU51bUE?oc=5"
   },
   {
    "id": "ab24afbc0e80",
@@ -354,6 +372,15 @@
    "published": "2027-01-01T19:31+00:00",
    "found": "2027-01-01T20:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0piaEE3U1hFMlg5dThlbW1Uckt3VnhFTzVtTW12Z1I5bHM4dk1fcW9KSzMwcXVsTFo4NWw1dHM4WEtKNzF2bmF3RC1EZm80My1zbHk1MnQ2c3lnSkZDOEJvcmJITzh2andwLWVoYk1fRzhUSjVHSHhvc2w4WFVkbE9KSTlxT2hOeS01RnBnWV83VjNoamx3TXJzRG5HT01PVlNDS0liUXh3UnNfb3dnc2JkZGx0Z1pING10cmNvS3AzVkVybms0Uw?oc=5"
+  },
+  {
+   "id": "c521da1ebb74",
+   "title": "Michelin victime d’une cyberattaque : des perturbations attendues sur ses services et applications",
+   "outlet": "La Montagne",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T19:31+00:00",
+   "found": "2027-01-01T23:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDI5ajVDWTF1WXZ0R2ZaU0JzQndXVWlFLXV3WmdUU1huN241VXdmU3FUWXM3SnRBdU85ZDlwTmVnWTRnVTlWc0lTWlZENDFnSUNTdFZtazdDNU15UGVmdVZCVE9YZHN5djBGUjhPd1JhX1YyckJ0WFo0YlNZUjFBWkVXMlNla253RXhELTZPTEU1VldoZDRvc09ERFhrZ2hoa0dfZzNEVFRKbzVNSEQ5dGhXOUFyQ2JfamlqNXp4RzNLM1FNUDJPRC14bmRpSWZ1WWo2S3p3?oc=5"
   },
   {
    "id": "52acfac0c186",
@@ -3585,33 +3612,6 @@
    "published": "2026-12-31T20:11+00:00",
    "found": "2027-01-01T09:38+00:00",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMGhJX3R2WS1ITW1kaEJWbHJYaGpENGw4cnRuVUNXbHdiWURiZ09NcF9rYnZIalB4a0pkVmJtNXZyc1RWSlNZSTJzZE1mU01qYnl2YUdtSUhFZHlka0VfNzdpbDFheXJBdnJFUWtBR28zZFpqdDdybno0c2VzQVNpekpDdlNYUm5TZzhYVDZwYS14dE8xb19xQ1lSNGM4ZW9YeVBvVlJoSFZtYWN1dFR2dC1TLTNVZW5UTElqVWRCOS1weTJjV0hMS1BxWDg0ZkR6ZXd4NXZVcHk3UVFsT3ZYUUEzR00tZ2p6NE5yRUFya3ZzVHFZUVhsQjB0VUtKUHpaR3Z0RElJa2owRkNlY2lwT3UzOE1IdEN6Y1NxNA?oc=5"
-  },
-  {
-   "id": "918f5232ca22",
-   "title": "Baylor Scott & White experiences data breach | Dallas News Live",
-   "outlet": "FOX 4 News Dallas-Fort Worth",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T20:10+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VDRKX05fNm5fcVA4MElySEg3dlpVWEJqMzBoeEZkNThhT1MtU2NnelQ3azNMSXZ3VUpaWFQwaHJzbkNNbVV4T3Z3d3VLMUdrekdvblV6WlRRaWRJVmlpVNIBZkFVX3lxTE4yeVNmSFc1R3hpUWVLbmZtWTRjckY3MnFra0dBdXhyelB2UUVqWEp1NFZHZjYzTVAwOXN3WDM2OW9oZDZXRVNZLS1XOFJxaWdleVhXeG9sX0kyNEpqTFd6UDhINkZxUQ?oc=5"
-  },
-  {
-   "id": "a6668cc568eb",
-   "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
-   "outlet": "Yahoo Finance",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T20:09+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWVMekFYX0FzVExKTXNreC01cFRuYmhxempJZzBobUF0WVJZdjZVaDI3UEZfMjBYMV8tRUpSWU5rSW5lTjAzVnlmWThReUFwYW81eXlYSVZpdE5EYzNtTFFsc3ltY1Jzbk9pOFd5TzdWT29Yc2hQby0wX2VLTmJwRklINWpnZndpanZqOTJVaUVNalRpNzdyMUFEWQ?oc=5"
-  },
-  {
-   "id": "bacc2e1892d3",
-   "title": "Google hacked: Code stolen from two Gemini models",
-   "outlet": "Mashable",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T20:08+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5"
   }
  ]
 }
