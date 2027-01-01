@@ -5042,6 +5042,39 @@
         "Short run: second sources, follow-ups, backfill, HIBP and summaries not done this run; no new official scam waves found (Serafe refund phishing results are from May 2026).",
         "Still open for a human from earlier runs: Landtage IT provider name, Basware supplier scope, Uni Wien IT provider, woom press release (undated), Untereisesheim, AMS SMS-provider notice, ÖAW external-provider notice, Suez/French Interior Ministry, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json, Rockstar Games DACH-impact decision."
       ]
+    },
+    {
+      "at": "2027-01-02T00:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [
+        "zero-logement-vacant-2026-08"
+      ],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 16,
+        "left_open": 0
+      },
+      "problems": [
+        "Zéro Logement Vacant (FR, claimed, 47.9 million owners) backfilled with date 31 August 2026 taken from the article sequence (MacGeneration August, Journal du Geek 1 September); the exact day and any official confirmation were not visible in search results.",
+        "Second-source searches for inp-schweiz, oomnium, gauting, brk-essen-auf-raedern and staatsbad-nenndorf found no additional outlet or official statement; marked checked, left as they are.",
+        "No new official scam waves with a visible recent date: Blick reports on Swisscom/TWINT phishing and fake police SMS could not be dated from search results – not added.",
+        "Quiet hour after the previous run (22:01 UTC): mandatory and discovery searches found no new DACH incidents; follow-ups, HIBP and summaries not done this run."
+      ]
     }
   ]
 }

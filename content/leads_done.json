@@ -1,85 +1,5 @@
 [
   {
-    "id": "82e7e0bcf9e1",
-    "result": "skipped: outside DACH, no DACH impact (local case abroad)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "d48dbda9a904",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "be98211ea884",
-    "result": "skipped: follow-up on existing cadastre-france-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "13ebc3cfaf48",
-    "result": "skipped: follow-up on existing google-gemini-code-theft-2026-12, no new facts",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fbc6aa76238a",
-    "result": "skipped: FR bank, possible IBAN leak; no confirmation or number of affected people found in search",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2290ebe35794",
-    "result": "skipped: outside DACH, US regional health system below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "002212d23666",
-    "result": "skipped: outside DACH, local US court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "52040b2921d7",
-    "result": "skipped: outside DACH, local US court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ffd546a4b5af",
-    "result": "skipped: opinion/general article",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9299a10cfea8",
-    "result": "skipped: general article, no specific incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "74e77c282fbf",
-    "result": "skipped: general article, no specific incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3aac74154cad",
-    "result": "skipped: government warning, no specific incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "0a461577c850",
-    "result": "skipped: victim not identifiable from search results",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "87f8bc6d7236",
-    "result": "skipped: follow-up on existing xchanging-italy-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4dd0d44b8f7c",
-    "result": "skipped: follow-up on existing assemblee-nationale-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "586f995c32dc",
-    "result": "added coinbase-au10tix-2026-12",
-    "date": "2026-12-31"
-  },
-  {
     "id": "b8c20a818b3d",
     "result": "skipped: outside DACH, US tax service below 10 million",
     "date": "2026-12-31"
@@ -4998,5 +4918,85 @@
     "id": "bacc2e1892d3",
     "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
     "date": "2027-01-01"
+  },
+  {
+    "id": "316ef22c4a94",
+    "result": "skipped: outside DACH, no DACH impact (Australian pharmacy chain)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0df4c88d726d",
+    "result": "skipped: claim concerns AXA's Turkish branch only, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3d5c5b213e82",
+    "result": "skipped: Luxembourg case below neighbouring-country threshold, not found in search results",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "bd05846b57f1",
+    "result": "skipped: US lawsuit, no DACH impact found",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "07cf886c3798",
+    "result": "skipped: not an incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ab24afbc0e80",
+    "result": "skipped: duplicate of ministere-logement-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4b87dffe8d1d",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a5f04553189b",
+    "result": "skipped: duplicate of plaud-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "418c3aa7fbf5",
+    "result": "skipped: duplicate of foxit-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4d37b2f18f72",
+    "result": "skipped: duplicate of zoho-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fbdabd0c0374",
+    "result": "skipped: duplicate of foxit-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ee9305ceb1e1",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "bd1020c3f329",
+    "result": "skipped: duplicate of tui-airways-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c28ec36b295b",
+    "result": "skipped: duplicate of michelin-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "23fad453973d",
+    "result": "skipped: duplicate of plaud-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "8e6236ce3388",
+    "result": "skipped: duplicate of fpoe-newsletter-2026-12",
+    "date": "2027-01-02"
   }
 ]

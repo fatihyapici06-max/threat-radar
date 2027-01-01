@@ -386,7 +386,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2027-01-01",
@@ -11463,7 +11463,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-30",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-21",
@@ -13651,7 +13651,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-21",
@@ -28582,7 +28582,7 @@
       ],
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-30",
@@ -28782,7 +28782,7 @@
       ],
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-30",
@@ -29985,6 +29985,64 @@
         {
           "date": "2027-01-01",
           "change": "Added during coverage check: Adecco investigation reported on 23 December 2026 was not yet in the tracker"
+        }
+      ]
+    },
+    {
+      "id": "zero-logement-vacant-2026-08",
+      "date": "2026-08-31",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Zéro Logement Vacant",
+      "title": "Zéro Logement Vacant: hacker group claims to have stolen data on 47.9 million French property owners",
+      "country": "FR",
+      "sector": "Government",
+      "type": "data_breach",
+      "status": "claimed",
+      "confidence": 40,
+      "actor": "ZeroBytes",
+      "records": 47900000,
+      "records_basis": "claimed",
+      "data_types": [
+        "names",
+        "postal addresses",
+        "property details"
+      ],
+      "summary": "A hacker group calling itself ZeroBytes claimed at the end of August 2026 to have stolen data from Zéro Logement Vacant, a French government platform that municipalities use to track empty homes. According to several French tech outlets, the data concerns about 47.9 million property owners and includes names, postal addresses and details of their properties. The same group had earlier claimed attacks on French tax services. Whether the authorities confirmed the breach or the number was not visible in the reports found.",
+      "status_note": "Claim reported by several independent French outlets; the number of people affected is the attackers' figure.",
+      "advice": [
+        "If you own property in France, be wary of letters, emails or calls about empty-home taxes or grants that ask for payment or personal data.",
+        "Check any tax or property matter only by logging in to the official French services yourself, never through a link in a message.",
+        "Never pay a 'fine' or 'fee' requested by text or phone – French authorities do not collect payments this way."
+      ],
+      "sources": [
+        {
+          "name": "MacGeneration",
+          "url": "https://www.macg.co/ailleurs/2026/08/prend-les-memes-et-recommence-zerobytes-annonce-avoir-pirate-le-service-zero-logement-vacant-310719",
+          "kind": "news"
+        },
+        {
+          "name": "Journal du Geek",
+          "url": "https://www.journaldugeek.com/2026/09/01/48-millions-de-victimes-le-pirate-des-impots-frappe-encore-et-cest-son-plus-gros-coup/",
+          "kind": "news"
+        },
+        {
+          "name": "Clubic",
+          "url": "https://www.clubic.com/actualite-627343-zero-logement-vacant-pirate-148-9-millions-de-lignes-de-donnees-revendiquees-par-zerobytes.html",
+          "kind": "news"
+        },
+        {
+          "name": "Solutions Numériques",
+          "url": "https://www.solutions-numeriques.com/zero-logement-vacant-zerobytes-revendique-une-nouvelle-fuite-de-donnees/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added (history backfill)",
+          "source": "https://www.journaldugeek.com/2026/09/01/48-millions-de-victimes-le-pirate-des-impots-frappe-encore-et-cest-son-plus-gros-coup/"
         }
       ]
     }
