@@ -4655,6 +4655,38 @@
         "Mimikama reports a fake 'GMX security incident' email that asks people to call a phone number, but no date was visible in search results – not added as an alert.",
         "Dated searches for 31 Dec 2026 / 1 Jan 2027 (DE, CH, AT, FR) returned only tracked cases or statistics; no outages found. Still open for a human: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-01T12:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 38,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No open news leads (feed last refreshed 10:04 UTC). Dated searches for 1 Jan 2027 (DE, CH, AT, FR), EQS/ad-hoc, outages and ransomware returned only tracked cases, older years or statistics.",
+        "Swiss cantons and companies restricting online services over the holidays (Tages-Anzeiger ticker, watson, 20 Minuten) is a preventive measure, not an incident – not added.",
+        "March 2026 backfill (18 incidents, thinnest month) found nothing new usable: candidates were out of range (Eckert & Ziegler ad hoc Feb 2025, Stadtwerke Detmold Nov 2025, Stadtwerke Neumünster 2023) and weekly roundups show titles only. Beckum 'Server vorübergehend abgestellt' (Jan–Mar 2026 city news) has no detail in search results – left out.",
+        "Second sources still missing for tedox, galliker, gauting and brk-essen-auf-raedern (searches found only the existing source).",
+        "Still open for a human from earlier runs: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions, SumUp domains for brands.json."
+      ]
     }
   ]
 }
