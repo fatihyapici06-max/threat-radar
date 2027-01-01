@@ -4521,6 +4521,37 @@
         "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister'; Suez/French Interior Ministry scope decision.",
         "No official scam warnings, second sources, follow-ups, HIBP, summaries or social drafts this run (hourly runs; New Year's Day results mostly stale). Foxit and Plaud have no published victim counts, so no social drafts."
       ]
+    },
+    {
+      "at": "2027-01-01T08:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 17,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 8,
+        "left_open": 0
+      },
+      "problems": [
+        "8 open leads handled, all skipped (outside DACH, opinion or policy). The 'Glomas Cyberangriff: Landtag kappt 3 Dienste' lead (shattered.io) about landtag-brandenburg-2026-12 could not be confirmed by a reputable outlet in search results – entry left unchanged.",
+        "derStandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' still shows only its headline – not added (thin). woom press release still undated – needs a human look.",
+        "Still open for a human: AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister'; Suez/French Interior Ministry scope decision.",
+        "No new official scam warnings, second sources, follow-ups, HIBP, summaries or social drafts this run (New Year's Day results mostly stale; candidates checked in the last runs)."
+      ]
     }
   ]
 }

@@ -1,45 +1,5 @@
 [
   {
-    "id": "4f5be1bcfe53",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "93333ccec790",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "71980e3053ed",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ce39c80297e9",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "8c613e8acd7d",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "5f73d619f9f0",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "899adbcd67e4",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "adab62807b69",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
     "id": "ba02db5506b7",
     "result": "updated phoenix-contact-2026-12",
     "date": "2026-12-30"
@@ -4997,6 +4957,46 @@
   {
     "id": "0f9ea4b94755",
     "result": "skipped: attribution already covered in parcoursup-2026-12 / france-titres-permis-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "1cbb030464df",
+    "result": "skipped: outside DACH, no DACH impact (Seoul National University)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4ab430a1303a",
+    "result": "skipped: outside DACH, no DACH impact (Bourges town website)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "41e2a89513cc",
+    "result": "skipped: outside DACH, no DACH impact (Torino Musei, local Italian case)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "ec841517f02f",
+    "result": "skipped: follow-up to landtag-brandenburg-2026-12, no reputable source for new details found",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "035f391bf703",
+    "result": "skipped: opinion piece on existing france-titres-ants-2026-04",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "16b2230932f9",
+    "result": "skipped: policy news, not an incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2457286bcf78",
+    "result": "skipped: outside DACH, no DACH impact (DCB Bank, India)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2bcc12705ed2",
+    "result": "skipped: outside DACH, no DACH impact (Chemist Warehouse, Australia)",
     "date": "2027-01-01"
   }
 ]
