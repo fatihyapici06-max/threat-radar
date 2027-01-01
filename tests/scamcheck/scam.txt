@@ -165,3 +165,5 @@ country=CH|Ihre Rechnung Nr. 2026-4471 ist überfällig. Bitte laden Sie die Rec
 country=CH|Letzte Mahnung: Ihre Rechnung ist seit 14 Tagen offen. Laden Sie die Rechnung (ZIP) jetzt herunter und bezahlen Sie heute, sonst wird Ihr Konto gesperrt und ein Inkasso eingeleitet: http://rechnung-download-portal.top/rechnung.zip
 country=DE|AOK: Ihre Beitragsrückerstattung über 478,90 EUR wartet auf Bestätigung. Bitte bestätigen Sie Ihre Bankdaten innerhalb von 48 Stunden: aok-erstattung-portal.top
 country=DE|Ihre Gesundheitskasse AOK informiert: Sie haben Anspruch auf eine Rückzahlung von 470 Euro. Jetzt Konto verifizieren, sonst verfällt der Anspruch: https://meine-aok-rueckzahlung.info/r
+country=DE|SumUp: Ihr Händlerkonto wurde vorübergehend gesperrt. Bestätigen Sie Ihre Daten innerhalb von 24 Stunden, sonst werden Auszahlungen eingestellt: sumup-konto-verifizierung.top
+country=AT|SumUp Sicherheitshinweis: Bitte bestätigen Sie Ihre Telefonnummer, um weiterhin Zahlungen zu erhalten. Jetzt anmelden: https://sumup-merchant-login.info/verify

@@ -1,40 +1,5 @@
 [
   {
-    "id": "930826ab999f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3f467273e07d",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "6153e94ab3e6",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2dacb1f8da2d",
-    "result": "updated mobiliar-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2a67ee51e813",
-    "result": "added assemblee-nationale-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "3acdd03b767f",
-    "result": "updated lausanne-city-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ba5c9be8d32d",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
     "id": "dea0f474d511",
     "result": "updated mobiliar-2026-12",
     "date": "2026-12-30"
@@ -4997,6 +4962,41 @@
   {
     "id": "f941501c2022",
     "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f05fe13921f7",
+    "result": "skipped: Luxembourg state data portal, outside DACH and under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "3c4491ec4bd7",
+    "result": "skipped: French government policy measure, not a new incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "59738d29b477",
+    "result": "skipped: Luxembourg state data portal, outside DACH and under 1 million affected",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5b9ca6ff5e6c",
+    "result": "skipped: general article on North Korean cybercrime",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fb1da8be9218",
+    "result": "skipped: threat advisory, no named incident",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "7ce1c0a41425",
+    "result": "skipped: already tracked (cucinelli-2026-12), ransom demand already recorded",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e75fb594461e",
+    "result": "skipped: already tracked (magic-pass-2026-12), no new facts in search results",
     "date": "2027-01-01"
   }
 ]

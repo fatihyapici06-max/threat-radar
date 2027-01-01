@@ -1012,6 +1012,44 @@
           "url": "https://www.verbraucherzentrale.de/phishingradar/phishingradar-aktuelle-warnungen-6059"
         }
       ]
+    },
+    {
+      "id": "sumup-phishing-2027-01",
+      "date": "2027-01-01",
+      "title": "Fake SumUp messages target shop owners with card terminals",
+      "channel": "Email and SMS",
+      "impersonates": "SumUp",
+      "related": null,
+      "countries": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "looks_like": "An email or text in the name of the card payment provider SumUp says your merchant account will be blocked or your phone number must be confirmed. A link leads to a fake SumUp login page that asks for your email, password and sometimes bank or ID details, so that criminals can take over the account and redirect payouts.",
+      "do": [
+        "Do not click the link – open the SumUp app or type the SumUp address yourself and check for messages there.",
+        "If you entered your password, change it in the SumUp app at once and turn on two-factor login.",
+        "Check your payout bank account in the SumUp settings and contact SumUp support if it was changed."
+      ],
+      "basis": "Precaution: borncity.com reports a new phishing wave in SumUp's name at the start of the year, and Mimikama has documented fake SumUp account-block and phone-confirmation messages; SumUp's own help page explains how to spot fake messages.",
+      "sources": [
+        {
+          "name": "borncity",
+          "url": "https://borncity.com/news/aok-und-sumup-cyber-betrueger-starten-mit-phishing-welle-ins-neue-jahr/"
+        },
+        {
+          "name": "Mimikama WarnRadar",
+          "url": "https://www.mimikama.org/warnradar/sumup-fake-kontosperrung-zur-datenbestaetigung/"
+        },
+        {
+          "name": "Mimikama WarnRadar",
+          "url": "https://www.mimikama.org/warnradar/sumup-fake-bestaetigung-der-telefonnummer/"
+        },
+        {
+          "name": "SumUp Help",
+          "url": "https://help.sumup.com/hc/articles/4403779305106"
+        }
+      ]
     }
   ]
 }

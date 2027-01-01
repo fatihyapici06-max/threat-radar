@@ -4622,6 +4622,39 @@
         "derStandard 'Cyberangriff auf IT-Dienstleister der Uni Wien' still headline-only; woom press release still undated; Untereisesheim still undated; AMS SMS-provider notice and Suez/French Interior Ministry scope decision still open for a human.",
         "No new official scam warnings, outages, second sources, follow-ups, HIBP matches, summaries or social drafts this run (New Year's Day results mostly stale)."
       ]
+    },
+    {
+      "at": "2027-01-01T11:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 16,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [
+        "sumup-phishing-2027-01"
+      ],
+      "summaries": [],
+      "leads": {
+        "handled": 7,
+        "left_open": 0
+      },
+      "problems": [
+        "7 open leads handled, none new: Magic Pass and Brunello Cucinelli already tracked; Luxembourg data.public.lu outage skipped (outside DACH, under 1 million affected); Lecornu crisis cell is a policy measure.",
+        "SumUp scam alert added on borncity and Mimikama reports plus SumUp's help page; no government warning found. SumUp is not in content/brands.json – its official domains could not be confirmed without opening SumUp's website, so it was not added.",
+        "Mimikama reports a fake 'GMX security incident' email that asks people to call a phone number, but no date was visible in search results – not added as an alert.",
+        "Dated searches for 31 Dec 2026 / 1 Jan 2027 (DE, CH, AT, FR) returned only tracked cases or statistics; no outages found. Still open for a human: Uni Wien IT provider (headline only), woom press release (undated), Untereisesheim (undated), AMS SMS-provider notice, Suez/French Interior Ministry and South Tyrol scope decisions."
+      ]
     }
   ]
 }
