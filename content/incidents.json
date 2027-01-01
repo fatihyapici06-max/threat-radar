@@ -280,7 +280,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-31",
@@ -28594,7 +28594,7 @@
       "id": "cse-consorzio-2026-12",
       "date": "2026-12-30",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "org": "CSE Consorzio Servizi Bancari",
       "title": "CSE: cyberattack on Italian banking IT consortium knocks out home banking and apps of several banks, including Banca Generali",
       "country": "IT",
@@ -28649,9 +28649,14 @@
           "name": "Matrice Digitale",
           "url": "https://www.matricedigitale.it/2026/12/31/attacco-hacker-banche-italiane-cse-home-banking/",
           "kind": "news"
+        },
+        {
+          "name": "Punto Informatico",
+          "url": "https://www.punto-informatico.it/attacco-banche-spegnimento-emergenza-natale/",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "history": [
         {
           "date": "2026-12-31",
@@ -28754,7 +28759,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "actor": null,
       "history": [
         {
