@@ -4357,6 +4357,39 @@
         "SumUp phishing wave (borncity, mimikama) still has no official warning visible in search results – no scam alert added (same as previous run).",
         "Backfill March 2026 (18 incidents): computerweekly KW11–KW13 roundups exist, but snippets name no incidents; WEMAG customer-portal attack (zfk) undated in results – not added. No follow-up candidates due (all checked within 60 days). No dead links. Friday – no weekly intro."
       ]
+    },
+    {
+      "at": "2027-01-01T03:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 4,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 2
+      },
+      "problems": [
+        "Lead 'hackers demand USD 15 million from Stryker' (FrenchBreaches, 1 Jan 2027) left open: search results show only the March 2026 wiper attack (stryker-2026-03) and an undated WhiteArmor extortion claim on wasteland.me; no reputable outlet confirms a new demand yet. Recheck next run.",
+        "Lead 'one hack hits several Dutch giants' still left open: no matching Dutch incident found in search results (only the 2024 police hack).",
+        "FNZ Bank SE (Germany) appears on automated leak-site trackers (socradar.io, dexpose.io, breachsense.com) as a victim of the '2027' extortion group; no news coverage and no date visible – not added (leak-site-only rule). Recheck for news coverage.",
+        "AMS notice 'Sicherheitsvorfall bei einem SMS-Dienstleister' still shows only its title in search results; no news coverage – not added. Needs a human look at the AMS page.",
+        "Rechecked Datadog and Plaud: no official Datadog notice and no Plaud statement or second source in search results.",
+        "No follow-up, HIBP, backfill, summary or scam-alert work this run (hourly runs, New Year's Day; search results mostly stale)."
+      ]
     }
   ]
 }
