@@ -1,80 +1,5 @@
 [
   {
-    "id": "e8181f4080a0",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a136114771a5",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "def2c4a624de",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "be37907d3ad9",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "590ad9a32ed5",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a624bb771e5b",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "fe2a43fd5df6",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "4f23e4286e90",
-    "result": "skipped: already tracked (hanseatic-bank-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2bb2b72c8bb6",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c4906e53ed7e",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "aa4423d84b6f",
-    "result": "updated springer-nature-2026-12",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "a060353feac8",
-    "result": "skipped: already tracked (google-gemini-code-theft-2026-12)",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "caef8058f8c0",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "beb2cb72bb7f",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "460aadaf629e",
-    "result": "skipped: out of scope, general/opinion piece or not a new incident",
-    "date": "2026-12-30"
-  },
-  {
     "id": "6d243eb21cf9",
     "result": "skipped: out of scope, general/opinion piece or not a new incident",
     "date": "2026-12-30"
@@ -4997,6 +4922,81 @@
   {
     "id": "4df745c6e687",
     "result": "skipped: outside DACH, no DACH impact (Orlando Health, US regional hospital)",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "38932076306d",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "5a46f269e4a5",
+    "result": "skipped: general report on French public-service attacks already tracked individually",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "d55072ef5161",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "724dbb064f57",
+    "result": "skipped: outside DACH, US regional health system, below 10 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "aa35aa4d554e",
+    "result": "added datadog-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "f145a6f8471f",
+    "result": "added datadog-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "60fbd8d9d1db",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "edeed4c8121e",
+    "result": "added datadog-2026-12",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "4ae35708f173",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "fe86637ef07f",
+    "result": "skipped: outside DACH, local French city website",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "6423e1d78aaf",
+    "result": "skipped: outside DACH, US regional health system, below 10 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2136a154040a",
+    "result": "skipped: outside DACH, US regional health system, below 10 million",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "df59c436daa7",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "af0da58f99d6",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8b59083fbe95",
+    "result": "skipped: general report on French public-service attacks already tracked individually",
     "date": "2027-01-01"
   }
 ]

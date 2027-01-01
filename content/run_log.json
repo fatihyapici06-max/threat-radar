@@ -4325,7 +4325,7 @@
     {
       "at": "2027-01-01T02:01",
       "by": "scheduled run (search results only, no page fetches)",
-      "searches": 34,
+      "searches": 40,
       "coverage": {
         "checked": 4,
         "missing_found": 0
@@ -4334,7 +4334,9 @@
         "searches": 9,
         "new": 0
       },
-      "new": [],
+      "new": [
+        "datadog-2026-12"
+      ],
       "updated": [],
       "backfilled": [],
       "second_sources": 0,
@@ -4343,10 +4345,12 @@
       "scam_alerts": [],
       "summaries": [],
       "leads": {
-        "handled": 1,
-        "left_open": 0
+        "handled": 16,
+        "left_open": 1
       },
       "problems": [
+        "Lead 'one hack hits several Dutch giants (police, justice, trains, supermarkets)' (FrenchBreaches) left open: search results show no matching Dutch incident, victims or numbers yet.",
+        "Datadog added as confirmed based on SiliconANGLE's report that Datadog confirmed the intrusion; no official Datadog notice found in search results – please check if it should be 'reported' instead.",
         "AMS (Arbeitsmarktservice Austria) published an official notice 'Information zu einem Sicherheitsvorfall bei einem SMS-Dienstleister' (ams.at, December 2026), but search results show only the title – no date, scope or data types, and no news coverage found. Not added yet; recheck next run or needs a human look at https://www.ams.at/regionen/osterreichweit/news/2026/12/sicherheitsvorfallsms.",
         "Lead Orlando Health (US regional hospital) skipped: outside DACH.",
         "Rechecked Roche (still only the group's claim, no Roche confirmation), Interhome, Euronics, Landtag Brandenburg: no new facts in search results. Second-source searches for Gauting, BRK Essen auf Rädern and Ti&m found no additional outlet.",

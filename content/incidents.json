@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "datadog-2026-12",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Datadog",
+      "title": "Datadog confirms hackers used leaked employee credentials to access partner accounts",
+      "country": "US",
+      "sector": "Software",
+      "type": "intrusion",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "summary": "Datadog, the US company whose monitoring service watches the servers and apps of thousands of businesses, confirmed on 31 December 2026 that attackers used leaked login details of an employee to get into accounts in its partner network, according to SiliconANGLE. French business media describe it as a security incident in Datadog's partner network, and the company's share price fell after the reports. Datadog has not said how many partners or customers are affected or which data was seen. Many companies in Switzerland, Germany and Austria use Datadog, so their IT teams should watch for notices from the company.",
+      "status_note": "Datadog's confirmation is as reported by SiliconANGLE and economiematin.fr; no official Datadog notice was found yet. Scope and affected data are not known.",
+      "advice": [
+        "If your company uses Datadog, check for messages from Datadog and ask your IT team whether keys and logins connected to Datadog should be renewed.",
+        "Be wary of e-mails in Datadog's name asking you to log in or reset a password – open the Datadog website yourself instead of clicking links."
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/",
+          "kind": "news"
+        },
+        {
+          "name": "Economie Matin",
+          "url": "https://economiematin.fr/datadog-incident-cybersecurite-comptes-partenaires-decembre-2026",
+          "kind": "news"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/pk/news/2026/12/31/datadog-stock-falls-after-reported-data-breach-as-cybersecurity-fears-grow/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added",
+          "source": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/"
+        }
+      ]
+    },
+    {
       "id": "vail-resorts-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
