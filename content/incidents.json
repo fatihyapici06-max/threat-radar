@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "id": "michelin-2026-03",
+      "date": "2026-03-11",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Michelin",
+      "title": "Michelin confirms data theft linked to the Oracle E-Business Suite attack campaign",
+      "country": "FR",
+      "sector": "Manufacturing",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": "Clop",
+      "data_types": [
+        "internal documents"
+      ],
+      "summary": "Tyre maker Michelin confirmed in March 2026 that data was stolen from its Oracle E-Business Suite business software, as part of the wave of attacks by the Clop extortion group on companies using this software. The group listed Michelin on its leak site and, according to reports, published around 315 GB of internal files. Michelin has not said in detail what the files contain or whether personal data of staff, customers or partners is among them.",
+      "status_note": "Data theft confirmed by Michelin; the size of the published data (about 315 GB) comes from reports about the leak. Separate from the January 2027 incident (michelin-2027-01).",
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/michelin-confirms-data-breach-linked-to-oracle-ebs-attack/",
+          "kind": "news"
+        },
+        {
+          "name": "teiss",
+          "url": "https://www.teiss.co.uk/news/michelin-confirms-data-breach-linked-to-oracle-ebs-cyberattack-campaign-17205",
+          "kind": "news"
+        },
+        {
+          "name": "SC Media",
+          "url": "https://www.scworld.com/brief/oracle-ebs-hack-disclosed-by-michelin",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added (history backfill)",
+          "source": "https://www.securityweek.com/michelin-confirms-data-breach-linked-to-oracle-ebs-attack/"
+        }
+      ]
+    },
+    {
+      "id": "cloud-imperium-games-2026-03",
+      "date": "2026-03-03",
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "org": "Cloud Imperium Games (Star Citizen)",
+      "title": "Cloud Imperium Games (Star Citizen): studio confirms January break-in exposed player account data",
+      "country": "GB",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 85,
+      "data_types": [
+        "account data",
+        "personal data"
+      ],
+      "summary": "Cloud Imperium Games, the British studio behind the online space game Star Citizen, confirmed at the start of March 2026 that attackers had broken into one of its backup systems in January and got access to limited personal data from player accounts. Players criticised the company because it disclosed the incident only about six weeks later and without much publicity. The studio has not published how many of its players worldwide, including many in Germany, Austria and Switzerland, are affected.",
+      "status_note": "Breach confirmed by Cloud Imperium Games; the number of affected accounts has not been published.",
+      "advice": [
+        "If you have a Star Citizen (RSI) account, change its password and turn on two-factor authentication.",
+        "Be wary of emails about your game account or 'free ships' – log in only via the official website you type in yourself.",
+        "If you used the same password elsewhere, change it there too."
+      ],
+      "sources": [
+        {
+          "name": "heise online",
+          "url": "https://heise.de/-11198073",
+          "kind": "news"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/2026/03/03/brit_games_studio_cloud_imperium/",
+          "kind": "news"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/Star-Citizen-Spiel-3481/News/Hacker-Angriff-Cloud-Imperium-Games-Spielerdaten-1521224/",
+          "kind": "news"
+        },
+        {
+          "name": "CyberInsider",
+          "url": "https://cyberinsider.com/star-citizen-players-data-compromised-in-a-backup-system-intrusion/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added (history backfill)",
+          "source": "https://heise.de/-11198073"
+        }
+      ]
+    },
+    {
       "id": "michelin-2027-01",
       "date": "2027-01-01",
       "first_seen": "2027-01-01",
@@ -29556,9 +29654,9 @@
       "sector": "Logistics",
       "type": "intrusion",
       "status": "reported",
-      "confidence": 65,
+      "confidence": 70,
       "summary": "Kühne+Nagel, one of the world's largest logistics and freight companies, based in Schindellegi in the canton of Schwyz, has been hit by a cyberattack, according to Swiss financial news reports on 1 January 2027. French-language reports say an investigation is under way. It is not yet known which systems are affected, whether data was taken, whether shipments are delayed or who is behind the attack.",
-      "status_note": "Reported by Swiss financial news outlets; no statement from Kühne+Nagel was visible in search results yet. Impact on data and shipments is not known.",
+      "status_note": "Reported by several Swiss outlets (nau.ch, finanzen.ch, zentralplus); a finanzen.ch headline says the company itself reported the attack, but no statement from Kühne+Nagel was visible in search results yet. Impact on data and shipments is not known.",
       "sources": [
         {
           "name": "nau.ch",
@@ -29569,6 +29667,16 @@
           "name": "finanzen.ch",
           "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne+nagel-von-cyberangriff-betroffen-1036858474",
           "kind": "news"
+        },
+        {
+          "name": "zentralplus",
+          "url": "https://www.zentralplus.ch/news/cyberangriff-auf-kuehne-nagel-2922427/",
+          "kind": "news"
+        },
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne-+-nagel-aktie-logistikkonzern-meldet-cyberangriff-1036858474",
+          "kind": "news"
         }
       ],
       "checked": "2027-01-01",
@@ -29576,6 +29684,11 @@
         {
           "date": "2027-01-01",
           "change": "Added after Swiss financial news reported the cyberattack"
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Further Swiss report (zentralplus) added; a finanzen.ch headline says the group itself reported the attack",
+          "source": "https://www.zentralplus.ch/news/cyberangriff-auf-kuehne-nagel-2922427/"
         }
       ]
     },
