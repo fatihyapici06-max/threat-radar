@@ -1,18 +1,45 @@
 {
- "updated": "2027-01-01T09:38+00:00",
+ "updated": "2027-01-01T10:04+00:00",
  "feeds": {
-  "Google News CH (de)": 59,
-  "Google News CH (fr)": 30,
-  "Google News CH (it)": 36,
-  "Google News DE": 27,
-  "Google News AT": 8,
-  "Google News world (en)": 12,
+  "Google News CH (de)": 62,
+  "Google News CH (fr)": 27,
+  "Google News CH (it)": 35,
+  "Google News DE": 25,
+  "Google News AT": 7,
+  "Google News world (en)": 15,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 6
  },
  "items": [
+  {
+   "id": "f05fe13921f7",
+   "title": "Cyberangriff in Luxemburg: Datenportal offline, Spuerkeess warnt",
+   "outlet": "L'essentiel",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-01T09:54+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWs5TVJPMnlSSFNjQ0NxSmpYVzJEM0RtSzM5eERYVS1uZnJ1T19oY2xCeVBSN2tRTnlOa2R3TEtlZXhqcm1KNEcxZng3MDN3TmpJa2dTa284SUd5SkJrbk9TOE9kTVU2a0R1c2IzekRUSUgxRTIxRV9fd2hMMUN1MlVoSkNHa1R4V2U1Q2I0RUgwSC1pNHc5ZHlhdDJEVHk2VS1WNFNhaldVZjhDdW0xbG1wTUJDVE0?oc=5"
+  },
+  {
+   "id": "3c4491ec4bd7",
+   "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+   "outlet": "franceinfo",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T09:50+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcDRwRnNaaGtrUkd0QjRnbDk0NWZkSjh2SS1ocmt5Y2NHYU5lZTBqVTZBQURQTnlrRmJVS0EzNnRNMmFkVEVZYlpWa2c2ZDhYR0ZFOFgtaXhqY005M2NfSnRERkJ2eHdfWV9aUFVuXzZaT21HWDM1RFNvTXdJQ0VudU95c1dHRnNHVW5vMEtBUXJJQV9SQ2tBV0JiekNsbmtlbldtd01FVnM0NTVEUFItajYtWFJKZml1SnRwWVMxd1J4VkVNdmZyZ1dURU9GZVJ0cmNmLUUxVnk0a2czMzZoNUlvclJMOUN5YlM0ZWx3NTNWYkVKZC1HbE9idVh1anA4bmY4cGphMTZ2SktCMzVKWEVVcw?oc=5"
+  },
+  {
+   "id": "59738d29b477",
+   "title": "Cyberattaque au Luxembourg: le portail data.public.lu temporairement hors ligne",
+   "outlet": "L'essentiel",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T09:46+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFJBbFB5aGliR0R0NzZMRW15N2FGcG5iX2N3d0p6NkNqNEdYY0psR1g1alpFWW1TNVdrVVdJWjlnZGwtZFhzd2VXVmFWbDB3ZjZ2M19YTGZOeDd3emFkajlaUGt5VHJrSUh5cUtKRmdILWJ1bGpwdnZBc19jQmhIMUM2VGZSdEJnMXNlVHoycTBOZHdyQUREbF9LVXAxYVJfczlFV3c4azhVcjBNTnc?oc=5"
+  },
   {
    "id": "dc33e1dc987f",
    "title": "Regione Toscana, l’attacco hacker manda in tilt anche il Lamma: dove trovare le previsioni meteo",
@@ -48,6 +75,15 @@
    "published": "2027-01-01T09:14+00:00",
    "found": "2027-01-01T09:38+00:00",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY0VhNlFnRGJCckFTTjBZVlRCU0pLUjl3SWtNbEQ1ZzJpeU04ZURkZWo1X2FLWE1XdlA5V3otV2lmNzdvQThhTnNXVU9FZ0MwYzhPNW9WQUVlTndLdEF1UWs1VTBnblYtSFNaYUNZZmpkNVhrSmRRY2FWTTNaQ1ZwTjlZeUFNUHBJRFZIVlBlOTEtUzFhWUx0MC10QjBWbmZMc1lCYlRMLVQyTzBNQ2VVWERtM0FxNGdUV3hMVm5KeHZHd084NTVTeWtzVWxfQU52Vy1Hb1I2LWZaWEJjUlhvQVFxUVNCM1hrTVNGbFJfMA?oc=5"
+  },
+  {
+   "id": "5b9ca6ff5e6c",
+   "title": "Les cyberattaques, une manne financière pour la Corée du Nord",
+   "outlet": "La Croix",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-01T08:57+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3lPN2N4SzdfRm4tVlNMS1k1aUtuRjQ0emV4UjFKalY4dXNHcmkwYWx5SE9TaUNkZUk2SFFwbzRWdWpab3FRNW84VXVUYWRzTjluZFRCZHNUaHcwZUVoWDh1eTY3ZWxSdkh0M1A4RDRPc05NNlJUdG5FQ01mUDhIc3JrcVhEczlOYUlsellOZlFNcXE4MldoaF81U3Y3U2ZqQzFzSmNFVWJvVkg2?oc=5"
   },
   {
    "id": "f1987fab4e50",
@@ -104,6 +140,15 @@
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNRjRTZ2o1cnZoaC1iME10TlE4ekFYZERVbjA3YUs4SktJZ3l0YlRqaXFUZEFGVjBMRWktWHU0d2JKdnh2NWJHM3h6SWZFTzc1U0ZqZmZfSFY0OHA1OVFBMkw0UUFiMk84MV83OFlYdEdUa1QwdXpnRzhHRk5WdUVmWjE1Zm1IN2UtYUctbDJJUVdFOXBWRER4TkRuMGlLT3BLSE5pOFNDT29SM2J6YmczZ19rQm9YeERTX3EzVTJlanVkOTVpOXdzcU5OZWYxNmMzTU1MVUZiVTB2andmNkxZRm95cHBBakpMdXhoWWRXZXREMDd4V1M3M2syb08zVzRraGxrSW1wUTlsOVIwczNjREU5TnFUYk5ZTEFscmVUa2RSTHlGV3pISk5oc196Sy13QXQ1RjZ4QQ?oc=5"
   },
   {
+   "id": "fb1da8be9218",
+   "title": "Gunra Ransomware: Joint Advisory, CVEs and Defense",
+   "outlet": "cyfirma",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T08:07+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JbERzN3ZCcWN5ZmZ3NHpjUWtSRTlnbWp5U1R0YWZkUlA0aVFXcVlJZTU4MTI1d3d1dkZVSHV0UzZ3Q0s3ME02UWNMenBiRkdnN05SeGF1QXN2QXhWOUFHajByaHlhRHpoYVE?oc=5"
+  },
+  {
    "id": "da859ce01b59",
    "title": "Attacco hacker alla Provincia: slogan pro Palestina e insulti a Israele, servizi online sospesi",
    "outlet": "Alto Adige",
@@ -129,6 +174,15 @@
    "published": "2027-01-01T07:39+00:00",
    "found": "2027-01-01T09:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0VmZWhKZHllWV81ZjlTUHhIQUdfRGlIV2VMSzBJWTFvT05SV0s3RXdDTFZ0MHpyQkczREJ5MUFiS3Nkc3JXN20tdlRHZldQa3dCM3FFVTk2WnFwSF83VExSUUkxempBbDNSU0JselFfRGlDNHYzQTBiVmplWXZyZFNGRlpCVDhvZ0dCVVhYejNOX1HSAY4BQVVfeXFMT055QTh3UUw0dUZieWc1ZDZ1SlR2cnp5WXZVUUdRREZpdmswRFpqQ1ktdUFPUjNLZlc2UHNSSUVNZDkxOHRBeDk0V0s4R0RDTGphc3Awci1NQUZycU43U3BjR2lMcERrdi1kcEhneS1oSDZiVlNBZVJfeTkwa3Y0aU5yRmhtUmpvaE9Wc0wxQQ?oc=5"
+  },
+  {
+   "id": "7ce1c0a41425",
+   "title": "Brunello Cucinelli faces extortion threat following corporate cyberattack",
+   "outlet": "FashionUnited UK",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T07:39+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzE4OEtGcjFKbnliZU5ibkNyMTNkamo5alY2N0ZLbDVQODQ3NUxMTWdldThUTTc4TDBnQnBQckdvQXF1bzN2N1pDa0hPM3VXek02bG9MTmViMUttdEtvbDRCeHRlRUh6RWlSNG41eFF2ZThxOUlJX2tTcWtHVHNsYV9PMWZ4cEloM2hDY0VQQVFwOHhKVmtFbHF6TUdGREQwNlEySVduTUEteHRSa2RzVW9XWEdlVnltMzFRNkNhSE9sNmtK?oc=5"
   },
   {
    "id": "232aa9279460",
@@ -2408,6 +2462,15 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCSWZwQm5xNkxNbTdYRDRSSHhPd1J5RHgxeVpsZFd4Y0xPc0xRYW11V2FoN2lrUjBjYmpnRU9fRlU1T2NqX0VmSFI1YmVwUXAyd09GS3NRekZqQWhndzM5U24tSQ?oc=5"
   },
   {
+   "id": "e75fb594461e",
+   "title": "Le Magic Pass à son tour victime d'une cyberattaque",
+   "outlet": "La Télé",
+   "feed": "Google News CH (fr)",
+   "published": "2026-12-31T15:27+00:00",
+   "found": "2027-01-01T10:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82MkpIc1pwSW9yTkNLMEpRN0tKM2ozSy1wSllqd0RpUGVRSnVGNTBHYTloVGVON3FKbDVkeFZvb3ZVTTNBQnRickw1cFZGNllJVkZyRnlGbFBucnhGd1VuVm9B?oc=5"
+  },
+  {
    "id": "2874e347e53f",
    "title": "Ixina France : cyberattaque contre un serveur contenant des données de clients",
    "outlet": "Fuites Infos",
@@ -3549,69 +3612,6 @@
    "published": "2026-12-31T11:58+00:00",
    "found": "2027-01-01T02:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEg3LWNSU1F3QlpFXzFJbWp6Ql9iZkNDVnZSMm5lY3c3MWlxckxUek1abGlCVzNsYmtwOU9iZ2FnQUh0cjExeUxJUXBmaHhqZDlCRkRJdk1Ea3Z5Qk1taXZGYVR5b0JIMUVMZ0VqNFJ1akI4MDExUVh1amVBWkM3UHc1bDVUOFJWMzJMZ2xqRXBOYkZHRFFmRFpQWmo5Wl94aHdBVjkzZ0tsQk1LODRSaFlyTktfNzF4aUp1WFphYi1vdW5MbHdjWDJHeDhyenct?oc=5"
-  },
-  {
-   "id": "a1e0fd73874a",
-   "title": "ENAC : fuite de données de candidats après le piratage de Flatchr",
-   "outlet": "FrenchBreaches",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T11:57+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnlGUG5qSG1LVTJrMEJQX0p0VHB0bmdwbWxvbW1ma0c4NVlxX1g5WG9tOEQzZUpKekJQVWNjY0ZSOHdEYmJyQWRRMTVrY19EMGtiYnR1eWR0ZzBBMW9BclgycEVBU0NwWDJFRlJ6ZWh0NmszMGJTRFMzanFOTEdLZDNQSzhWZ1hFbWxFaXBBbzU3S3ZoajliQm1XaHVHV0ZtZWJXcUxiMWhMZk0?oc=5"
-  },
-  {
-   "id": "10c700cf311e",
-   "title": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
-   "outlet": "franceinfo",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T11:57+00:00",
-   "found": "2026-12-31T15:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMEpIbDBDX0xmakhISjFJbU04Uk5MbUNpaXRqRkloMTZsbzBGbnh4WXNwZ1FOd3FSemhiaWRxM1dQZjg2blZlS3E1dVBuTmFoQjFRZm1xT0xYbGNiYnByNnFZSGZXTEduTzJEZWFUMmVyNWJTdnJsUnpuOTdiNEIyemtib0xzdm83cGdHMzFlSVVMVDZBaExOVWhkcVpKRl9XQ0l1djU5T2QxWlBPdDFrbjFzRGJlVVZSamh3My1DTVJETUlJZDVFbXJPRUtubEdPNl9BamUwS1dDckUyTmJXTmZtRGE1RnQzQ1JzeEIzY2R1ZmFBZTlLUGxiSlVmVnN3ektxM0ZuY04wUHkxUGZ0UFc2U21PeTM5dHNsT3dnaTNWZUdKZy1vMDZwOGNyS0FvcU5FT3VsQVNwWkZNVEF1N1AtZ3M?oc=5"
-  },
-  {
-   "id": "fc025e12c37d",
-   "title": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives ransom demand",
-   "outlet": "Firstpost",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T11:56+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTFJeDU3R2JhNG9YOVBHblFhYWlscUl5MnBEazR0N0lwNmpSRGlUT0dxVkhvSFlYVkhwRndTNjdpN3Z6Qlc5d09OVWZyeVRpc2ZzamtVVzNtTVo4QUQ4VEpPc1I2SHJVNEgtbUJCbHItV3Y3R0tyemtQS0FVQVItMGlDMTRPbDkzenBPSjZNdTZiYklCZk8teTZGUWtMYzJQWXZtU3RTVU05Xzk5ME9fVkcyanJUS21STGNXdW5PYU1PSTTSAcgBQVVfeXFMT09rSlh3cjF4cml5RDIzVkhOVm1UTmI3OXZEay1veHE1WFJ4dXJ3X3RPNzU2dWpsanhMVE5ub3V3Vkg1V081NUtGWlNpVzFENU5yRHBfaW16RnVCeW9OYWhDRGpDTVpNZC1sdzVSZDdaZUthMU9OU2xLb24ydWlOdHVZTFNqVEpheTE0M0hhaGkwa2lBYjdkVTRGU0s2Q2h4YW1NUjJEaEsydDNwdFNVWmFudHBvbG54V1p3R0N2Wmt3bEZPVVRseGI?oc=5"
-  },
-  {
-   "id": "6b928f0508e4",
-   "title": "Parcoursup : fuite de données revendiquée touchant 66 comptes du site",
-   "outlet": "Fuites Infos",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T11:53+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GamtSUUpGQzUtVC1xZTRsVnc1aWl4Q1M5dlU1elJ2akJ2NWdHMGZ1dUhWU0g3bDE2ckljSnNIV1FITE1SQXJuR2lFTWZfVktRREYzenhPUGJlWkJsbnJjRVdB?oc=5"
-  },
-  {
-   "id": "36808c4bab2b",
-   "title": "Nearly 8 million Texans affected by Baylor Scott & White Health data breach",
-   "outlet": "Click2Houston",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T11:51+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnRPcVU1ZFZnNUNTQ2VGdmRUTk5JRjJZTnRGUkJYZ18tdkRuUm5rLTNXMkJ2MXo0cnZCUUNYOU9yN3plQWFBQTFhQzZpWEFBaTJRYUpFUUpzWENoRjJjamViam1JMDY1cllNNTFidUxMcW94QTFrZ1ZERVJxY2tIQmZaUm4xTlZPLUVjcDdRYTdmSzZOQ0RWS3p3cTJVcjdIb2VsSW5KRVU5WGlDdmE1T2psY0FjYzJsZVhzT0ZYbDNhTHBn?oc=5"
-  },
-  {
-   "id": "edafd805b20b",
-   "title": "Cyberattaque : le site des impôts fermé de manière « préventive » jusqu’au 4 janvier",
-   "outlet": "Ouest-France",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T11:49+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdzRRZFJzNS1ieVBoajRhSWNKeW9sSHJRME5CY2ZDdUV2bTAtUVJ1cTFSYzlyaG9acDR1RzllMUhFUFhIYklJRllrMUE3TVNQR0hpcVNGczBfQVZKaXlpcEozTFBzdERodEVOZlhIMHAzcEVJY0I3dzZxZWJFc081dW5iZmk4UGhxNUphQVRSX0V1eHJudFIyc1JOT3A1ZTd2dTM4eWZidlZCWm1pRVRieUMzamxRcko2WGVZZk9RMkxPVXhZNmZoa0FvUmh0QWhnd25tQzhiV0dGRURpakRBdTdjemRZdW93Zk5CZWV5LURfNkZmV2c?oc=5"
-  },
-  {
-   "id": "145c26f3b8b0",
-   "title": "Attacchi hacker: stop ad app e home banking. L’esperto: “Siamo dentro una tempesta perfetta”",
-   "outlet": "La Stampa",
-   "feed": "Google News CH (it)",
-   "published": "2026-12-31T11:43+00:00",
-   "found": "2026-12-31T12:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWFiZVRSMHB1SEFYR09DaDhDb01IU3Y5WHdXdVl4aVhRRThrMFFzMGxFcXNqcVV4Y1JBYXRtalR1QlVHendPaU5xanpZZ3dFVjRySDdJS25ERG9RbGF0eXNwVGJHSTJJYl9nRWxjQUprWXpRXzBWVl9YVkhlMlJJZk5McVdLakdPcU5iZXVCMF9SRDRkRmdEN0wwOXVmR3FYdFlDYWtwSGU?oc=5"
   }
  ]
 }
