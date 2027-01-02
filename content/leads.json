@@ -1,18 +1,27 @@
 {
- "updated": "2027-01-02T02:03+00:00",
+ "updated": "2027-01-02T03:04+00:00",
  "feeds": {
-  "Google News CH (de)": 40,
-  "Google News CH (fr)": 26,
+  "Google News CH (de)": 41,
+  "Google News CH (fr)": 24,
   "Google News CH (it)": 41,
-  "Google News DE": 12,
-  "Google News AT": 2,
-  "Google News world (en)": 24,
+  "Google News DE": 11,
+  "Google News AT": 3,
+  "Google News world (en)": 25,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
-  "BleepingComputer": 6
+  "BleepingComputer": 7
  },
  "items": [
+  {
+   "id": "7e2ba37aaf7a",
+   "title": "Smiggle and Peter Alexander warn shoppers of breaches exposing names and email addresses",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T02:17+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NRjZyMHVfSzZmN3dvVjV4OER2WUtGYTlfRXZTSXlud2tNN3FEXzZRWDlnZTZqX1BObjJVQ0JZT05XRWVpUzFHRkNlU2JiSU16US1pVDJDUTBpVk9iVlFEX2NTZlN2aHR6M3VoMGpDbU5KRERsbzJxY0FKNA?oc=5"
+  },
   {
    "id": "59bf25ffd453",
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -23,6 +32,15 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2VDMzRyLXNtU2lLVlAzRm5WSUxKU2NPWHV1bFpEWE9ja2FsenpTR2pBTkxseGlZREx0YTBzb1pDa1QwdkNIMDBDbHYtNFZ5TmpMTWF4eG1tcHlzeWFjTzFuTjJXX25rX1VhMnlfTnJyZmx4Z20ycjZNczJpZS1jTFBMS08?oc=5"
   },
   {
+   "id": "b7d4df238ca8",
+   "title": "TimeChimp breach exposed timesheets and mileage records, Dutch client says",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T01:39+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SDg1SDhFS1NNWVVTY29ZRFcteEphQ1g0Qlo1ZXd6SnN6TTFPMXFhVlVmSFpicURadzlEYktOZGhSMEtWNkY0TFJYUFpOM3ZHVXdYYU9yTm5BbUtGWUVhWUhtSGhvUUhRb0Z2WUZ5elFoZU9VdmpF?oc=5"
+  },
+  {
    "id": "5503ed1cf5a4",
    "title": "Lithuania VIISP Data Breach: Which Records Were Stolen?",
    "outlet": "Gridinsoft",
@@ -30,6 +48,15 @@
    "published": "2027-01-02T01:14+00:00",
    "found": "2027-01-02T02:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13akwyMERIUTVBd2NXMTJUNExiR3FVcEh0TkFaeWpRblQxT3ZMMG9oY0ZOTldyZjI2aFhSaFpyOEx1STFNTXQ1eXZWUWJIUDhXSUhVRjJtQko3T0FaZkpZbkt4ZEFHbjA?oc=5"
+  },
+  {
+   "id": "bbdea4e5058a",
+   "title": "Finland’s Kela says breach put about 8,000 employees’ contact details at risk",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T01:14+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtNk5LNV9SRU9sMVdQV1RkeEdUeHpUMGxLMXNMeHI4QXdiRkl3RmE1bmxGOWQ3V0s5ZU5yT2NGNXRiT1ozQURPNW9MR1Q5QldrUklEMC1BZjlzUEg1ekR2NUFoRllvb0U?oc=5"
   },
   {
    "id": "1d3b4a2eb1ee",
@@ -48,6 +75,33 @@
    "published": "2027-01-02T00:50+00:00",
    "found": "2027-01-02T01:07+00:00",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWHJBVGFKTlBLT0ZNOVdRRGFuS0N4WkFlNGQ3M3NWRTBITU9ad0doOXhaZUpOZy0zY24yR3FKbmF5RllGUzJSY1JNRkFxNlkyQUo4b3cwQlR3LUFFYnZLWV9KOWZRcmVzLWxfdmRkZVliRDZVMjZFaU9uS0xZQ3JlLU5DSVlReEduUlltU04zTGJWOXdsc2o0eWNiay1CV3A0a0FZaTN2NDhJMXhpSUh2ODYtQ0tvYlVWXzQ1NmpmYXI1bUtOVnpJeWFmaWNQd24yaThiVDhoNE1saGxUMHM2OTE3R2Y?oc=5"
+  },
+  {
+   "id": "084e2411a082",
+   "title": "Seoul National University email vendor breach exposes names and affiliations",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T00:47+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4a3Z3UFJKREh4Zm5RclJxOVU1YmsyeUV6N0pBYkZMYXZjc2JMczJkZ1pNOE4yTlJpblR4QUJxZkhZTmNQNFFQclFMbFNSdG5ESExLMUJEZGpTeXFqcU5SVVFMV2c0VlZseXFlZnVQRlNZTEJ2RXFuQ0xhX0tZajg?oc=5"
+  },
+  {
+   "id": "2277872ff6b8",
+   "title": "Wetu breach exposed up to 400,000 travel records, including trip plans",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T00:47+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Vk9xSWVUdV9tTXcxWkdwN2tvWjhvTExHblJhWG9RMnBqdlRXbXk1WmxEaGd5WWViUVRsb25NSzZ3RkNHR2xqeW9sR2xGZFRELTViM1dLcklYRXBadzd2LXVBYnJlenB6UzlabDA1anBtRFp0SFBr?oc=5"
+  },
+  {
+   "id": "a6272f789550",
+   "title": "Western Australia shuts FuelWatch as cyber concerns disrupt licence renewals",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T00:46+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YdGZILWV3bzlrRXRsemdHMXdSZmdzcEhqMjFlS0FURGJTd2dYZmI2Nl9jeGdhczdjX1BDNjB6aUhxUDBWcGMtd3hSVGZVLWpjNWcyM244SFlYV0ZJY1Bod0lzNndXTlA0S1gzWW9rcmJITGw4TWxJNQ?oc=5"
   },
   {
    "id": "b8be7155e463",
@@ -201,6 +255,15 @@
    "published": "2027-01-01T22:04+00:00",
    "found": "2027-01-01T22:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclprWE5tYUtyYXM3UU00c0FSMWZiTjlLUllWTUtfQ3k2c1NYTE5QVVBVMzFzZkNLOE1GNTFRRXllZVktWVNxaUxHZEt0VnJ3LTFhYS11NVRFT0lhNllQeWtBQzZRV3dNRTFkWEUxdW9tTTRCaFF5THlUNVdIM25wZDNNZ2piMWE1YnVjTWVQajF1Zw?oc=5"
+  },
+  {
+   "id": "25b1cb0e3ebc",
+   "title": "Commentary: Amid slew of cyberattacks, is it time to cut the digital cord in 2027?",
+   "outlet": "CNA",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T22:00+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV2taVE1OUjhLd3NTa28ySjBWZ190VENnUV9vNTJJeGpHajdwWE5OVm44aEllUjNaazRncXdJOW51WVJxWUdVM0JHVy00aXgyQ2VJdWVuZWEtb3BERGI5Z1JxcGxaTWEyWW1JX0pTcnlFU3ZYOEgxMGs4VGY1WEtIYWtYWjE1QWdqZXd0MGxRcmM?oc=5"
   },
   {
    "id": "0df4c88d726d",
@@ -2228,6 +2291,15 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWVlRaFdPQi1BaVpZWEFjT21NZ3c4elhFNmpfVmo3VUNYdFc2cnBOcUdwZm9VQl9xQnI2MW5PNDRZY1IzMHpWc1ZyODRnMDJxNzlnWjZpWW9ZdnZSSnU1d0M5Wnc?oc=5"
   },
   {
+   "id": "62f0d0100ddf",
+   "title": "2026 Year Strained Resources of Charities, Witnessed AnMed Cyberattack",
+   "outlet": "The Anderson Observer",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T11:39+00:00",
+   "found": "2027-01-02T03:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkxzX0lMMFp0b1d1YW9OSDZJN3ktanNVdHBnN19KMTdQeV9OMHlhcUZWenpHZTBtNnk2SHhKOEo1NEVKOWlyekhiRTFjOXVWbGdmbmlzUjdLeUItUm9vdTFETHJlUm9KNTFZcDVIbFpxb0pnLW5PSHpDaHItbjI4bjBYQjBxaGNraS1ZTE9FUUE5bkV3bDRqME9iN1RoN01vVTJMcWY2YlY2Ymc?oc=5"
+  },
+  {
    "id": "d4e25f6a5a72",
    "title": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
    "outlet": "ladepeche.fr",
@@ -3540,78 +3612,6 @@
    "published": "2026-12-31T21:46+00:00",
    "found": "2027-01-01T00:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueHViVGIxM3dPLWZnMHVTZnZNLXQ5SnpnWFNUVWFjWU5MdmJGNHFqdEZpOVJWLVZGUE9Ua015eTY4amxQOGQ4UXkxZ000ck9sbTFkcmZSazdNOHVYR3VzNmYzWjZWbGMwVGRiZ08zSURPcTVYR3lYUjdjTQ?oc=5"
-  },
-  {
-   "id": "c0292fa8cba2",
-   "title": "Critical systems restored at Orlando Health after cyberattack",
-   "outlet": "WESH",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:46+00:00",
-   "found": "2027-01-01T23:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWo5R3VkR0gwRWE3TXZMdW82X3JNODh0S1lIWXV3akhLU25Pajh5eGc2WkI3RHo3MUZFcEpabVNtVFRhM0k5VGMxek5mQWJGejZGWlhuUUdVYXFfeDhMN1E3XzZOUFJneGlUNTdJX0VzQzhldlRKZ3VEc0dfalpYSDA5bDRZaW11Zy1aQ1I5Z1hrd3pO?oc=5"
-  },
-  {
-   "id": "69fa1b5c96ce",
-   "title": "Cyberattack Could Cut RS Group’s Annual Sales by $127 Million",
-   "outlet": "Distribution Strategy Group",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:38+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHJQRjItWjgxZXVGcG9ZZW9GNGs5QTJGeTV3UXJqN3hNRHREVU9TNkt2c2NLazVRLWpJT0VsZldQTnljRVhCQjRRbjg1a3JTQ1V4RjlOZl9tV0d3R3hPNllrZlNrdm9YbTE5VjZ6RTJHRHU2emVvNjBFcnQyeGM1bGNtejN4VXdkckJMODB1bjVOUUJ1aDg0bm5aWkVURUJPdHRj?oc=5"
-  },
-  {
-   "id": "13d09393b8ae",
-   "title": "From Harlem To The Hudson, PowerSchool Pays $1.2M Over Data Breach",
-   "outlet": "Harlem World Magazine",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:35+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWwwaXAyVWtiSjI5eWM3RDlZbXp1LWs0a0ZOa05nT1pFb3dKdmR2MTJwWVh1SDhvTmt6ODVaYnJ1VGhqY0VyZU1CX3E0TkVQMVFIUXFKNVVzUWdxMURyWnhmVnFOTzRVTUJUVnNJUkI2VlcyaGs3bnBhM0lTWnZuZTU0dTZkSUVBblVaUy1pYjFTWjl1dWVSSVpKOG81dDZhLUxV?oc=5"
-  },
-  {
-   "id": "8e6236ce3388",
-   "title": "Hackerangriff auf CleverReach: FPÖ Vorarlberg betroffen",
-   "outlet": "VOL.AT",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T21:24+00:00",
-   "found": "2027-01-01T22:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU05vMjZoTGJYTGRRc1NkbXVna2ZJOXQzWFo3blQzenlPbVRzZUh4cUFhWmVxUmh3T2h0LW9uaF92MzBRV3BpSTN3cXhEQkR0X1d1U2F5U1RRX1VKVTJ1YkRYN21JYlFGT0hwaVVJNnJSU1BsVnJnT2dFTjZVd0NQVHRtVWc1OHlkLWJPZkQ5ZU14dWJPc0tNWE1yM3F5YnRZa0E?oc=5"
-  },
-  {
-   "id": "f3973e532aff",
-   "title": "If Google can be hacked, is anyone safe? The growing threat of AI theft",
-   "outlet": "FOX 2 Detroit",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:23+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyMXF5ZS0xYTZnTnR2NVkyajYzQjd1TGIxLVFmYWVicUJJWFpERXRfZEY2N3h5ckkxM3Q3NTVKaHNXRVJlV1ZnMzdyOTlFcnE4aFAxNTl3YU1mQjlWTThCR3Y5bW7SAWpBVV95cUxQbm9SQkRvM3VSUzc5U0Q4TjZGaWxORzUyTERnMXVTMjV6b3p6TnpEaDM4YTZuYWlnbm1tQ0xiWUJDMExqMG9IU0tjeklCQzg4Ym4wb05PekM0RE9DaTR0b0RXa1h0X2NOa2h3?oc=5"
-  },
-  {
-   "id": "842a28b54428",
-   "title": "Vermont police records stolen in cyberattack",
-   "outlet": "WCAX",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:22+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVVZfeHVVQWRXMHJJd2pWWGJRYTVaTE9CNjFqQ1NOVW92ZkJic0FIcVNDcUliOWNEejAyMlhsRUd5SUZpcWZzZUozc3FUa3A5NDFzYTh4VG5DUVVfV3NZb3dZR0xJOGJ2RkREb3dFTWs0TFFCSEUtQlhzZEttb0U?oc=5"
-  },
-  {
-   "id": "a6759ada9812",
-   "title": "Third Judicial court systems remain inaccessible following cyberattack",
-   "outlet": "ClickOnDetroit | WDIV Local 4",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:18+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc2hSYUx0Z3NFeUR4UVdkcmFhMjI0THJ0dlJJd2h1alljS2p3OVRPdEJTVXZCTlczU05qU19PWkx5QVdXMThYVUNodVJnU2E3cDMzdEkwVk1DNlFEWVpEUGoyVWptam1qeFpJSjBjZDlzM1BHOHc0ZDVGSVdZY0p0S0ZWdHlUaTFjdzVQMXhHUHRiWnAtS01EUkhCNzNVR0RHRGw2VUFYN0hmRDRLRW1FMGZYTjBreDhCYnRiQ0NkMUJrQQ?oc=5"
-  },
-  {
-   "id": "b6ba825cc813",
-   "title": "Virginia EBT Cyberattack: Card Info Accessed, What to Do Now",
-   "outlet": "Digital Boom",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:17+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PLXo4X0RUNGYtaVpPZmNjWXFFZmQtLVpzQm9CQXRlcENMb25TUEhMTjZwRkQwd09vWFlqdjBBU08tcENHbFdwRkRSc1g4YmhXRnhUVGhjMWVIbERtMmJOSHFPRkR3QQ?oc=5"
   }
  ]
 }
