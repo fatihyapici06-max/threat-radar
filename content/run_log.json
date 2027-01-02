@@ -5672,6 +5672,48 @@
         "Hourly run: dated DACH/FR/IT/AT, press-release and outage searches for 2 Jan 2027 found nothing else new; follow-ups, second sources and backfill left to the longer runs.",
         "Still open from earlier runs: THE LÄND shop (Dec 2025?), Zendesk, Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Unieuro and other scope decisions listed in earlier runs."
       ]
+    },
+    {
+      "at": "2027-01-02T19:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 5,
+        "new": 0
+      },
+      "new": [
+        "olb-2027-01",
+        "goldsilbershop-2027-01",
+        "stadt-bregenz-2027-01"
+      ],
+      "updated": [
+        "hanseatic-bank-2026-12",
+        "kuehne-nagel-2027-01"
+      ],
+      "backfilled": [],
+      "second_sources": 2,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [
+        "month:2027-01"
+      ],
+      "leads": {
+        "handled": 102,
+        "left_open": 0
+      },
+      "problems": [
+        "GoldSilberShop.de: head-office town not found in search results – map pin set to Reutlingen (the company has branches there); please check the imprint and correct place if needed. HIBP lists a breach 'GoldSilver', but it is not clear it is this shop, so hibp was not set.",
+        "OLB: the bank's own statement did not appear in search results; entry rests on NWZ, dpa (boerse.de) and regional reports. Which external provider was attacked (and whether it is the same one as at Hanseatic Bank) is not known.",
+        "Stadt Bregenz: whether the newsletter data came via the CleverReach breach (cleverreach-2026-12) is not stated in search results – not linked.",
+        "Kühne+Nagel: a tracker site lists a claim by an extortion group; no reputable outlet reports it, so it was not added.",
+        "102 open leads handled this run (the feed added many items after the 18:01 run); French water utilities (Suez subsidiaries, Eaux de Normandie, Eau du Grand Avignon, Dunkerque, Calais), Lithuania (2.7M) and Italian municipalities were skipped under the neighbouring-country / 10-million rules – owner may want to revisit the Suez scope decision.",
+        "Hourly run: follow-ups, backfill and HIBP left to longer runs."
+      ]
     }
   ]
 }

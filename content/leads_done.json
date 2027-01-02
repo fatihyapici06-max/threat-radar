@@ -1,515 +1,5 @@
 [
   {
-    "id": "083b863b5f5b",
-    "result": "skipped: outside DACH, no DACH impact (Maybank Singapore)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7e04c8021a3d",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "560153e01020",
-    "result": "skipped: same incident as mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "0d5a844cc496",
-    "result": "added anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4827a1afb72f",
-    "result": "added anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b2e98a30e652",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c574cac8be15",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "e3f3c31d6d31",
-    "result": "added anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "be1098205b8f",
-    "result": "skipped: already covered by 37signals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "adb7b727c58f",
-    "result": "skipped: already covered by 37signals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "1939f5b4f4d4",
-    "result": "skipped: lawyer advice article on hanseatic-bank-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c6ccd1640431",
-    "result": "skipped: already covered by google-gemini-code-theft-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c2c6a3f5056d",
-    "result": "skipped: share-price follow-up on rs-group-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3d4ad76095a2",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "441120dc72fc",
-    "result": "skipped: single breach-tracker report, no second source found",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "0cca63921f6f",
-    "result": "skipped: already covered by linktree-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "92cd8653eba3",
-    "result": "skipped: already covered by linktree-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "0632c463c557",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "541e5074d9a9",
-    "result": "skipped: French pharmacies, under 1 million affected",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "544515a9f6bb",
-    "result": "skipped: French pharmacies, under 1 million affected",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "de65c0f4b5b2",
-    "result": "skipped: single unconfirmed claim, no second source found",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "518460bd2720",
-    "result": "skipped: not a specific in-scope incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "dc5f78aadf89",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "42b3c801032d",
-    "result": "skipped: same incident as mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c47b3dfe28be",
-    "result": "skipped: not in scope",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b04a8fd410e3",
-    "result": "added parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "16fa9cde731e",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f30fa3515d98",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "66996ebb98b6",
-    "result": "added parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4ab9f7447225",
-    "result": "added anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3ecedd675286",
-    "result": "skipped: opinion piece",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "1788312ce364",
-    "result": "skipped: already covered by fronius-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d3052a8e38ce",
-    "result": "skipped: outside DACH, no DACH impact",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c11cb41d886d",
-    "result": "skipped: already covered by cadastre-france-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6ed9abf448c7",
-    "result": "added parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a816d5edaba1",
-    "result": "added tui-airways-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "98be5993dfd7",
-    "result": "skipped: outside DACH, number affected unknown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f88e31fdec4d",
-    "result": "skipped: outside DACH, no DACH impact",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6fe0170371bd",
-    "result": "added anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "5e3e4a220a0d",
-    "result": "skipped: already covered by magic-pass-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ed7258449695",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2b9882840316",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "293554351bb5",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "21c1712b0fd7",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "222937ae5165",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "15b874bb7d6b",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b7d480a099ce",
-    "result": "skipped: covered by cleverreach-2026-12 (IHK Nürnberg as one more affected customer, no searchable article URL)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "65246914944f",
-    "result": "skipped: already covered by parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f4c8f4ee612e",
-    "result": "skipped: already covered by cadastre-france-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "296eeec68fcd",
-    "result": "skipped: already covered by anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b91a6912859b",
-    "result": "skipped: already covered by anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "443a4e4e06c4",
-    "result": "skipped: local Rome transport agency, below neighbouring-country threshold",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "be439d28d6f4",
-    "result": "skipped: French gym chains, number affected unknown (1 million rule)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "df4b454a85fa",
-    "result": "skipped: French gym chains, number affected unknown (1 million rule)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3f8b859a524d",
-    "result": "skipped: already covered by magic-pass-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "02e62fb94e3b",
-    "result": "skipped: already covered by magic-pass-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "86cb8396f37c",
-    "result": "skipped: already covered by magic-pass-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "74d314608a3f",
-    "result": "skipped: already covered by magic-pass-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7796d1b2ddf1",
-    "result": "skipped: already covered by woolworths-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c1e1946d853e",
-    "result": "skipped: already covered by woolworths-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "670a20914fa7",
-    "result": "added cse-consorzio-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "af9dcea29b55",
-    "result": "added cse-consorzio-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "33944d601161",
-    "result": "skipped: general article",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4c8eb6fcfcb3",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3683bfe67403",
-    "result": "skipped: already covered by france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d38ac5df9c9d",
-    "result": "added dgfip-portals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "73ad1a448047",
-    "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "369733eb1821",
-    "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "08cb01d2917c",
-    "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a24c5a1fae91",
-    "result": "skipped: already covered by cucinelli-2026-12 (updated earlier today)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7f7eec4541a7",
-    "result": "skipped: advice article",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "69eb732a8e84",
-    "result": "skipped: already covered by tui-airways-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4102d2c72b54",
-    "result": "skipped: Indian regulator exercise, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "afeca1bf2e61",
-    "result": "skipped: general warning from China, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ada59c393668",
-    "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "e021a2ec4df8",
-    "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f2b4a533f98a",
-    "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ad89a0e60710",
-    "result": "skipped: interview about assemblee-nationale-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "27eb20d7e640",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "fac38b67908c",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a112d4f4cd7a",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "84256290dcff",
-    "result": "skipped: duplicate of dgfip-portals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "378bc904e30e",
-    "result": "skipped: duplicate of dgfip-portals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d909b19ff3cb",
-    "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ee8ee8403755",
-    "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "641d2015504d",
-    "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "29f63ccac385",
-    "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9662d2c7daf4",
-    "result": "skipped: covered by cucinelli-2026-12 (ransom demand already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "47cf3ac0323a",
-    "result": "skipped: outside DACH, no DACH impact (French property manager)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f9d36b825fdd",
-    "result": "skipped: duplicate of anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9d5a298acb5a",
-    "result": "skipped: duplicate of anthropic-2026-12 / Rome local site outside scope",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6e97be668ce4",
-    "result": "skipped: duplicate of anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9b33a635103d",
-    "result": "skipped: duplicate of anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "bd698eeaa24f",
-    "result": "skipped: duplicate of anthropic-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "dc3f64dfa782",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d25154b666d0",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "bdfc3afc4dc7",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9d73c833089e",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "480a64617668",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "53483faaccc0",
-    "result": "skipped: duplicate of france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "5e2b2ec5a288",
-    "result": "skipped: duplicate of parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c0be76a7ced9",
-    "result": "skipped: outside DACH, no DACH impact (Turin museums)",
-    "date": "2026-12-31"
-  },
-  {
     "id": "2e86487d068b",
     "result": "skipped: outside DACH, no DACH impact (Rome transport website)",
     "date": "2026-12-31"
@@ -4997,6 +4487,516 @@
   {
     "id": "cb077143b96a",
     "result": "updated france-titres-permis-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "63e0a31b0e46",
+    "result": "skipped: already tracked (michelin-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "87a1bb8a2b5b",
+    "result": "skipped: Italian municipality, under 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "54d9413c83b5",
+    "result": "skipped: already tracked (plaud-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "523616af9b02",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f75f063d3da5",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "6c14a8ed20d0",
+    "result": "skipped: already tracked (michelin-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c1421e28f627",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "17a4f2c30937",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1b957ad8be70",
+    "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fedb30820e4f",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "673b6faa72e4",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "51bc84797853",
+    "result": "skipped: Italian municipality, under 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "63d540e483ac",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "680ffcdcc97c",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1ef7e45f5838",
+    "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "897db100f57a",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c8fa7394c23f",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9d8184076295",
+    "result": "skipped: already tracked (france-titres-permis-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "279e54ed567a",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f50625565125",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "03b453711f40",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "17873b7823e3",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "17521c71d93f",
+    "result": "skipped: already tracked (a2a-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2189c7e23fb2",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "55a5f3a2d32f",
+    "result": "skipped: Italian municipality, under 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f7ac9949d611",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "eef43aac83a8",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d97cc178699e",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a5cf0b12268b",
+    "result": "skipped: outside DACH, under 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "86940d16a694",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "67a303a6d511",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3374b9c415ae",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5b16670cbb22",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3fa887f5a56d",
+    "result": "added goldsilbershop-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "62df7b60be92",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1f42a9f442f1",
+    "result": "skipped: already tracked (a2a-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e6383c140d8d",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "84a00f67cb89",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0630c2839db3",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "bc5e1a08057e",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "eb0409a01503",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9837742cf93f",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "7220d735421a",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "8922d90a5d55",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "41f4b27498e3",
+    "result": "skipped: advice article, no new incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d05f2a50ba39",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e37ff4b0c199",
+    "result": "added olb-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "61eb44284a31",
+    "result": "skipped: already tracked (vail-resorts-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "43a3928218d8",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "961603a3bd2f",
+    "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fbc180bca39a",
+    "result": "skipped: already tracked (france-titres-permis-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "586ca3589455",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3f8e270dfeac",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2114fc2e9231",
+    "result": "skipped: already tracked (france-titres-permis-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "246c81d5e31f",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a90efa57f8a3",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "431400d28499",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1d180a8db9c0",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "81c24b688460",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fabdaa0f4b3b",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a11cc4a13b0a",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c9e56d9beba3",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "45cd9ff8b873",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "bb3e9abc6858",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9b976c2fc81a",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "537a36d5162a",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3bb3caa01f86",
+    "result": "skipped: French platform, unnamed, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5b0a3198e4d4",
+    "result": "skipped: outside DACH, under 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d40c10a0a036",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ed9df0ef9e4d",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1349ab52c6fb",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b6c2983a33ed",
+    "result": "added olb-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "61a34dcbabf9",
+    "result": "added olb-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4cc638ea56c1",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4b68f918f177",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c93b748180e0",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "36ca61217b14",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e97328338779",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0a7877ad71c9",
+    "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "98a4fc0c00e1",
+    "result": "skipped: already tracked (roblox-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "cebd10395e9f",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ddb8baa0d41d",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "56ad6845ef36",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "81833901b4af",
+    "result": "skipped: French water utility, under 1 million affected (neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "7e95ffca496f",
+    "result": "skipped: already tracked (plaud-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f486802f30cb",
+    "result": "skipped: outside DACH, under 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0a5b713f4e81",
+    "result": "updated kuehne-nagel-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a555234ada77",
+    "result": "skipped: French scam report, not a DACH warning",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "13db8f5221d6",
+    "result": "skipped: outside DACH, under 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "af899811ce0e",
+    "result": "skipped: project bug tracker, no DACH consumer impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c6e78802cd39",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "981bd33277c7",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0aa563da0d01",
+    "result": "skipped: project bug tracker, no DACH consumer impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "7220ed8d39ab",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b1cbf54c9a4f",
+    "result": "skipped: outside DACH, under 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "7346c8504141",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2d9f0fde96a0",
+    "result": "updated hanseatic-bank-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "8cb4d3839e4c",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0fa8dfb824ed",
+    "result": "updated hanseatic-bank-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fce696706711",
+    "result": "skipped: not a new in-scope incident (opinion, overview, court case or outside scope)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "abf419f1950c",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "aad247c3c750",
+    "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
     "date": "2027-01-02"
   }
 ]
