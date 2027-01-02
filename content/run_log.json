@@ -5571,6 +5571,37 @@
         "Zendesk: claimdepot/openclassactions list a Zendesk breach with notices in Dec 2026, but no reputable outlet or company statement in results – not added.",
         "Follow-ups, second sources and German backfill: nothing due (all candidates checked in the last 60 days, all texts translated). August 2026 backfill searches (18 incidents) found only tracked cases."
       ]
+    },
+    {
+      "at": "2027-01-02T16:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 22,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT/AT, EQS, outage, ransomware and scam searches for 2 Jan 2027 returned only tracked or older cases (e.g. Samsung DE 2025, ÖVP/SPÖ DDoS 2024, Landratsamt Ludwigsburg Dec 2025 – all before the tracker's start); no open news leads.",
+        "Zendesk: still only claimdepot/openclassactions and FrenchBreaches for a new Dec 2026/Jan 2027 breach, no reputable outlet or company statement – not added.",
+        "Hourly run: no follow-ups, second sources, backfill or HIBP work due beyond what the 15:01 run already reported.",
+        "Still open from earlier runs: Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
+      ]
     }
   ]
 }
