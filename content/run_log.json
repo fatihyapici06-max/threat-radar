@@ -5602,6 +5602,42 @@
         "Hourly run: no follow-ups, second sources, backfill or HIBP work due beyond what the 15:01 run already reported.",
         "Still open from earlier runs: Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-02T17:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 44,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 7,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [
+        "deutsche-bahn-gsmr-outage-2026-06"
+      ],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents for 1–2 Jan 2027: dated DACH/FR/IT/AT, EQS, Swiss (netzwoche, inside-it, Ticino, Romandie), heise/borncity/derStandard/futurezone, outage, ransomware and scam searches returned only tracked or pre-2026 cases; no open news leads, no dead links.",
+        "Backfilled June 2026: Deutsche Bahn nationwide GSM-R train radio outage (24 June 2026, software error, not an attack).",
+        "THE LÄND shop (Baden-Württemberg state marketing shop): customer data stolen in a cyberattack; heise, Stuttgarter Zeitung, it-daily and borncity (2 Jan 2026) report it, but the attack and first report appear to date from December 2025 – not added (before tracker start). Please decide whether to include it.",
+        "Vail Resorts: searched for an official notice and HIBP listing – a Maine AG notice list appears in results but cannot be tied to Vail from the snippets, and no HIBP entry was found; left as reported.",
+        "Staatsbad Nenndorf: status_note mentions two local newspapers but only the Schaumburger Wochenblatt is listed as a source; a new search found no second URL – left as reported.",
+        "Saturday hourly run: no new scam warnings in results (AOK/SumUp waves already listed), no follow-ups or second sources due, weekly intro not due.",
+        "Still open from earlier runs: Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Zendesk, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
+      ]
     }
   ]
 }

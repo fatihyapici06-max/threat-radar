@@ -737,7 +737,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -943,7 +943,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -30343,6 +30343,57 @@
           "date": "2027-01-02",
           "change": "Added (history backfill for March 2026)",
           "source": "https://skift.com/2026/03/26/ransomware-attack-hits-ticketing-system-used-by-major-museums-and-theme-parks/"
+        }
+      ]
+    },
+    {
+      "id": "deutsche-bahn-gsmr-outage-2026-06",
+      "date": "2026-06-24",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Deutsche Bahn",
+      "title": "Deutsche Bahn: failure of the train radio network halts rail traffic across Germany – software error, not a cyberattack",
+      "country": "DE",
+      "place": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "sector": "Logistics",
+      "type": "outage",
+      "status": "confirmed",
+      "confidence": 85,
+      "actor": null,
+      "summary": "Deutsche Bahn stopped train services across Germany for several hours after its GSM-R train radio network failed, Euronews, ZDF and other outlets reported on 24 June 2026. Without the radio link, drivers and signalling centres could not communicate, so trains had to stop and thousands of passengers were stranded overnight. Deutsche Bahn later said a software error had caused the failure; trains then started running again. Travellers affected by such disruptions can claim compensation under passenger rights rules via Deutsche Bahn's official channels.",
+      "status_note": "Not a cyberattack: Deutsche Bahn attributes the nationwide train radio failure to a software error, according to reports.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://de.euronews.com/2026/06/24/deutsche-bahn-funkausfall-bahnverkehr",
+          "kind": "news"
+        },
+        {
+          "name": "ZDFheute – Bahn erklärt die Gründe",
+          "url": "https://www.zdfheute.de/panorama/fehler-bahnfunk-ausfall-bahn-100.html",
+          "kind": "news"
+        },
+        {
+          "name": "Der Standard – Softwarefehler",
+          "url": "https://www.derstandard.at/story/3000000329051/deutsche-bahn-softwarefehler-hat-bundesweiten-zug-stillstand-ausgeloest",
+          "kind": "news"
+        },
+        {
+          "name": "ZDFheute – Zugverkehr läuft wieder",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/bahn-zugverkehr-ausgesetzt-funk-probleme-100.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added",
+          "source": "https://de.euronews.com/2026/06/24/deutsche-bahn-funkausfall-bahnverkehr"
         }
       ]
     }
