@@ -1,60 +1,5 @@
 [
   {
-    "id": "b8c20a818b3d",
-    "result": "skipped: outside DACH, US tax service below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a1b05f2b6bf1",
-    "result": "skipped: outside DACH, US regional retailer",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8a598860a0d3",
-    "result": "skipped: outside DACH, West African development bank",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a0e03b22c0af",
-    "result": "skipped: outside DACH, Singapore lottery operator below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "10636321a9da",
-    "result": "skipped: general statistics, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9502ab73f90e",
-    "result": "skipped: outside DACH, US county court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "91db206400c1",
-    "result": "skipped: outside DACH, US county court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "95b688fe8cdf",
-    "result": "skipped: outside DACH, US county court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3d5067d09356",
-    "result": "skipped: outside DACH, US regional health provider",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "943ec58aeda8",
-    "result": "skipped: outside DACH, US state, below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "fb2e31d95d00",
-    "result": "skipped: political reaction to existing incident google-gemini-code-theft-2026-12",
-    "date": "2026-12-31"
-  },
-  {
     "id": "6d82e092d926",
     "result": "skipped: duplicate of cadastre-france-2026-12, no new facts",
     "date": "2026-12-31"
@@ -4997,6 +4942,61 @@
   {
     "id": "8e6236ce3388",
     "result": "skipped: duplicate of fpoe-newsletter-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "10952a0ab1b0",
+    "result": "added mazda-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a4683b9afa4d",
+    "result": "skipped: outside DACH, no DACH impact (Virginia benefits)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "49e278db7e63",
+    "result": "skipped: outside DACH, no DACH impact (Brazilian bank BRB)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "16deaa3ba807",
+    "result": "skipped: duplicate of ministere-logement-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0e6f7e3735ee",
+    "result": "skipped: outside DACH, no DACH impact (US court)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f988d85832a3",
+    "result": "skipped: outside DACH, no DACH impact (Italian tour operator, number affected unknown)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c521da1ebb74",
+    "result": "skipped: duplicate of michelin-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4c2f707a0abd",
+    "result": "skipped: duplicate of michelin-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "761f15289967",
+    "result": "skipped: outside DACH, Italian banks, no number of people affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "6331e8e46ce2",
+    "result": "skipped: outside DACH, claim only, number of Italian customers affected unknown (below neighbouring-country rule)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5c624b05a9fa",
+    "result": "skipped: duplicate of vail-resorts-2026-12",
     "date": "2027-01-02"
   }
 ]

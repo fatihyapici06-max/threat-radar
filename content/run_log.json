@@ -5075,6 +5075,40 @@
         "No new official scam waves with a visible recent date: Blick reports on Swisscom/TWINT phishing and fake police SMS could not be dated from search results – not added.",
         "Quiet hour after the previous run (22:01 UTC): mandatory and discovery searches found no new DACH incidents; follow-ups, HIBP and summaries not done this run."
       ]
+    },
+    {
+      "at": "2027-01-02T01:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 24,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "mazda-2027-01"
+      ],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 11,
+        "left_open": 1
+      },
+      "problems": [
+        "Mazda (mazda-2027-01) added as confirmed from Mazda's notice as reposted by 6ix and news reports dated 1 January 2027; the date of Mazda's own notice and the countries of the affected partners were not visible in search results. Please check it is not a late report of the March 2026 Mazda incident.",
+        "A2A follow-up lead (services being restored after more than 100 incidents in five days) left open: the article URL did not appear in search results, so a2a-2026-12 was not updated.",
+        "Poste Italiane (LockBit 5.0 claim, leak threatened for 16 January) skipped under the neighbouring-country rule because no number of affected people is known; revisit if the data is published or Poste confirms.",
+        "ÖAW (Austrian Academy of Sciences) notice on a data leak for former staff at an external service provider, and a published data leak of the municipality of Untereisesheim (DE), found in search results but could not be dated from snippets – not added; please check whether they are from 2026.",
+        "Quiet hour: mandatory and discovery searches found no new DACH incidents; follow-ups, backfill, HIBP and summaries not done this run."
+      ]
     }
   ]
 }
