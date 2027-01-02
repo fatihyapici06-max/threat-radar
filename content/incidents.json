@@ -29622,7 +29622,7 @@
       "id": "regione-toscana-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "org": "Regione Toscana",
       "title": "Regione Toscana: cyberattack disrupts regional IT systems and health services in Tuscany",
       "country": "IT",
@@ -29630,7 +29630,7 @@
       "type": "disruption",
       "status": "confirmed",
       "confidence": 80,
-      "summary": "The Italian region of Tuscany said on 31 December 2026 that disruptions to its digital infrastructure were caused by a cyberattack. Regional services and parts of the health service, which serves about 3.7 million residents, were affected, and security procedures were started. The region warned people to watch out for suspicious emails and text messages. It has not said whether personal or health data was stolen.",
+      "summary": "The Italian region of Tuscany said on 31 December 2026 that disruptions to its digital infrastructure were caused by a cyberattack. Regional services and parts of the health service, which serves about 3.7 million residents, were affected, and security procedures were started. On 2 January 2027 digital services were still blocked: electronic prescriptions did not work, doctors went back to paper prescriptions and hundreds of blood tests were cancelled, and the region said services could still be disrupted on 4 and 5 January, with health care given priority. The region warned people to watch out for suspicious emails and text messages; it has not said whether personal or health data was stolen.",
       "status_note": "The attack and the disruptions are confirmed by the Region of Tuscany, according to Italian media. Whether data was taken is not known.",
       "advice": [
         "If you live in Tuscany or use its health services, expect delays in bookings and online services and call your provider if an appointment is urgent.",
@@ -29662,9 +29662,19 @@
           "name": "Corriere Comunicazioni",
           "url": "https://www.corrierecomunicazioni.it/cyber-security/toscana-respinto-attacco-hacker-giani-al-lavoro-per-recuperare-i-dati/",
           "kind": "news"
+        },
+        {
+          "name": "Open",
+          "url": "https://www.open.online/2027/01/02/attacco-hacker-regione-toscana-caos-prelievi-ospedali-disservizi-comune-firenze/",
+          "kind": "news"
+        },
+        {
+          "name": "T24 Economia",
+          "url": "https://www.t24economia.it/territori/attacco-hacker-regione-paralizzata-a-rischio-la-ripresa-delle-attivita-lunedi-4-gennaio",
+          "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -29675,6 +29685,11 @@
           "date": "2027-01-01",
           "change": "Corriere Comunicazioni reports that the attack was repelled and that regional president Eugenio Giani says work is under way to recover data; Italian media report disruptions continuing into 1 January 2027.",
           "source": "https://www.corrierecomunicazioni.it/cyber-security/toscana-respinto-attacco-hacker-giani-al-lavoro-per-recuperare-i-dati/"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "Services still blocked on 2 January 2027: electronic prescriptions down, paper prescriptions back in use and hundreds of blood tests cancelled; the region says disruption may continue on 4 and 5 January",
+          "source": "https://www.open.online/2027/01/02/attacco-hacker-regione-toscana-caos-prelievi-ospedali-disservizi-comune-firenze/"
         }
       ]
     },

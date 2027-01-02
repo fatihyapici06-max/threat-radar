@@ -5434,6 +5434,41 @@
         "Hourly run: no new scam warnings, follow-ups, second sources or HIBP work done this run.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, Vivaticket Spain December case, Unieuro Club scope, Apfelkiste.ch date, Stadt Beckum, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T12:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 37,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "regione-toscana-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 71,
+        "left_open": 0
+      },
+      "problems": [
+        "Stadttheater Giessen (DE): hessenschau and Frankenpost report a hacker attack (LKA investigating, theatre switched to paper, performances continue); a Computerweekly KW26 2026 roundup suggests late June 2026, but the exact date is not visible in search results – not added, please confirm the date so it can be backfilled.",
+        "Zendesk: only FrenchBreaches reports a new AI-assisted attack (2 Jan 2027); no second source or company statement found – not added, recheck next run.",
+        "Tips.at headline 'Bekannte Modemarke warnt Kunden nach Datenleck' – the brand is not visible in search results; possibly an already tracked retailer.",
+        "Regione Toscana: la Repubblica headline mentions a ransom demand, but no article URL appeared in search results – not recorded.",
+        "Scope decisions for the owner: Renfe (Spain) attack reported again by AFP on 2 Jan 2027 (earlier cases Sept and 19 Dec 2026) – Spain is outside the neighbouring-country rule, not added; Meilisearch cloud key theft (FR, single source) not added.",
+        "No new official scam warnings found in search results; no dead links; no open corrections."
+      ]
     }
   ]
 }
