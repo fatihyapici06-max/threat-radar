@@ -1,18 +1,27 @@
 {
- "updated": "2027-01-02T03:40+00:00",
+ "updated": "2027-01-02T04:03+00:00",
  "feeds": {
-  "Google News CH (de)": 43,
-  "Google News CH (fr)": 25,
+  "Google News CH (de)": 41,
+  "Google News CH (fr)": 26,
   "Google News CH (it)": 41,
   "Google News DE": 11,
   "Google News AT": 3,
-  "Google News world (en)": 26,
+  "Google News world (en)": 21,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 7
  },
  "items": [
+  {
+   "id": "d9e6d86f412e",
+   "title": "WealthPark breach puts tenants on alert for fake rent bills in Japan",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:14+00:00",
+   "found": "2027-01-02T04:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tX2lQcmJZTlJzUXV0OGl5N1dkamtrZ281SVE2dW5fd3BLaFpEUnZ1VlA0V2dVaEFldVBqelB4U2tuNnl5Rk5MWEhON01lUnlCbENlQUlRVjc2Yy1WLTZ5Y0E3b1BBSE1vSkk1dEp5dnV4a0NP?oc=5"
+  },
   {
    "id": "54a501e55d5c",
    "title": "TriHealth warns patients after recent data breach",
@@ -1442,6 +1451,15 @@
    "feed": "Google News world (en)",
    "published": "2027-01-01T15:41+00:00",
    "found": "2027-01-01T20:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5"
+  },
+  {
+   "id": "5cc9f7e8e052",
+   "title": "Turkish scholarship breach may affect 78,915 people, including applicants’ references",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T15:41+00:00",
+   "found": "2027-01-02T04:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5"
   },
   {
@@ -3594,24 +3612,6 @@
    "published": "2026-12-31T22:47+00:00",
    "found": "2027-01-01T02:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUtmbzRISVZOYVI0OWJTMmJQbXBWRGRsYXpmS1ZpbUJtSHlOM0p2ZHk1NlR1eDJsS2JrMnVkOWhqTFZvaUVVN1lsZ2ZXZEJ1TDVfcFhMc3VPMVNUTExDVWZfSXRMa1F3Z1VTVUljVEZkUFlmMUZLUG1iMkdUT05FX1lGYjR6amlySFY5UkNwc3lBc1NaQ1VXYTB6V2dRTmZkakEtQ2Vn?oc=5"
-  },
-  {
-   "id": "8b59083fbe95",
-   "title": "Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
-   "outlet": "TNTV News",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T22:42+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNPcnNrRndvaHQ4MnVTM3FDcUVyTTNJTk80TlFrelJ0OVkxdmV5cFRlSEcwSm1vNWN4OVI0cGNfUHEzb2xtYUphNS1TZVNvNVlTMm5UMmFFRUdIX0tYMEw0dUw1dHdxOXAzc1NkaTVjbTZIOWcySWcteUJxYnlYcUZvWDF1VUNOUEJobm1kVWJoVUd5WWZDa0o0dG96SGN2cjBQSXFFdmNpdzkzU1RfanFIVGs?oc=5"
-  },
-  {
-   "id": "563a62e0c41a",
-   "title": "Orlando health groups restore records systems after AI-enabled cyberattack",
-   "outlet": "Florida Today",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:30+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMnY4X2tweFNIekJidkRtVmxWZThMMDJHWlFwQkcyNU9DREFvQjQ4akpqMUw0WlZjeWphVXVLUzRNMVJqM1hTaHA2MGVHZU5yVXRqeHE3NGdXaVY2d3NyNms0TXNtWnN2b3ZQR29UV21IUDhOdjBXT0pDZ1p3MFF0d3VHZU54MXQwWmtFQ3dWb0JKQTBqTHphdHh2dU5HSWMtY3FMbHUwOVd6NWVTQTRybm0zaFVyVUY5X0E5eC1KYjJSUW1LcnotZ3ppX3o5SWVlVENxb0t4SXJhbDZpZHc?oc=5"
   }
  ]
 }
