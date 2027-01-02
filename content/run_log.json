@@ -5370,6 +5370,38 @@
         "Hourly run: no new scam warnings, follow-ups or HIBP work done this run.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim (date unclear), Glomas/Landtage confirmation, Untereisesheim (kommunal.de and it-daily report a leak, date not visible), ÖAW provider notice (possibly linked to derstandard 'Cyberangriff auf IT-Dienstleister der Uni Wien'), AMS SMS provider, South Tyrol and Alpitour scope, Vivaticket Spain December follow-up, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T10:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 44,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 12,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT searches for 1–2 Jan 2027, EQS, Krankenkasse, Spital, Gemeinde, Stadtwerke, Ticino/Romandie and Liechtenstein searches returned only tracked cases (Bregenz – already in the CleverReach entry, Moncucco, Helsana, Swica, Läderach, Valais ZMLP, DHL, Salling/Netto) or pre-2026 ones (Toyota Financial Services 2023, Bundeswehr University 2025, THE LÄND shop Dec 2025).",
+        "Scope decisions for the owner: French Interior Ministry hit by a new attack on 24 Dec 2026 (reports say fewer than 20 mailboxes, phones switched off as a precaution – below the 1 million threshold, not added); Unieuro Club (IT, Fnac Darty group) loyalty data theft around 23 Dec 2026 – number affected not visible, Italy-only retailer, not added.",
+        "March 2026 backfill (21 incidents): searches found only In4MD Service GmbH (SAP service provider, borncity 22 Mar 2026) with no details in the results – not added; Apfelkiste.ch leak (19,000 customers, Blick) has no visible date – please check if it is a 2026 case.",
+        "No dead links, no open leads, no single-source or follow-up entries due (all rechecked earlier today); no new official scam warnings found.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim (date unclear), Glomas/Landtage confirmation, Untereisesheim (date still not visible), ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, Vivaticket Spain December follow-up, Stadt Beckum server shutdown cause, SumUp domains for brands.json."
+      ]
     }
   ]
 }
