@@ -1,40 +1,5 @@
 [
   {
-    "id": "3618caa8a75d",
-    "result": "skipped: attack prevented, no affected users reported; no new incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d1d26af9dc5a",
-    "result": "skipped: general government warning, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6bdcfdd54fb6",
-    "result": "skipped: outside DACH, US municipal utility",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6e25221610ce",
-    "result": "skipped: outside DACH, US regional hospital",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "fb616d414294",
-    "result": "skipped: outside DACH, Hong Kong broker",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b838eec647f3",
-    "result": "skipped: Italian banking IT consortium, number affected unknown and no second source after three runs",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a1377862f06b",
-    "result": "skipped: unsuccessful hacking attempts, no affected users; related to google-gemini-code-theft-2026-12",
-    "date": "2026-12-31"
-  },
-  {
     "id": "e4271e200840",
     "result": "skipped: unsuccessful hacking attempts, no affected users; duplicate lead",
     "date": "2026-12-31"
@@ -4997,6 +4962,41 @@
   {
     "id": "f28e396202bf",
     "result": "skipped: outside DACH, Italian municipality under 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3cc508164c28",
+    "result": "skipped: Siena hospital notice linked to the tracked Regione Toscana attack (regione-toscana-2026-12); no new facts in search results",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "32511e15a671",
+    "result": "skipped: statistics piece (Italy, 12-month figures)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "dae91ce329aa",
+    "result": "skipped: policy follow-up (Berlin plans new security software after berlin-senate-2026-09); no article URL found in search results",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c945b912ccb5",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ec11c33e8719",
+    "result": "skipped: already tracked (a2a-2026-12 already records the confirmation)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0b82205d3d10",
+    "result": "skipped: already tracked (tui-airways-2026-12 already mentions bank details)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0c6def349a09",
+    "result": "skipped: general trend article, no incident",
     "date": "2027-01-02"
   }
 ]
