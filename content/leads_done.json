@@ -1,40 +1,5 @@
 [
   {
-    "id": "bbc36b8da1aa",
-    "result": "skipped: duplicate of rs-group-2026-12, implausible headline figure",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a776169279f7",
-    "result": "skipped: outside DACH, US hospital group below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2afac1524bd4",
-    "result": "skipped: outside DACH, US state court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3bdb60ee4162",
-    "result": "skipped: outside DACH, US utility software vendor",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "11f4ed562411",
-    "result": "skipped: outside DACH, no DACH impact (Spanish football federation)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "22d5aa0789fc",
-    "result": "skipped: arrest in Spanish DGT case, DGT out of scope",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7a583d9255e1",
-    "result": "skipped: opinion/prediction",
-    "date": "2026-12-31"
-  },
-  {
     "id": "ad1b8eebba30",
     "result": "skipped: attack attempts repelled, no impact",
     "date": "2026-12-31"
@@ -4997,6 +4962,41 @@
   {
     "id": "f0fe3738cb29",
     "result": "skipped: outside DACH, no DACH impact (US regional hospital)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1d3b4a2eb1ee",
+    "result": "skipped: outside DACH, no DACH impact (Canadian provincial agency)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "26ccfe96c564",
+    "result": "skipped: outside DACH, no DACH impact (French overseas delivery service)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b8be7155e463",
+    "result": "updated tui-airways-2026-12 (rechecked, no new facts)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5b7856ab20c4",
+    "result": "skipped: outside DACH, no DACH impact (US counties)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5b61de75852d",
+    "result": "skipped: outside DACH, Dutch federation below 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d925b376c1d3",
+    "result": "added basware-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "59e9f9cb8ee6",
+    "result": "skipped: outside DACH, no DACH impact (Japanese gold buyer)",
     "date": "2027-01-02"
   }
 ]

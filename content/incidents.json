@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "id": "basware-2026-12",
+      "date": "2026-12-24",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Basware",
+      "title": "Basware: cyberattack on e-invoicing provider disrupted invoice processing and exposed supplier bank details",
+      "country": "FI",
+      "sector": "Software",
+      "type": "data_breach",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "data_types": [
+        "supplier names and contact details",
+        "bank account details",
+        "invoice data"
+      ],
+      "summary": "Basware, a Finnish provider of e-invoicing and accounts-payable software used by many large companies and public bodies across Europe, was hit by a cyberattack in late December 2026. Belgian Europabank told customers on 24 December that there had been a security incident at its invoicing partner, and Finnish public broadcaster Yle reported that invoicing data of a Finnish wellbeing region and the city of Imatra are also affected. According to reports, invoice processing was disrupted and suppliers' bank details were exposed. Basware has not published how many companies or people are affected.",
+      "status_note": "The incident is confirmed by affected customers such as Europabank and reported by Yle and RTBF. Basware has not published the number of affected customers or what exactly was taken.",
+      "advice": [
+        "If your company sends or receives invoices through Basware, ask your contact there whether your data is affected.",
+        "Treat any message asking you to change the bank account for a payment as suspicious and confirm it by phone using a number you already know.",
+        "Check recent incoming payments and outgoing transfers for unusual changes."
+      ],
+      "sources": [
+        {
+          "name": "DH Net (Belga)",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/24/cyberattaques-un-incident-de-securite-chez-le-partenaire-de-facturation-deuropabank-BF3LKLIPORERXKNKQWOH4KMJ5M/",
+          "kind": "news"
+        },
+        {
+          "name": "Yle",
+          "url": "https://yle.fi/a/74-20263866",
+          "kind": "news"
+        },
+        {
+          "name": "Yle",
+          "url": "https://yle.fi/a/74-20264167",
+          "kind": "news"
+        },
+        {
+          "name": "RTBF",
+          "url": "https://www.rtbf.be/article/cyberattaque-de-basware-un-geant-mondial-de-la-facturation-electronique-partenaire-d-europabank-11834547",
+          "kind": "news"
+        },
+        {
+          "name": "Karlobag.eu",
+          "url": "https://karlobag.eu/en/technology/basware-cybersecurity-incident-disrupted-invoice-processing-and-exposed-supplier-bdhds/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added",
+          "source": "https://yle.fi/a/74-20263866"
+        }
+      ]
+    },
+    {
       "id": "kanton-solothurn-festtage-2026-12",
       "date": "2026-12-23",
       "first_seen": "2027-01-01",
@@ -681,7 +742,7 @@
           "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",

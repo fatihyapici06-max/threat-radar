@@ -5145,6 +5145,41 @@
         "Still open from earlier runs: Untereisesheim municipal leak (SafePay, kommunal.de/it-daily – still undated in search results), ÖAW external-provider notice (unclear whether it is the Matrix42 incident), AMS SMS-provider notice, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json.",
         "Backfill (March/June 2026) produced no addable cases from search snippets alone (In4MD Service and Bernkastel-Kues tourism GmbH: single source, too little detail). Follow-ups, second sources and HIBP not done this run."
       ]
+    },
+    {
+      "at": "2027-01-02T03:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 22,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "basware-2026-12"
+      ],
+      "updated": [
+        "tui-airways-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 7,
+        "left_open": 1
+      },
+      "problems": [
+        "Plus500 (lead e701543ae164): Hacked.com says the trading firm reported a breach at its ID-verification provider exposing ID photos and selfies; no second source or Plus500 statement found in search results. Left open – Plus500 has many DACH customers, so worth adding once confirmed.",
+        "Basware added as confirmed on the basis of customer statements (Europabank) and Yle/RTBF reports; no Basware statement found in search results and no DACH customer named yet.",
+        "Still open from earlier runs: Suez (FR) scope decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json.",
+        "Hourly run an hour after the previous one: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run."
+      ]
     }
   ]
 }
