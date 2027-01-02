@@ -1,20 +1,5 @@
 [
   {
-    "id": "388009f19524",
-    "result": "skipped: general article on French public services",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "821e1ef267b7",
-    "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "bae608c8a931",
-    "result": "skipped: advice article about existing cadastre-france-2026-12",
-    "date": "2026-12-31"
-  },
-  {
     "id": "083b863b5f5b",
     "result": "skipped: outside DACH, no DACH impact (Maybank Singapore)",
     "date": "2026-12-31"
@@ -4997,6 +4982,21 @@
   {
     "id": "82c84eae1470",
     "result": "skipped: already tracked (ministere-logement-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3774c8813a04",
+    "result": "added roblox-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "eabae804cdd1",
+    "result": "skipped: year-in-review roundup, no new incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "cb077143b96a",
+    "result": "updated france-titres-permis-2026-12",
     "date": "2027-01-02"
   }
 ]

@@ -997,7 +997,7 @@
       "id": "france-titres-permis-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "org": "France Titres (ANTS)",
       "title": "France Titres: ID card, passport and driving licence website suspended after data theft",
       "country": "FR",
@@ -1057,9 +1057,14 @@
           "name": "LCP",
           "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
           "kind": "news"
+        },
+        {
+          "name": "Golem",
+          "url": "https://www.golem.de/news/france-titres-paris-kappt-onlinedienste-nach-cyberangriff-2701-216868.html",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -1080,6 +1085,11 @@
           "date": "2026-12-31",
           "change": "Interior Ministry closes all its public websites for three days; investigators examine a common author behind several attacks",
           "source": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "The Interior Ministry's shutdown of France Titres and other public online services continued into 2 January 2027 while checks were carried out.",
+          "source": "https://www.golem.de/news/france-titres-paris-kappt-onlinedienste-nach-cyberangriff-2701-216868.html"
         }
       ],
       "records": 120000000,
@@ -30394,6 +30404,64 @@
           "date": "2027-01-02",
           "change": "Added",
           "source": "https://de.euronews.com/2026/06/24/deutsche-bahn-funkausfall-bahnverkehr"
+        }
+      ]
+    },
+    {
+      "id": "roblox-2027-01",
+      "date": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Roblox",
+      "title": "Roblox warns that malicious games hacked players' Windows PCs",
+      "country": "US",
+      "sector": "Gaming",
+      "type": "vulnerability_exploitation",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "records": null,
+      "records_basis": null,
+      "data_types": [
+        "Roblox accounts (reported by players)",
+        "data on affected Windows computers (scope not known)"
+      ],
+      "summary": "Roblox has warned that malicious games on its platform exploited security flaws in the Roblox app for Windows to run attackers' code on players' computers between 26 and 29 December 2026. Before the warning, players had reported stolen accounts and a possible attack through the Windows client, according to gaming news sites. How many players were affected has not been published; players on Windows who joined unknown games in that period should check their computer and accounts.",
+      "status_note": "The attacks through malicious games are confirmed by Roblox according to BleepingComputer and other outlets; the number of affected players and what exactly was taken are not known.",
+      "advice": [
+        "Update the Roblox app on Windows to the latest version and restart the computer.",
+        "If you or your child played unknown Roblox games between 26 and 29 December 2026 on a Windows PC, run a full virus scan and change the passwords of accounts used on that computer, starting with e-mail and Roblox.",
+        "Turn on two-step verification for the Roblox account and check it for unknown logins or purchases.",
+        "Be wary of messages offering free Robux, cheats or 'fixes' for this problem – they are a common way to spread malware."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+          "kind": "news"
+        },
+        {
+          "name": "Unbiased Headlines",
+          "url": "https://unbiasedheadlines.com/article/roblox-says-malicious-games-ran-attacker-code-on-players-windows-pcs-dec-26-29",
+          "kind": "news"
+        },
+        {
+          "name": "Player.One",
+          "url": "https://www.player.one/roblox-players-warned-about-possible-windows-exploit-after-reports-stolen-accounts-164992",
+          "kind": "news"
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/roblox-rce-vulnerability-could-put-windows-players-at-risk/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added",
+          "source": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
         }
       ]
     }

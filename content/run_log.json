@@ -5638,6 +5638,40 @@
         "Saturday hourly run: no new scam warnings in results (AOK/SumUp waves already listed), no follow-ups or second sources due, weekly intro not due.",
         "Still open from earlier runs: Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Zendesk, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-02T18:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 15,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "roblox-2027-01"
+      ],
+      "updated": [
+        "france-titres-permis-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 3,
+        "left_open": 0
+      },
+      "problems": [
+        "Roblox: added as confirmed based on BleepingComputer and other outlets reporting Roblox's own warning (malicious games exploited the Windows app, 26–29 Dec 2026); Roblox's own statement URL did not appear in search results – please add it if found.",
+        "Hourly run: dated DACH/FR/IT/AT, press-release and outage searches for 2 Jan 2027 found nothing else new; follow-ups, second sources and backfill left to the longer runs.",
+        "Still open from earlier runs: THE LÄND shop (Dec 2025?), Zendesk, Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Unieuro and other scope decisions listed in earlier runs."
+      ]
     }
   ]
 }
