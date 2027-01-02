@@ -5776,6 +5776,35 @@
         "woom (Vienna children's bike maker): company's own press release and heise report an INC Ransom attack, but the article IDs suggest late 2025 (before tracker start) – not added; please decide if it belongs in the tracker.",
         "Concept Net GmbH (Regensburg agency, Akira claim, borncity 22 Jan 2026): small business without its own public confirmation in search results – not added under the small-business rule."
       ]
+    },
+    {
+      "at": "2027-01-02T22:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 14,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 4,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "Hourly run: dated DE/CH/AT/FR/IT, EQS, borncity, Swiss ticker, outage and Watchlist Internet searches for 2 Jan 2027 found no new in-scope incidents; every named case was already tracked or predates the tracker (Samsung Germany 270,000 tickets = April 2025). No open leads, dead links or corrections.",
+        "Wein- und Ferienregion Bernkastel-Kues GmbH (tourism company, borncity 25 Jun 2026): cyberattack reported by a single blog post with no details in the search snippets – not added (single source, possibly small business); backfill candidate for June 2026 if a second source appears."
+      ]
     }
   ]
 }
