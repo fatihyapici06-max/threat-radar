@@ -5242,6 +5242,36 @@
         "No open follow-ups (30–365 days) or unchecked single-source entries left; no dead links in link_report.json.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T06:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 21,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 2,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT searches for 1–2 Jan 2027 returned only tracked cases (Galaxus, IKEA, Interdiscount, LVermGeo Sachsen-Anhalt, Nexi, A2A, CSE, Fnac Darty/Unieuro, Heinsberg) or statistics pieces (Palazzo Chigi figures, BACS year review).",
+        "Hourly run an hour after the previous one: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
+      ]
     }
   ]
 }

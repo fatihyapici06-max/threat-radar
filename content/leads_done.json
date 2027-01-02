@@ -1,15 +1,5 @@
 [
   {
-    "id": "fc9030fd8df4",
-    "result": "skipped: outside DACH, US local utility",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7edd0935b9ce",
-    "result": "skipped: general statistics (ECB banking cyber incidents)",
-    "date": "2026-12-31"
-  },
-  {
     "id": "252c4ea7788d",
     "result": "skipped: opinion/preparedness, not an incident",
     "date": "2026-12-31"
@@ -4997,6 +4987,16 @@
   {
     "id": "62f0d0100ddf",
     "result": "skipped: year review of an old US hospital attack",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d9e6d86f412e",
+    "result": "skipped: outside DACH, no DACH impact (Japanese property platform)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5cc9f7e8e052",
+    "result": "skipped: outside DACH, no DACH impact (Turkish scholarship body, under 10 million affected)",
     "date": "2027-01-02"
   }
 ]
