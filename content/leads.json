@@ -1,18 +1,36 @@
 {
- "updated": "2027-01-01T23:29+00:00",
+ "updated": "2027-01-02T00:04+00:00",
  "feeds": {
-  "Google News CH (de)": 40,
-  "Google News CH (fr)": 21,
+  "Google News CH (de)": 41,
+  "Google News CH (fr)": 23,
   "Google News CH (it)": 40,
-  "Google News DE": 12,
+  "Google News DE": 11,
   "Google News AT": 3,
-  "Google News world (en)": 20,
+  "Google News world (en)": 22,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 6
  },
  "items": [
+  {
+   "id": "f0fe3738cb29",
+   "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach",
+   "outlet": "WLWT",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T23:34+00:00",
+   "found": "2027-01-02T00:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNuRWJHYTFROTR2ODI3MkRTYUZDaktWblFnTDdiem81cThqM0JRN3V6Z0ItdGRnZ05YZDVDNlI3dUY5bUtxeFc0dG1VR3RXUUpWUGhWWXRiX0RFXzVNckZRWTVtLVE0azJfRldybnpxYWF0b2NJTi1FZjlKZWhTRUZoejF2MmJ1MXJ0cVdwanJCemI4YmQtT1o3YXNUYlFFTFFFeVdQTi0?oc=5"
+  },
+  {
+   "id": "54c557d43f5a",
+   "title": "Cyberangriff auf Michelin: Konzern warnt vor Beeinträchtigungen seiner Dienste",
+   "outlet": "CEO Magazyn",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-01T23:24+00:00",
+   "found": "2027-01-02T00:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xY1BSal83dndsTmF2M0pPc1BVSTJSU3hMTlFqR1lDbXRUUU1DTjJWbDYxMFRYX3FCc0lZYmxXZjJqRmNzd3pCYlZhN2w0S3NtMUxjekEyRl9sSUhnRkFzLW9Jd3didw?oc=5"
+  },
   {
    "id": "a4683b9afa4d",
    "title": "TANF benefits delayed by 1 day in Virginia following cyberattack",
@@ -39,6 +57,15 @@
    "published": "2027-01-01T22:45+00:00",
    "found": "2027-01-01T23:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0EyRGZTOHpCVWtFNnBRVDZ3M0Nib2FwSXdBVThGeW5FUF9RV1J2OGJiaWZJb3o3RVVUUzNrczNiSk5oR3ViSDMzZFpHTDNfN3luU1huSTVvanNseTdYMFM2Sk5EbEZmbmlXdWNWOWI0eFIzaFBqckkydHgtRmdrUUNMZGQ0VktZWV9PbWlXcHYyeF9wUzAtUTRGaU1mTmlSa2dRTUNURnlSR21qdGVkeXZISzl5TUxnRWc?oc=5"
+  },
+  {
+   "id": "c3daab406175",
+   "title": "Canada's Cyberattack Warning Prompts Rush to ATMs",
+   "outlet": "Newser",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T22:26+00:00",
+   "found": "2027-01-02T00:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2Rxemx5azdMOWtGYUZzUXc5YUI4NlhmcnNxZU5nMTY3TG5FYTRqLXJEcDYwaE93bHVKXzJXZUgtOWZUVkQ2RWdpLWNhUHRyRTVMdDg4SHBmbTlrS3FfMXpWaE0xZ2xtbV81TjZ2aDhTYzJndnZkM3k0ZGw4RHNrN2FrVE4za3FqV1dkUEN0MGZ5RjQ?oc=5"
   },
   {
    "id": "316ef22c4a94",
@@ -525,6 +552,15 @@
    "published": "2027-01-01T18:35+00:00",
    "found": "2027-01-01T20:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaXZxRUo3Z0dwdlN4U2tneU45LXIycmxCNnJnM05vTGF6Sm9QNmpIUjhHNTktMV9ZdWx4cVFiN1hqbHNkbTA1SVlSNE5rckV4VGw4SlZsWU5GRk84QjVQbUU3aXhkSlQ2TG5PTUZKd3FYSm5CanVldEVsVmxBMTg2Smw2TWFteUstekpxY2k1X3I1VGdtLTZzbEk4VmxhRlJ0a3BwaXhRX25TcTc5LXc?oc=5"
+  },
+  {
+   "id": "56a69fb89dd4",
+   "title": "Plaud data breach: Some users' recordings and AI summaries accessed",
+   "outlet": "The Tech Buzz",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T18:35+00:00",
+   "found": "2027-01-02T00:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUW8tV1BDeS1lQUl5UVpYSXVOSEczRVBjUkFOWHhsODlEalUzMGF3SUpoUEtZelVnczFwQWNUYlhDUjZmRHZ1ejNyU2ZJZ0RYS1poWWxMZjlqd0NjVEV0anJ6T1BwZ0lVVDdFWjRLRWxqVXFUR3gwRWhHNi1xSklrUmpxN1hPT2lFT2paRFY1SmdPSnJRbUZ6dGpwZWhpclE?oc=5"
   },
   {
    "id": "2e08daf2aa17",
@@ -3576,42 +3612,6 @@
    "published": "2026-12-31T20:25+00:00",
    "found": "2027-01-01T06:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQV85anJvbjhuMmFpNDFTNmlTMm5IRnAycFJKZ0REVFhnb0NZUHNaM2ZrMjliSXp4Mko3SU5TT09sV0dOSzZtSkJoVV9lVzhwenllb0lXSUxBbDl5cmgyanhhVER6RzZ0X2I5TjlCNGZNQ2x6dU5tbDE4cnhBWUNjN1FkY0xjRHdNdWpYbWtGemhlV1FVNVFfc3BaN0RHQXRrRFduLVlIeWQ1enlHMFJXYUl1SFhveGZCQkFCRnhOUDNOalhveUxTdGZlLUxZa0E?oc=5"
-  },
-  {
-   "id": "360c41bf688b",
-   "title": "German state parliament takes systems offline over cyberattack fears",
-   "outlet": "Yahoo",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T20:18+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUN5LS1yTURwZGNwSElZNHhxWk0xcUc1TE91Z2hPWGNiNEZpZE03ak5nNjNVcnBZYkltdEZPXzZvTkp3a1hVR3gydnFFQzhXTExnX19SX0hUaXJDeHRWNjlHT2pSQjdLTk9qQkdvcGhVNnV4aGd1eXp6U0VlUzBpb3llNzZBRVRlUUVfVTF0VHBxSF9DN0syM2J3?oc=5"
-  },
-  {
-   "id": "f40fb80800fa",
-   "title": "France takes driving license agency website offline following cyberattack",
-   "outlet": "Anadolu Ajansı",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T20:12+00:00",
-   "found": "2026-12-31T21:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGRtZG05QjZsR2MwVEtMcTFOY29JWjRtSnJJMnI5YVF4bGhrRGgzTi1aU1R6WXZHSDc1WDcwQTVmaVpKRm05T3RMWWRiSURZN19hX09hNFluU1V5MnFBWXp6VkREMVJSZDdxamVSQUZ0azVfLXFrNXhvbFF0Y3VwZDROVmtORW05SU02U3JjVGFWcmRkTFVEQjBIdW9xWmRDdkp2UG00RXRSTUhhT0s4YVctdw?oc=5"
-  },
-  {
-   "id": "387473ea18dc",
-   "title": "Après la cyberattaque, la Fédération Wallonie-Bruxelles aurait porté plainte",
-   "outlet": "L-Post",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T20:12+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzZRbjdtNGRoLTc0Q1pVWS0wZThDR2NnZFExXzF3WHVSX1JtNWdnSnZGa2lQY2JNUlpJdlJ0UWRlVDNqMGZzTjlvc0VtUUdvMGttNjRXbHZUV0QtQ1dseklLNVpGTGRoRWR6Uy1veG9rcGpSNnNtQ1lwWHg3ZGYzb3Y2eTFMdjFyXzFJUEhjdXE3T2I4ZXNlRtIBngFBVV95cUxNSlFvSm9iMUxTbzh5VW5RZ2tsb21GdzBTZG1pV0tfbjVVX3lvNWJCS05VdTNXS3MzakFDQ2JKd0ZOOTg5V3p3Y2JOczF3M0hGVEM3UWRxdVFCdUlxSDNWR2tqOFZMUUdzc3NLTHdpNF8yaUx2WTVGZDQyYU5ESl9aU2wxM1FXbXNTLTFOd25JQnVPOTJVbnhUc0RtTGZCZw?oc=5"
-  },
-  {
-   "id": "98d1dcce969f",
-   "title": "Attacco informatico ad A2A: rubati i dati dei clienti. Quali rischi anche per la gestione dei rifiuti in Valle d’Aosta?",
-   "outlet": "Valledaostaglocal.it",
-   "feed": "Google News CH (it)",
-   "published": "2026-12-31T20:11+00:00",
-   "found": "2027-01-01T09:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMGhJX3R2WS1ITW1kaEJWbHJYaGpENGw4cnRuVUNXbHdiWURiZ09NcF9rYnZIalB4a0pkVmJtNXZyc1RWSlNZSTJzZE1mU01qYnl2YUdtSUhFZHlka0VfNzdpbDFheXJBdnJFUWtBR28zZFpqdDdybno0c2VzQVNpekpDdlNYUm5TZzhYVDZwYS14dE8xb19xQ1lSNGM4ZW9YeVBvVlJoSFZtYWN1dFR2dC1TLTNVZW5UTElqVWRCOS1weTJjV0hMS1BxWDg0ZkR6ZXd4NXZVcHk3UVFsT3ZYUUEzR00tZ2p6NE5yRUFya3ZzVHFZUVhsQjB0VUtKUHpaR3Z0RElJa2owRkNlY2lwT3UzOE1IdEN6Y1NxNA?oc=5"
   }
  ]
 }
