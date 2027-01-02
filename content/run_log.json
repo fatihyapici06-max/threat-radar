@@ -5272,6 +5272,37 @@
         "Hourly run an hour after the previous one: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T07:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT/AT searches for 2 Jan 2027 and the Swiss overviews returned only tracked cases (Galaxus, IKEA, Interdiscount, Nestlé, Roche, Signal Iduna, FPÖ newsletter, mydealz, Springer Nature) or statistics and review pieces. Roche still only confirms an investigation; Signal Iduna has no new facts.",
+        "Cybernews.de reports hackers claiming a password theft at the German Football Association (DFB); the article is undated in search results and there is no second source – not added, please check if it is a 2026 case.",
+        "Hourly run an hour after the previous one: no new scam warnings (Commerzbank, AOK, SumUp waves already tracked), follow-ups, second sources, backfill or HIBP work done this run.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
+      ]
     }
   ]
 }
