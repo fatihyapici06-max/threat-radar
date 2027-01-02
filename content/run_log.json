@@ -5303,6 +5303,41 @@
         "Hourly run an hour after the previous one: no new scam warnings (Commerzbank, AOK, SumUp waves already tracked), follow-ups, second sources, backfill or HIBP work done this run.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T08:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 22,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 1
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "vivaticket-2026-03"
+      ],
+      "updated": [],
+      "backfilled": [
+        "vivaticket-2026-03"
+      ],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 12,
+        "left_open": 0
+      },
+      "problems": [
+        "Vivaticket added as a March 2026 backfill (status reported, RansomHouse named). The new Hacked.com lead about a Seville venue warning of refund scams 'after the Vivaticket cyberattack' may point to a second, December 2026 attack on Vivaticket Spain – search results did not confirm this; please check.",
+        "No new DACH incidents: dated searches for 2 Jan 2027 (DE/CH/AT/FR), EQS, Gemeinde and outage searches returned only tracked cases or older ones (Eckert & Ziegler, woom – before 2026). No news on Glomas/Landtage beyond the entry.",
+        "Hourly run: no new scam warnings (AOK, SumUp already tracked), follow-ups, second sources or HIBP work done this run.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim (date unclear), Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
+      ]
     }
   ]
 }

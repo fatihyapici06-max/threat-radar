@@ -30195,6 +30195,65 @@
           "source": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/"
         }
       ]
+    },
+    {
+      "id": "vivaticket-2026-03",
+      "date": "2026-03-13",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Vivaticket",
+      "title": "Vivaticket: ransomware attack on ticketing provider disrupted ticket sales at the Louvre and other European museums",
+      "country": "IT",
+      "sector": "Software",
+      "type": "ransomware",
+      "status": "reported",
+      "confidence": 65,
+      "actor": "RansomHouse",
+      "data_types": [
+        "customer data (details not published)"
+      ],
+      "summary": "In March 2026 the ticketing company Vivaticket, whose systems sell tickets for museums, attractions and theme parks, was hit by a ransomware attack, according to TechRadar, Skift and SC World. Online ticket sales at the Louvre in Paris and other major European sights were disrupted, and reports say around 3,500 partners of the company could be affected. The group RansomHouse is named as the attacker, and several outlets reported that visitors' data may have been taken. Which data and how many customers are affected has not been published.",
+      "status_note": "Reported by several independent outlets (TechRadar, Skift, SC World, Dutch IT Channel); the attacker is named as RansomHouse. No statement by Vivaticket with numbers was found in search results.",
+      "advice": [
+        "If you bought tickets for a museum or attraction online in early 2026, be careful with e-mails about refunds, rebookings or ticket problems – open the venue's website yourself instead of clicking links.",
+        "Never enter card details or passwords on a page you reached from such a message.",
+        "Change your password if you have an account for online ticket purchases and used the same password elsewhere."
+      ],
+      "sources": [
+        {
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/pro/security/top-museums-hit-by-apparent-cyberattack-on-vivaticket-louvre-and-other-institutions-affected",
+          "kind": "news"
+        },
+        {
+          "name": "Skift",
+          "url": "https://skift.com/2026/03/26/ransomware-attack-hits-ticketing-system-used-by-major-museums-and-theme-parks/",
+          "kind": "news"
+        },
+        {
+          "name": "SC World",
+          "url": "https://www.scworld.com/brief/thousands-of-european-tourist-sites-impacted-by-ticketing-platform-breach",
+          "kind": "news"
+        },
+        {
+          "name": "Dutch IT Channel",
+          "url": "https://www.dutchitchannel.nl/news/727286/datalek-bij-franse-ticketservice-vivaticket",
+          "kind": "news"
+        },
+        {
+          "name": "Phonandroid",
+          "url": "https://www.phonandroid.com/cette-cyberattaque-est-encore-pire-que-ce-lon-craignait-attention-si-vous-etes-recemment-alle-au-musee.html",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added (history backfill for March 2026)",
+          "source": "https://skift.com/2026/03/26/ransomware-attack-hits-ticketing-system-used-by-major-museums-and-theme-parks/"
+        }
+      ]
     }
   ]
 }

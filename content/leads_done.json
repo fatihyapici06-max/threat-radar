@@ -1,65 +1,5 @@
 [
   {
-    "id": "252c4ea7788d",
-    "result": "skipped: opinion/preparedness, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "61465acba02c",
-    "result": "skipped: already covered in vodafonethree-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "5c5e17e33f99",
-    "result": "skipped: duplicate of apache-software-foundation-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8ff11cb1ff6c",
-    "result": "skipped: outside DACH, US county court",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "354e6faed87a",
-    "result": "skipped: follow-up to assemblee-nationale-2026-12 about local French politicians, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2469ff97f06e",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "03418851d9ee",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "253750e689e7",
-    "result": "skipped: duplicate of assemblee-nationale-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "930111fbdfef",
-    "result": "skipped: duplicate of lausanne-city-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "307829aa9d74",
-    "result": "skipped: general outlook piece, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8483c0163ec5",
-    "result": "skipped: outside DACH, US university",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ed54f65e63f6",
-    "result": "skipped: commentary, no new incident with victims",
-    "date": "2026-12-31"
-  },
-  {
     "id": "3618caa8a75d",
     "result": "skipped: attack prevented, no affected users reported; no new incident",
     "date": "2026-12-31"
@@ -4997,6 +4937,66 @@
   {
     "id": "5cc9f7e8e052",
     "result": "skipped: outside DACH, no DACH impact (Turkish scholarship body, under 10 million affected)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5176fe5e7142",
+    "result": "skipped: outside DACH, no DACH impact (Japan)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "724c1cf053c8",
+    "result": "skipped: outside DACH, no DACH impact (Hong Kong)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0c2d41865c1f",
+    "result": "skipped: outside DACH, no DACH impact (Spain DGT vehicle registration outage, not a neighbouring country)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a005b47179a8",
+    "result": "skipped: not an incident (Canadian banks cash demand)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "54b9631b46fa",
+    "result": "skipped: statistics piece (Italy)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d2ce14cbd1c2",
+    "result": "skipped: outside DACH, no DACH impact (New Zealand)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5863d6d582d0",
+    "result": "skipped: outside DACH, no DACH impact (Japan)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "37ac502ab766",
+    "result": "skipped: outside DACH, no DACH impact (Japan)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3c7715a12a12",
+    "result": "skipped: outside DACH, no DACH impact (Japan)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "404e7fc684ea",
+    "result": "skipped: statistics piece (Italy)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e59f8cdc3600",
+    "result": "added vivaticket-2026-03",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f28e396202bf",
+    "result": "skipped: outside DACH, Italian municipality under 1 million affected",
     "date": "2027-01-02"
   }
 ]
