@@ -5180,6 +5180,37 @@
         "Still open from earlier runs: Suez (FR) scope decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json.",
         "Hourly run an hour after the previous one: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run."
       ]
+    },
+    {
+      "at": "2027-01-02T04:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 10,
+        "left_open": 0
+      },
+      "problems": [
+        "Plus500: a Massachusetts/Vermont attorney-general breach notice exists for the US arm Plus500US Financial Services; Hacked.com says an ID-verification provider exposed ID photos and selfies. No sign in search results that EU/DACH customers are affected – lead closed as skipped; please decide whether to add it anyway, given Plus500's many DACH customers.",
+        "Second sources: searched for Staatsbad Nenndorf, Galliker, ti&m, Oomnium, Gemeinde Gauting and BRK Essen auf Rädern – no second source or own statement showed up in search results; marked checked.",
+        "March 2026 backfill (20 incidents): searches for Stadtwerke/Klinikum/Austria only turned up cases already tracked or from before 2026.",
+        "Still open from earlier runs: Suez (FR) scope decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
+      ]
     }
   ]
 }

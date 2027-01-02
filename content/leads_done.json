@@ -1,55 +1,5 @@
 [
   {
-    "id": "ad1b8eebba30",
-    "result": "skipped: attack attempts repelled, no impact",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f9e45eabb27f",
-    "result": "skipped: outside DACH, Canadian regional blood service",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "0e740deed176",
-    "result": "skipped: duplicate of xchanging-italy-2026-12 (DXC unit)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ee17e7f23b2a",
-    "result": "skipped: duplicate of xchanging-italy-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "439cedacfcda",
-    "result": "skipped: outside DACH, Taiwan, number affected not shown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3383a904c431",
-    "result": "skipped: outside DACH, US tax service below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "e8a8e3068406",
-    "result": "skipped: outside DACH, French retailer without DACH stores, number not published",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6d01ca9ebebd",
-    "result": "skipped: duplicate of google-gemini-code-theft-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "cce148d26a5b",
-    "result": "skipped: stock analysis, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a4508c00a018",
-    "result": "skipped: attack attempt repelled, no impact (already noted)",
-    "date": "2026-12-31"
-  },
-  {
     "id": "4fec6c61c64f",
     "result": "skipped: outside DACH, US school district",
     "date": "2026-12-31"
@@ -4997,6 +4947,56 @@
   {
     "id": "59e9f9cb8ee6",
     "result": "skipped: outside DACH, no DACH impact (Japanese gold buyer)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "59bf25ffd453",
+    "result": "skipped: exploit kit/vulnerability news, no named victim",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5503ed1cf5a4",
+    "result": "skipped: outside DACH, Lithuania below 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ab57a21aabe6",
+    "result": "skipped: outside DACH, Lithuania below 10 million affected (duplicate lead)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "190ef07cce26",
+    "result": "skipped: roundup of French state services, individual cases already tracked (ministere-logement-2027-01, france-titres-permis-2026-12, parcoursup-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "95f39c2485b1",
+    "result": "skipped: US lawsuit, no confirmed Funko breach found in search results",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e701543ae164",
+    "result": "skipped: only a US regulator notice (Plus500US) found, no sign EU/DACH customers affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ae9777132f87",
+    "result": "updated cucinelli-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3e7661d5821b",
+    "result": "skipped: outside DACH, no DACH impact (Australian pharmacy chain)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "34f6077c69c4",
+    "result": "skipped: outside DACH, French business software, no DACH impact shown",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "003bc14983d7",
+    "result": "skipped: outside DACH, local Italian public-service disruption",
     "date": "2027-01-02"
   }
 ]
