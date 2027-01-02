@@ -5538,6 +5538,39 @@
         "Hourly run: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
         "Still open from earlier runs: Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-02T15:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 31,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT/AT, EQS, outage, breach and scam searches for 2 Jan 2027 returned only tracked or older cases; no open news leads.",
+        "Eckert & Ziegler (DE, Berlin): EQS ad-hoc 'Eckert & Ziegler von Cyberangriff betroffen' plus investmentweek follow-ups dated 24 June and 14 July 2026 appear in search results, but the date of the attack itself is not visible (it may be the early-2025 incident) – not backfilled; please confirm the date.",
+        "Pfalztheater Kaiserslautern (DE): only a paywalled Rheinpfalz headline 'Cyberangriff: Pfalztheater erstattet Anzeige', no date or second source – not added.",
+        "Stadttheater Giessen: still no exact date beyond calendar week 26/2026 – not backfilled.",
+        "Zendesk: claimdepot/openclassactions list a Zendesk breach with notices in Dec 2026, but no reputable outlet or company statement in results – not added.",
+        "Follow-ups, second sources and German backfill: nothing due (all candidates checked in the last 60 days, all texts translated). August 2026 backfill searches (18 incidents) found only tracked cases."
+      ]
     }
   ]
 }
