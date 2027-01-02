@@ -1,18 +1,72 @@
 {
- "updated": "2027-01-02T17:21+00:00",
+ "updated": "2027-01-02T18:07+00:00",
  "feeds": {
-  "Google News CH (de)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "Google News CH (fr)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "Google News CH (it)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "Google News DE": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "Google News AT": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "Google News world (en)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-  "heise Security": 6,
+  "Google News CH (de)": 43,
+  "Google News CH (fr)": 29,
+  "Google News CH (it)": 22,
+  "Google News DE": 13,
+  "Google News AT": 6,
+  "Google News world (en)": 17,
+  "heise Security": 5,
   "Golem Security": 14,
-  "derStandard Web": 10,
+  "derStandard Web": 9,
   "BleepingComputer": 9
  },
  "items": [
+  {
+   "id": "68e2b99c584f",
+   "title": "​Attacco hacker: la ricetta cartacea salva le visite mediche",
+   "outlet": "www.nove.firenze.it",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T17:40+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb2VCWUlDNDlEbm10RVdnLVlveEVmTzJ1UDFZX0ZkU0o1Qmw2bzkwOUVhUVNzdU1pbGJHbHA4NTBsczhXRXpwUFpId0RHX2k0T1ZOYTNESVBTenl5Q0NZV2RtTUtHRTF6WXJtZjZFUldGNlNpcUF2V1lpc19fbE53TmZWdHNIUGJnZ3A3dHNpd0k0YTU30gGaAUFVX3lxTE5iZmZwY0pEWXZYazJYX2NqSkRIcDhRU0tKaHA3SlhPc3pTR3ZwOEVrN0FIc1FuN0xlSnZfSDJORXo0dVMwcWhNaFdRTFEyTnVMTU9HSHMwN3g2X1c1T2hyWmxZVEx5cDVnNmdzSEhYTVFkY0dnZnY0OWZjY2h4Z1NrYmhjTHdJTmx6UVhDUWpuTWUwdGJ0NzFsVFE?oc=5"
+  },
+  {
+   "id": "d2b43a91650e",
+   "title": "Attacco hacker Alpitour: truffe WhatsApp con prenotazioni vere",
+   "outlet": "Techzilla.it",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T17:40+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3VsZ3ZkYTVycHYtamo1WHBhaF8xekl6WjJkdUxhLS1PU2VsS3dTWVhBeU8zVWV0X2JEdFFuVjZGd05LYkNUdzhrNGlTWmN2VUJqbXVSelhmOTNYcm85QlRzU0U0OTFubWVlMUk5SURnajIxemZrckhrWlg3YkFaOWFtQQ?oc=5"
+  },
+  {
+   "id": "f4bab0edc17d",
+   "title": "Attacco informatico in Lituania porta alla sottrazione di quasi tre milioni di dati",
+   "outlet": "ANSA",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T17:27+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQM0drSkM1cS1ZZnRHblQydE4xdERTYzk1U0VNMURvY0RHUzg2OEV3Wl9rek1uby0zeHRzVUNWR0o0VUtkSVU3WjZmVGNMUlRZc2VnRjZ5YXd3UjVucTZ5T09CQzBSZkRNVWllZVRxUFlNYWdkTE93Zk1tekpRbjJPQkJ2bnRJYTM2MktnRHNGc19JX3BkLWpHenU5WmFPV1NpSDJYVVNGSzZ4dGhZc0FRRXFJYnVvdmdHVFZ1Mmg5T2QxQTBtQzNFSHZNdUwwTlRZRl9zQVlpWUVpQkJmVnZrN0NMZHNaVWk0TVN3cWZSdHhIV1BCWk5WRlVlcVRDRGstQlFsM1N4dzRlS3FQWF8zdlNXVTJaVjRNdTQ1TEY4UW1hRU9v0gGqAkFVX3lxTFBsZkw5dm8tQkU1RDdsdFo4NXhNdzA3clpmQmpPa291NHhGM2RmenRiUTViMVJvbnIyOVlXdEFheFM4V29DNWdUQVFYTzVyVXZTdy1vZGdCQmtXSXNnb3Z1MUlVdko1TUpqMjgyLUhLRm9hWkpkVEloM2JlTFN2eldGck9ReXBWa05MZ2cwRHZDbDB6SnlkQlk5cVRWTndQbXpVQWlPRm13T05vek83Z3BYelN4a3M2dmZHVldFQ2NHdGhmLVJKcjBJR1VNM0lPekxiTHdvTWQzN1ZZUnRsMi1yVFdUbk03WXFqRU96Y2szREV0Vktmb08zelA4VTNqajBqTkU3MGZycFVVZTdRcEVnaW94UWVtc254NGJEaVVlV0VYWjNTbGlOMlE?oc=5"
+  },
+  {
+   "id": "97ed17841478",
+   "title": "Lithuania data breach exposes information of 2.9 million users",
+   "outlet": "Latest news from Azerbaijan",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T17:18+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTVjbkFCOWR2dTdHUU9kWlo4aDROSS1OUVdQNjB0ZlQtVDFKSktWbUdkeHZtWFJXX0hVbUp4QS1XTlFSamZrRmZZM3B4SE1DZm1Eem9yVjJHcC1LR2E5N2VRWWdFTUpHdFIzSm5McEJTc0lPd3F4TVZDajBBbmtydTN0VnVyUnNsTnc?oc=5"
+  },
+  {
+   "id": "9f6d859bf3ec",
+   "title": "Attacco hacker ad A2A: violati dati di alcuni clienti e servizi in ripristino",
+   "outlet": "MilanoBIZ",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T17:17+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnNzNmhqVDJyTVJCVG5NXzBZMzJLY21iM1FMa2pHdHhieFE3Z2J2TXMtUy1RcktOWUtmcGNMUEcyNEdZWmI0M1FwQUNaR19IbEZudENZekpHM0pOakJXMzUyTlJVWDk5RFZtdnBrNUtQSEY0cFNzMk9aNU9Md0JKN2R3SlloRkV3X0RQYi1VVjkwSjQ0TExQYi1kR0V0cnNSR3huSQ?oc=5"
+  },
+  {
+   "id": "0c58d30cbee0",
+   "title": "CEMAC : La plateforme de paiement GimacPay redémarre après une cyberattaque -",
+   "outlet": "Gabonactu.com",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-02T17:15+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWxwaThiejZUVkIyQ0lMVmlMZm9HaWRVLTJsenhUVWRTTmp5QW9QS19vWG5XU3lsV1RCUWM5VzduT0U5MW8zbkNOQ3lzaXZaM1lFcEE4VjFmSnNsQWtGSHp1S1hpZ2VzLWRZZ1ZnbEI2cGFkbmRNNVJUR2lPTDBremVCZXpCRUxxN3F2WW5wYURrRmxTZTJuWW5ROXRISDJic0xSMFg5WVVNVUliSnpBdU5R?oc=5"
+  },
   {
    "id": "aad247c3c750",
    "title": "Attacchi hacker, banche offline per 85 ore",
@@ -248,6 +302,15 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb18xaHhwWUtOY21BaFF2dTFBdDNKcjR4d2pEOEVLUjBKdExWZG9CeGZ3dDhYaGZsM3pKQjFKTzVXUWl4emN3U0dreXJqUXdqak1MaUo5UmxlOUx4aE9xOUMzc1BnNElyODhtSk5CcWlfZHA4a2dKZEFUU0dZd256ZUl4ZUpYNGJFWUJQc1V4QkplVVVMTXFvQ2haSWQzeEQzTTI3RVI5YzlRYlljVG5Jd082ZlRTUmNJeFF6ZnlSTG9iZ3p40gHMAUFVX3lxTE1fQWVEN2NkcC14VERrREd2YkN6NC01VWJ1cVNWbmNMSGZVbFVYc2pkbWJnamk4di1JOHVwNmNrTDN4enR5Qm5vOW93T2lOb2xuZW5XTS1sMzVvLU1FQzFBOUpnZmhTMWtTbHRST3ViOF9GZnJDbndZOEVvb0Y4VmM5NHRYWkRTYzVnNDVlTDN0VXRHLXF0dkdGRWZQZ2pvbm5TU1BfelRLQy1GR2Y5TXFwQ1BLRHBfLVl2eTduTTVEbFQtTk5SbWZ5eDI2Uw?oc=5"
   },
   {
+   "id": "5363926361db",
+   "title": "Lithuania says hackers stole data from 2.9 million government portal accounts",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T16:15+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iN2dHMEVoMENyUmlEOUZuSERDd2p2X3lMVXV3VDlPcFdkb0xBREZUZkN0R2xpN0d6UmE1ODBiUWdtYllQV0xJVjNnT3hvZHlrN2ZXcU9zXzhnT0pQSE9QYWRNWXE5TEpIeW1uQTY5YlU?oc=5"
+  },
+  {
    "id": "c93b748180e0",
    "title": "Attacco hacker Regione Toscana, si aggrava la situazione: vertice per l'emergenza sanità",
    "outlet": "T24 Economia",
@@ -282,6 +345,33 @@
    "published": "2027-01-02T15:51+00:00",
    "found": "2027-01-02T17:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkwzeDlOblpCclpIbVlYUjNMdXFSRWRMUlR2ZHFJOXpoTGxWMEJRUWJMdXlqakJZaldOWHQwUkZmV2VPMGVxTU54bDJ3UmM3X2c4Sm5LcGZ1UzR0RmVBQmFHdnhTX3MyX2xjUWVfS19zaHV1M1ZVckhfY0NmWEt5N0hzVXpJZnBPT21UNjhFd0k0MU5iT0MtQWY1LXExTUptTG1RcnFzZUZpckg5a0ZqejdCdExGQnhyY2NCOUFoR1I4TlhvZnpFOGlHOG5LbDd0blRDbHd2Sko?oc=5"
+  },
+  {
+   "id": "1b2b422e47e1",
+   "title": "Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov",
+   "outlet": "Security Affairs",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T15:49+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOczg4WDVtb3VBNjNuSlQ1OGh4WDlBTTNuYWJwQmhMUmozWVRTVjlDcDFRa2JUa0VtUHVybGF2OWV1UkMwaTB0Y3JXRC0wUW9Hcms3ZXhNMzRXMGxZWkZfRUhJYlhKYnl6bnE1dnEtSWlLd0ZJUzVCWnZMMUpLa0NMMnItUXpteEtvQ2JiRk1PVmlTUU1MNFl4UlktendJT1VqN1B6SFQ1Y0V0RFFPQkxEdGVsTW5yaW5MNmhSOVZNLWpNSXRoamNnUzY3cEtzNmw5UXhJY0MwWknSAd4BQVVfeXFMT3VBcHRmcmN2OW5YYllfZVhBUzB2QnJCc2gybUtLQTdURHV4ZUFfRFJ3TXEwRTM5dUNGVEE3dTlxZjY2R3d0UWVTSEo1dXFZc09EMkpYdl9OdU5ZNkVGZDNrWnI5YUtIc1MxSjhaSWwtcXhJeFVTaS1tRGk5eEJkOVp6YjE4c2k4LUQwV29YYkJBRkJ2WVVXcms4cHdqNUNNSnp1ZnlLeU92RUFFb3k0aVBLd2NSUG1RTC15Q3JSWndxeUlybXFkWTRDcjluWk9ETXpQT21mTWdYNW5OdkVR?oc=5"
+  },
+  {
+   "id": "c7407e172d7b",
+   "title": "Japanese manufacturer KIMOTO to change invoice sender after breach",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T15:46+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOb3V5cEJ4VEN5RG5Rd3h1MjBtTmNUQV9tb0xQSjloVmFGSFZ0NDJybDBQdVRKZEpDXzhBekIzQXdSS05nNVJZSV8tWFNvbHlDNW43MHUxUXVQSDVRSUhtQVY3SS01UkE4cVNsUC1lUDhfbDN3em1n?oc=5"
+  },
+  {
+   "id": "5c7a4f514671",
+   "title": "AirHost hotel check-in breach may have exposed passport images and stay dates",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T15:46+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02SFJZcTdLWk50WkNaMnZMWTZQdEFjWVlZQXlCMUFRY2wzTkNzYUtoYTRSM2x5THQySTd6dWtjdjN3bHhRZFdwSGoxeFhvRHB1a1BHRHVFVW8zdk5yeGtmRWVtMi1BMDBEbUdVajNra1kwa1E?oc=5"
   },
   {
    "id": "61a34dcbabf9",
@@ -662,6 +752,15 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0VlQ3VFb3M2VlpDYk5DUjBTM2kxM3hENzJ6ZHktUnJmYWFEdE1HenhZZHhMcTlfNEtxVmp1Tk96cFgzcTM1UVQ3ZjBXcXhDNjBicGtNcEpOeTBVYTNvSC1HOTZka2praUVJUXVQT0V4QjE3NkVlRHNST3JXalk5T0IwSlhBazFaQjRld2Y3TXNkY3RpcTBRa0lXMA?oc=5"
   },
   {
+   "id": "a4dd0d737ab2",
+   "title": "Kühne+Nagel colpita da un attacco informatico a Capodanno",
+   "outlet": "Loginfo24",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T13:26+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFZrS3BTOTJ1bzV1d2RqeGozbEVIbENIU05vYTVtSkpBMXNMNWJiTUI1dHRnUG1XbFlQV0didlRGVEJUNTNrQlZ3MXlxY2w4R09uSHdvb2NqS2xwU01RbklFOTRETkt2NUlaWG0ybHhfQnBIM3lvcjhtbTZocW1yX0Vfb2drRVNLQ2lzbDNNNEpPTEN1Ul93RnJR?oc=5"
+  },
+  {
    "id": "67a303a6d511",
    "title": "French water utility breach exposes bank details of 191,000 subscribers",
    "outlet": "Hacked.com",
@@ -984,6 +1083,15 @@
    "published": "2027-01-02T11:00+00:00",
    "found": "2027-01-02T12:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMG11X3FWcjJtWXFVWFUtRDFReU1WdE1kX3oxQ0JSTnVNUy15ZzRKZU1SNXZFWTJ0VDRnMjRsTEVRTEI4SThiTkZSVnh1ejVMallwOUJUc1kzNUx4cjMybXgxTHVGVVRSZjhRcXRzXy03bHhoYnZDcW9BX1NIUUJEQl9idmlkTEg4UmRTaFBrVERCd21UUXBHXzRNY0VHN0tkQmRHUWFmYw?oc=5"
+  },
+  {
+   "id": "d1865257ed20",
+   "title": "Mazda Warns Up to 10,831 Business Login Records May Be Exposed in Cyberattack",
+   "outlet": "MotorBiscuit",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T11:00+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHFBZFI2cXFWMTFaMlZ6TVpRVDJJQ0dIMDhCdEl4U05wQjZOUkZiRGoxaU40UF9xaWZONGYyVDBDd0xGZTRTX2IwN2stdjNzcXlodFlES1RZSDV1RHBYRGhsb1pXYmZmTHM5S3hWSGhoUkRlTEdOaTNJeGJRNXRINjJiOFZua3JJZWVvSHJaeUV5NElTcm1PWHV1OXA1N1M1bGpMMER2LWF6UQ?oc=5"
   },
   {
    "id": "51bc84797853",
@@ -1445,6 +1553,15 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjRYdGV4VjZseUs0b3JYc0taamdjZ0x5SEpTT0RQcEwzdmYwSFRUalc2NXU5dWo2RzR6bk5CT1RfbDBnRUV1OEYwcEMxbk5mQmJFclByVEp1bXd1VG1lNUp0VGQxSVhOa3dZaXJpdXFoMTlabjVQUXBwS2RKSHJjSEpGeldXakFVYVZqSkotemZ6SXc1Szh3YXJraFlhVkpZRHVoZTdua3hwX09vYzR1eUJveTNHSHE1NGc?oc=5"
   },
   {
+   "id": "4e708cbf0818",
+   "title": "Le géant Michelin victime d'un \"incident de cybersécurité\" : plusieurs zones d'ombre subsistent",
+   "outlet": "France 3 Régions",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-02T09:11+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOak9LOVFCSmYzTXFtU29XbDdYeWdkb3JfZDdOWFNHZ28tMGZReVpIYXZsTXZNdWVFdzZXYVlUTWtzTW5BVEFjYkRSYVRqMHZacDIyT0ZvNUZkX3R6bkNVSmpvcDFkZ3BsTFpIbzNPVDVLeUYyRFFvdEFzdlhBNmE4Yk1nTjhWYXJJY1gxbFRxNlg2XzZ1b2h2d0wwOS0zdlZHa3hxOGJ0MVd5dzlpb2d1TlF0THVLdE9SNnZtZGdGOHJnVGlfTmJOX1hacEtXR0o1NHQyQkZSaWdzYWl6d0tEc3ItWHRLd1FGTlFCSjdR?oc=5"
+  },
+  {
    "id": "1e286328a4a1",
    "title": "Cyberattaque chez Sellsy : la plateforme de facturation coupée pendant quatre jours, des IBAN d’entreprises exposés",
    "outlet": "Frandroid",
@@ -1533,6 +1650,15 @@
    "published": "2027-01-02T08:38+00:00",
    "found": "2027-01-02T17:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Idjl3SEFmVDNvVEpvazd5NUdpWjVaeDhSU1NUSjlfMERqZjkyYVgtYXVibEpzNUpEbUdfZjdSVlhnbXJRQ2FQUGVOZkFpdWVMX2VyWUlPbzctajVvQ3VyOEZ5UWFMTkVqTHl6N294LWNOVDdDeUlqVA?oc=5"
+  },
+  {
+   "id": "b212962ca9c5",
+   "title": "Italie : au moins 12 banques suspendent leurs services en ligne face aux cyberattaques",
+   "outlet": "Euronews.com",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-02T08:38+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOejZMODI5aWFuWkUtcXRhdnBubDNCemhzQWVCcFRaWkR0Q08tZHlKRTE2UU9wTENCVGxPU3V6VVppRXM0b3B1QlNUd0JUSkI3NHNoMFducC1ENkF0ODJNcFI4VVRRMFZ4QzJpQzZxWFMzN2VGZkVGbkZhLUdYbGs5QmRaTm4zaEhfODk4WWdoNlg0TmRhVTBYZDUtRF9vd2wwdFZpVk43Z202bUZUNlFuT19TRmpGOHZJVnlB?oc=5"
   },
   {
    "id": "523616af9b02",
@@ -1731,6 +1857,15 @@
    "published": "2027-01-02T07:31+00:00",
    "found": "2027-01-02T17:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TzlYaHlEdXN1NWtxRVBUd1o1aU9sVEJId0doRVFERVRLdm9vMzdYUTc4dU4wR0ZsSE14TnI1eTlMVWoxR3FDajZtdnpPVW4yS3MzREV0WGdNdXpETGthNm5qLW1BQQ?oc=5"
+  },
+  {
+   "id": "2cc0332f9c8e",
+   "title": "La solution de facture électronique Clementine.fr serait victime d'une cyberattaque",
+   "outlet": "Cyberattaque.org",
+   "feed": "Google News CH (fr)",
+   "published": "2027-01-02T07:28+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDNmbGU1TXp4M3dMVUxBb1BNLWlGNF81Tkx3R3g1VTduNjFla0N2Y0M5Q1NlUWhiRW1KMGcyOE5QMVB1QkptY2JmTER3MUp2aG1wWnc4QmE2Y0MyejlRSnVHVlo0Wm5BRHVZOWJfeWs0cEo3SEtCdER1cC1zMEsyZ3Fpc2NReWhkSENjWThYc245c2p4ZndNVzZSRURLc0otd2dPYkV4OGZERnZseTlzTw?oc=5"
   },
   {
    "id": "92a40833db59",
@@ -2127,6 +2262,15 @@
    "published": "2027-01-02T01:02+00:00",
    "found": "2027-01-02T01:07+00:00",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVZvaUZ0SFphZ0tnYkMyVjNZbFhMczRSakR5SlY2V3VWZkd5OVlOd2lKLUlLMXQ0MFJZTVpYUE9aSVE4SlU2MVh6Zy02MzIxaTdybmhVczNUQ0FrYTNXMGJIVmdiWjdnTXpRWXpGMGJKNnhZTHJsZE9QQ2NpV3NQOHM2VnJ6dW1KRG5vRWxZcFRNc0FPMFUyaHVXQy0xcVl2bVpzZHNoWkk1QUMtWVRhV0NrY0NzYXRKbVA0T3FMZDNSaW90ci00Sg?oc=5"
+  },
+  {
+   "id": "e4ca9088f678",
+   "title": "CDU-Mitgliedernetz \"CDUplus\" nach mutmaßlichem Hackerangriff offline: Beiträge fordern Merz-Rücktritt",
+   "outlet": "DW.com",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-02T00:58+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGdmdHlMRTlhc1RnM3RleTQ0QkxsZW5YUFE3UmtWUGQ0alhKUHdvTXlwdmlxeENlaGRzdW9Yb3Y2Yzd2d0d0eVNTWXp1UDI2RzRTVHowTUxGMDRKcjBqaFRwTTV3S3ZxWlFNaVJzQW9fMnNJY2w1RmpmNnoyVjB5MXJR0gGCAUFVX3lxTE1MY0dxNlQxSjJhMmNIYXV3R1loQ1E0YktWWGRDQkMtZVNEMjk2OUFNQW1ocmotaGNKbXJjOHFsTUVfemdxRV9zQXltY3ZtaWhVVGY0dnpMSGtoQ0VrNWp2TGFUNjBGZWw3SXYtOGhfQnFBNkRVQTkzQUNQSUotZzJEYlE?oc=5"
   },
   {
    "id": "26ccfe96c564",
@@ -3227,6 +3371,15 @@
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN3M3VEp5bmdNSnB1ZG9mN3VUNUNVeWRhRE1tVzNSVUU3M0x1M29tZjN0Yld6TC02SS1SQmNWYkRwOVZCR0tUTUI5WG5iNFFXSDVORHRrOVpYS2xQajRnYzRDUnNsLWM4bDJIeG1FcDhyTENROUd1UVRIdzdmWXNmX0ZTOEtIX0lVRjVxLXJITHpDU2RxamdBRnE3MVE4YzlZR2xFdjFVd080Qzh3Zk0yNTdSVktlSGxac2ROaHAyYmRLMmZXZVpjN3ZXVE1CeXZ3S1ZWR1VZN21rVUhwMy1NQlVQbm4yVnlybEE?oc=5"
   },
   {
+   "id": "bf8283b81035",
+   "title": "News, Politik: CDU meldet Hackerangriff auf interne Plattform",
+   "outlet": "tixio - Nachrichten",
+   "feed": "Google News DE",
+   "published": "2027-01-01T17:04+00:00",
+   "found": "2027-01-02T18:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOExJdWpQYnRteElhRVkyMklLcE9mLXlKcVBNZVJTdklncXpYY3BsNFZURjlXTVQyak1EbzdqTVhGY3h2MWxORmJ6ckdDby1PeE5hNEpHMGQydm80T0otSmFjb1F6SGEyQ3pqTy1Ec2QwRmRObFZlSDF4YnFiU2E4QldBeE81WjQ?oc=5"
+  },
+  {
    "id": "7885b96f424a",
    "title": "Michelin : cyberattaque chez le géant français du pneumatique",
    "outlet": "FrenchBreaches",
@@ -3459,159 +3612,6 @@
    "published": "2027-01-01T15:44+00:00",
    "found": "2027-01-01T17:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRQVEhlckh1c3VINVA0QlUyWmpZdzlUTl8xejdjSVpRNE1rRmRONjlNU1pjVkJiLWVWTElfR2kxeENzNUdTeGxoZVNBaEMwSHg3RnpkZnhpd3VoR1d4bGRxM2ZiU0ZRQUNtQnJSbkRQTlNJTmlWS2hPbVdWbnotNVRKWlA0N0FtU0Z5Nl9QWnhNOXlIWEdMTXRPcw?oc=5"
-  },
-  {
-   "id": "53d1ff0316f7",
-   "title": "Turkish scholarship breach affects an estimated 78,915 people",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5"
-  },
-  {
-   "id": "b24db3a38ae5",
-   "title": "Coupler.io expands breach alerts after Salesforce suspends app access",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GOWV4YzJEeDdyNHFWYXRYVDVmZ2hlc1lPcWQ2ZU11LVl0YW44aGcycWxvNWpwZUJmQ1UtaEpCNmxsbTNQODJRTHYyZU5mRVI3aWNvZWpzUTk3ZmZCLVg2VFRLNVVlRUVvaUVMNVpUQTNlUQ?oc=5"
-  },
-  {
-   "id": "09af02ca073b",
-   "title": "EveHR breach exposed employee benefits and voucher records",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNHdIcXpzTHRJaWYtMXZIYWZEYkZJc3JHVWJVQUVoQ203SkhEUHRQOEJXZUJnOGx0Q2JNUHpUdEpMV1h1T1N4RXI2THlINktCTzdOWXVNQTZBVzVlX2dyRXZFM3pEQ05nVmF3NA?oc=5"
-  },
-  {
-   "id": "84e21a52b985",
-   "title": "Ekşi Sözlük says breach exposed some private messages reported by users",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zZmRQN2s3Q3dQbERFOUMtMmozT01HNnkyZGFXX0d4U0w1czYyZ3RfVG5tcFVIR0lWeUx0ZEh6Wk1Hc2pyUVJqVE1Qc0dwcl9IVmY2QmhwcHIxNjFKTmtQeDFnWVh0VXVoUUd5dUhJMjJYUk5FUzJyaQ?oc=5"
-  },
-  {
-   "id": "4ef0e17cf3ff",
-   "title": "Breach at Turkish forum Ekşi Sözlük could unmask anonymous writers",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T20:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zZmRQN2s3Q3dQbERFOUMtMmozT01HNnkyZGFXX0d4U0w1czYyZ3RfVG5tcFVIR0lWeUx0ZEh6Wk1Hc2pyUVJqVE1Qc0dwcl9IVmY2QmhwcHIxNjFKTmtQeDFnWVh0VXVoUUd5dUhJMjJYUk5FUzJyaQ?oc=5"
-  },
-  {
-   "id": "9064c45ec3ac",
-   "title": "Turkish scholarship breach affects applicants and their references",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-01T20:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5"
-  },
-  {
-   "id": "5cc9f7e8e052",
-   "title": "Turkish scholarship breach may affect 78,915 people, including applicants’ references",
-   "outlet": "Hacked.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:41+00:00",
-   "found": "2027-01-02T04:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5"
-  },
-  {
-   "id": "19d422ae9327",
-   "title": "Attacco informatico alle banche, servizi online sospesi fino alle 7 del 4 gennaio",
-   "outlet": "La Voce di Venezia",
-   "feed": "Google News CH (it)",
-   "published": "2027-01-01T15:40+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2xYSUxFdktkbXlCbnJFZXRUQ1VxOU9pbjJ3QzZVU0s1YUpUZmVSTnV3WS1RUy0yN1QzNEVNb3EyYzBXNW5XaUVQRkUwdTJSUEk1MHhVa1ZNUHVxZmFKcXkxV05sQWVZQURVT2dwbmF0LWtwMzhHem9IVW1xanM2bXZ2MlVyYVRGRGkyQk01MVVldURhZ0d1WGxhLTg1SERFbGZfNHJtS0QzOWE0VXpSbnRB?oc=5"
-  },
-  {
-   "id": "8cdfa3351d26",
-   "title": "Hackerangriff auf Landtage: Dienstleister Glomas soll betroffen sein",
-   "outlet": "Netz Trends",
-   "feed": "Google News DE",
-   "published": "2027-01-01T15:37+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yZkFOdldSM1hDVnd4OGFDSXlUcXViTlI1REhkS05VYlY2d0lzTHo2WWdfYXZGWEs5aUJ2Z2M1UjluYlBUREVON0RRanV4aGg3T2ZPY1VNTEpqMWJkMFEtTzRfM1JqZUJla2JZVVlHRWF3clF4Z2RPZg?oc=5"
-  },
-  {
-   "id": "80b82a1414a6",
-   "title": "Le géant du luxe Prada visé par un piratage, 8,7 millions de lignes de données revendiquées",
-   "outlet": "FrenchBreaches",
-   "feed": "Google News CH (fr)",
-   "published": "2027-01-01T15:36+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JTb2lwV2xhS3ZoakYwMm5hSEFtNWs2dW5raGxWM3hZZHFadnZ5Y3hrVEROOGhOSV9qd2R4VHMyR3hzLUlqTGFkV25kZHdTU2pzc2FPOEpiM1F3M3U3OVI1N05xX2F1SzJVbGROOTlYVUw0YV9yX29wREhPWXh6bEJFeFFVb3ZUeWg3YmhkbGdHMTIy?oc=5"
-  },
-  {
-   "id": "69618bb400a3",
-   "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
-   "outlet": "9to5Mac",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:31+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjU3Nk1DdUJJcGloMWMwXzFYMk5IbUJMZ3NVaEJ2ME5ScjV1U09kaGJCZGl4MGx3S2JqQjE1UWg1ZDdjWktmMlkxS0xYMy1odWhwVjhSQ041TThyNEdKWXI1UGc0eHZQdkd1NjlaNDNWanY4U0pBdld2WVlSd3NSR0dTYVpSSUtXc2RJdlNHcGEwYjJGYzNLM205Ny0tVVlvYTQ2THNvRUpYaU5aMU0tcmoyV2dGVVBiaWJjQ193?oc=5"
-  },
-  {
-   "id": "c066c96b53db",
-   "title": "Virginia fifth state in December to declare emergency over cyberattack",
-   "outlet": "NewsNation",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:29+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3ZKVzhjNXhlNUtEUFl5UnFqZEZlYWtBdXdUOXdYTlNpOF9FUHVpX0NTMk5SYkdEdFNLT2UtUkVWelJiRWFhYUNQR1pNMlFnMG1meWJjMTR6RHhBRFcwWGJiV0FYalFjMnJkeUVIWU44UEpiNlg5QjRiald6SjVyMWtHOFU0OGE0el9sclhzY0xBbzI0aVduZWVsMEN6RkR0QjAxZFJycWlFYmhBcjRCdi1xTU1DVTVtUFFZc2YzbFNmZWJl0gHKAUFVX3lxTE5OR2U0RF9qRVNXYVFWbUFqVDMtTlQ2TnVCaXhlVEE2cUxHRW9CS3BaS3B0TjhxTjVfOXVTR2VJdkNmelFZVW5CTFV1RldjeGdwNGJybXRkYi10WHB3aDlXMWxoV3kzWVg0YVJITEdSMGJjWUxFeEVCak9uc1g2NlAxb1JhLUVkbFJ2eThkcncwWWRPT3lrby1YUGo0NThCQ1k1SGtDdy1qXzkxYTJ6OWlQckQycjBac2JUeGg4aXZnempjcWU5Zzl1QUE?oc=5"
-  },
-  {
-   "id": "c8ae848d3c75",
-   "title": "Glomas: Möglicher Cyberangriff auf deutsche Landtage",
-   "outlet": "KarloBag.eu",
-   "feed": "Google News CH (de)",
-   "published": "2027-01-01T15:27+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0U1bTN1Q1dsUVUzSGFwcHJGYVY0a3ZzbmRLdy04T2tQQWFPYUFTdmJQcWd1Slo1bUlQVkRCbS05NTZJZDBXVjhYWlVoZWRqS2ZiRUY2aUdNcmZPbnhLM2xTSFBkWUd1RzBXUzJSdXhMdmRnMHo4RUduVWk4bDRmV1JXbE1zaUNwaG1HUGRxN2dLYVVNRW1yRzJJUEdRcjJMZFA4ZFpQajF2WF9hOTZ4UjFyeG5iTGFBSFE?oc=5"
-  },
-  {
-   "id": "8e691b73091c",
-   "title": "New d0wnp0ur exploit kit targets unpatched iPhones through hacked websites",
-   "outlet": "Arageek",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:27+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkRhdldueW1uMzZCU0p4VTZJV3VDelRyOVV4VGxpS1dWY29NSFBhdWV2TEg0d3N2cmJzelpHazZpWVZWUGp1dWhJS2NWLXJQdU0zWUpHOWVaeU1ZT1JxeWd4a0U1SzZPeDIzUkdxUkU3R3N4ZTMtNnJFcGxPYTN4U0pXOEVheUdrX0NuckxtSWFlRDI0QjkyY2k5V0lQMVpBU1lB?oc=5"
-  },
-  {
-   "id": "813cb8db2eec",
-   "title": "Cyberattack shuts down MMA payment portal",
-   "outlet": "foxbangor.com",
-   "feed": "Google News world (en)",
-   "published": "2027-01-01T15:22+00:00",
-   "found": "2027-01-01T17:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXBtdk11WXUxam1iREhZaHNpS3M4YXV3aWdSemtyQ2pWQ2UzRm11UlVyNlVPWmY4NUNoUmUxSjB6RV9aRnJMZHJnWXY4M3BuWUdqeWdfWnFBSGxESmVmMTdkRjN0NXduSW9sZHp0VU1raDdweVhtUW5pSHRvVXNhbjQ5bmVwcU9EOTZXbnExbmR5VmsyX0xJM21WWDdfZGdGQzdldDdOX0UySkxUV2lRNDQ5WEx3b1A4SUpSMHI5WQ?oc=5"
-  },
-  {
-   "id": "0a5eb48163cb",
-   "title": "«Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges",
-   "outlet": "Libération",
-   "feed": "Google News CH (fr)",
-   "published": "2027-01-01T15:19+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQaW1pMk9jNzg3cE1fZ21jY29iT3hVY2hERy1VdVRwN2podThYUHRkMDkwUmloMTdMd2tHTUNZbWhhV1VOX2FUZTNQQlpJemFaOW5JLXBoX1FoTG1nZWdlcmVEYk5meHhXcW5NbzFsM2dndjBZcU9mMWlDcDBHZC1LTmpOUVdDYnRvU0FEVVJibG81MHlZaDlNamRrejRJRVJYYmNDWWNlOWNQbjJNZmpFV25XR1BURDltckVuLXVfTnhVUFdKQjMxTWZLRXJ5b2ZCMW8tMWtTZktlM2ZaZ0U2UzYtVXJPSlg1elBPLUo4V1VDSmFhd0hfcFNndHdKcjdGdUdiclN1aXU5c0JlZjQxRDVvQ0g0R2ZMTkpWZm5iVW9SdExUWDVHeWNpMjdPSnZtNmpIUVV3QzBfMEx3UzR0eUFneDN2aDBWRW1yb0pUb08td3RadlE?oc=5"
-  },
-  {
-   "id": "bc6b7a832bb4",
-   "title": "Michelin connaît à son tour une cyberattaque",
-   "outlet": "Les Echos",
-   "feed": "Google News CH (fr)",
-   "published": "2027-01-01T15:18+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdubHFOVUd6YW5BY05lQVZSWEVPbmpsa3dUZ1dqOUFEQ3dkNW9IcXQwNlBySXhKY1NHOVdiODVlOVAyRVZxaktlRHZMczhGcnRJY0lQa29KX0paME9iSks2ZUdmZGtaWFVCaVJJUm9ScXJ0VUdRenJVbGF3bG1tMjRCai1DMVN3cFFqR0xnaU4yNUg2amY1dHNqN0haUQ?oc=5"
   }
  ]
 }
