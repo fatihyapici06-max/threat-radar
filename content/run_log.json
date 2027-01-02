@@ -5402,6 +5402,38 @@
         "No dead links, no open leads, no single-source or follow-up entries due (all rechecked earlier today); no new official scam warnings found.",
         "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim (date unclear), Glomas/Landtage confirmation, Untereisesheim (date still not visible), ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, Vivaticket Spain December follow-up, Stadt Beckum server shutdown cause, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T11:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 25,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR/IT searches for 2 Jan 2027, EQS, Medienmitteilung, Klinik, Stadtverwaltung and outage searches returned only tracked cases (VodafoneThree, Kelag, Roche, Interhome, CSE, Landtag Brandenburg, Regione Toscana, Nexi, A2A) or pre-2026 ones (Ellwangen, PSI, STEICO, Superfund, Marinomed).",
+        "Update pass: no new facts for Interhome (still no company statement), Roche (claim unchanged), Landtag Brandenburg/Glomas or CSE (online banking off until 4 Jan 2027 as already recorded).",
+        "June 2026 backfill candidate: borncity (25 Jun 2026) reports a cyberattack on Wein- und Ferienregion Bernkastel-Kues GmbH (tourism organisation, DE); search results show no details or second source – not added, please check whether it is worth an entry.",
+        "Hourly run: no new scam warnings, follow-ups, second sources or HIBP work done this run.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, DFB password claim, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, Vivaticket Spain December case, Unieuro Club scope, Apfelkiste.ch date, Stadt Beckum, SumUp domains for brands.json."
+      ]
     }
   ]
 }
