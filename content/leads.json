@@ -1,18 +1,36 @@
 {
- "updated": "2027-01-02T03:04+00:00",
+ "updated": "2027-01-02T03:40+00:00",
  "feeds": {
-  "Google News CH (de)": 41,
-  "Google News CH (fr)": 24,
+  "Google News CH (de)": 43,
+  "Google News CH (fr)": 25,
   "Google News CH (it)": 41,
   "Google News DE": 11,
   "Google News AT": 3,
-  "Google News world (en)": 25,
+  "Google News world (en)": 26,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 7
  },
  "items": [
+  {
+   "id": "54a501e55d5c",
+   "title": "TriHealth warns patients after recent data breach",
+   "outlet": "WHIO TV",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:11+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlg1NWVkRm5VZ0FVMUJHbHJpeTF0M0l5SkRBMnd5RlFxZmdKRHFPQnNZZHBRQ0FHYzVwSFdEUm9taVptQUNOdVNHUDc0ZmRSM3UxNE94MDladWF2SFdaSkdPODhRRHRoWGZJZnZnMmppYTBNTnI0bEQzNGh6Yy1MVl81amVIOG9IR2FuVTBaVTI2NWRvWWZzV0pGUl93VWk2b19CNTdBTUVHV0NER0HSAcIBQVVfeXFMTS1oN0RxN0lsaWhRMTdMTEM5Yk16dm81VW9DZmJTN2lZRjlMcXhyclplVFhKMzFuT3NJcjh1cy1ZUDV4aWpVUlpIYlZjdEpKaVpKSUpTN0g2a3dKOVZIMTI1ZzFGbjBuX0xSY25WNzZoenVwUjQtT1c1aHA1cUFWN3ZQUU96SUxYVmt1anlTc0hpaHVzZUZoLXZBT2J1VWpBMXVHbmJOc1J1QS1TNWR4MFl3WWpEZld5Qld5QVF4UUZHemc?oc=5"
+  },
+  {
+   "id": "a8b38bbba834",
+   "title": "Plaud-Datenleck: Unbefugter Zugriff auf Aufnahmen und Transkripte",
+   "outlet": "Netz Trends",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-02T03:02+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOC1pQ2NmX1g2RFJXR0o4WVZsTHZOS2hqSlNZRHc4Tmxod1Vfb05NNEw2RXhYWnNpQkdnbjQtandET3BVNkZsV1JYelJWWF9tdG1WbUs3RGprQ3FiOXh3aVdTZC15NmNLcGRKQXRITURGV1hiWW12WWRsWFNaQ1NZQVotNA?oc=5"
+  },
   {
    "id": "7e2ba37aaf7a",
    "title": "Smiggle and Peter Alexander warn shoppers of breaches exposing names and email addresses",
@@ -21,6 +39,24 @@
    "published": "2027-01-02T02:17+00:00",
    "found": "2027-01-02T03:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NRjZyMHVfSzZmN3dvVjV4OER2WUtGYTlfRXZTSXlud2tNN3FEXzZRWDlnZTZqX1BObjJVQ0JZT05XRWVpUzFHRkNlU2JiSU16US1pVDJDUTBpVk9iVlFEX2NTZlN2aHR6M3VoMGpDbU5KRERsbzJxY0FKNA?oc=5"
+  },
+  {
+   "id": "5a0688f7e686",
+   "title": "Singapore confirms attackers used AI tools in a series of data breaches",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T02:17+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fbDc0bFFwSUVMVlRCaV96WDRsWVhRRUt4TVMxdHltRm0tTFkzb3JIZEI0Z0xPQTY5dHdQTnNlRm1mM1VjN24wVlMwNGJWcks1amZjeTFURHRTcUJRYnRwMEt1SkNOcnlCVHZKSElUbGN6V0Vj?oc=5"
+  },
+  {
+   "id": "764a5dc5a274",
+   "title": "Australian car service chain mycar says booking breach may have exposed partial card details",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T02:17+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiQnQtRGFHRTN4R2F1RzdOZFBTUUNVa29sRm5uemVfcW0tMW12anZZMkl5Vmp3RGtSM09vVVF0Nm16WS1VNEhtX3RCWV9PZWEzcjR4b0dVQmFwNVNoZ3c3WHBCMWYzLXBELWZRckcydTgwbG00ZEExODM5WUMzZw?oc=5"
   },
   {
    "id": "59bf25ffd453",
@@ -32,6 +68,15 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2VDMzRyLXNtU2lLVlAzRm5WSUxKU2NPWHV1bFpEWE9ja2FsenpTR2pBTkxseGlZREx0YTBzb1pDa1QwdkNIMDBDbHYtNFZ5TmpMTWF4eG1tcHlzeWFjTzFuTjJXX25rX1VhMnlfTnJyZmx4Z20ycjZNczJpZS1jTFBMS08?oc=5"
   },
   {
+   "id": "4e9753bbfb49",
+   "title": "Michelin moves to isolate systems after a cybersecurity incident",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T01:50+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SY2hlOU5nbHFhTlBNc3V3aGJZYjR5SWRVamFUbWR0MTRWM3lkQWNyYXRBWkUxTWhtMHZCYTFXQnE0NWxFNkFHeXotV2hNSjN4YjEyenFIcWJiUi1HRnV0REkyQ1oySUF4RG1QMXRNeVpyMlBRaExBdA?oc=5"
+  },
+  {
    "id": "b7d4df238ca8",
    "title": "TimeChimp breach exposed timesheets and mileage records, Dutch client says",
    "outlet": "Hacked.com",
@@ -39,6 +84,15 @@
    "published": "2027-01-02T01:39+00:00",
    "found": "2027-01-02T03:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SDg1SDhFS1NNWVVTY29ZRFcteEphQ1g0Qlo1ZXd6SnN6TTFPMXFhVlVmSFpicURadzlEYktOZGhSMEtWNkY0TFJYUFpOM3ZHVXdYYU9yTm5BbUtGWUVhWUhtSGhvUUhRb0Z2WUZ5elFoZU9VdmpF?oc=5"
+  },
+  {
+   "id": "0bdcd090dd0b",
+   "title": "National Party platform hacked: Members sent fake password reset email",
+   "outlet": "NZ Herald",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T01:35+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHM1MHZJSXdNbDVRVXhqb1c2eUdDYjA5TVhkZjVtOG1QbTNQdnNENjNseHRhMUFvVzMwRWFycFNhVHQyNW1uQllVV3p1eGh4TzFuTzBweURucHVUUkQteHRic1lnRUh0b201U1JPbE8wdEpJR1JzTFkyaENIMGRfd1M1eEpIZ05tc3hpS0lhb2hqdHdWb2FkX05IYjNNWmxYZjFQUUd4aUFKMzVtZGdzUktDZHRGRlA1MHpmZWNJNEozQnE3NEhVNXJ6cUtqa2p3Wm5sdEFqbFl0eWRhUUQ2YWI1X0EwZExnaWc?oc=5"
   },
   {
    "id": "5503ed1cf5a4",
@@ -239,6 +293,15 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0EyRGZTOHpCVWtFNnBRVDZ3M0Nib2FwSXdBVThGeW5FUF9RV1J2OGJiaWZJb3o3RVVUUzNrczNiSk5oR3ViSDMzZFpHTDNfN3luU1huSTVvanNseTdYMFM2Sk5EbEZmbmlXdWNWOWI0eFIzaFBqckkydHgtRmdrUUNMZGQ0VktZWV9PbWlXcHYyeF9wUzAtUTRGaU1mTmlSa2dRTUNURnlSR21qdGVkeXZISzl5TUxnRWc?oc=5"
   },
   {
+   "id": "80b4c8524b69",
+   "title": "AI note-taking company Plaud says hacker accessed customer recordings and transcripts",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T22:37+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QTk1NX2c3dmkydXEwN1YxZFBWTzNzQkI4UEZsd2tFT3dtVVZZRW9UWVRiVFRjUTVONlFaXzlOa08yNklMcHBNS1dZTG5NMkxmenFLZHZhakhRZ3pmNV9TaGtFWERaSm9iN3lF?oc=5"
+  },
+  {
    "id": "c3daab406175",
    "title": "Canada's Cyberattack Warning Prompts Rush to ATMs",
    "outlet": "Newser",
@@ -390,6 +453,15 @@
    "published": "2027-01-01T21:14+00:00",
    "found": "2027-01-01T22:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmxSbWxmX2E2MFQ0UDFFOG1HcVVMS09NQzY4MjR0Nm1XVENXWmJtS2VLMnBkZHlINDIwbkZfbXYxVmZscUhmeTJiRy1qbnM1UTFKc09jdmwzLU5SOXlpRDZNOUJVb2JoWWdMWHRHVWxsdkFnSEx1bXRLT3BTaFhWUHFKVmVCZS1HU1VWYlVsM1gxbTNSMjh0MFBER2J0eHZJd0d2RXVpOFhNam5OazduRkJBcmFMbUdBNkVEQ3JnNkRLaHBEQUhJSHZWc2dZbi1CRDZwTDdGU0dkS25MTnJz?oc=5"
+  },
+  {
+   "id": "370fc19856e7",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "outlet": "The Verge",
+   "feed": "Google News world (en)",
+   "published": "2027-01-01T21:08+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdllwWE1mNWhtU2V0R0VvRVIxc25zRDM1dnpFMjBHc0lCTVpkaG9VVHlYdTZITzB5MFBJXzllYm1faE8zWWs3ZXNuMzlPQTdlamFUa0Y0YnpMakRjMDJnVkRGVEhVR0ZYZ2p5Sk42TXRCSHhQWTlWNmNxbmVNbUkxUUZWeXBGQXUt?oc=5"
   },
   {
    "id": "8b1b4de9055d",
@@ -1479,6 +1551,15 @@
    "published": "2027-01-01T15:16+00:00",
    "found": "2027-01-01T17:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJoRTA1WThLeUhyckViM0x4OUpib0RSYTUtSVdFMkszdlo3TldIdTVUcXZWRG16SDlNM3dXWHkxZjRGU053N0RZWmxjVnAtTGtjZzEyZFg2eWhqRjE0R2xlWnlFd2tOVlpGQk1VMWhZUHNnSnlYSm5kTnh4eWU2QzZuWGlsODFTWVdJc05R?oc=5"
+  },
+  {
+   "id": "17af5c46f74a",
+   "title": "Möglicher Angriff auf IT-Dienstleister: Cyberangriff auf Landtag?",
+   "outlet": "taz.de",
+   "feed": "Google News DE",
+   "published": "2027-01-01T15:15+00:00",
+   "found": "2027-01-02T03:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBd3V4bVRMZkh6VkpvdUd5R2YwcDZpakRfRXdRdmhqZnVncHYwdWtUeEl1SlRyTHVTODNxbk5QNll1T2VfMndkbk5VTm9pWXNISjhsckdXb2RvYUdtWEVyYXRKLWlDcmlvbGRINDZ3?oc=5"
   },
   {
    "id": "0efd20c3815d",
@@ -3531,87 +3612,6 @@
    "published": "2026-12-31T22:30+00:00",
    "found": "2027-01-01T00:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMnY4X2tweFNIekJidkRtVmxWZThMMDJHWlFwQkcyNU9DREFvQjQ4akpqMUw0WlZjeWphVXVLUzRNMVJqM1hTaHA2MGVHZU5yVXRqeHE3NGdXaVY2d3NyNms0TXNtWnN2b3ZQR29UV21IUDhOdjBXT0pDZ1p3MFF0d3VHZU54MXQwWmtFQ3dWb0JKQTBqTHphdHh2dU5HSWMtY3FMbHUwOVd6NWVTQTRybm0zaFVyVUY5X0E5eC1KYjJSUW1LcnotZ3ppX3o5SWVlVENxb0t4SXJhbDZpZHc?oc=5"
-  },
-  {
-   "id": "d18b03b14d4c",
-   "title": "Data breach exposes abuse histories, mental health records of Oregon foster kids",
-   "outlet": "OregonLive.com",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:27+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalNvVE5BREpzaFRuTnhvc2RSR2V1anB4cmV0R0RQWko3Rl9FcjJYREJfa3JMSy0yWWlndXJNZU9sR3RVcXI4V3VaMUg1MlZGc2JMb2IweEdIWlhnaGJZUGNhM2hxeVJUYjc4RUZUMlZxdDg0ZWU2M2g1dzgxRWo2dnY5U2Z1bVlmT254Q3VXb3pjdTMtcUhMSFJWTWVIUVVIeEg1SXNxZUJtU2hEcU9TbE8yMXBrZm9FdTk0THN2RjhSVGxD?oc=5"
-  },
-  {
-   "id": "fb1a9e507871",
-   "title": "France Suspends ID Agency Services After AI-enabled Cyberattack",
-   "outlet": "Briefs Finance",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:22+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWRVTlNzVll6bUhHeTNHZ25BSW1qMFVGcTF4clpndTFOMXhZalNqNFdhUXE1ZGZDQlZNc2YzYjYxRTlYOWpIWi1aejlWVTlqczh6REJRY2RSbTRrekxWNnZDQjhkVVVYMHFBVVJNRU40WmVJYmhLWXFwMjV0VFZtUWQ4NTE4YlJXcGRaQ1VlZ1pLQQ?oc=5"
-  },
-  {
-   "id": "bd33966a40b8",
-   "title": "Cyberangriff stört IT-Systeme von Circle Health Group",
-   "outlet": "KarloBag.eu",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T22:18+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2REZWc4T0dNUTJEeVNiMWhZUng0WW8wWDg2TlRFWFZwNW4tYUVUQWJBZnBBUVBpeXhkUE5neU5iMnpFYmFSUEdjRTR3UVpFSlI5b2lIZXpNaXp3U1U4clBhZFBXV1h0dGpmUGFZd0hzeGZFd05MWjNBVm1INjktY0pxU0p4Zm0xMnk4bS11c1hUbVYyd29ESktrU2NnLXE0Nm5PUU1DRkFhRnVvRF9QUE41ZlBNaGNVRlE?oc=5"
-  },
-  {
-   "id": "28b6de9bb204",
-   "title": "Third Judicial Circuit Court of Michigan cyberattack: Services still down, trials adjourned",
-   "outlet": "FOX 2 Detroit",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:15+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaDFSN1pqdm5ObmdhbkpVb0NpazJiRUZNQzBrRmRKRjZMVnhIV3lxLW9TamJxdWZOQjZ2Ty1aMTA1b0NDMVN0cERrLVFIOWF6S3czUEs0U0FBNEhLaG5fUDhCelAtdjd3dUF5NjQ3UzFTOVREWjlwZW1fME8weXhpSm1yd19fMjBoRDZ1bXNuSkRvdjNDUmxoM0Z2RlhDTjB6Wm53VUdqeVQyYmlBUmdmcnFCWUJ0N3dqRkNJ0gHAAUFVX3lxTE43THdLamNxeV85QWN0cW5fLVQxV0daaGNlTmx0STBuTllnZ0s5ckxpWkRyQXZaSjJ1dVY3cS1sMHBSVTFDUmpmQlIxVnZDblNzTVVtQVU1bU9wR3hwVkNZNWI4OEdVMko2T2p5Yjd4T3lwS1dTWWlUdUF0aFNCemI5a3dxRXFJSW5MUXI4MGlfc0R3ZzFjSllnMmgySktBWHNaNHltaUFBR0hYTXJ3VjgxZk43OU04OGlJTDVTZzdKUg?oc=5"
-  },
-  {
-   "id": "0bcd64e1f931",
-   "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
-   "outlet": "The Detroit News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:13+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkVQckF4UzhPZHNFb1VLMmJsR1kzTU9DOHo3R0tVLWlMb0Frd19PQVV0Mk9TVFNRbWdRNXhJM2pJUlBmV0xxUHlBNlFQTWRiaUtRb1JpQnduVkRXamhTNEpsZmxFdnFQbWtfazMtMHNUU0RYdVZfeTc5OVAxZ08xbGc3NV9wX2pQZTN6T1pkOGlCZmc0bGpzMWhxOWFaQ1dMaG9tYW1EMFhpaUs5RWdmSG1rd0s1bXJwVzJsUDJWYU1ZMEFVX0w5dnFzYnIyQ014QzdfTUhSbw?oc=5"
-  },
-  {
-   "id": "a3a77e6e2547",
-   "title": "Bourges : son site municipal piraté, Laurent Nuñez pris à partie",
-   "outlet": "FrenchBreaches",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T22:05+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3g0cEtxeGxGNzdtbEwtSXU3WFY1TGprTlBhaFpYaWRxQ0ZLN3BobHluQ0o4cXpmcWI3T0VlV1N3NzRzdmlIdGVpZDhfU2JqNDMyb1VwQ0wzekNkdGduaTBFa2s2VVAta0xuWTc0TzRUdjVKWUl6Q0REMXFqZGcxZjUyY09RYmNXSTZsY1BjdzdDb3lBWDNLZUQ5VUQ1d2JaYUgw?oc=5"
-  },
-  {
-   "id": "b41d375cc318",
-   "title": "Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack",
-   "outlet": "LinkedIn",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:00+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkczMHpQQUw2eDhKTEVDZHJ0Z3V3cTdBX3FGam50bjBsZG5fS0tGRi0waDVEd3ZJUUkwUFlodkJPOGhyZDJNdHlRNWN2QnVmSU1RTm8xMy1iOThmdGFlQ2lMTTdWalFiWm1LZVNRSlpRQnJoUXJQYTdCanRyRlJ4R1lpVHJPNEI5RmQzbkttbzA?oc=5"
-  },
-  {
-   "id": "d8c37dbcd0be",
-   "title": "Personal information accessed in cyberattack: Workers Compensation Board of Manitoba",
-   "outlet": "CBC",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:56+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2tiM1pBN3FFUS1NY2xHV20zV3NOd0h3eUQwQ1M5SVVhdzIxOU5hU1FWSkYtQlYyNGRnbEtsb0hpTWs5QnZJY0hEZzJqaGhWaEdwZWg2Ums4MHdaNllzbjFVb2VtSVNJMkVTU1J0TTNXbEZWdWI0dzB1VjdMSlBuNUZJbFc5SVFkeVNSZ004QXIwZw?oc=5"
-  },
-  {
-   "id": "6fc1d7a2fee4",
-   "title": "Cyberattack leads to delay in jury trials, jury duty in 3rd Circuit Court in Wayne County",
-   "outlet": "Audacy",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T21:46+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueHViVGIxM3dPLWZnMHVTZnZNLXQ5SnpnWFNUVWFjWU5MdmJGNHFqdEZpOVJWLVZGUE9Ua015eTY4amxQOGQ4UXkxZ000ck9sbTFkcmZSazdNOHVYR3VzNmYzWjZWbGMwVGRiZ08zSURPcTVYR3lYUjdjTQ?oc=5"
   }
  ]
 }
