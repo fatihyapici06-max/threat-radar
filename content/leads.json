@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-02T17:03+00:00",
+ "updated": "2027-01-02T17:21+00:00",
  "feeds": {
-  "Google News CH (de)": 39,
-  "Google News CH (fr)": 39,
-  "Google News CH (it)": 51,
-  "Google News DE": 8,
-  "Google News AT": 4,
-  "Google News world (en)": 34,
-  "heise Security": 4,
+  "Google News CH (de)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News CH (fr)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News CH (it)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News DE": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News AT": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News world (en)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "heise Security": 6,
   "Golem Security": 14,
-  "derStandard Web": 8,
+  "derStandard Web": 10,
   "BleepingComputer": 9
  },
  "items": [
@@ -57,6 +57,15 @@
    "published": "2027-01-02T16:45+00:00",
    "found": "2027-01-02T17:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGZjenNrcDRoYVVtNG9ia1RiMmU5ZUNlX3lDWFFSNjNwb0RhMFhBd2xGYkUyS3ByeldLRTFiRGxQdkRHbldKMWZyYWVlaDdudWdGTWhNaldNUzJYU0h2MXRmVVRwbXphVmQwSTlCMDIxYzl1aFJyLXlGM1J5b1NKNnFmVHJnd29vVThNeVdmNUpVc1FkUDZGNTk2Wkd6MjFSc3RtRlRnYTZxVVhpeWhaNDJEc1VKOWNKRkdXOU9rWQ?oc=5"
+  },
+  {
+   "id": "0fa8dfb824ed",
+   "title": "Cybervorfall bei der Hanseatic Bank: Warnung vor unberechtigten Transaktionen",
+   "outlet": "heise Security",
+   "feed": "heise Security",
+   "published": "2027-01-02T16:45+00:00",
+   "found": "2027-01-02T17:21+00:00",
+   "link": "https://www.heise.de/news/Hanseatic-Bank-Onlinebanking-nach-Cyberangriff-weiter-offline-11574436.html"
   },
   {
    "id": "7346c8504141",
@@ -3603,15 +3612,6 @@
    "published": "2027-01-01T15:18+00:00",
    "found": "2027-01-01T16:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdubHFOVUd6YW5BY05lQVZSWEVPbmpsa3dUZ1dqOUFEQ3dkNW9IcXQwNlBySXhKY1NHOVdiODVlOVAyRVZxaktlRHZMczhGcnRJY0lQa29KX0paME9iSks2ZUdmZGtaWFVCaVJJUm9ScXJ0VUdRenJVbGF3bG1tMjRCai1DMVN3cFFqR0xnaU4yNUg2amY1dHNqN0haUQ?oc=5"
-  },
-  {
-   "id": "9d9421c299e3",
-   "title": "Cyberangriff auf französische Ausweisbehörde",
-   "outlet": "heise Security",
-   "feed": "heise Security",
-   "published": "2027-01-01T15:16+00:00",
-   "found": "2027-01-01T16:05+00:00",
-   "link": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
   }
  ]
 }
