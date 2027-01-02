@@ -1,80 +1,5 @@
 [
   {
-    "id": "2e86487d068b",
-    "result": "skipped: outside DACH, no DACH impact (Rome transport website)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4067dec9e22e",
-    "result": "skipped: outside DACH, no DACH impact (US state courts)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4199dca4b540",
-    "result": "skipped: outside DACH, no DACH impact (US state agency)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "15f750dd6d9b",
-    "result": "skipped: outside DACH, under 10 million affected",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8d0bc11eb8da",
-    "result": "skipped: covered by woolworths-2026-12 (sales-loss figure already added)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "34ad5839348a",
-    "result": "skipped: overview article, no new incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ed26692ef2ce",
-    "result": "skipped: Mazda (Japan) – staff and dealer/partner login data only, no customer data, no DACH impact shown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a1e0fd73874a",
-    "result": "skipped: outside DACH (FR), small number affected",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "fc025e12c37d",
-    "result": "updated cucinelli-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6b928f0508e4",
-    "result": "updated parcoursup-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "36808c4bab2b",
-    "result": "skipped: outside DACH (US), under 10 million affected",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "edafd805b20b",
-    "result": "updated dgfip-portals-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "145c26f3b8b0",
-    "result": "updated cse-consorzio-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "664d4d08ddcf",
-    "result": "skipped: advice article about existing cleverreach-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "109791e955cd",
-    "result": "skipped: outside DACH (IT), local transport website, no DACH impact",
-    "date": "2026-12-31"
-  },
-  {
     "id": "e9a0d37c7a73",
     "result": "updated woolworths-2026-12",
     "date": "2026-12-31"
@@ -4997,6 +4922,81 @@
   {
     "id": "aad247c3c750",
     "result": "skipped: Italian bank/overview article, related cases already tracked (cse-consorzio-2026-12, nexi-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "68e2b99c584f",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d2b43a91650e",
+    "result": "skipped: Italian tour operator scam follow-up, no DACH impact shown",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f4bab0edc17d",
+    "result": "skipped: Lithuania, outside DACH and below 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "97ed17841478",
+    "result": "skipped: Lithuania, outside DACH and below 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9f6d859bf3ec",
+    "result": "skipped: already tracked (a2a-2026-12), updated earlier today",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0c58d30cbee0",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5363926361db",
+    "result": "skipped: Lithuania, outside DACH and below 10 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1b2b422e47e1",
+    "result": "skipped: leak of French court file, not a consumer incident in scope",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "c7407e172d7b",
+    "result": "skipped: outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5c7a4f514671",
+    "result": "skipped: Japanese hotel check-in service, outside DACH, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a4dd0d737ab2",
+    "result": "skipped: already tracked (kuehne-nagel-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d1865257ed20",
+    "result": "skipped: already tracked (mazda-2027-01)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4e708cbf0818",
+    "result": "skipped: already tracked (michelin-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b212962ca9c5",
+    "result": "skipped: already tracked (cse-consorzio-2026-12)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1939f5b4f4d4",
+    "result": "skipped: lawyer advice article on tracked hanseatic-bank-2026-12, no new facts",
     "date": "2027-01-02"
   }
 ]

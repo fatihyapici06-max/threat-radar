@@ -5714,6 +5714,37 @@
         "102 open leads handled this run (the feed added many items after the 18:01 run); French water utilities (Suez subsidiaries, Eaux de Normandie, Eau du Grand Avignon, Dunkerque, Calais), Lithuania (2.7M) and Italian municipalities were skipped under the neighbouring-country / 10-million rules – owner may want to revisit the Suez scope decision.",
         "Hourly run: follow-ups, backfill and HIBP left to longer runs."
       ]
+    },
+    {
+      "at": "2027-01-02T20:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 27,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 15,
+        "left_open": 0
+      },
+      "problems": [
+        "Hourly run: no new in-scope incidents for 2 Jan 2027 evening; 15 open leads were all duplicates of tracked entries (A2A, Kühne+Nagel, Mazda, Michelin, CSE/Italian banks, Regione Toscana, Hanseatic Bank) or out of scope (Lithuania 2.9M – not a neighbouring country and under 10M; GimacPay, KIMOTO, AirHost, Durov court file, Alpitour scams).",
+        "HanseMerkur (Hamburg insurer): DragonForce claimed theft of 97 GB from 'HanseMerkur International' in early 2026, reported by Cybernews (DE), Teiss and SC World. Not added: the claim date (January or February 2026) and whether it is the German group or an international/Emirates partner unit could not be settled from search snippets – backfill candidate, please decide.",
+        "Austrian Academy of Sciences (ÖAW): its own notice tells former staff about a data leak at an external service provider, but no date or news coverage appears in search results – not added; check whether it belongs to the Matrix42/Uni Wien supplier incident (matrix42-2026-12).",
+        "Still open from earlier runs: THE LÄND shop (Dec 2025?), Zendesk, Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Unieuro and other scope decisions."
+      ]
     }
   ]
 }
