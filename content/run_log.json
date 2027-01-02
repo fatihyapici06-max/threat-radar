@@ -5211,6 +5211,37 @@
         "March 2026 backfill (20 incidents): searches for Stadtwerke/Klinikum/Austria only turned up cases already tracked or from before 2026.",
         "Still open from earlier runs: Suez (FR) scope decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
       ]
+    },
+    {
+      "at": "2027-01-02T05:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 25,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 17,
+        "left_open": 0
+      },
+      "problems": [
+        "All 17 new leads were either outside scope or new articles about incidents already tracked (Plaud, Michelin, Landtage/Glomas); no new figures found for Plaud (number of affected users) or Michelin (data theft) in search results.",
+        "August 2026 backfill (18 incidents): searches only turned up cases already tracked (BIT SharePoint, Liechtenstein Office of Justice, Berlin Senate).",
+        "No open follow-ups (30–365 days) or unchecked single-source entries left; no dead links in link_report.json.",
+        "Still open from earlier runs: Suez (FR) scope decision, Plus500 decision, Glomas/Landtage confirmation, Untereisesheim, ÖAW provider notice, AMS SMS provider, South Tyrol and Alpitour scope, SumUp domains for brands.json."
+      ]
     }
   ]
 }

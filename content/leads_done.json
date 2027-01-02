@@ -1,90 +1,5 @@
 [
   {
-    "id": "4fec6c61c64f",
-    "result": "skipped: outside DACH, US school district",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4df484eb2756",
-    "result": "skipped: outside DACH, US regional health provider below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "61654a3dc04e",
-    "result": "skipped: Sotheby's client-data claim (CuckLeaks) only on breach blogs, no reputable outlet yet – recheck",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "da04e782cb3b",
-    "result": "skipped: outside DACH, US regional health provider",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b5f544a2b01d",
-    "result": "skipped: outside DACH, US regional health provider below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f5819bc7439c",
-    "result": "skipped: ChatNode, single breach-blog source, no DACH impact shown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "563ac9ba5156",
-    "result": "skipped: ChatNode, single breach-blog source, no DACH impact shown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "af3abc964bc6",
-    "result": "skipped: outside DACH, US regional health provider below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "bcc4e80a191c",
-    "result": "skipped: outside DACH, US regional hospital",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d64e86bcb151",
-    "result": "skipped: outside DACH, US local utility",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d9a88b0d75bd",
-    "result": "skipped: duplicate of woolworths-2026-12 (financial impact only)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f76f4b9d0e70",
-    "result": "skipped: outside DACH, US regional health provider below 10 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "05468b4ef1e8",
-    "result": "skipped: outside DACH, French retailer, number not published",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "dd775e0490a8",
-    "result": "skipped: outside DACH, small French school",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "1bd7585b6ae9",
-    "result": "skipped: small French business",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "00ba23ab79e8",
-    "result": "skipped: outside DACH, about 6,300 people, below neighbour-country threshold",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8a44625b03a0",
-    "result": "skipped: small French shop",
-    "date": "2026-12-31"
-  },
-  {
     "id": "fc9030fd8df4",
     "result": "skipped: outside DACH, US local utility",
     "date": "2026-12-31"
@@ -4997,6 +4912,91 @@
   {
     "id": "003bc14983d7",
     "result": "skipped: outside DACH, local Italian public-service disruption",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "54a501e55d5c",
+    "result": "skipped: outside DACH, regional US health system",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a8b38bbba834",
+    "result": "updated plaud-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "7e2ba37aaf7a",
+    "result": "skipped: outside DACH, Australian retail brands without DACH stores",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5a0688f7e686",
+    "result": "skipped: outside DACH, Singapore government statement, no DACH impact",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "764a5dc5a274",
+    "result": "skipped: outside DACH, Australian car service chain",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "4e9753bbfb49",
+    "result": "updated michelin-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b7d4df238ca8",
+    "result": "skipped: outside DACH, Dutch time-tracking SaaS, no DACH impact shown",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0bdcd090dd0b",
+    "result": "skipped: outside DACH, New Zealand political party",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "bbdea4e5058a",
+    "result": "skipped: outside DACH, Finnish agency, 8,000 staff",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "084e2411a082",
+    "result": "skipped: outside DACH, Korean university",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2277872ff6b8",
+    "result": "skipped: outside DACH, travel SaaS below 10 million threshold, no DACH impact shown",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a6272f789550",
+    "result": "skipped: outside DACH, Western Australian state service",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "80b4c8524b69",
+    "result": "updated plaud-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "25b1cb0e3ebc",
+    "result": "skipped: opinion piece",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "370fc19856e7",
+    "result": "updated plaud-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "17af5c46f74a",
+    "result": "updated landtag-brandenburg-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "62f0d0100ddf",
+    "result": "skipped: year review of an old US hospital attack",
     "date": "2027-01-02"
   }
 ]
