@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "skyguide-outage-2027-01",
+      "date": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "org": "Skyguide",
+      "title": "Skyguide: radio disruptions slow flights in Swiss airspace – cyberattack ruled out",
+      "country": "CH",
+      "place": {
+        "name": "Genf",
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "sector": "Aviation",
+      "type": "outage",
+      "status": "confirmed",
+      "confidence": 80,
+      "actor": null,
+      "summary": "Swiss air navigation service Skyguide had problems with several radio frequencies on 2 January 2027, mainly in the western Swiss airspace around Geneva. To keep flights safe it cut capacity by about 40 percent, which led to delays at Geneva Airport. Skyguide says extreme weather conditions most likely caused the radio disruptions and that a cyberattack has been ruled out. Passengers should check their flight status with their airline.",
+      "status_note": "Not a cyberattack: Skyguide attributes the radio problems to extreme weather and has ruled out an attack, according to reports.",
+      "sources": [
+        {
+          "name": "polizei.news – Skyguide: extreme Wetterbedingungen",
+          "url": "https://polizei.news/2027/01/02/skyguide-extreme-wetterbedingungen-fuehrten-zu-funkstoerungen-im-schweizer-luftraum/",
+          "kind": "news"
+        },
+        {
+          "name": "polizei.news – Skyguide reduziert Kapazität",
+          "url": "https://polizei.news/2027/01/02/funkstoerungen-im-luftraum-skyguide-reduziert-kapazitaet-um-40-prozent/",
+          "kind": "news"
+        },
+        {
+          "name": "aeroTELEGRAPH",
+          "url": "https://www.aerotelegraph.com/sicherheit/technische-stoerungen-bei-skyguide-flugverkehr-in-der-schweiz-beeintraechtigt/vm659cq",
+          "kind": "news"
+        },
+        {
+          "name": "reisetopia",
+          "url": "https://reisetopia.ch/news/skyguide-stoerung-genf/",
+          "kind": "news"
+        }
+      ],
+      "checked": "2027-01-02",
+      "history": [
+        {
+          "date": "2027-01-02",
+          "change": "Added",
+          "source": "https://polizei.news/2027/01/02/skyguide-extreme-wetterbedingungen-fuehrten-zu-funkstoerungen-im-schweizer-luftraum/"
+        }
+      ]
+    },
+    {
       "id": "basware-2026-12",
       "date": "2026-12-24",
       "first_seen": "2027-01-02",
@@ -227,7 +278,7 @@
       "id": "ministere-logement-2027-01",
       "date": "2027-01-01",
       "first_seen": "2027-01-01",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "org": "French Ministry of Housing",
       "title": "French Ministry of Housing: hackers claim to have stolen data on 13.3 million people",
       "country": "FR",
@@ -242,7 +293,7 @@
         "addresses",
         "income details"
       ],
-      "summary": "Hackers claim to have broken into a website of the French Ministry of Housing and to hold data on about 13.3 million people, according to Ouest-France and French specialist sites on 1 January 2027. The seller says the data includes applicants' addresses and income details and is offering it for sale. It comes days after claimed attacks on other French state websites, including the tax and land-registry services. The ministry has not confirmed a breach or the number of people affected.",
+      "summary": "Hackers claim to have broken into a website of the French Ministry of Housing and to hold data on about 13.3 million people, according to Ouest-France and French specialist sites on 1 January 2027. The seller says the data includes applicants' addresses and income details and is offering it for sale; on 2 January FrenchBreaches reported that the claim had grown to about 1.46 billion data rows, which is not the same as the number of people. It comes days after claimed attacks on other French state websites, including the tax and land-registry services. The ministry has not confirmed a breach or the numbers.",
       "status_note": "Claim reported by Ouest-France and specialist sites; no confirmation from the ministry yet.",
       "advice": [
         "If you applied for housing or housing support in France, be wary of letters, emails, texts or calls that mention your application and ask for payment or personal data.",
@@ -264,14 +315,24 @@
           "name": "Fuites Infos",
           "url": "https://fuitesinfos.fr/article/2027-01-01-ministere-de-la-ville-et-du-logement",
           "kind": "researcher"
+        },
+        {
+          "name": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+          "kind": "researcher"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2027-01-01",
           "change": "Added",
           "source": "https://www.ouest-france.fr/societe/cyberattaque/apres-le-fisc-des-hackers-revendiquent-le-piratage-massif-dun-site-du-ministere-du-logement-a021a936-a480-11f1-94d9-ff4da0548a19"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "FrenchBreaches reports that the attacker now claims about 1.46 billion data rows linked to the ministry; the ministry still has not confirmed a breach.",
+          "source": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1"
         }
       ]
     },
@@ -29630,7 +29691,7 @@
       "type": "disruption",
       "status": "confirmed",
       "confidence": 80,
-      "summary": "The Italian region of Tuscany said on 31 December 2026 that disruptions to its digital infrastructure were caused by a cyberattack. Regional services and parts of the health service, which serves about 3.7 million residents, were affected, and security procedures were started. On 2 January 2027 digital services were still blocked: electronic prescriptions did not work, doctors went back to paper prescriptions and hundreds of blood tests were cancelled, and the region said services could still be disrupted on 4 and 5 January, with health care given priority. The region warned people to watch out for suspicious emails and text messages; it has not said whether personal or health data was stolen.",
+      "summary": "The Italian region of Tuscany said on 31 December 2026 that disruptions to its digital infrastructure were caused by a cyberattack. Regional services and parts of the health service, which serves about 3.7 million residents, were affected, and security procedures were started. On 2 January 2027 digital services were still blocked: electronic prescriptions did not work, doctors went back to paper prescriptions and hundreds of blood tests were cancelled, and the region said full restoration of digital services is not expected before Wednesday, 6 January, with health care given priority. The region warned people to watch out for suspicious emails and text messages; it has not said whether personal or health data was stolen.",
       "status_note": "The attack and the disruptions are confirmed by the Region of Tuscany, according to Italian media. Whether data was taken is not known.",
       "advice": [
         "If you live in Tuscany or use its health services, expect delays in bookings and online services and call your provider if an appointment is urgent.",
@@ -29672,6 +29733,16 @@
           "name": "T24 Economia",
           "url": "https://www.t24economia.it/territori/attacco-hacker-regione-paralizzata-a-rischio-la-ripresa-delle-attivita-lunedi-4-gennaio",
           "kind": "news"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/toscana/notizie/2027/01/02/attacco-hacker-a-regione-toscana-incerti-tempi-ripristino-servizi-digitali_89cf524c-b3c6-43c0-8861-e2a42518f7b4.html",
+          "kind": "news"
+        },
+        {
+          "name": "Maremma News",
+          "url": "https://maremmanews.it/dalla-regione/2027-01-02/attacco-informatico-alla-regione-toscana-servizi-digitali-ancora-in-difficolta-ripristino-non-previsto-prima-di-mercoledi",
+          "kind": "news"
         }
       ],
       "checked": "2027-01-02",
@@ -29690,6 +29761,11 @@
           "date": "2027-01-02",
           "change": "Services still blocked on 2 January 2027: electronic prescriptions down, paper prescriptions back in use and hundreds of blood tests cancelled; the region says disruption may continue on 4 and 5 January",
           "source": "https://www.open.online/2027/01/02/attacco-hacker-regione-toscana-caos-prelievi-ospedali-disservizi-comune-firenze/"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "ANSA and regional media report that the timing of the restoration is uncertain and that digital services are not expected to be fully back before Wednesday, 6 January 2027.",
+          "source": "https://maremmanews.it/dalla-regione/2027-01-02/attacco-informatico-alla-regione-toscana-servizi-digitali-ancora-in-difficolta-ripristino-non-previsto-prima-di-mercoledi"
         }
       ]
     },

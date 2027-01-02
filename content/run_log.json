@@ -5469,6 +5469,43 @@
         "Scope decisions for the owner: Renfe (Spain) attack reported again by AFP on 2 Jan 2027 (earlier cases Sept and 19 Dec 2026) – Spain is outside the neighbouring-country rule, not added; Meilisearch cloud key theft (FR, single source) not added.",
         "No new official scam warnings found in search results; no dead links; no open corrections."
       ]
+    },
+    {
+      "at": "2027-01-02T13:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 17,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [
+        "skyguide-outage-2027-01"
+      ],
+      "updated": [
+        "regione-toscana-2026-12",
+        "ministere-logement-2027-01"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 7,
+        "left_open": 0
+      },
+      "problems": [
+        "Skyguide (CH) radio disruptions on 2 Jan 2027 added as an outage (not an attack); no Skyguide media-release URL appeared in search results – sources are polizei.news, aeroTELEGRAPH and reisetopia. Please add Skyguide's own statement if you want an official source.",
+        "French Ministry of Housing: the attacker's claim grew to about 1.46 billion data rows (FrenchBreaches); records kept at 13.3 million people claimed, still unconfirmed.",
+        "Dated DACH/FR/IT and EQS searches for 2 Jan 2027 returned only tracked cases; AOK and SumUp phishing waves already in scams.json.",
+        "Hourly run: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
+        "Still open from earlier runs: Stadttheater Giessen date, Zendesk single-source claim, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe and Meilisearch scope decisions."
+      ]
     }
   ]
 }

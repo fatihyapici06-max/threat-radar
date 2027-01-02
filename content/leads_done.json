@@ -1,40 +1,5 @@
 [
   {
-    "id": "c05653d90413",
-    "result": "skipped: already covered by woolworths-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b9ef54edf7c6",
-    "result": "skipped: duplicate of zoho-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "4e01ba46078d",
-    "result": "skipped: duplicate of zoho-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "233cae266c37",
-    "result": "skipped: duplicate of zoho-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6e924a9fd008",
-    "result": "skipped: outside DACH, French retailer without stores here, number affected unknown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c1301bd6a5ef",
-    "result": "added linktree-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "734d1c0140fb",
-    "result": "skipped: duplicate of zoho-2026-12",
-    "date": "2026-12-31"
-  },
-  {
     "id": "cedb76c4c8d7",
     "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
     "date": "2026-12-31"
@@ -4997,6 +4962,41 @@
   {
     "id": "fd2f698e3206",
     "result": "skipped: already tracked (cdu-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "cf7baf98849e",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "235eb646f1f1",
+    "result": "updated regione-toscana-2026-12",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "5da239b443f6",
+    "result": "added skyguide-outage-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "06f72a4dd564",
+    "result": "updated ministere-logement-2027-01",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "ad8b0bd4e4eb",
+    "result": "skipped: general advice article, no incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9d382181400a",
+    "result": "skipped: already tracked as michelin-2027-01, no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "42118e84eb67",
+    "result": "skipped: political statement, no incident",
     "date": "2027-01-02"
   }
 ]
