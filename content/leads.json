@@ -1,18 +1,63 @@
 {
- "updated": "2027-01-02T06:03+00:00",
+ "updated": "2027-01-02T07:04+00:00",
  "feeds": {
-  "Google News CH (de)": 40,
-  "Google News CH (fr)": 30,
-  "Google News CH (it)": 46,
-  "Google News DE": 11,
+  "Google News CH (de)": 39,
+  "Google News CH (fr)": 29,
+  "Google News CH (it)": 44,
+  "Google News DE": 12,
   "Google News AT": 4,
-  "Google News world (en)": 25,
+  "Google News world (en)": 17,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
   "BleepingComputer": 8
  },
  "items": [
+  {
+   "id": "3cc508164c28",
+   "title": "Attacco informatico, avviso importante per gli utenti delle Scotte",
+   "outlet": "Gazzetta di Siena",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T07:00+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkc1a1lKZlNTZGc2S2MxRjY4YVo2YjZ1cUMzOG0ydVRMaHl5Nkp2LWJGMXdsVE91aUJrWUxSY2tORTU4TkxkeUdfeDdKOW1mc284M05fbmtjUTVWTUp3Vjd0eTVQVk9mTWZjdndhZnlYbl9BS1BZeGlpUDZ6djVlX3FGVW5WeWgwTjgzLVc4am5ORTVlVEFONjZQQU5qZw?oc=5"
+  },
+  {
+   "id": "32511e15a671",
+   "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
+   "outlet": "ANSA",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T06:30+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNG5ma3NTeXVHLXdKVFNHRnBkWXZlak5GNmZ4UWFfQTc4UHBpX0VQelVNYVlreHBocFVTOWEwWHpJeUV1RjB0SzlYekg0NTBpSnVhVnFVUHhYWnd3NGJOX1NaZ0N0VGZhZ2RkOEU5aHBSNV9hcVYzdWdqNXJoZHk0c29vOU1ycElGaFNZU3NhcVY2QzZCOGZHVzJIWEJ1eW51cTdDdkEtM2c5T2hjalMxWmdKTWk5Zl9rV0U4YTdWVUgxQl9WbFBqTTFubjh3RkdZVThqTGZCNFd5MnV6QWFaNEwwQU9ydzZpMG9yb0NxT0NycEFUdFNOVkJ30gH_AUFVX3lxTE1SX1RTSGxMNlJDTU90akMxNDFuRjBEY1NTVTBTQ05DQzFXc3dzUEF1WFZUa3F2bXk4NEV0TzlxU1BObklwMFVBTmx3bEl2RE5oNlRweEQxTW4tZGNoZ2R2d3pHZE85TTRFSERVNnNYejdsVC1lbHlycVc4djNpSzZTUHdFRzdLc0N4bnk1Z2ZNRWtURDhPdld0V2NxcVNUSjJKSnFRdmhOZ0FNaUNRQktITFVLVDYyR2czNEQtNHdocnZXemJldEpmeGdneXAySV9FSkdTSlFCcHNZX0FkVmktX3BhWk1MWmhpUWVVdUtQaE1RbWd6MUFBVEZfc1I5WQ?oc=5"
+  },
+  {
+   "id": "dae91ce329aa",
+   "title": "Berlin: Nach Hackerangriff: Senat will \"Crowdstrike\"-Software berlinweit",
+   "outlet": "tagesschau.de",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-02T06:25+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWndTam5BNU9zZzQ5QzhSTTZ3NEhScUFqM3pHd3pnajZtQzJZLUlBODlwSzBDSlgtaVdPM2VPR3hSU2I5c0VjQWFhVy1QUU0tWFVrbzF5NFBZcnFRelJCQ1ZEa25lVUJjUTlVRVB2WV9uU05kR1VuMWVTdHF6SjBON0hGTXJxTzNrSnBqdHVmZUNJU29feWNOUnVPQXY3Q2pHZmpnak00N0tqSXpGejdkdENmdkhiX3pFX1NCNTNFcHo?oc=5"
+  },
+  {
+   "id": "c945b912ccb5",
+   "title": "Attacco informatico alla Regione Toscana, proseguono i disservizi",
+   "outlet": "Firenze e dintorni",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T06:12+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNeU5SVWRENjZETFFQMDZSTDJJX2JvWHllMGRhR0Y5NndVSVpXSHFHQXRMcFo3dWV0ckR2anh2Ylp3dDY4dUx4V2Y3UTJaNUh2d1lHOVRObEFQLWdpOTBnMlJkaUdYMGc5eDB3ZUl2MTNEY3Eya042NnZiV280UF85OS1rU0RoQXc4Tnl5ak5kNWVmalh1dlVYeWxQRW02ekRmZWdQY0owTVlDWVBxN0NiaC1VTlpURlhIZlRrMzB4ekI4SFhyeW03OGc1SXBlNkp2YjlSVWo5WUc4cjNEYkloX0JvMFVzOHk0T0VONTZMNmxjZWlDNVYtME1ESWFZRTZfOThMbTlmcTZ6SXJPanZxWXJ4T3RJTVVTVkFxTVBVWUdfeGNlUl92T3F2VFVhTWladU9hdEFobUpsTGhNNjdXdk1kdEdSNzBjOG9ZLUlUUDRzSFhxZDlvRjNtenN5a2dWcmxKSHB2LXNrUEE?oc=5"
+  },
+  {
+   "id": "ec11c33e8719",
+   "title": "Attacco hacker ad A2A, arriva la conferma: violati i dati personali dei clienti",
+   "outlet": "BsNews.it",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T05:49+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHdEb2E1Y25ONVVpSXpiaDk1c1QydnhvMEI1V3o4TVlYdksxWjNpYjR0M3JvcV9HUXJqeDRodC1TVFFreEl4aFZEZmZqdThFUFVfajlyMk43clRmdnptanJPTDhJX3luRHZGcXd4QzF5RnozQklRVi1jM3JhZWJRQmFnc1hDS2M3ajdfVkdLa0FfSV91NFFfbk5vMU9NVkY1czZLVHRUcjNldlXSAbMBQVVfeXFMTkh6OW9Cb1pVOVVUdExzRDBiZjlTQl9hVHRiUHlHeXltRVZpQTVGcEV1aEprMkk4SjJya2czeU43WkFJbFJBYjZNcHRBRUJGYjBTb2thbnBpRXdxWWZGR1ZZMm5HUEVreTQ1NDkwVXlQejdKc1oxMUZFQ25OWmxsenI4Q0lWS2ZqLTZwdkpRRllsMW8xTGtUTkU2SjZZYThteXJzNDJTeWwzYkZjdXFlR3JXbjg?oc=5"
+  },
   {
    "id": "5176fe5e7142",
    "title": "Japan’s Belc turns to texts after 780,667 email addresses leaked",
@@ -275,6 +320,15 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUVhMeFJCUkxLZTdaelhZQVBSc1FxLXRsTjJHWDEycHFueEF6aW82VXdkd2dPdk9HYzRQdGVtUTNZejRKYVU4MG5NVXl2cmNfcm8tSlFVYldmakZGWTRaMVVIbnZpbjJlTlhhX1BJNjA1Z21zQ3A0?oc=5"
   },
   {
+   "id": "0b82205d3d10",
+   "title": "TUI-Datenleck: Auch IBAN möglich – was Fluggäste jetzt tun können",
+   "outlet": "Netz Trends",
+   "feed": "Google News CH (de)",
+   "published": "2027-01-02T00:25+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUVhMeFJCUkxLZTdaelhZQVBSc1FxLXRsTjJHWDEycHFueEF6aW82VXdkd2dPdk9HYzRQdGVtUTNZejRKYVU4MG5NVXl2cmNfcm8tSlFVYldmakZGWTRaMVVIbnZpbjJlTlhhX1BJNjA1Z21zQ3A0?oc=5"
+  },
+  {
    "id": "5b7856ab20c4",
    "title": "Hinds and Madison county websites back online after cyberattack",
    "outlet": "WLBT",
@@ -291,6 +345,15 @@
    "published": "2027-01-01T23:56+00:00",
    "found": "2027-01-02T02:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2dRWHNHekFxZHZZX183emQ5dmRjTnQ2aHFpT3d1VE9mMHpwbGl4bDFDQkZRWWFrcy1KV3NyQnN6aUgwUlNOLTktSVBhYjhQOHYzVTkwaE9PM0phdEZ5RUt2V2F5Q1NkcUtaTk5BcmsxTDRibDJ1NTBhVkQtSkVGbWJHS21zNk1VYUVoVg?oc=5"
+  },
+  {
+   "id": "0c6def349a09",
+   "title": "KI-gestützte Hackerangriffe setzen Banken weltweit unter Druck",
+   "outlet": "VOL.AT",
+   "feed": "Google News AT",
+   "published": "2027-01-01T23:52+00:00",
+   "found": "2027-01-02T07:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFJFOXF4dTY2RV9va3hqbzVvRThzcFRUazFMNUhTZ01lbEd1X0pLSTdpZmRpeXh5aU1kNWdMNjk1dXFNN3RhTkYybWhHSkh6WmlXNk44V0FiemlfVk9zckVnamI4djRKN3N0a250T3VVZURiQ0l6NVc4UXM0SU54UkJWWmdtYXV5eDZFSEZtNEkyc2pE?oc=5"
   },
   {
    "id": "5b61de75852d",
@@ -3549,69 +3612,6 @@
    "published": "2027-01-01T00:00+00:00",
    "found": "2027-01-01T02:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5"
-  },
-  {
-   "id": "d832d4655258",
-   "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
-   "outlet": "CBC",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:51+00:00",
-   "found": "2027-01-01T06:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVY4YW5SRTdFTVczR2Z2RUFJOG9BQWVNeHBtM1dJTFR2YmpyT2dsRFFZQVVCLXQwUFVSQ3hZcmVzc2k4YzU5M0JVVXlhUE5rSk5kVHlGUkNmWnNaTkoxUGN5N2txek5NTDZHYVkxQlJ3bEtNRGl2NExkUUFDY2RMMjFacUlQNTlLd0xRQU5yTGZxaEM1Uy1ZdThCMnlMZGc?oc=5"
-  },
-  {
-   "id": "811d3a94d474",
-   "title": "Cyberattaque de Plaud : des conversations audio compromises",
-   "outlet": "Cyberattaque.org",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T23:48+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDVYN09uX1JlSE9McVZUc3QwYUlmSVN5VEVjYUtPdERpWHphSEdjSF8zUVVQRmFudEJrd29ZaDMyV1dhMmRVMWZDTTk3cjFGNmI0NTVkNE5OdVl6cmRCdUkwTENwVklUdHpuVDhiUjNqM045Q2lIMzJyM25TQl9xSUtxYy1hVlBSak02U1d3QVBEMGEtVmZ4NEVDOS1mRGdCTEZ2bW5URUtoSFY5OS1VN0VRQjQ2WXVyR2lqV3RUb2NVZw?oc=5"
-  },
-  {
-   "id": "c2f39554c982",
-   "title": "Unemployed Mainers frustrated as benefits site remains offline following cyberattack",
-   "outlet": "WGME",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:39+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlQ2SWp4MWFjWW45VXdKUlNzTEZDQm1Qencza1d0S0NFQlNWMEwxekNwN2VLQ29Ma2x0Y3NCbVZLUFZ0Qi1vMnpGem5lTVdwQU9BbG52cHMybWhSM1hla3JkUmZtWk00QzUtODFhTlJrSzBxSTk1elJ6MFl6VTJISm9BT3NvM2lGS1FnVG13VW9ieUlObG9SVDhhaUp4Z3Btb0ZsMk9wcVJfRG1yczdZYl9B?oc=5"
-  },
-  {
-   "id": "edfc347303fe",
-   "title": "M.U.D. says billing services restored after cyberattack on vendor",
-   "outlet": "WOWT",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:37+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG5fN3ItNXpsOU5EdHllSmlCa194NERjbjlIc1JiNE5PMXE3eDhNRXhvUFdTeGVsUkZYeHdEWWxJd2RCZkh3RFpNdzlBQl9laTROR2YtTHV0WktIb3NEZFRHcUZVd0dzLS1rNWM2ejlEVGNRd1g4ai1kdnllbkdqNUN2R3JsbWo4VmNFX3JDRmNvV0JiME0w?oc=5"
-  },
-  {
-   "id": "c59c5e916e0e",
-   "title": "Idaho Fish and Game reports data breach involving online licensing vendor",
-   "outlet": "Dailyfly News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:37+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTi1oUDhqSzRBQ0FyUGZMVk0yTzhzVEZwOVEtQWdvcXBrWTlvbWVOa2hIWEUwUUNxMWgyUTdOZGo0RVlnTTlFYlJZb1Nxc1VUQzA0MWJ5RE8wZUdyOUl3QjVTZ1NuVzFPTGhWdWRzVlFzbmFvNkVuRTZod1daRTkyLTdKVTRwYTlmQzdVcVBZdkgyQ0NHN1E5akRYdEJJUTJZbzl4ZTFSUEg2RlZMSXVj?oc=5"
-  },
-  {
-   "id": "0ea8ae057ca8",
-   "title": "M.U.D. says billing services coming back Monday after cyberattack on vendor",
-   "outlet": "WOWT",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:37+00:00",
-   "found": "2027-01-01T06:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG5fN3ItNXpsOU5EdHllSmlCa194NERjbjlIc1JiNE5PMXE3eDhNRXhvUFdTeGVsUkZYeHdEWWxJd2RCZkh3RFpNdzlBQl9laTROR2YtTHV0WktIb3NEZFRHcUZVd0dzLS1rNWM2ejlEVGNRd1g4ai1kdnllbkdqNUN2R3JsbWo4VmNFX3JDRmNvV0JiME0w?oc=5"
-  },
-  {
-   "id": "5f298f67efc0",
-   "title": "Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur",
-   "outlet": "Cyberattaque.org",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T23:35+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWNrSzRJY28wYUV1RXpMM3FpSHJpaUI1aGtHSEtQb2Y5VzJlYVZ3N280dnBjNXBGQ3VGd1U1czA2MmVDWWRnVGJOTGtQSlFDYXhqZVZjRnM3OHVZX2JGOXIyQzZMYlNuWFJNLUlnUld3OGhzYWdLNUp6SXFCY3gtN212eElXRWpoeWdUTGJ4dGlFV1lJWUI5NnpaU2tRcmxiUEZYaw?oc=5"
   }
  ]
 }
