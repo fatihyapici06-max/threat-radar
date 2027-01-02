@@ -5506,6 +5506,38 @@
         "Hourly run: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
         "Still open from earlier runs: Stadttheater Giessen date, Zendesk single-source claim, Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe and Meilisearch scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-02T14:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 19,
+      "coverage": {
+        "checked": 2,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 28,
+        "left_open": 0
+      },
+      "problems": [
+        "No new incidents: dated DACH/FR searches, EQS, heise/derStandard, outage and breach searches for 2 Jan 2027 returned only tracked or older cases; all 28 new leads were repeats of tracked incidents (Regione Toscana, A2A, Mazda, Michelin, Phoenix Contact, Skyguide, Ministère du Logement) or out of scope.",
+        "Stadttheater Giessen (DE): search results show hessenschau, it-daily and a ransomware.live listing (group 'The Gentlemen') and point to calendar week 26 of 2026, but still no exact date – not backfilled, owner decision or date needed.",
+        "Zendesk: still only FrenchBreaches for the new January 2027 attack – not added.",
+        "Hourly run: no new scam warnings, follow-ups, second sources, backfill or HIBP work done this run.",
+        "Still open from earlier runs: Suez, Plus500, DFB, Glomas/Landtage, Untereisesheim, ÖAW provider, AMS SMS provider, South Tyrol/Alpitour, Vivaticket, Unieuro, Renfe, Meilisearch and Poste Italiane scope decisions."
+      ]
     }
   ]
 }

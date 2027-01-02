@@ -1,145 +1,5 @@
 [
   {
-    "id": "cedb76c4c8d7",
-    "result": "skipped: Anthropic says it stopped an attack; no victim or incident data",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d3c76d17d820",
-    "result": "skipped: already covered by woolworths-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a7b25cd1f8dd",
-    "result": "skipped: duplicate of zoho-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "577be7398109",
-    "result": "skipped: outside DACH, investing platform not named, no DACH impact shown",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d0994f710abd",
-    "result": "skipped: outside DACH, US college (law-firm notice)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "f8fe3a9624e6",
-    "result": "skipped: government warning or advice piece, not an incident",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d29c8eb9deee",
-    "result": "skipped: already covered by cleverreach-2026-12 (GGZ Graz named)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2f4bc3b3642f",
-    "result": "skipped: already covered in woolworths-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "65582e2bbd77",
-    "result": "added france-titres-permis-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "e794868dbddf",
-    "result": "added virtual-regatta-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "115955e5b305",
-    "result": "skipped: feature story about existing tl-lausanne-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "25f32c8136e1",
-    "result": "skipped: single-source claim (Parcoursup, 2 million records), no second source found yet",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a2b2334abf97",
-    "result": "skipped: Anthropic says it fended off intrusion attempts; no incident affecting users",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "c6c047818ae3",
-    "result": "skipped: already covered in mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2806e17cdf48",
-    "result": "skipped: general article on French government attack wave",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "9f9683c440e8",
-    "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ccd22d6e99b8",
-    "result": "added a2a-2026-12",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b5f5aa3879da",
-    "result": "skipped: Anthropic intrusion attempts, no incident affecting users",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "2b5db7acd169",
-    "result": "skipped: outside DACH (NS supplier, Netherlands), no number near 1 million",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "57c89374776f",
-    "result": "skipped: already covered in magic-pass-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "6406e8d5a2a2",
-    "result": "skipped: already covered in mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d847523cd641",
-    "result": "skipped: already covered in mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "77877697d2a7",
-    "result": "skipped: already covered in mieterverband-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "8c4349d286b7",
-    "result": "skipped: outside DACH, no DACH impact (Israel)",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "a2b740a1e3d9",
-    "result": "skipped: already covered in woolworths-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d5365c19ecbc",
-    "result": "skipped: already covered in woolworths-2026-12, no new facts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "74b8506aa8f2",
-    "result": "skipped: general advice on hacked WhatsApp accounts",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "3126214266e8",
-    "result": "skipped: general article on attacks on French banks",
-    "date": "2026-12-31"
-  },
-  {
     "id": "388009f19524",
     "result": "skipped: general article on French public services",
     "date": "2026-12-31"
@@ -4997,6 +4857,146 @@
   {
     "id": "42118e84eb67",
     "result": "skipped: political statement, no incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a2fec1988ce6",
+    "result": "skipped: SUEZ (FR) local water utility notices, below threshold – scope decision open for owner",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "769cdeb54853",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "eeccb3e3a251",
+    "result": "skipped: SUEZ (FR) local water utility notices, below threshold – scope decision open for owner",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "db1461e140ab",
+    "result": "skipped: Poste Italiane claim, number of affected unknown, Italy-only service – see run log",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "8d676fa31c27",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3e4661bffdb7",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "d5ab7a24bcaf",
+    "result": "skipped: outside DACH, under 1 million affected (Province of Bolzano)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "cc6349c57b26",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0784350e8c66",
+    "result": "skipped: general statistics",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "893b80cecf15",
+    "result": "skipped: outside DACH, Italian municipality under 1 million affected",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "1799d3d526e0",
+    "result": "skipped: already tracked (a2a-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2b2e73a160cb",
+    "result": "skipped: Stadttheater Giessen – exact attack date still not visible in search results, see run log",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "486bc4d96e14",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "b7da4ae7e33c",
+    "result": "skipped: already tracked (mazda-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a637c25ea3cd",
+    "result": "skipped: already tracked (skyguide-outage-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "256dea6c3f08",
+    "result": "skipped: already tracked (ministere-logement-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e7eac28a161e",
+    "result": "skipped: Alpitour WhatsApp scam, Italy-only – scope decision already open for owner",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2f4ece96cf41",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "926793e37618",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "aadbfbe7fdee",
+    "result": "skipped: already tracked (mazda-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "0a092146b278",
+    "result": "skipped: general threat warning, no incident",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "28697bbe285f",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "e198854a235b",
+    "result": "skipped: already tracked (regione-toscana-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "f6d93f139e1f",
+    "result": "skipped: already tracked (phoenix-contact-2026-12), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "a5f3f74132c3",
+    "result": "skipped: Zendesk: still single source (FrenchBreaches), not corroborated in search",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "8ce7320fd036",
+    "result": "skipped: outside DACH, no DACH impact (Türkiye)",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "2fa962665b9c",
+    "result": "skipped: already tracked (michelin-2027-01), no new facts",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "82c84eae1470",
+    "result": "skipped: already tracked (ministere-logement-2027-01), no new facts",
     "date": "2027-01-02"
   }
 ]
