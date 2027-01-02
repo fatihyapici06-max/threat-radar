@@ -5109,6 +5109,42 @@
         "ÖAW (Austrian Academy of Sciences) notice on a data leak for former staff at an external service provider, and a published data leak of the municipality of Untereisesheim (DE), found in search results but could not be dated from snippets – not added; please check whether they are from 2026.",
         "Quiet hour: mandatory and discovery searches found no new DACH incidents; follow-ups, backfill, HIBP and summaries not done this run."
       ]
+    },
+    {
+      "at": "2027-01-02T02:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 62,
+      "coverage": {
+        "checked": 4,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 9,
+        "new": 0
+      },
+      "new": [],
+      "updated": [
+        "landtag-brandenburg-2026-12",
+        "a2a-2026-12"
+      ],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [
+        "month:2027-01"
+      ],
+      "leads": {
+        "handled": 5,
+        "left_open": 0
+      },
+      "problems": [
+        "Landtage: the IT service provider is now named as Glomas by ad-hoc-news and the Berliner Zeitung (up to eleven parliaments); added to landtag-brandenburg-2026-12 as reported – no statement from Glomas or the parliaments found yet.",
+        "Suez (FR water customer portals offline after a cyberattack, around 25 Dec 2026): now several outlets (Smart Water Magazine, slice42, JeChange) and one aggregator claiming 10 million users affected. Not added – still needs your scope decision under the neighbouring-country rule.",
+        "Still open from earlier runs: Untereisesheim municipal leak (SafePay, kommunal.de/it-daily – still undated in search results), ÖAW external-provider notice (unclear whether it is the Matrix42 incident), AMS SMS-provider notice, South Tyrol and Alpitour scope decisions, SumUp domains for brands.json.",
+        "Backfill (March/June 2026) produced no addable cases from search snippets alone (In4MD Service and Bernkastel-Kues tourism GmbH: single source, too little detail). Follow-ups, second sources and HIBP not done this run."
+      ]
     }
   ]
 }

@@ -40,6 +40,11 @@
    "key": "sector:retail",
    "text": "Retail is one of the most affected sectors in the tracker, with 75 incidents, almost half of them in December 2026. Many retailers were hit through service providers rather than their own shops: IKEA in Germany and Switzerland (about 723,000 Swiss customers) lost data at the review provider Yotpo, while toom and Intersport confirmed, and Euronics was reported, to be affected through a loyalty-card provider. Others confirmed direct attacks on their online shops, including OBI, Hagemeyer (about 56,000 customers), Douglas, Birkenstock, Interdiscount, Visilab, McDrogerie and Benu.ch, and HelloFresh.\n\nIn most cases names, contact details and order or loyalty data were taken. What to do: expect fake messages that quote a real order, delivery or bonus programme. Do not click links in them; log in through the shop's own app or website and change your password if the shop asks you to.",
    "updated": "2026-12-28"
+  },
+  {
+   "key": "month:2027-01",
+   "text": "January 2027 started with several confirmed attacks on well-known companies: Swiss logistics group Kühne+Nagel and French tyre maker Michelin both confirmed cyberattacks on their systems, and Mazda said up to 10,831 employee and partner accounts may have been exposed. In Germany, the CDU confirmed an attack on its members' platform CDUplus, and the spa operator Staatsbad Nenndorf was reported to have had its IT crippled.\n\nIn France, hackers claim to have stolen data on 13.3 million people from the Ministry of Housing; this has not been confirmed. Expect fake emails and calls that refer to these incidents, and do not click links in unexpected messages asking you to log in or pay.",
+   "updated": "2027-01-02"
   }
  ]
 }

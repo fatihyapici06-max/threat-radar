@@ -971,7 +971,7 @@
       "id": "a2a-2026-12",
       "date": "2026-12-25",
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-02",
       "org": "A2A",
       "title": "A2A: Italian energy supplier confirms theft of customer data after cyberattack that took website and MyA2A app offline",
       "country": "IT",
@@ -979,7 +979,7 @@
       "type": "data_breach",
       "status": "confirmed",
       "confidence": 85,
-      "summary": "Italian energy and utility group A2A, one of the largest suppliers in northern Italy, took its website, online customer area and MyA2A app offline on Christmas Day 2026 after a cyberattack. On 31 December A2A confirmed that customers' personal data had been taken, including names, email addresses, phone numbers and login details for the customer area and app; according to Punto Informatico, bank details are also affected. The website and app were still unavailable at the end of December. Electricity and gas supply was not reported to be affected.",
+      "summary": "Italian energy and utility group A2A, one of the largest suppliers in northern Italy, took its website, online customer area and MyA2A app offline on Christmas Day 2026 after a cyberattack. On 31 December A2A confirmed that customers' personal data had been taken, including names, email addresses, phone numbers and login details for the customer area and app; according to Punto Informatico, bank details are also affected. On 1 January 2027 A2A updated customers: according to Italian media it said the data of some A2A Energia customers was affected, spoke of more than a hundred attack attempts in five days and announced that its services would be restored. Electricity and gas supply was not reported to be affected.",
       "status_note": "The attack and the theft of customer data are confirmed by A2A according to Italian media; that bank details are among the stolen data is reported by Punto Informatico. The number of customers affected has not been published.",
       "advice": [
         "If you are an A2A customer, change your MyA2A password once the app is back, and change it everywhere else you used the same password.",
@@ -1038,9 +1038,24 @@
           "name": "QuiBrescia",
           "url": "https://www.quibrescia.it/cronaca/2026/12/31/attacco-ad-a2a-sottratti-dati-dei-clienti-sito-e-app-ancora-bloccati/858045/",
           "kind": "news"
+        },
+        {
+          "name": "Valle d'Aosta Glocal",
+          "url": "https://www.valledaostaglocal.it/2027/01/01/leggi-notizia/argomenti/facebook-10/articolo/attacco-informatico-ad-a2a-oltre-cento-episodi-in-cinque-giorni-lazienda-aggiorna-i-clienti-e-a.html",
+          "kind": "news"
+        },
+        {
+          "name": "CremonaOggi",
+          "url": "https://www.cremonaoggi.it/2027/01/01/attacco-hacker-ad-a2a-attraverso-lia-violati-dati-anagrafici-e-di-contatto-dei-clienti/",
+          "kind": "news"
+        },
+        {
+          "name": "LaMilano",
+          "url": "https://lamilano.it/dai-media/a2a-in-recente-attacco-informatico-violati-dati-di-alcuni-clienti-energia/",
+          "kind": "news"
         }
       ],
-      "checked": "2026-12-31",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -1051,6 +1066,11 @@
           "date": "2026-12-31",
           "change": "A2A confirms theft of customer data (names, emails, phone numbers, login details); type changed to data breach",
           "source": "https://www.fanpage.it/innovazione/tecnologia/attacco-hacker-ad-a2a-rubati-nomi-mail-telefoni-e-dati-di-accesso-allarea-clienti-e-app/"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "A2A updated customers: data of some A2A Energia customers affected, more than a hundred attack attempts in five days, restoration of services announced",
+          "source": "https://www.valledaostaglocal.it/2027/01/01/leggi-notizia/argomenti/facebook-10/articolo/attacco-informatico-ad-a2a-oltre-cento-episodi-in-cinque-giorni-lazienda-aggiorna-i-clienti-e-a.html"
         }
       ]
     },
@@ -29334,9 +29354,9 @@
       "id": "landtag-brandenburg-2026-12",
       "date": "2026-12-31",
       "first_seen": "2026-12-31",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "org": "Landtag Brandenburg",
-      "title": "Landtag Brandenburg and other German state parliaments: online services switched off after suspected cyberattack on an IT service provider",
+      "title": "Landtag Brandenburg and other German state parliaments: online services switched off after suspected cyberattack on IT service provider Glomas",
       "country": "DE",
       "place": {
         "name": "Potsdam",
@@ -29347,8 +29367,8 @@
       "type": "disruption",
       "status": "reported",
       "confidence": 70,
-      "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. On 1 January 2027 heise and derStandard reported that several German state parliaments are affected, and the taz reported that the attack may have hit an IT service provider that works for the parliaments. Which parliaments and services are affected for how long, who is behind the attack and whether any data was taken has not been published.",
-      "status_note": "Reported by the Tagesspiegel, dpa, heise, derStandard and the taz as a suspected cyberattack; no statement from the parliaments or the service provider found in search results yet. Whether data was taken is not known.",
+      "summary": "The state parliament of Brandenburg in Potsdam switched off part of its online services after a cyberattack around New Year's Eve 2026, the Tagesspiegel reported on 31 December. On 1 January 2027 heise and derStandard reported that several German state parliaments are affected, and the taz reported that the attack may have hit an IT service provider that works for the parliaments. According to ad-hoc-news and the Berliner Zeitung, the provider is Glomas, and up to eleven state parliaments, including Berlin's, could be affected by services being switched off. Who is behind the attack and whether any data was taken has not been published.",
+      "status_note": "Reported by the Tagesspiegel, dpa, heise, derStandard, the taz, ad-hoc-news and the Berliner Zeitung as a suspected cyberattack on the service provider Glomas; no statement from the parliaments or Glomas found in search results yet. Whether data was taken is not known.",
       "sources": [
         {
           "name": "Tagesspiegel",
@@ -29379,9 +29399,19 @@
           "name": "taz",
           "url": "https://taz.de/Moeglicher-Angriff-auf-Dienstleister/!6242661/",
           "kind": "news"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://ad-hoc-news.de/wirtschaft/glomas-cyberverdacht-elf-landtage-koennten-von-abschaltungen-betroffen-sein/70717564",
+          "kind": "news"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/brandenburg-landtag-glomas-cyberangriff-10750569",
+          "kind": "news"
         }
       ],
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "history": [
         {
           "date": "2026-12-31",
@@ -29397,6 +29427,11 @@
           "date": "2027-01-01",
           "change": "heise and derStandard report that several German state parliaments are affected; the taz reports a possible attack on an IT service provider",
           "source": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
+        },
+        {
+          "date": "2027-01-02",
+          "change": "Service provider named as Glomas; reports say up to eleven state parliaments, including Berlin's, could be affected",
+          "source": "https://ad-hoc-news.de/wirtschaft/glomas-cyberverdacht-elf-landtage-koennten-von-abschaltungen-betroffen-sein/70717564"
         }
       ]
     },
