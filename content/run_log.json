@@ -5745,6 +5745,37 @@
         "Austrian Academy of Sciences (ÖAW): its own notice tells former staff about a data leak at an external service provider, but no date or news coverage appears in search results – not added; check whether it belongs to the Matrix42/Uni Wien supplier incident (matrix42-2026-12).",
         "Still open from earlier runs: THE LÄND shop (Dec 2025?), Zendesk, Stadttheater Giessen date, Eckert & Ziegler date, Pfalztheater Kaiserslautern, Suez, Unieuro and other scope decisions."
       ]
+    },
+    {
+      "at": "2027-01-02T21:01",
+      "by": "scheduled run (search results only, no page fetches)",
+      "searches": 24,
+      "coverage": {
+        "checked": 3,
+        "missing_found": 0
+      },
+      "mandatory": {
+        "searches": 6,
+        "new": 0
+      },
+      "new": [],
+      "updated": [],
+      "backfilled": [],
+      "second_sources": 0,
+      "followups": [],
+      "links_fixed": 0,
+      "scam_alerts": [],
+      "summaries": [],
+      "leads": {
+        "handled": 0,
+        "left_open": 0
+      },
+      "problems": [
+        "Hourly run: dated DE/CH/AT/FR/IT, EQS, Swiss ticker, outage, ransomware and Watchlist Internet searches for 2 Jan 2027 found no new in-scope incidents; no open news leads, no dead links, no corrections.",
+        "Second-source searches for Gauting, BRK Essen auf Rädern and Galliker found no further URL; the 7 single-source confirmed entries stay as they are.",
+        "woom (Vienna children's bike maker): company's own press release and heise report an INC Ransom attack, but the article IDs suggest late 2025 (before tracker start) – not added; please decide if it belongs in the tracker.",
+        "Concept Net GmbH (Regensburg agency, Akira claim, borncity 22 Jan 2026): small business without its own public confirmation in search results – not added under the small-business rule."
+      ]
     }
   ]
 }
