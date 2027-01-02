@@ -1,18 +1,45 @@
 {
- "updated": "2027-01-02T12:03+00:00",
+ "updated": "2027-01-02T16:06+00:00",
  "feeds": {
-  "Google News CH (de)": 32,
-  "Google News CH (fr)": 32,
-  "Google News CH (it)": 35,
-  "Google News DE": 11,
-  "Google News AT": 4,
-  "Google News world (en)": 19,
+  "Google News CH (de)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News CH (fr)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News CH (it)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News DE": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News AT": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+  "Google News world (en)": "error: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
   "heise Security": 4,
-  "Golem Security": 15,
+  "Golem Security": 16,
   "derStandard Web": 9,
-  "BleepingComputer": 8
+  "BleepingComputer": 11
  },
  "items": [
+  {
+   "id": "3774c8813a04",
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "outlet": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "published": "2027-01-02T16:04+00:00",
+   "found": "2027-01-02T16:06+00:00",
+   "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+  },
+  {
+   "id": "eabae804cdd1",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "outlet": "BleepingComputer",
+   "feed": "BleepingComputer",
+   "published": "2027-01-02T15:11+00:00",
+   "found": "2027-01-02T16:06+00:00",
+   "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
+  },
+  {
+   "id": "cb077143b96a",
+   "title": "France Titres: Paris kappt Onlinedienste nach Cyberangriff",
+   "outlet": "Golem Security",
+   "feed": "Golem Security",
+   "published": "2027-01-02T12:16+00:00",
+   "found": "2027-01-02T16:06+00:00",
+   "link": "https://www.golem.de/news/france-titres-paris-kappt-onlinedienste-nach-cyberangriff-2701-216868.html"
+  },
   {
    "id": "a2fec1988ce6",
    "title": "Cyberattaque chez SUEZ : La Seynoise des Eaux alerte ses abonnés",
@@ -3585,33 +3612,6 @@
    "published": "2027-01-01T11:24+00:00",
    "found": "2027-01-01T13:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0VXd1U4RVVjbFFqWUQxcTNMZ1k2YVlzd0ZRNzdFd1FDcXRBMTdXRHVjZzlwSGtPNUV1NXlnT2I3d3FoSkhJZHM5TDFjU3BVNkVHelMzbWRZUzBBVk83U0VXNWdLMjJjVGtMNkJuRjNnRHNhUUVhNk8wck1hQm82NGtYQVJNUkJNa2xpdnVkZmlJOEo1ckZKcDNISHJ4WmtWakg4bFhYbUNYMm9NQklfd3U2TDR2bWwyM19iZnB2YlpIYUE?oc=5"
-  },
-  {
-   "id": "2dacb1f8da2d",
-   "title": "Cyberangriff auf Mobiliar trifft Hunderttausende von Kunden",
-   "outlet": "finews.ch",
-   "feed": "Google News CH (de)",
-   "published": "2027-01-01T11:20+00:00",
-   "found": "2027-01-01T12:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlpBMWNNTzZkRHBmcVE2MHk1M3ZBNXF3Z1VYNWNlRFAyRUdfM3lpOXBqU3g4LXR4MFB6LXVucUw3cWFZdk14NUdrVHpQbzBxMk9tSW13VjhzTEprLUlXblNVblRTUlVKV0VHZUxrNFByVW8yWlpOSFRpTVEtYl9oSDFReWZWb1FGVWgyTVpxOE90UkE?oc=5"
-  },
-  {
-   "id": "e64d120c8e62",
-   "title": "Hackerangriff auf Banken \"ohne Ende\"",
-   "outlet": "oe24",
-   "feed": "Google News CH (de)",
-   "published": "2027-01-01T11:20+00:00",
-   "found": "2027-01-01T12:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mVUM2QmJuWXRtY0N3OWRnOGNjTl84c0pzaDlGcm94aVExZ2xndE1WWk5GRHk4c0JOWHBpanZ6bWJnSnYwRjZlNkdaTG9aTC1aaERhZGg3a3I2OFFDY3BOMThWOXVkUUVvd04wN0lNck9SNWh30gF6QVVfeXFMTmJGOHNSU1pfUlNpU25VYV83ZGp1U2RWcG11bjR1QUZtSm02TDhqdmlRcm91Q1ZROW9VR2dEa25SX0hDMHFvX2R0OC1yblBNTlBNT3lQR19TLVB0bWY4TlV1aEVxZW45Q2FZam1OMVZMZnJWeWR4OUd1b0E?oc=5"
-  },
-  {
-   "id": "92d9cc15a7fc",
-   "title": "Nuovo attacco informatico alla Brunello Cucinelli Spa",
-   "outlet": "- Umbria 24",
-   "feed": "Google News CH (it)",
-   "published": "2027-01-01T11:11+00:00",
-   "found": "2027-01-01T12:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWFaLUJkTTFtRlk4cnNrM1BhWFF3TG9ZYWZFZXhKeE13RGp5LW1hdzJXSlo0NThnTUk2NUdkbzk1eTI2YUN6VzBJMG9XaW95Mi1tV3pSWUhWZ0tTNlBFcTdNbEdZZ0Q0cVdoT3R0VF8zTzZYT2tjSGp1RWIzUllJZGt2OHMza2cwVXhGNElLMA?oc=5"
   }
  ]
 }
