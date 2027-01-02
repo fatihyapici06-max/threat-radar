@@ -1,18 +1,72 @@
 {
- "updated": "2027-01-02T04:03+00:00",
+ "updated": "2027-01-02T06:03+00:00",
  "feeds": {
-  "Google News CH (de)": 41,
-  "Google News CH (fr)": 26,
-  "Google News CH (it)": 41,
+  "Google News CH (de)": 40,
+  "Google News CH (fr)": 30,
+  "Google News CH (it)": 46,
   "Google News DE": 11,
-  "Google News AT": 3,
-  "Google News world (en)": 21,
+  "Google News AT": 4,
+  "Google News world (en)": 25,
   "heise Security": 4,
   "Golem Security": 15,
   "derStandard Web": 9,
-  "BleepingComputer": 7
+  "BleepingComputer": 8
  },
  "items": [
+  {
+   "id": "5176fe5e7142",
+   "title": "Japan’s Belc turns to texts after 780,667 email addresses leaked",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T04:45+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbXk0Q1FVcjUtSHhIaDkxTGdITDJubzNPXzZqOVRwdTZ5QzFfX3l6ZjJLUUNqRWpXVzlubW5qZ1dkaUJyczhoSjE3eV9iY1l5WUhTWDdiNFQ2bUxPNzNSZi1DRUhGaldfOG1HSGxvcVY3N196N2NV?oc=5"
+  },
+  {
+   "id": "724c1cf053c8",
+   "title": "Hong Kong hospital leak exposes 965,000 imaging patients’ records",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T04:45+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0eFhiWl9SYy04LVVmWjlJaURtcEJfUkwwMWNqMTdYamlySUxqU0VyREdvbmo5QzJtS1JaU0JNaUVHNmxONUlRaWFSWkp6blRhdmJMSHV6WHhxcEhwMWstN2FwaHJVd3EydGwwOWlFRGFFVUZyakxGblFndHdPclU?oc=5"
+  },
+  {
+   "id": "0c2d41865c1f",
+   "title": "Spain sees signs of AI use in cyberattack that stalled car registrations",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T04:17+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWpDM3M0dThSZVVMTmhiWEpXMDBORERoWHRWQW9ENFdRUlpZZUd4S2dlbnJfLWlqUFMtUGNiQklCeGMxM1lMSWRuY0hEbk9JZEZsXzhtNGhvaU5LSThoemNqTEhfdkNyVjhLRGpYT1JrejVVaVE?oc=5"
+  },
+  {
+   "id": "a005b47179a8",
+   "title": "Why Canadian Banks Are Seeing a Cash Rush: Cyberattack Advice Drives Demand",
+   "outlet": "Around Prague",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T04:03+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnVQZGlMZ2JEQURfbWxhaHFmU0FQVTQ4UjlYd013bEp1VmlpUmxoNFEtTjF2bkhtRlpQeFhlN24zVk1NNGdnMHA0U0ZFMnRRbXBCaDZ5NmdnRTJPSURRMTBzc2Y3anVXVEZ3V2Y3dnhyU0w0bFk2Rmxob3ltZXBSUzFNUDJwUXlzMHJITHZnWHZfX0tHQ3BUbDJ3bVRpeU9ybDJvSGxCcXpsWEtCNmpydlJVQ3c?oc=5"
+  },
+  {
+   "id": "54b9631b46fa",
+   "title": "Hacker in campo, 101 attacchi in soli sei giorni",
+   "outlet": "il Giornale",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-02T03:58+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMm9tcFM4U01yTGx4bWVrT1lMSkQyaURWRzlnb2J6aW5FcUxKNThreUZyc0hqZ3NVdk5GRUNCOGJRbW9RakZYTjBsQkZ6MUNLVHNEanJ1THdSZ2J5elZ6M1B5NV9kVXlCWGR0QVRsMUlIUFRjdnpCenZnN25HcG15elRVWDBBVFRMV0xoUDJLNnRyZ25neHpLRF9rVFRoUW8?oc=5"
+  },
+  {
+   "id": "d2ce14cbd1c2",
+   "title": "New Zealand insurer FMG confirms client data was stolen",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:49+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSi1Kc1lTNmxfTm81cW1LYXdIU1cxVlRLazE5RHp1d1gwc0ttWFVtcmV3UDFFUjRYckVhbi1IdERkd3BWTWNLbUo0Zlkwcjl3bWc3MW1qYk1VR3Nma3hzd1hXY1hMU25QeXI5bmk0UHhTZnd4ZGRBRGlRTkthN2JueUxR?oc=5"
+  },
   {
    "id": "d9e6d86f412e",
    "title": "WealthPark breach puts tenants on alert for fake rent bills in Japan",
@@ -21,6 +75,33 @@
    "published": "2027-01-02T03:14+00:00",
    "found": "2027-01-02T04:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tX2lQcmJZTlJzUXV0OGl5N1dkamtrZ281SVE2dW5fd3BLaFpEUnZ1VlA0V2dVaEFldVBqelB4U2tuNnl5Rk5MWEhON01lUnlCbENlQUlRVjc2Yy1WLTZ5Y0E3b1BBSE1vSkk1dEp5dnV4a0NP?oc=5"
+  },
+  {
+   "id": "5863d6d582d0",
+   "title": "Japan’s Riraku corrected 1,507 members’ phone records after a cyberattack",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:14+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TRElma3NsTVVmVXJkYVV4LVFvY1hCX2RSdXB6SWtTNFhSV21ERE5CYnJEaGhpUzN3Y3pQLTdYV1czdUcyVm9ESnR3UU9aWnNXU1RHWVVpaUVMaVZ4bDk4LXR3eUJFX0NzY0hhRWVIWHZnUWU0cFE?oc=5"
+  },
+  {
+   "id": "37ac502ab766",
+   "title": "Obayashi says supplier breach exposed client data shared as far back as 2013",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:14+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NR3lCUG5ReWs2WllaRTRoNjdDYzF6eUFZSE15X3k0VE5BTWhGQWdQZDl3Y0RRUEdWcHFyaXhwT1hneXBlLW9WdnpMMWdPSm9OWGYxNXRmT1hWeW9FTnFCQTVsdk1QYVE3cEEtd1FjeXA5TTBVMTh0MlN1Zw?oc=5"
+  },
+  {
+   "id": "3c7715a12a12",
+   "title": "Virtualex says stolen cloud files exposed business contacts’ names and addresses",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T03:14+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rWFFzTGRoVktlNGxoUXNOLURFY1pSd1FTLU55d1VtRWk4RUZQNVBHUFZFNDZqaXFaXzhKb3JHSnEteUFUT2w3VDJyenJsX29JMDRfeThSbFhBc0RPdkZkRVlpWlZacjB2cC1EcnYtdDlzaHJrR1k3UTZR?oc=5"
   },
   {
    "id": "54a501e55d5c",
@@ -39,6 +120,24 @@
    "published": "2027-01-02T03:02+00:00",
    "found": "2027-01-02T03:40+00:00",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOC1pQ2NmX1g2RFJXR0o4WVZsTHZOS2hqSlNZRHc4Tmxod1Vfb05NNEw2RXhYWnNpQkdnbjQtandET3BVNkZsV1JYelJWWF9tdG1WbUs3RGprQ3FiOXh3aVdTZC15NmNLcGRKQXRITURGV1hiWW12WWRsWFNaQ1NZQVotNA?oc=5"
+  },
+  {
+   "id": "404e7fc684ea",
+   "title": "Italy received more data breach reports in two months than in all of 2025",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T02:43+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hNGhPZzAtaHJRaXVqR0c1Q0RSc1RjM3FmemsydmFlRXBfY1JHbVQ5SkVIRDB3c2hVYXJ6SGNBR1pUQ1hOOXFETHRYQ1lqbnprbTlYUGF5Z2VCUExsWVllSnpJRGtQUlhOMFlKSEdCdHVhX29D?oc=5"
+  },
+  {
+   "id": "e59f8cdc3600",
+   "title": "Seville venue warns ticket holders about refund scams after Vivaticket cyberattack",
+   "outlet": "Hacked.com",
+   "feed": "Google News world (en)",
+   "published": "2027-01-02T02:43+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ySVhURzQwNzlfZUN2YmR4UExzeU83OFN5WWtFS25WeHMtNHVkY3kwd2FDa212Q203ckV2dExKRGRRTDR3ekIycmg1blVKRTU5UVJ5ZGJ5aGp5SWJoVEVKc0hxdmROeURUMl9uOFFybEc3cEhXa0ozSV9pZ2N5Vlk?oc=5"
   },
   {
    "id": "7e2ba37aaf7a",
@@ -786,6 +885,15 @@
    "published": "2027-01-01T19:00+00:00",
    "found": "2027-01-01T20:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sMkROUkpOYkdYTFZWdjJyM1hVRUZIU0l1QkJmdUl0T0dfdTBoMnJ6RVJ1TWZ2WmVPWUVXSmo3aVdFb1A0cmRjc0I2aThKMmlsbTVHNXRoTjQzQmlEbFZtYlk3SWRfUS1BYUc4WGtB?oc=5"
+  },
+  {
+   "id": "f28e396202bf",
+   "title": "Comune di Salerno, attacco hacker: allerta per dati e truffe",
+   "outlet": "La Città di Salerno",
+   "feed": "Google News CH (it)",
+   "published": "2027-01-01T19:00+00:00",
+   "found": "2027-01-02T06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemVQdGNVOUFfa3dnLXc5dXNtTUNWTHNXTnEzLWo2LTJvRk0yY2ljRFgzR2Y5Zkp3WWxHRFY4U1ZTTXlqaGRWWmhNQkFBbnNibnU1cWMxZFpYd0ExQ21iaHA3d2lVYVZRdmdCblFDZWEwdnZ4TXNNWV93X09CQTh3a3ZNeTljdjk4QlJEZGYxT2wwRHFMNmc2LTlVWGtfdlh2RDhQWGxqMklDaGc?oc=5"
   },
   {
    "id": "c28ec36b295b",
@@ -3504,114 +3612,6 @@
    "published": "2026-12-31T23:35+00:00",
    "found": "2027-01-01T00:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWNrSzRJY28wYUV1RXpMM3FpSHJpaUI1aGtHSEtQb2Y5VzJlYVZ3N280dnBjNXBGQ3VGd1U1czA2MmVDWWRnVGJOTGtQSlFDYXhqZVZjRnM3OHVZX2JGOXIyQzZMYlNuWFJNLUlnUld3OGhzYWdLNUp6SXFCY3gtN212eElXRWpoeWdUTGJ4dGlFV1lJWUI5NnpaU2tRcmxiUEZYaw?oc=5"
-  },
-  {
-   "id": "fe86637ef07f",
-   "title": "Le site de la ville de Bourges cyberattaqué, les pirates s’adressent directement au ministre de l'Intérieur",
-   "outlet": "Le Figaro",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T23:35+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVTY4eXBKVnlDMU9lRzNXZkF2dHFkeGRCd2kzSS1WeUxFVE8zRGlic3g1UGtRUE9JM0wwUVFWZklDdnBXd01sNjBWcjVOUTR3S0k0T0x4OWhPdEU0ZzlRdm5pTFIyNVRyUGdIRjgxcDFpMkRxRTBLOWFUcEZXVXJQaHVDLXczRVU2MDlEbTRoeGxQOVZkM2pFUXpzV0x6dm1BM2VpcU5GNGlod1JyMzlQeFJHRVZtT1I4TzhTa0RwREJtTXdTMTl5TVVOdGZNR2MyTElOM3FLRnM0dmxJZWl3NFRiYk8?oc=5"
-  },
-  {
-   "id": "61050e250f03",
-   "title": "Orlando Health, Baptist Health restore Epic records system after cyberattack",
-   "outlet": "WBMA",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:28+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcndFRjFCbksybC1IWFhuam1GZWc5UlFrVXp6cTUwUEl6Q3RGd01VN3dlSUNwZlVlS1FLUHExWTdZYVdGX2VTcGh3N0QwQktIbnQ3aTBSeTE1UXFDU3p4VDhGR08xQ2hYdzJjazJJWnc3M3ZIVzNzbjAxV2d2aTNROElxSXhxTF9JZk4xU3pUM3o1a05KeUlxa0ZvQzZYcUVvMU9nVlRsTnRXUQ?oc=5"
-  },
-  {
-   "id": "6423e1d78aaf",
-   "title": "Datenleck bei Baylor Scott & White Health legt Sozialversicherungsnummern von 8,78 Millionen Menschen offen",
-   "outlet": "CEO Economy",
-   "feed": "Google News CH (de)",
-   "published": "2026-12-31T23:28+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTFoWTQ3Z2hfSDk4S1BGaVZNUFNselBlMEdNWE1odnNjRGkyZklLeGdmYzFScXozSzNyeXcySnp3SW1MQU9MdmxtT1Q0TFU4M1NXbk9uYlVyREdPZEN1dWVUNlRNM1pSTGU0ZWQ3RnljYlh4MldzZzhsUnpIVjdjV0ptNTNXay1wU2VrZWYxZzIxX29vZVFqdnFZSnpZSnRwY2lvOFFB?oc=5"
-  },
-  {
-   "id": "2136a154040a",
-   "title": "Baylor Scott & White Health : une fuite de données expose les numéros de Sécurité sociale de 8,78 millions de personnes",
-   "outlet": "CEO Economy",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T23:28+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWE4aEIxU2dOd0pkeExVM3E4M1BjcWF6RWFabUM2eExTUGtSMlNQNmRXOWZDcjVscHBVcHNVeXgwbkVoWmdFNG9SVG9xM0d6LWVTc2p0bFlKWlZwQzJZUkZ2cDlnZGtBeWdpVzlXcUNfVFZtN0FyZVY4a2Yzb25COC1KNEV0RnN1c1RGMW93R2RhNEhpR2NvNmVwZW1jMDZTX090UUdn?oc=5"
-  },
-  {
-   "id": "df59c436daa7",
-   "title": "Virginia DSS hit by cyberattack, some state aid will be delayed in January",
-   "outlet": "WRIC ABC 8News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:27+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbm5ncVl2TEhPVExuWC00SzVLc040aDRBNGg3bGVrMjM2Tm5SUDNleVA2NnZKSm5tZENWTTRmdTRmOGl4RC03cHdHcG1JYk9oazU2RHc3c3kyenlWRmtOUm8td2lZZ19RZVFDNFhxY3BHSU80cFM0Z2g3am1JQWk1cVl2Z2gzM29DNXhyTnFubHPSAZYBQVVfeXFMTnE5Z0dXRU8zRVpTN3FKT1NTWlhSOUFzZlJRdU43d3JRRXppRWJkYVlUbHAtV21zdmFwRmI2ZXMzRGV6d1JycFhPYUlFT2thMFNIVG50Y0lXc2lCcVZFbWFVMFU0WUZ2OFpYbXQyWVozWGFMVS1kVDJQdm9nanpGWmVJal8xT0tpNm56UHQwZkM5MFEyeWNR?oc=5"
-  },
-  {
-   "id": "3c537cba53da",
-   "title": "GMO Internet: Cyberangriff mit Nordkorea-Spuren",
-   "outlet": "KarloBag.eu",
-   "feed": "Google News DE",
-   "published": "2026-12-31T23:19+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1dCTkdKZkVIQkoxSURLSjBfU3lvTG5MdlZyS0dUeWppLVFHaW9Ud2xNYkVyTnZaLXR1M2RJV1VRWU9TNEhSancxU0dGUGIyeXVFNC15X1Jfa2dBSnhLLWdEWEpjem4taWhHY1ZSZ05yZG9Ta1lvdVJzeTFPVi1lRk1RaFFZamVUb09zckxGdmtpZHFBRVM3dncyMHRublh5LTJEa3lBc3dxNHh1Vy1EUGlkcG5tRHVtUUE?oc=5"
-  },
-  {
-   "id": "fac9a403c7cc",
-   "title": "TriHealth's computer systems breached in cyberattack",
-   "outlet": "WLWT",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:15+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5"
-  },
-  {
-   "id": "aee44e351d41",
-   "title": "Cyberattaque : mise à jour du gouvernement albertain",
-   "outlet": "Radio-Canada",
-   "feed": "Google News CH (fr)",
-   "published": "2026-12-31T23:12+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3N5dHZUS1J5Wm5qdEJIbEcyNmlJYXhqUkVtYlZ4Ynp5TDNtVUNDVmpmNF9vQlA1akRWODhzSjJUTXg0MFNzUWlGcjBnZkFsb3NCR3JpOU10ck5jeUwwbnZUQVhBYnltYnZxM1BNelV5VEFDMEw1dHJ0UzdOY3FyZkxyTEMyUmNKc1RJcC1rZW02SGJLRV9ZaUhn?oc=5"
-  },
-  {
-   "id": "177ce68c0aa5",
-   "title": "Baylor Scott & White data breach affects millions of Texans",
-   "outlet": "kcentv.com",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:09+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5"
-  },
-  {
-   "id": "77684ac6898e",
-   "title": "3 To Know: Car prices expected to increase; FWC data breach; more",
-   "outlet": "Bradenton Herald",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T23:02+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBocUFLNHhPQ0d2cGpHNW9fMDliLUpFQnNLQ3JBNWR3LS1teXRBZmRMNzFEb2JjMWY3a3h5MEhtYjBzOHhITHBVdEtydGM3YTJWTG5sQUtrWkNtM3lsWHFFeHVyWTlZZ1Nua1hIWHlhZ2NLVUND?oc=5"
-  },
-  {
-   "id": "38c8e1203884",
-   "title": "Jury trials at Wayne County's 3rd Circuit Court adjourned through Jan. 15 due to cyberattack",
-   "outlet": "CBS News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:47+00:00",
-   "found": "2027-01-01T00:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUtmbzRISVZOYVI0OWJTMmJQbXBWRGRsYXpmS1ZpbUJtSHlOM0p2ZHk1NlR1eDJsS2JrMnVkOWhqTFZvaUVVN1lsZ2ZXZEJ1TDVfcFhMc3VPMVNUTExDVWZfSXRMa1F3Z1VTVUljVEZkUFlmMUZLUG1iMkdUT05FX1lGYjR6amlySFY5UkNwc3lBc1NaQ1VXYTB6V2dRTmZkakEtQ2Vn?oc=5"
-  },
-  {
-   "id": "af0da58f99d6",
-   "title": "Jury trials at Wayne County's 3rd Circuit Court adjourned through Jan. 15 amid cyberattack",
-   "outlet": "CBS News",
-   "feed": "Google News world (en)",
-   "published": "2026-12-31T22:47+00:00",
-   "found": "2027-01-01T02:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUtmbzRISVZOYVI0OWJTMmJQbXBWRGRsYXpmS1ZpbUJtSHlOM0p2ZHk1NlR1eDJsS2JrMnVkOWhqTFZvaUVVN1lsZ2ZXZEJ1TDVfcFhMc3VPMVNUTExDVWZfSXRMa1F3Z1VTVUljVEZkUFlmMUZLUG1iMkdUT05FX1lGYjR6amlySFY5UkNwc3lBc1NaQ1VXYTB6V2dRTmZkakEtQ2Vn?oc=5"
   }
  ]
 }
